@@ -12,7 +12,7 @@ GitOK 是一个综合性的项目管理工具。
 
 ## 截图
 
-![GitOK App 截图](docs/hero-zh.png)
+![GitOK App 截图](docs/hero-zh.webp)
 
 ## 下载
 

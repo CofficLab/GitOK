@@ -51,10 +51,10 @@ README 头图复用海报的界面模拟器（`renderGitOK`），由 `ReadmeImag
 
 | 源文件 | 输出 | 引用位置 |
 | --- | --- | --- |
-| `src/readme/en.html` | `../docs/hero-en.png` | `README.md` |
-| `src/readme/zh.html` | `../docs/hero-zh.png` | `README-zh.md` |
+| `src/readme/en.html` | `../docs/hero-en.webp` | `README.md` |
+| `src/readme/zh.html` | `../docs/hero-zh.webp` | `README-zh.md` |
 
-页面按 1400 × 700 CSS 画布排版，渲染时以 2× 缩放输出 2800 × 1400。
+页面按 1400 × 700 CSS 画布排版，渲染时以 2× 缩放截图为 2800 × 1400 的 PNG，再转码为 WebP（`cwebp -q 90`，缺失时回退 `sips`）。
 
 ```sh
 cd Marketing/ReadmeImages
