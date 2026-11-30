@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "86da51fef846f9c78141a6f9c6039aab4a9c8846",
-        "version" : "1.7.9"
+        "revision" : "accfdc90cbc79ad529be092d770190f0fbfb5785",
+        "version" : "1.7.10"
       }
     },
     {
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitAgentTool.git",
       "state" : {
-        "revision" : "4d57227722997993ab3b1edad74b3bdd6450fbe5",
-        "version" : "1.0.5"
+        "revision" : "10ee6b1eb97f6479543bf2d55e02abd4939c7a30",
+        "version" : "1.0.7"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginAbout.git",
       "state" : {
-        "revision" : "ac24c1df1be7bdcee2e879622a079616a8662730",
-        "version" : "3.1.1"
+        "revision" : "7072e57b6de43b80016cde9743d946115de28dc0",
+        "version" : "3.1.2"
       }
     },
     {
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginCacheManager.git",
       "state" : {
-        "revision" : "fc39d96f257ec13a7f38e580a4d19d61a0c8c8c1",
-        "version" : "1.5.0"
+        "revision" : "aa7a48a6bb8851a4c5189705385f3edcb6e61fa9",
+        "version" : "1.5.1"
       }
     },
     {
@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginCommand.git",
       "state" : {
-        "revision" : "fcbaa9390e21b6385e00fa944ab366fb25b72fb6",
-        "version" : "1.0.4"
+        "revision" : "cfba58c1b2f588599c231c842f0310debc234dc4",
+        "version" : "1.0.5"
       }
     },
     {
@@ -114,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginLogos.git",
       "state" : {
-        "revision" : "4575538be1e806c02481658c20839d1bbfc6e252",
-        "version" : "1.0.2"
+        "revision" : "4f955032ab9b63b02a1eda556db3531885c72cb8",
+        "version" : "1.0.3"
       }
     },
     {
@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginPluginManager.git",
       "state" : {
-        "revision" : "2db645d43e5c1812ea2886ac455ad48ce714f9e9",
-        "version" : "1.8.0"
+        "revision" : "58143e382a1ec57fc296b68d4b24cfe85c98d05e",
+        "version" : "1.8.1"
       }
     },
     {
@@ -132,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginRootView.git",
       "state" : {
-        "revision" : "0ba6292be388cea101f36116bca109475061650c",
-        "version" : "1.3.4"
+        "revision" : "c91d04e286c0ad67b5629f0cefa7af13e97b7f16",
+        "version" : "1.3.5"
       }
     },
     {
@@ -141,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginSettingView.git",
       "state" : {
-        "revision" : "bfa9bc9837af063f322975762879c1d6b9cbb19e",
-        "version" : "1.0.6"
+        "revision" : "7f5b8143a0056fefd0d0fb6e47e940be844b764f",
+        "version" : "1.0.7"
       }
     },
     {
@@ -159,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginThemePack.git",
       "state" : {
-        "revision" : "64324522d86450ce34b6a63374840354533b1df5",
-        "version" : "1.2.4"
+        "revision" : "a5bb980c35c76e622fc484e1268712c1fb89882c",
+        "version" : "1.2.5"
       }
     },
     {
@@ -168,8 +168,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginToast.git",
       "state" : {
-        "revision" : "00b0a4f13169814afe198fc7ed8b89e68dc41751",
-        "version" : "1.2.6"
+        "revision" : "9cb4c6d386408b1428e70ff610b1d0afefc4f725",
+        "version" : "1.2.7"
       }
     },
     {
@@ -177,8 +177,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviders.git",
       "state" : {
-        "revision" : "b230300f8d1098454fcad74851110370a684203b",
-        "version" : "1.28.3"
+        "revision" : "6f925154206ac54eeb2960e78ab5ff560458855a",
+        "version" : "1.28.4"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiThemePack.git",
       "state" : {
-        "revision" : "210cbcd74042c39be7657f372e13281db0c4f9bb",
-        "version" : "1.2.0"
+        "revision" : "af90b8bea11dfa7dce28a2775b6864363210f1da",
+        "version" : "1.2.1"
       }
     },
     {
@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiUI.git",
       "state" : {
-        "revision" : "6e187bcc2d36c5f98f2c498e79e49562ed351191",
-        "version" : "1.19.3"
+        "revision" : "a6189c4512cc9cd99a5f077a112302a4011bbdb6",
+        "version" : "1.19.4"
       }
     },
     {
