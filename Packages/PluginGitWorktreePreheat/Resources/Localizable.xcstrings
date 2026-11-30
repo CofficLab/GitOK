@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "為已儲存的專案預先載入工作區快照"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存済みプロジェクトの作業ツリースナップショットを事前読み込み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장된 프로젝트의 작업 트리 스냅샷을 미리 불러옵니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precarga instantáneas del árbol de trabajo de los proyectos guardados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Précharge les instantanés de l'arbre de travail des projets enregistrés"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lädt Arbeitsbaum-Snapshots gespeicherter Projekte vorab"
+          }
         }
       }
     }

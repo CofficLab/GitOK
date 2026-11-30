@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "為目前專案提供本地程式設計語言統計"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトのローカルなプログラミング言語統計を提供します"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트의 로컬 프로그래밍 언어 통계를 제공합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporciona estadísticas locales de lenguajes de programación del proyecto actual"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournit des statistiques locales de langages de programmation pour le projet actuel"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stellt lokale Programmiersprachen-Statistiken für das aktuelle Projekt bereit"
+          }
         }
       }
     }

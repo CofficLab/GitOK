@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "提供側邊欄檢視版面，取代預設實作"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトのプロバイダを置き換えるレールビューレイアウトを提供します"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 제공자를 대체하는 레일 보기 레이아웃을 제공합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporciona el diseño de vista de barra lateral, reemplazando el proveedor predeterminado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournit la disposition de vue en rail, en remplacement du fournisseur par défaut"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stellt das Rail-Ansichtslayout bereit und ersetzt den Standardanbieter"
+          }
         }
       }
     }

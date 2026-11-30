@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "專案 README"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト README"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 README"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "README del proyecto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "README du projet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt-README"
+          }
         }
       }
     },
@@ -66,6 +96,36 @@
             "state": "translated",
             "value": "目前專案包含 Markdown README 時，其格式化內容會顯示在乾淨工作區概覽的底部。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトに Markdown の README がある場合、整形された内容がクリーンな作業ツリー概要の下部に表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트에 Markdown README가 있으면 서식이 적용된 내용이 깨끗한 작업 트리 개요 하단에 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando el proyecto actual contiene un README en Markdown, su contenido formateado aparece al final del resumen del árbol de trabajo limpio."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lorsque le projet actuel contient un README Markdown, son contenu formaté apparaît en bas de la vue d'ensemble de l'arbre de travail propre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn das aktuelle Projekt eine Markdown-README enthält, erscheint ihr formatierter Inhalt unten in der Übersicht des sauberen Arbeitsbaums."
+          }
         }
       }
     },
@@ -99,6 +159,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在工作區概覽中算繪目前專案的 README"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトの README を作業ツリー概要に描画"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트의 README를 작업 트리 개요에 렌더링"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Representar el README del proyecto actual en el resumen del árbol de trabajo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher le README du projet actuel dans la vue d'ensemble de l'arbre de travail"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "README des aktuellen Projekts in der Arbeitsbaumübersicht rendern"
           }
         }
       }
