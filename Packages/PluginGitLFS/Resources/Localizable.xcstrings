@@ -1,1862 +1,3602 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Available": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Available"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Available" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用可能"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "사용 가능"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disponible"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disponible"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verfügbar"
-          }
-        }
-      }
-    },
-    "Available, %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Available, %@"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbar"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用，%@"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponibile"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用，%@"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponível"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用，%@"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用，%@"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متاح"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用可能: %@"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mevcut"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "사용 가능: %@"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschikbaar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disponible, %@"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dostępne"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disponible, %@"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Có sẵn"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verfügbar, %@"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีจำหน่าย"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tersedia"
           }
         }
       }
     },
-    "Commit pointers": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commit pointers"
+    "Available, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available, %@"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交指针"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用，%@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交指針"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用，%@"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交指針"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用，%@"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交指針"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用，%@"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コミットポインター"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能: %@"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "커밋 포인터"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능: %@"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Punteros de commit"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible, %@"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pointeurs de commit"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible, %@"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commit-Zeiger"
-          }
-        }
-      }
-    },
-    "Core Capabilities": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core Capabilities"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbar, %@"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponibile, %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponível, %@"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно, %@"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متاح %@"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主な機能"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mevcut, %@"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 기능"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschikbaar, %@"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funciones principales"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dostępne, %@"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnalités clés"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Có sẵn, %@"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kernfunktionen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ได้ %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tersedia, %@"
           }
         }
       }
     },
-    "Declare which file types are managed by LFS.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+    "Commit pointers" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit pointers"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "声明哪些文件类型由 LFS 管理。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交指针"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聲明哪些文件類型由 LFS 管理。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交指針"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聲明哪些文件類型由 LFS 管理。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交指針"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聲明哪些文件類型由 LFS 管理。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交指針"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS で管理するファイルタイプを宣言します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミットポインター"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS로 관리할 파일 유형을 선언합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 포인터"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Declara qué tipos de archivo gestiona LFS."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punteros de commit"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déclarez les types de fichiers gérés par LFS."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pointeurs de commit"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lege fest, welche Dateitypen von LFS verwaltet werden."
-          }
-        }
-      }
-    },
-    "Fast Clones": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fast Clones"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit-Zeiger"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "快速克隆"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puntatori di commit"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "快速克隆"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ponteiros de commit"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "快速克隆"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Указатели фиксации"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "快速克隆"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ارتكاب المؤشرات"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高速クローン"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydetme işaretçileri"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "빠른 복제"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzers vastleggen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clonaciones rápidas"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatwierdź wskaźniki"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clonages rapides"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con trỏ cam kết"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schnelle Klone"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มุ่งมั่นพอยน์เตอร์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komit petunjuk"
           }
         }
       }
     },
-    "Fetch content": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fetch content"
+    "Core Capabilities" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Capabilities"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "获取内容"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "獲取內容"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "獲取內容"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "獲取內容"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンテンツを取得"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主な機能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘텐츠 가져오기"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 기능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Obtener contenido"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciones principales"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Récupérer le contenu"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnalités clés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inhalt abrufen"
-          }
-        }
-      }
-    },
-    "File patterns are marked for LFS.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "File patterns are marked for LFS."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernfunktionen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件模式被标记为 LFS 管理。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件模式被標記爲 LFS 管理。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件模式被標記爲 LFS 管理。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件模式被標記爲 LFS 管理。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイルパターンが LFS 用にマークされます。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "파일 패턴이 LFS용으로 표시됩니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Los patrones de archivo se marcan para LFS."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les motifs de fichiers sont marqués pour LFS."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dateimuster werden für LFS markiert."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
           }
         }
       }
     },
-    "Found %ld large file(s) to track with Git LFS": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+    "Declare which file types are managed by LFS." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Declare which file types are managed by LFS."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "发现 %ld 个大文件，建议纳入 Git LFS 跟踪"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "声明哪些文件类型由 LFS 管理。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聲明哪些文件類型由 LFS 管理。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聲明哪些文件類型由 LFS 管理。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聲明哪些文件類型由 LFS 管理。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS で追跡する大きなファイルが %ld 件見つかりました"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS で管理するファイルタイプを宣言します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS로 추적할 큰 파일 %ld개를 찾았습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS로 관리할 파일 유형을 선언합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se encontraron %ld archivos grandes para rastrear con Git LFS"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Declara qué tipos de archivo gestiona LFS."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld fichiers volumineux à suivre avec Git LFS trouvés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déclarez les types de fichiers gérés par LFS."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld große Datei(en) zum Verfolgen mit Git LFS gefunden"
-          }
-        }
-      }
-    },
-    "Git LFS": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege fest, welche Dateitypen von LFS verwaltet werden."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dichiara quali tipi di file sono gestiti da LFS."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Declare quais tipos de arquivos são gerenciados pelo LFS."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Укажите, какие типы файлов управляются LFS."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتعريف أنواع الملفات التي تتم إدارتها بواسطة LFS."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hangi dosya türlerinin LFS tarafından yönetildiğini bildirin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geef aan welke bestandstypen door LFS worden beheerd."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadeklaruj, które typy plików są zarządzane przez LFS."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khai báo loại file nào được LFS quản lý."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ประกาศว่าไฟล์ประเภทใดได้รับการจัดการโดย LFS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deklarasikan jenis file mana yang dikelola oleh LFS."
           }
         }
       }
     },
-    "Git stores a small pointer instead of the payload.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+    "Fast Clones" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast Clones"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git 存储小指针而非实际内容。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快速克隆"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git 存儲小指針而非實際內容。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快速克隆"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git 存儲小指針而非實際內容。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快速克隆"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git 存儲小指針而非實際內容。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快速克隆"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git はペイロードの代わりに小さなポインターを保存します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高速クローン"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git은 페이로드 대신 작은 포인터를 저장합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빠른 복제"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git guarda un puntero pequeño en lugar del contenido."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clonaciones rápidas"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git stocke un petit pointeur au lieu du contenu."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clonages rapides"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git speichert einen kleinen Zeiger statt der Nutzdaten."
-          }
-        }
-      }
-    },
-    "How It Works": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "How It Works"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelle Klone"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloni veloci"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clones rápidos"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрые клоны"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النسخ السريعة"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仕組み"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı Klonlar"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작동 방식"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelle klonen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cómo funciona"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szybkie klony"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnement"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bản sao nhanh"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "So funktioniert es"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โคลนอย่างรวดเร็ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klon Cepat"
           }
         }
       }
     },
-    "Install": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Install"
+    "Fetch content" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetch content"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安装"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "获取内容"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安裝"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "獲取內容"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安裝"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "獲取內容"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安裝"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "獲取內容"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "インストール"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンテンツを取得"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "설치"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘텐츠 가져오기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Instalar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtener contenido"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installer"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Récupérer le contenu"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installieren"
-          }
-        }
-      }
-    },
-    "LFS": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inhalt abrufen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recupera contenuto"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar conteúdo"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получить контент"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جلب المحتوى"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İçeriği getir"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inhoud ophalen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pobierz zawartość"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm nạp nội dung"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดึงเนื้อหา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambil konten"
           }
         }
       }
     },
-    "LFS Backing": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS Backing"
+    "File patterns are marked for LFS." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File patterns are marked for LFS."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 存储"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件模式被标记为 LFS 管理。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 存儲"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件模式被標記爲 LFS 管理。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 存儲"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件模式被標記爲 LFS 管理。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 存儲"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件模式被標記爲 LFS 管理。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS バックエンド"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルパターンが LFS 用にマークされます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 백엔드"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일 패턴이 LFS용으로 표시됩니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Respaldo LFS"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los patrones de archivo se marcan para LFS."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stockage LFS"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les motifs de fichiers sont marqués pour LFS."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS-Speicher"
-          }
-        }
-      }
-    },
-    "LFS downloads the real file when you check it out.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateimuster werden für LFS markiert."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检出时 LFS 下载真实文件。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I modelli di file sono contrassegnati per LFS."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢出時 LFS 下載真實文件。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Os padrões de arquivo são marcados para LFS."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢出時 LFS 下載真實文件。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шаблоны файлов отмечены для LFS."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢出時 LFS 下載真實文件。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم وضع علامة على أنماط الملفات لـ LFS."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "チェックアウト時に LFS が実際のファイルをダウンロードします。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya desenleri LFS için işaretlenmiştir."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "체크아웃할 때 LFS가 실제 파일을 다운로드합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandspatronen zijn gemarkeerd voor LFS."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS descarga el archivo real cuando haces checkout."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wzory plików są oznaczone dla LFS."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS télécharge le vrai fichier lors du checkout."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các mẫu tệp được đánh dấu cho LFS."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS lädt die echte Datei beim Auschecken herunter."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปแบบไฟล์ถูกทำเครื่องหมายสำหรับ LFS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pola file ditandai untuk LFS."
           }
         }
       }
     },
-    "LFS status normal": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS status normal"
+    "Found %ld large file(s) to track with Git LFS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Found %ld large file(s) to track with Git LFS"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 状态正常"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发现 %ld 个大文件，建议纳入 Git LFS 跟踪"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 狀態正常"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 狀態正常"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 狀態正常"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "發現 %ld 個大型檔案，建議納入 Git LFS 追蹤"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS の状態は正常"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS で追跡する大きなファイルが %ld 件見つかりました"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS 상태 정상"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS로 추적할 큰 파일 %ld개를 찾았습니다"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estado de LFS normal"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se encontraron %ld archivos grandes para rastrear con Git LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "État LFS normal"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld fichiers volumineux à suivre avec Git LFS trouvés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LFS-Status normal"
-          }
-        }
-      }
-    },
-    "Large binary content is stored outside the repository.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld große Datei(en) zum Verfolgen mit Git LFS gefunden"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型二进制内容存放在仓库之外。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trovati %ld file di grandi dimensioni da monitorare con Git LFS"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型二進制內容存放在倉庫之外。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foram encontrados %ld arquivo(s) grande(s) para rastrear com Git LFS"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型二進制內容存放在倉庫之外。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найдено больших файлов (%ld) для отслеживания с помощью Git LFS."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型二進制內容存放在倉庫之外。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم العثور على %ld ملف (ملفات) كبيرة لتتبعها باستخدام Git LFS"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大きなバイナリコンテンツはリポジトリ外に保存されます。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS ile izlenecek %ld büyük dosya bulundu"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "큰 바이너리 콘텐츠는 저장소 외부에 저장됩니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld grote bestanden gevonden om bij te houden met Git LFS"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El contenido binario grande se guarda fuera del repositorio."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znaleziono %ld dużych plików do śledzenia za pomocą Git LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le contenu binaire volumineux est stocké en dehors du dépôt."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã tìm thấy %ld tệp lớn để theo dõi bằng Git LFS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Große Binärinhalte werden außerhalb des Repositorys gespeichert."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พบ %ld ไฟล์ขนาดใหญ่ที่จะติดตามด้วย Git LFS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ditemukan %ld file besar untuk dilacak dengan Git LFS"
           }
         }
       }
     },
-    "Large file recommendations": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Large file recommendations"
+    "Git LFS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大文件建议"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型檔案建議"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型檔案建議"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大型檔案建議"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大きなファイルの推奨事項"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "큰 파일 권장 사항"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recomendaciones de archivos grandes"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recommandations pour les gros fichiers"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Empfehlungen für große Dateien"
-          }
-        }
-      }
-    },
-    "Large files, stored smart, cloned fast.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大文件，聪明存放，快速克隆。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottieni LFS"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大文件，聰明存放，快速克隆。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大文件，聰明存放，快速克隆。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git ОФС"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大文件，聰明存放，快速克隆。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جيت LFS"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大きなファイルを賢く保存し、高速にクローン。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "큰 파일을 스마트하게 저장하고 빠르게 복제합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Archivos grandes, almacenados con inteligencia y clonados rápido."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "De gros fichiers, stockés intelligemment et clonés rapidement."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Große Dateien, klug gespeichert, schnell geklont."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS"
           }
         }
       }
     },
-    "No files larger than 50 MB found": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No files larger than 50 MB found"
+    "Git stores a small pointer instead of the payload." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git stores a small pointer instead of the payload."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未发现大于 50 MB 的文件"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git 存储小指针而非实际内容。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未發現大於 50 MB 的檔案"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git 存儲小指針而非實際內容。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未發現大於 50 MB 的檔案"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git 存儲小指針而非實際內容。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未發現大於 50 MB 的檔案"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git 存儲小指針而非實際內容。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "50 MB を超えるファイルは見つかりませんでした"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git はペイロードの代わりに小さなポインターを保存します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "50MB보다 큰 파일을 찾지 못했습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git은 페이로드 대신 작은 포인터를 저장합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No se encontraron archivos mayores de 50 MB"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git guarda un puntero pequeño en lugar del contenido."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun fichier de plus de 50 Mo trouvé"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git stocke un petit pointeur au lieu du contenu."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Dateien über 50 MB gefunden"
-          }
-        }
-      }
-    },
-    "Pointer-based": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pointer-based"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git speichert einen kleinen Zeiger statt der Nutzdaten."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指针式"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git memorizza un piccolo puntatore al posto del payload."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指針式"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Git armazena um pequeno ponteiro em vez da carga útil."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指針式"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git хранит небольшой указатель вместо полезных данных."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指針式"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم Git بتخزين مؤشر صغير بدلاً من الحمولة."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ポインターベース"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git, yük yerine küçük bir işaretçi saklar."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "포인터 기반"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git slaat een kleine pointer op in plaats van de payload."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Basado en punteros"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git przechowuje mały wskaźnik zamiast ładunku."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Basé sur des pointeurs"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git lưu trữ một con trỏ nhỏ thay vì tải trọng."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigerbasiert"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git เก็บตัวชี้ขนาดเล็กแทนเพย์โหลด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git menyimpan pointer kecil, bukan payload."
           }
         }
       }
     },
-    "Repositories stay light — content is pulled on demand.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+    "How It Works" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How It Works"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仓库保持轻量——内容按需拉取。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "倉庫保持輕量——內容按需拉取。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "倉庫保持輕量——內容按需拉取。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "倉庫保持輕量——內容按需拉取。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リポジトリは軽いまま — コンテンツは必要時に取得されます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "저장소는 가벼운 상태로 유지되며 콘텐츠는 필요할 때 가져옵니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Los repositorios se mantienen ligeros: el contenido se obtiene a demanda."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les dépôts restent légers — le contenu est récupéré à la demande."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnement"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Repositorys bleiben leicht – Inhalte werden bei Bedarf abgerufen."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So funktioniert es"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
           }
         }
       }
     },
-    "Track": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Track"
+    "Install" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Install"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟踪"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安装"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安裝"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安裝"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安裝"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "追跡"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "추적"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rastrear"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instalar"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suivre"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installer"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verfolgen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installieren"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instalar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تثبيت"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yükle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installeren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstaluj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cài đặt"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instal"
           }
         }
       }
     },
-    "Track Patterns": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Track Patterns"
+    "LFS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟踪模式"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤模式"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤模式"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤模式"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "パターンを追跡"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "패턴 추적"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rastrear patrones"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suivre les motifs"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Muster verfolgen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ОРС"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอลเอฟเอส"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS"
           }
         }
       }
     },
-    "command": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "command"
+    "LFS Backing" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS Backing"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "命令"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 存储"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "命令"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 存儲"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "命令"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 存儲"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "命令"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 存儲"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コマンド"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS バックエンド"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "명령"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 백엔드"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "comando"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Respaldo LFS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "commande"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stockage LFS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Befehl"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS-Speicher"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supporto LFS"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apoio LFS"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддержка LFS"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دعم LFS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS Desteği"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS-ondersteuning"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wsparcie LFS"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỗ trợ LFS"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสนับสนุน LFS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dukungan LFS"
           }
         }
       }
     },
-    "file size": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "file size"
+    "LFS downloads the real file when you check it out." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS downloads the real file when you check it out."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件大小"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检出时 LFS 下载真实文件。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件大小"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢出時 LFS 下載真實文件。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件大小"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢出時 LFS 下載真實文件。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件大小"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢出時 LFS 下載真實文件。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイルサイズ"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックアウト時に LFS が実際のファイルをダウンロードします。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "파일 크기"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "체크아웃할 때 LFS가 실제 파일을 다운로드합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "tamaño del archivo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS descarga el archivo real cuando haces checkout."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "taille du fichier"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS télécharge le vrai fichier lors du checkout."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dateigröße"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS lädt die echte Datei beim Auschecken herunter."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS scarica il file reale quando lo estrai."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O LFS baixa o arquivo real quando você faz o check-out."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS загружает настоящий файл, когда вы его проверяете."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم LFS بتنزيل الملف الحقيقي عند التحقق منه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS, kontrol ettiğinizde gerçek dosyayı indirir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS downloadt het echte bestand wanneer u het uitcheckt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS pobiera prawdziwy plik, kiedy go sprawdzasz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS tải xuống tệp thực khi bạn kiểm tra."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS จะดาวน์โหลดไฟล์จริงเมื่อคุณตรวจสอบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS mengunduh file asli saat Anda memeriksanya."
           }
         }
       }
     },
-    "git-lfs not detected": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs not detected"
+    "LFS status normal" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS status normal"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未检测到 git-lfs"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 状态正常"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未偵測到 git-lfs"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 狀態正常"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未偵測到 git-lfs"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 狀態正常"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未偵測到 git-lfs"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 狀態正常"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs が検出されません"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS の状態は正常"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs를 감지하지 못했습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS 상태 정상"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs no detectado"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado de LFS normal"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs non détecté"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "État LFS normal"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "git-lfs nicht erkannt"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS-Status normal"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stato LFS normale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado do LFS normal"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статус LFS в норме"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة LFS طبيعية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS durumu normal"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS-status normaal"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan LFS w normie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái LFS bình thường"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ LFS เป็นปกติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status LFS normal"
           }
         }
       }
     },
-    "Git LFS status and large file recommendations": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS 状态与大文件建议"
+    "Large binary content is stored outside the repository." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Large binary content is stored outside the repository."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS 狀態與大檔案建議"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型二进制内容存放在仓库之外。"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型二進制內容存放在倉庫之外。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS 狀態與大檔案建議"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型二進制內容存放在倉庫之外。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS 狀態與大檔案建議"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型二進制內容存放在倉庫之外。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS の状態と大きなファイルの推奨事項"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大きなバイナリコンテンツはリポジトリ外に保存されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git LFS 상태 및 큰 파일 권장 사항"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 바이너리 콘텐츠는 저장소 외부에 저장됩니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estado de Git LFS y recomendaciones de archivos grandes"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El contenido binario grande se guarda fuera del repositorio."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "État de Git LFS et recommandations pour les gros fichiers"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le contenu binaire volumineux est stocké en dehors du dépôt."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Git-LFS-Status und Empfehlungen für große Dateien"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Große Binärinhalte werden außerhalb des Repositorys gespeichert."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il contenuto binario di grandi dimensioni viene archiviato all'esterno del repository."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grande conteúdo binário é armazenado fora do repositório."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Большой двоичный контент хранится вне репозитория."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم تخزين المحتوى الثنائي الكبير خارج المستودع."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Büyük ikili içerik, havuzun dışında depolanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grote binaire inhoud wordt buiten de repository opgeslagen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duża zawartość binarna jest przechowywana poza repozytorium."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nội dung nhị phân lớn được lưu trữ bên ngoài kho lưu trữ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เนื้อหาไบนารีขนาดใหญ่ถูกเก็บไว้นอกพื้นที่เก็บข้อมูล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konten biner berukuran besar disimpan di luar repositori."
+          }
+        }
+      }
+    },
+    "Large file recommendations" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Large file recommendations"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文件建议"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型檔案建議"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型檔案建議"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大型檔案建議"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大きなファイルの推奨事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 파일 권장 사항"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recomendaciones de archivos grandes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommandations pour les gros fichiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfehlungen für große Dateien"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consigli per file di grandi dimensioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recomendações de arquivos grandes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рекомендации по большим файлам"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توصيات ملف كبير"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Büyük dosya önerileri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aanbevelingen voor grote bestanden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zalecenia dotyczące dużych plików"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đề xuất tệp lớn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แนะนำไฟล์ขนาดใหญ่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rekomendasi file besar"
+          }
+        }
+      }
+    },
+    "Large files, stored smart, cloned fast." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Large files, stored smart, cloned fast."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文件，聪明存放，快速克隆。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文件，聰明存放，快速克隆。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文件，聰明存放，快速克隆。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文件，聰明存放，快速克隆。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大きなファイルを賢く保存し、高速にクローン。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 파일을 스마트하게 저장하고 빠르게 복제합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivos grandes, almacenados con inteligencia y clonados rápido."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De gros fichiers, stockés intelligemment et clonés rapidement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Große Dateien, klug gespeichert, schnell geklont."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File di grandi dimensioni, archiviati in modo intelligente, clonati velocemente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arquivos grandes, armazenados de forma inteligente e clonados rapidamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Большие файлы, бережное хранение и быстрое клонирование."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملفات كبيرة، مخزنة بطريقة ذكية، ومستنسخة بسرعة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Büyük dosyalar, akıllı şekilde depolanır, hızlı bir şekilde klonlanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grote bestanden, slim opgeslagen, snel gekloond."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duże pliki, mądrze przechowywane i szybko klonowane."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các tập tin lớn, được lưu trữ thông minh, nhân bản nhanh chóng."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ขนาดใหญ่ จัดเก็บอย่างชาญฉลาด โคลนอย่างรวดเร็ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File besar, disimpan dengan cerdas, dikloning dengan cepat."
+          }
+        }
+      }
+    },
+    "No files larger than 50 MB found" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No files larger than 50 MB found"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未发现大于 50 MB 的文件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未發現大於 50 MB 的檔案"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未發現大於 50 MB 的檔案"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未發現大於 50 MB 的檔案"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "50 MB を超えるファイルは見つかりませんでした"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "50MB보다 큰 파일을 찾지 못했습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron archivos mayores de 50 MB"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun fichier de plus de 50 Mo trouvé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Dateien über 50 MB gefunden"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun file più grande di 50 MB trovato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum arquivo maior que 50 MB encontrado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлов размером более 50 МБ не обнаружено."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم العثور على ملفات أكبر من 50 ميغابايت"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "50 MB'tan büyük dosya bulunamadı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen bestanden groter dan 50 MB gevonden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie znaleziono plików większych niż 50 MB"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không tìm thấy tệp nào lớn hơn 50 MB"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบไฟล์ที่มีขนาดใหญ่กว่า 50 MB"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ditemukan file yang lebih besar dari 50 MB"
+          }
+        }
+      }
+    },
+    "Pointer-based" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pointer-based"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指针式"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指針式"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指針式"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指針式"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポインターベース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포인터 기반"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basado en punteros"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basé sur des pointeurs"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigerbasiert"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basato su puntatore"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baseado em ponteiro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На основе указателя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "على أساس المؤشر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İşaretçi tabanlı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Op aanwijzer gebaseerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oparte na wskaźnikach"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dựa trên con trỏ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อิงตามตัวชี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berbasis pointer"
+          }
+        }
+      }
+    },
+    "Repositories stay light — content is pulled on demand." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repositories stay light — content is pulled on demand."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仓库保持轻量——内容按需拉取。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "倉庫保持輕量——內容按需拉取。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "倉庫保持輕量——內容按需拉取。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "倉庫保持輕量——內容按需拉取。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リポジトリは軽いまま — コンテンツは必要時に取得されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장소는 가벼운 상태로 유지되며 콘텐츠는 필요할 때 가져옵니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los repositorios se mantienen ligeros: el contenido se obtiene a demanda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les dépôts restent légers — le contenu est récupéré à la demande."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repositorys bleiben leicht – Inhalte werden bei Bedarf abgerufen."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I repository restano leggeri: i contenuti vengono estratti su richiesta."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Os repositórios permanecem leves – o conteúdo é extraído sob demanda."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Репозитории остаются легкими — контент извлекается по требованию."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تظل المستودعات خفيفة - حيث يتم سحب المحتوى عند الطلب."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depolar hafif kalır; içerik talep üzerine çekilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opslagplaatsen blijven licht: inhoud wordt op verzoek opgehaald."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repozytoria pozostają lekkie — zawartość jest pobierana na żądanie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kho lưu trữ luôn nhẹ - nội dung được lấy theo yêu cầu."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พื้นที่เก็บข้อมูลยังคงสว่างอยู่ — เนื้อหาจะถูกดึงออกมาตามความต้องการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repositori tetap ringan — konten ditarik sesuai permintaan."
+          }
+        }
+      }
+    },
+    "Track" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟踪"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追跡"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추적"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rastrear"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfolgen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rastrear"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трек"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسار"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parça"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volg"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Śledź"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo dõi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตาม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lacak"
+          }
+        }
+      }
+    },
+    "Track Patterns" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track Patterns"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟踪模式"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤模式"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤模式"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤模式"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンを追跡"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패턴 추적"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rastrear patrones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivre les motifs"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muster verfolgen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traccia modelli"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Padrões de rastreamento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шаблоны треков"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أنماط المسار"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parça Desenleri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volg patronen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wzory torów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo dõi mẫu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตามรูปแบบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pola Lacak"
+          }
+        }
+      }
+    },
+    "command" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "command"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コマンド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "명령"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comando"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commande"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comando"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comando"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "команда"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأمر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "komut"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "opdracht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "polecenie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lệnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสั่ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "perintah"
+          }
+        }
+      }
+    },
+    "file size" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "file size"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件大小"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件大小"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件大小"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件大小"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルサイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일 크기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tamaño del archivo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "taille du fichier"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateigröße"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dimensione del file"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tamanho do arquivo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "размер файла"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حجم الملف"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dosya boyutu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bestandsgrootte"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rozmiar pliku"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kích thước tập tin"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาดไฟล์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ukuran file"
+          }
+        }
+      }
+    },
+    "git-lfs not detected" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs not detected"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未检测到 git-lfs"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未偵測到 git-lfs"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未偵測到 git-lfs"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未偵測到 git-lfs"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs が検出されません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs를 감지하지 못했습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs no detectado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs non détecté"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs nicht erkannt"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs non rilevato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs não detectado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs не обнаружен"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم الكشف عن git-lfs"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lf'ler algılanmadı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs niet gedetecteerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs nie został wykryty"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs không được phát hiện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจไม่พบ git-lfs"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git-lfs tidak terdeteksi"
+          }
+        }
+      }
+    },
+    "Git LFS status and large file recommendations" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS 状态与大文件建议"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS 狀態與大檔案建議"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS status and large file recommendations"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS 狀態與大檔案建議"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS 狀態與大檔案建議"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS の状態と大きなファイルの推奨事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS 상태 및 큰 파일 권장 사항"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado de Git LFS y recomendaciones de archivos grandes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "État de Git LFS et recommandations pour les gros fichiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git-LFS-Status und Empfehlungen für große Dateien"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stato di Git LFS e consigli sui file di grandi dimensioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status do Git LFS e recomendações de arquivos grandes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статус Git LFS и рекомендации по большим файлам"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة Git LFS وتوصيات الملفات الكبيرة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS durumu ve büyük dosya önerileri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS-status en aanbevelingen voor grote bestanden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status Git LFS i rekomendacje dotyczące dużych plików"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái Git LFS và đề xuất tệp lớn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ Git LFS และคำแนะนำไฟล์ขนาดใหญ่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status Git LFS dan rekomendasi file besar"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

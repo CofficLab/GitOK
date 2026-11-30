@@ -1,1350 +1,2610 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Broadcast events": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Broadcast events"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Broadcast events" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broadcast events"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "广播事件"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "广播事件"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "廣播事件"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "廣播事件"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "廣播事件"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "廣播事件"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "廣播事件"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "廣播事件"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "イベントをブロードキャスト"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "イベントをブロードキャスト"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이벤트 브로드캐스트"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이벤트 브로드캐스트"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Transmitir eventos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transmitir eventos"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diffuser les événements"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diffuser les événements"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ereignisse übertragen"
-          }
-        }
-      }
-    },
-    "Changes are broadcast per dimension so each view refreshes precisely.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ereignisse übertragen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按维度广播变化，各视图精确刷新。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trasmettere eventi"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "依維度廣播變化，各檢視精確重新整理。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transmitir eventos"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "依維度廣播變化，各檢視精確重新整理。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трансляции событий"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "依維度廣播變化，各檢視精確重新整理。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أحداث البث"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "変更はディメンションごとにブロードキャストされ、各ビューが正確に更新されます。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yayın etkinlikleri"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "변경 사항은 차원별로 브로드캐스트되어 각 보기가 정확하게 새로 고쳐집니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uitzendevenementen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Los cambios se transmiten por dimensión para que cada vista se actualice con precisión."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transmisje wydarzeń"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les modifications sont diffusées par dimension pour que chaque vue s'actualise précisément."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sự kiện phát sóng"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Änderungen werden pro Dimension übertragen, damit jede Ansicht präzise aktualisiert wird."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ออกอากาศกิจกรรม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acara siaran"
           }
         }
       }
     },
-    "Commit list, branch status, and workspace views refresh on demand.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+    "Changes are broadcast per dimension so each view refreshes precisely." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes are broadcast per dimension so each view refreshes precisely."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交列表、分支状态与工作区视图按需刷新。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按维度广播变化，各视图精确刷新。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交列表、分支狀態與工作區檢視按需重新整理。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依維度廣播變化，各檢視精確重新整理。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交列表、分支狀態與工作區檢視按需重新整理。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依維度廣播變化，各檢視精確重新整理。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提交列表、分支狀態與工作區檢視按需重新整理。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依維度廣播變化，各檢視精確重新整理。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コミットリスト、ブランチステータス、ワークスペースビューは必要に応じて更新されます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変更はディメンションごとにブロードキャストされ、各ビューが正確に更新されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "커밋 목록, 브랜치 상태, 작업 공간 보기가 필요할 때 새로 고쳐집니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "변경 사항은 차원별로 브로드캐스트되어 각 보기가 정확하게 새로 고쳐집니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La lista de commits, el estado de rama y las vistas del espacio de trabajo se actualizan a demanda."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los cambios se transmiten por dimensión para que cada vista se actualice con precisión."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La liste des commits, l'état des branches et les vues de l'espace de travail s'actualisent à la demande."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les modifications sont diffusées par dimension pour que chaque vue s'actualise précisément."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commit-Liste, Branch-Status und Arbeitsbereichsansichten werden bei Bedarf aktualisiert."
-          }
-        }
-      }
-    },
-    "Core Capabilities": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core Capabilities"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Änderungen werden pro Dimension übertragen, damit jede Ansicht präzise aktualisiert wird."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le modifiche vengono trasmesse per dimensione in modo che ogni visualizzazione venga aggiornata in modo preciso."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As alterações são transmitidas por dimensão para que cada visualização seja atualizada com precisão."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменения передаются по каждому измерению, поэтому каждое представление точно обновляется."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم بث التغييرات لكل بُعد بحيث يتم تحديث كل عرض بدقة."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主な機能"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Değişiklikler boyut başına yayınlanır, böylece her görünüm tam olarak yenilenir."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 기능"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen worden per dimensie uitgezonden, zodat elke weergave nauwkeurig wordt vernieuwd."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funciones principales"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zmiany są transmitowane według wymiarów, dzięki czemu każdy widok jest dokładnie odświeżany."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnalités clés"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các thay đổi được phát theo từng thứ nguyên để mỗi chế độ xem được làm mới một cách chính xác."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kernfunktionen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเปลี่ยนแปลงจะถ่ายทอดต่อมิติ ดังนั้นแต่ละมุมมองจะรีเฟรชอย่างแม่นยำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perubahan disiarkan per dimensi sehingga setiap tampilan disegarkan secara tepat."
           }
         }
       }
     },
-    "Event Broadcast": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Event Broadcast"
+    "Commit list, branch status, and workspace views refresh on demand." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit list, branch status, and workspace views refresh on demand."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "事件广播"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交列表、分支状态与工作区视图按需刷新。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "事件廣播"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交列表、分支狀態與工作區檢視按需重新整理。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "事件廣播"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交列表、分支狀態與工作區檢視按需重新整理。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "事件廣播"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提交列表、分支狀態與工作區檢視按需重新整理。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "イベント配信"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミットリスト、ブランチステータス、ワークスペースビューは必要に応じて更新されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이벤트 브로드캐스트"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 목록, 브랜치 상태, 작업 공간 보기가 필요할 때 새로 고쳐집니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Difusión de eventos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La lista de commits, el estado de rama y las vistas del espacio de trabajo se actualizan a demanda."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diffusion d'événements"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La liste des commits, l'état des branches et les vues de l'espace de travail s'actualisent à la demande."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ereignisübertragung"
-          }
-        }
-      }
-    },
-    "External Awareness": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "External Awareness"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit-Liste, Branch-Status und Arbeitsbereichsansichten werden bei Bedarf aktualisiert."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "感知外部改动"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'elenco dei commit, lo stato del ramo e le visualizzazioni dell'area di lavoro si aggiornano su richiesta."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "感知外部變更"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A lista de commits, o status da ramificação e as visualizações do espaço de trabalho são atualizados sob demanda."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "感知外部變更"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список коммитов, статус ветки и представления рабочей области обновляются по требованию."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "感知外部變更"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم تحديث قائمة الالتزام وحالة الفرع وطرق عرض مساحة العمل عند الطلب."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部変化の認識"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taahhüt listesi, şube durumu ve çalışma alanı görünümleri talep üzerine yenilenir."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "외부 변경 인지"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De commitlijst, vertakkingsstatus en werkruimteweergaven worden op aanvraag vernieuwd."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conciencia externa"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista zatwierdzeń, status gałęzi i widoki obszaru roboczego odświeżają się na żądanie."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veille externe"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh sách cam kết, trạng thái chi nhánh và chế độ xem không gian làm việc được làm mới theo yêu cầu."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Externe Wahrnehmung"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการคอมมิต สถานะสาขา และมุมมองพื้นที่ทำงานรีเฟรชตามความต้องการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar komit, status cabang, dan tampilan ruang kerja disegarkan sesuai permintaan."
           }
         }
       }
     },
-    "External changes": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "External changes"
+    "Core Capabilities" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Capabilities"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部改动"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部變更"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部變更"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部變更"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部の変更"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主な機能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "외부 변경"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 기능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cambios externos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciones principales"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Modifications externes"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnalités clés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Externe Änderungen"
-          }
-        }
-      }
-    },
-    "FSEventStream reports every change inside .git.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernfunktionen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream 报告 .git 内的每一处变化。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream 報告 .git 內的每一處變化。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream 報告 .git 內的每一處變化。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream 報告 .git 內的每一處變化。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream が .git 内のすべての変更を報告します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream이 .git 내부의 모든 변경을 보고합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream informa de cada cambio dentro de .git."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream signale chaque modification dans .git."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEventStream meldet jede Änderung innerhalb von .git."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
           }
         }
       }
     },
-    "FSEvents": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+    "Event Broadcast" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Event Broadcast"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "事件广播"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "事件廣播"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "事件廣播"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "事件廣播"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "イベント配信"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이벤트 브로드캐스트"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Difusión de eventos"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diffusion d'événements"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "FSEvents"
-          }
-        }
-      }
-    },
-    "Follow the project": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Follow the project"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ereignisübertragung"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟随项目"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trasmissione dell'evento"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟隨專案"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transmissão de evento"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟隨專案"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трансляция событий"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟隨專案"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بث الحدث"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プロジェクトを追跡"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkinlik Yayını"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "프로젝트 따라가기"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evenement uitzending"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sigue el proyecto"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transmisja wydarzenia"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suivez le projet"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phát sóng sự kiện"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dem Projekt folgen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การออกอากาศเหตุการณ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siaran Acara"
           }
         }
       }
     },
-    "How It Works": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "How It Works"
+    "External Awareness" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "External Awareness"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感知外部改动"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感知外部變更"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感知外部變更"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感知外部變更"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仕組み"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部変化の認識"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작동 방식"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "외부 변경 인지"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cómo funciona"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conciencia externa"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnement"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veille externe"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "So funktioniert es"
-          }
-        }
-      }
-    },
-    "Listen to the disk": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Listen to the disk"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Externe Wahrnehmung"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聆听磁盘"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consapevolezza esterna"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聆聽磁碟"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conscientização Externa"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聆聽磁碟"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Внешняя осведомленность"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聆聽磁碟"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوعي الخارجي"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ディスクを監視"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dış Farkındalık"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "디스크 감시"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extern bewustzijn"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Escucha el disco"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Świadomość zewnętrzna"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Écoutez le disque"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhận thức bên ngoài"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auf das Laufwerk hören"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การรับรู้ภายนอก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kesadaran Eksternal"
           }
         }
       }
     },
-    "Live": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Live"
+    "External changes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "External changes"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "实时"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部改动"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "實時"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部變更"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "實時"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部變更"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "實時"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部變更"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ライブ"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部の変更"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "라이브"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "외부 변경"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En vivo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambios externos"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En direct"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifications externes"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Live"
-          }
-        }
-      }
-    },
-    "Monitors the real .git directory with file system events, not polling.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Externe Änderungen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用文件系统事件监听真正的 .git 目录，而非轮询。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiamenti esterni"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mudanças externas"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Внешние изменения"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التغييرات الخارجية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ポーリングではなくファイルシステムイベントで実際の .git ディレクトリを監視します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dış değişiklikler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "폴링이 아닌 파일 시스템 이벤트로 실제 .git 디렉터리를 모니터링합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Externe veranderingen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Supervisa el directorio .git real con eventos del sistema de archivos, sin sondeo."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zmiany zewnętrzne"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Surveille le vrai dossier .git avec des événements du système de fichiers, sans interrogation."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những thay đổi bên ngoài"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Überwacht das echte .git-Verzeichnis mit Dateisystemereignissen statt Polling."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเปลี่ยนแปลงภายนอก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perubahan eksternal"
           }
         }
       }
     },
-    "See repository changes the moment they happen — even from outside GitOK.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+    "FSEventStream reports every change inside .git." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream reports every change inside .git."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仓库一有变化立即可见——即使来自 GitOK 之外。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream 报告 .git 内的每一处变化。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream 報告 .git 內的每一處變化。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream 報告 .git 內的每一處變化。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream 報告 .git 內的每一處變化。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK の外部からでも、リポジトリの変更を起きた瞬間に確認できます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream が .git 内のすべての変更を報告します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 외부에서 이루어진 변경도 발생 즉시 확인합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream이 .git 내부의 모든 변경을 보고합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ve los cambios del repositorio en el momento en que ocurren, incluso desde fuera de GitOK."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream informa de cada cambio dentro de .git."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voyez les modifications du dépôt au moment où elles se produisent, même hors de GitOK."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream signale chaque modification dans .git."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sieh Repository-Änderungen im Moment ihres Entstehens – auch von außerhalb GitOKs."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream meldet jede Änderung innerhalb von .git."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream segnala ogni modifica all'interno di .git."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream relata todas as alterações dentro de .git."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream сообщает обо всех изменениях внутри .git."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم FSEventStream بالإبلاغ عن كل تغيير داخل .git."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream, .git içindeki her değişikliği rapor eder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream rapporteert elke wijziging binnen .git."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream raportuje każdą zmianę wewnątrz .git."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream báo cáo mọi thay đổi bên trong .git."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream รายงานทุกการเปลี่ยนแปลงภายใน .git"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEventStream melaporkan setiap perubahan di dalam .git."
           }
         }
       }
     },
-    "Terminal stash, checkout, or third-party tools instantly refresh the UI.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+    "FSEvents" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "终端的 stash、checkout 或第三方工具改动会立即刷新界面。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ターミナルでの stash、checkout、サードパーティ製ツールが UI を即座に更新します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "터미널 stash, checkout 또는 서드파티 도구가 UI를 즉시 새로 고칩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El stash o checkout en terminal, o herramientas de terceros, refrescan la interfaz al instante."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un stash ou checkout dans le terminal, ou des outils tiers, actualisent instantanément l'interface."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stash oder Checkout im Terminal sowie Drittanbieter-Tools aktualisieren die UI sofort."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eventi FSE"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eventos FSE"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ФСЕвенты"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأحداث"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEolaylar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEvents"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wydarzenia FSE"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSESự kiện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSEเหตุการณ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acara FS"
           }
         }
       }
     },
-    "The watcher targets the current project's .git directory.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+    "Follow the project" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow the project"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "监听器以当前项目的 .git 目录为目标。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟随项目"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽器以目前專案的 .git 目錄為目標。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟隨專案"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽器以目前專案的 .git 目錄為目標。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟隨專案"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽器以目前專案的 .git 目錄為目標。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟隨專案"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ウォッチャーは現在のプロジェクトの .git ディレクトリを対象にします。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトを追跡"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "감시자는 현재 프로젝트의 .git 디렉터리를 대상으로 합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 따라가기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El observador apunta al directorio .git del proyecto actual."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sigue el proyecto"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le surveillant cible le dossier .git du projet actuel."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivez le projet"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Beobachter zielt auf das .git-Verzeichnis des aktuellen Projekts."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dem Projekt folgen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segui il progetto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acompanhe o projeto"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следите за проектом"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتبع المشروع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projeyi takip edin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volg het project"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Śledź projekt"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo dõi dự án"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตามโครงการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikuti proyeknya"
           }
         }
       }
     },
-    "True File Watching": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "True File Watching"
+    "How It Works" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How It Works"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "真实文件监听"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "真實檔案監聽"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "真實檔案監聽"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "真實檔案監聽"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "真のファイル監視"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "진정한 파일 감시"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vigilancia real de archivos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Surveillance réelle des fichiers"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnement"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Echte Dateiüberwachung"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So funktioniert es"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
           }
         }
       }
     },
-    "monitoring": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "monitoring"
+    "Listen to the disk" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the disk"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "监听"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聆听磁盘"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聆聽磁碟"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聆聽磁碟"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聆聽磁碟"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監視"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスクを監視"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "모니터링"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디스크 감시"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "supervisión"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escucha el disco"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "surveillance"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écoutez le disque"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Überwachung"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf das Laufwerk hören"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascolta il disco"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouça o disco"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прослушайте диск."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استمع إلى القرص"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diski dinle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luister naar de schijf"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posłuchaj dysku"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe đĩa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฟังดิสก์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dengarkan disknya"
           }
         }
       }
     },
-    "watch target": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "watch target"
+    "Live" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "监听目标"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "实时"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽目標"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "實時"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽目標"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "實時"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監聽目標"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "實時"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監視対象"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブ"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "감시 대상"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "라이브"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "objetivo de vigilancia"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En vivo"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "cible de surveillance"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En direct"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Überwachungsziel"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vivi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ao vivo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Живи"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مباشر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canlı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leef"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na żywo"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trực tiếp"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidup"
           }
         }
       }
     },
-    "Watch .git directory changes and broadcast per-dimension events": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "监视 .git 目录变化并按维度广播事件"
+    "Monitors the real .git directory with file system events, not polling." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitors the real .git directory with file system events, not polling."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監視 .git 目錄變化並按維度廣播事件"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用文件系统事件监听真正的 .git 目录，而非轮询。"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監視 .git 目錄變化並按維度廣播事件"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "監視 .git 目錄變化並按維度廣播事件"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用檔案系統事件監聽真正的 .git 目錄，而非輪詢。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ".git ディレクトリの変更を監視し、ディメンションごとにイベントを配信"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポーリングではなくファイルシステムイベントで実際の .git ディレクトリを監視します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ".git 디렉터리 변경을 감시하고 차원별 이벤트 브로드캐스트"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "폴링이 아닌 파일 시스템 이벤트로 실제 .git 디렉터리를 모니터링합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vigilar los cambios del directorio .git y transmitir eventos por dimensión"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supervisa el directorio .git real con eventos del sistema de archivos, sin sondeo."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Surveiller les modifications du dossier .git et diffuser des événements par dimension"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Surveille le vrai dossier .git avec des événements du système de fichiers, sans interrogation."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ".git-Verzeichnisänderungen überwachen und Ereignisse pro Dimension übertragen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überwacht das echte .git-Verzeichnis mit Dateisystemereignissen statt Polling."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitora la directory .git reale con eventi del file system, senza polling."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitora o diretório .git real com eventos do sistema de arquivos, não com pesquisa."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отслеживает реальный каталог .git с помощью событий файловой системы, а не опроса."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يراقب دليل .git الحقيقي باستخدام أحداث نظام الملفات، وليس الاستقصاء."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerçek .git dizinini yoklamayla değil, dosya sistemi olaylarıyla izler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaakt de echte .git-map met bestandssysteemgebeurtenissen, niet met polling."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitoruje prawdziwy katalog .git ze zdarzeniami systemu plików, a nie odpytywanie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giám sát thư mục .git thực với các sự kiện hệ thống tệp, không bỏ phiếu."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มอนิเตอร์ไดเร็กทอรี .git จริงด้วยเหตุการณ์ระบบไฟล์ ไม่ใช่การสำรวจ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pantau direktori .git sebenarnya dengan kejadian sistem file, bukan polling."
+          }
+        }
+      }
+    },
+    "See repository changes the moment they happen — even from outside GitOK." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See repository changes the moment they happen — even from outside GitOK."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仓库一有变化立即可见——即使来自 GitOK 之外。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫一有變化立即可見——即使來自 GitOK 之外。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK の外部からでも、リポジトリの変更を起きた瞬間に確認できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 외부에서 이루어진 변경도 발생 즉시 확인합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ve los cambios del repositorio en el momento en que ocurren, incluso desde fuera de GitOK."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voyez les modifications du dépôt au moment où elles se produisent, même hors de GitOK."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh Repository-Änderungen im Moment ihres Entstehens – auch von außerhalb GitOKs."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizza le modifiche al repository nel momento in cui si verificano, anche dall'esterno di GitOK."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veja as alterações no repositório no momento em que elas acontecem — mesmo fora do GitOK."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просматривайте изменения в репозитории в тот момент, когда они происходят — даже вне GitOK."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهد تغييرات المستودع لحظة حدوثها - حتى من خارج GitOK."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depo değişikliklerini gerçekleştiği anda görün; GitOK'un dışından bile."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zie wijzigingen in de repository zodra ze plaatsvinden, zelfs van buiten GitOK."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobacz zmiany w repozytorium w momencie ich wystąpienia — nawet spoza GitOK."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem các thay đổi của kho lưu trữ ngay khi chúng xảy ra — thậm chí từ bên ngoài GitOK."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูการเปลี่ยนแปลงพื้นที่เก็บข้อมูลทันทีที่เกิดขึ้น แม้ว่าจะมาจากภายนอก GitOK ก็ตาม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lihat perubahan repositori saat terjadi — bahkan dari luar GitOK."
+          }
+        }
+      }
+    },
+    "Terminal stash, checkout, or third-party tools instantly refresh the UI." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "终端的 stash、checkout 或第三方工具改动会立即刷新界面。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終端的 stash、checkout 或第三方工具變更會立即重新整理介面。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ターミナルでの stash、checkout、サードパーティ製ツールが UI を即座に更新します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "터미널 stash, checkout 또는 서드파티 도구가 UI를 즉시 새로 고칩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El stash o checkout en terminal, o herramientas de terceros, refrescan la interfaz al instante."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un stash ou checkout dans le terminal, ou des outils tiers, actualisent instantanément l'interface."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash oder Checkout im Terminal sowie Drittanbieter-Tools aktualisieren die UI sofort."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La scorta del terminale, il checkout o gli strumenti di terze parti aggiornano istantaneamente l'interfaccia utente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ferramentas de terminal, checkout ou de terceiros atualizam instantaneamente a IU."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Терминал, касса или сторонние инструменты мгновенно обновляют пользовательский интерфейс."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعمل أدوات التخزين الطرفي أو الخروج أو أدوات الطرف الثالث على تحديث واجهة المستخدم على الفور."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal deposu, ödeme veya üçüncü taraf araçları kullanıcı arayüzünü anında yeniler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminalopslag, afrekenen of tools van derden vernieuwen de gebruikersinterface onmiddellijk."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schowek terminala, realizacja transakcji lub narzędzia innych firm natychmiast odświeżają interfejs użytkownika."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kho lưu trữ thiết bị đầu cuối, thanh toán hoặc các công cụ của bên thứ ba làm mới giao diện người dùng ngay lập tức."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่เก็บเทอร์มินัล การชำระเงิน หรือเครื่องมือของบุคคลที่สามจะรีเฟรช UI ทันที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal simpanan, checkout, atau alat pihak ketiga langsung menyegarkan UI."
+          }
+        }
+      }
+    },
+    "The watcher targets the current project's .git directory." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The watcher targets the current project's .git directory."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "监听器以当前项目的 .git 目录为目标。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽器以目前專案的 .git 目錄為目標。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽器以目前專案的 .git 目錄為目標。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽器以目前專案的 .git 目錄為目標。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウォッチャーは現在のプロジェクトの .git ディレクトリを対象にします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감시자는 현재 프로젝트의 .git 디렉터리를 대상으로 합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El observador apunta al directorio .git del proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le surveillant cible le dossier .git du projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Beobachter zielt auf das .git-Verzeichnis des aktuellen Projekts."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'osservatore prende di mira la directory .git del progetto corrente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O observador tem como alvo o diretório .git do projeto atual."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наблюдатель нацелен на каталог .git текущего проекта."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستهدف المراقب دليل .git الخاص بالمشروع الحالي."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İzleyici mevcut projenin .git dizinini hedefler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De watcher richt zich op de .git-directory van het huidige project."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obserwator wybiera katalog .git bieżącego projektu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình theo dõi nhắm mục tiêu thư mục .git của dự án hiện tại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้เฝ้าดูกำหนดเป้าหมายไดเร็กทอรี .git ของโปรเจ็กต์ปัจจุบัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengamat menargetkan direktori .git proyek saat ini."
+          }
+        }
+      }
+    },
+    "True File Watching" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "True File Watching"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "真实文件监听"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "真實檔案監聽"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "真實檔案監聽"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "真實檔案監聽"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "真のファイル監視"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진정한 파일 감시"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vigilancia real de archivos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Surveillance réelle des fichiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echte Dateiüberwachung"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizzazione di file reali"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Observação de arquivos reais"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настоящий просмотр файлов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشاهدة الملف الحقيقي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerçek Dosya İzleme"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echt bestand kijken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prawdziwe oglądanie plików"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem tập tin thực sự"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การรับชมไฟล์อย่างแท้จริง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menonton File Sejati"
+          }
+        }
+      }
+    },
+    "monitoring" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "monitoring"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "监听"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監視"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모니터링"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "supervisión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "surveillance"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überwachung"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "monitoraggio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "monitoramento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "мониторинг"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المراقبة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "izleme"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "toezicht houden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "monitorowanie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "giám sát"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตรวจสอบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pemantauan"
+          }
+        }
+      }
+    },
+    "watch target" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "watch target"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "监听目标"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽目標"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽目標"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監聽目標"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監視対象"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감시 대상"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "objetivo de vigilancia"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cible de surveillance"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überwachungsziel"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "guarda il bersaglio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "assistir alvo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "смотреть цель"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشاهدة الهدف"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hedefi izle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "let op het doel"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obserwuj cel"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "theo dõi mục tiêu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูเป้าหมาย"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sasaran tontonan"
+          }
+        }
+      }
+    },
+    "Watch .git directory changes and broadcast per-dimension events" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "监视 .git 目录变化并按维度广播事件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監視 .git 目錄變化並按維度廣播事件"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch .git directory changes and broadcast per-dimension events"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監視 .git 目錄變化並按維度廣播事件"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "監視 .git 目錄變化並按維度廣播事件"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".git ディレクトリの変更を監視し、ディメンションごとにイベントを配信"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".git 디렉터리 변경을 감시하고 차원별 이벤트 브로드캐스트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vigilar los cambios del directorio .git y transmitir eventos por dimensión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Surveiller les modifications du dossier .git et diffuser des événements par dimension"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".git-Verzeichnisänderungen überwachen und Ereignisse pro Dimension übertragen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda le modifiche alla directory .git e trasmetti eventi per dimensione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Observe as alterações do diretório .git e transmita eventos por dimensão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следите за изменениями каталога .git и транслируйте события каждого измерения."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهد تغييرات دليل .git وبث الأحداث لكل بُعد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".git dizin değişikliklerini ve boyut başına yayın olaylarını izleyin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bekijk wijzigingen in de .git-map en zend gebeurtenissen per dimensie uit"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obserwuj zmiany w katalogu .git i emituj zdarzenia według wymiarów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem các thay đổi của thư mục .git và phát các sự kiện theo chiều"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูการเปลี่ยนแปลงไดเรกทอรี .git และเผยแพร่เหตุการณ์ต่อมิติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tonton perubahan direktori .git dan siarkan peristiwa per dimensi"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

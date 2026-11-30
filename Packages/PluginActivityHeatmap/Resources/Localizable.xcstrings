@@ -1,70 +1,130 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Provides cached local Git activity data for workspace views": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "为工作区视图提供缓存的本地 Git 活动数据"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Provides cached local Git activity data for workspace views" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为工作区视图提供缓存的本地 Git 活动数据"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "為工作區檢視提供快取的本地 Git 活動資料"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為工作區檢視提供快取的本地 Git 活動資料"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Provides cached local Git activity data for workspace views"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provides cached local Git activity data for workspace views"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "為工作區檢視提供快取的本地 Git 活動資料"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為工作區檢視提供快取的本地 Git 活動資料"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "為工作區檢視提供快取的本地 Git 活動資料"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為工作區檢視提供快取的本地 Git 活動資料"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ワークスペース表示用にローカル Git アクティビティのキャッシュデータを提供します"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース表示用にローカル Git アクティビティのキャッシュデータを提供します"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작업 공간 보기용 로컬 Git 활동 캐시 데이터를 제공합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작업 공간 보기용 로컬 Git 활동 캐시 데이터를 제공합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proporciona datos de actividad Git local en caché para las vistas del espacio de trabajo."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proporciona datos de actividad Git local en caché para las vistas del espacio de trabajo."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fournit des données d'activité Git locale en cache pour les vues de l'espace de travail."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fournit des données d'activité Git locale en cache pour les vues de l'espace de travail."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stellt zwischengespeicherte lokale Git-Aktivitätsdaten für Arbeitsbereichsansichten bereit."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellt zwischengespeicherte lokale Git-Aktivitätsdaten für Arbeitsbereichsansichten bereit."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornisce i dati delle attività Git locali memorizzati nella cache per le visualizzazioni dell'area di lavoro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornece dados de atividades locais do Git em cache para visualizações do espaço de trabalho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предоставляет кэшированные локальные данные активности Git для представлений рабочей области."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوفر بيانات نشاط Git المحلية المخزنة مؤقتًا لطرق عرض مساحة العمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çalışma alanı görünümleri için önbelleğe alınmış yerel Git etkinliği verilerini sağlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biedt in de cache opgeslagen lokale Git-activiteitsgegevens voor werkruimteweergaven"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udostępnia buforowane lokalne dane dotyczące aktywności Git dla widoków obszaru roboczego"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cung cấp dữ liệu hoạt động Git cục bộ được lưu trong bộ nhớ cache cho chế độ xem không gian làm việc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้ข้อมูลกิจกรรม Git ในเครื่องที่แคชไว้สำหรับมุมมองพื้นที่ทำงาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyediakan data aktivitas Git lokal yang di-cache untuk tampilan ruang kerja"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

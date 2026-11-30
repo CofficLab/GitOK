@@ -1,1542 +1,2982 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "%ld unpushed": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld unpushed"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%ld unpushed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld unpushed"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 个未推送"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 个未推送"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 件未プッシュ"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 件未プッシュ"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld개 푸시 안 됨"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld개 푸시 안 됨"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld sin enviar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld sin enviar"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld non poussés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld non poussés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld nicht gepusht"
-          }
-        }
-      }
-    },
-    "%ld unpushed commit(s)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld unpushed commit(s)"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld nicht gepusht"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 个未推送的提交"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld annullato"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送的提交"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld não enviado"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送的提交"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld не отправлено"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld 個未推送的提交"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم إلغاء دفع %ld"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュのコミット %ld 件"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld kaldırılmadı"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시되지 않은 커밋 %ld개"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld niet ingedrukt"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld commits sin enviar"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld niewypchnięty"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld commit(s) non poussé(s)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld chưa được đẩy"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%ld nicht gepushte Commit(s)"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld ไม่ถูกผลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld tidak didorong"
           }
         }
       }
     },
-    "A subtle indicator keeps the state visible.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+    "%ld unpushed commit(s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld unpushed commit(s)"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一个细微指示器让状态保持可见。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 个未推送的提交"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一個細微指示器讓狀態保持可見。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送的提交"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一個細微指示器讓狀態保持可見。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送的提交"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一個細微指示器讓狀態保持可見。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld 個未推送的提交"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "控えめなインジケーターが状態を可視化します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュのコミット %ld 件"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "은은한 표시기가 상태를 항상 보여 줍니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시되지 않은 커밋 %ld개"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un indicador discreto mantiene el estado visible."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld commits sin enviar"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un indicateur discret garde l'état visible."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld commit(s) non poussé(s)"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine dezente Anzeige hält den Zustand sichtbar."
-          }
-        }
-      }
-    },
-    "Commits that never reached the remote are counted.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld nicht gepushte Commit(s)"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "统计从未到达远程的提交。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld commit non inviati"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計從未到達遠程的提交。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld commit(s) não enviado(s)"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計從未到達遠程的提交。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld неотправленных коммитов"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計從未到達遠程的提交。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld التزام (عمليات) غير مدفوعة"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リモートに届いていないコミットが数えられます。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld itilmemiş taahhüt(ler)"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "원격에 도달하지 않은 커밋이 계산됩니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld niet-gepushte commit(s)"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se cuentan los commits que nunca llegaron al remoto."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld niewypchnięte zatwierdzenia"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les commits qui n'ont jamais atteint le distant sont comptés."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld (các) cam kết chưa được đẩy"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commits, die das Remote nie erreicht haben, werden gezählt."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld คอมมิตที่ยังไม่ได้พุช"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld komit yang belum didorong"
           }
         }
       }
     },
-    "Compare refs": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compare refs"
+    "A subtle indicator keeps the state visible." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A subtle indicator keeps the state visible."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "对比引用"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一个细微指示器让状态保持可见。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對比引用"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一個細微指示器讓狀態保持可見。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對比引用"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一個細微指示器讓狀態保持可見。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對比引用"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一個細微指示器讓狀態保持可見。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "参照を比較"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控えめなインジケーターが状態を可視化します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "참조 비교"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "은은한 표시기가 상태를 항상 보여 줍니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comparar referencias"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un indicador discreto mantiene el estado visible."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comparer les références"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un indicateur discret garde l'état visible."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Referenzen vergleichen"
-          }
-        }
-      }
-    },
-    "Core Capabilities": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core Capabilities"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine dezente Anzeige hält den Zustand sichtbar."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un indicatore sottile mantiene visibile lo stato."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um indicador sutil mantém o estado visível."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тонкий индикатор сохраняет состояние видимым."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مؤشر دقيق يبقي الحالة مرئية."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主な機能"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İnce bir gösterge durumu görünür tutar."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 기능"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een subtiele indicator houdt de staat zichtbaar."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funciones principales"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subtelny wskaźnik utrzymuje stan widoczny."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnalités clés"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Một chỉ báo tinh tế giúp hiển thị trạng thái."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kernfunktionen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวบ่งชี้ที่ละเอียดอ่อนช่วยให้มองเห็นสถานะได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indikator halus membuat status tetap terlihat."
           }
         }
       }
     },
-    "Count commits": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Count commits"
+    "Commits that never reached the remote are counted." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits that never reached the remote are counted."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "统计提交"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "统计从未到达远程的提交。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計提交"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計從未到達遠程的提交。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計提交"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計從未到達遠程的提交。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "統計提交"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計從未到達遠程的提交。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コミットを数える"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リモートに届いていないコミットが数えられます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "커밋 계산"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원격에 도달하지 않은 커밋이 계산됩니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Contar commits"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se cuentan los commits que nunca llegaron al remoto."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compter les commits"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les commits qui n'ont jamais atteint le distant sont comptés."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commits zählen"
-          }
-        }
-      }
-    },
-    "Each branch shows its own ahead/behind position.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits, die das Remote nie erreicht haben, werden gezählt."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每个分支显示自己的领先/落后位置。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vengono conteggiati i commit che non hanno mai raggiunto il remoto."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每個分支顯示自己的領先/落後位置。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Os commits que nunca chegaram ao controle remoto são contados."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每個分支顯示自己的領先/落後位置。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Засчитываются коммиты, которые никогда не доходили до удаленного устройства."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每個分支顯示自己的領先/落後位置。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم احتساب الالتزامات التي لم تصل مطلقًا إلى جهاز التحكم عن بُعد."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "各ブランチが独自の先行/遅延位置を表示します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uzaktan kumandaya hiç ulaşmayan taahhütler sayılır."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "각 브랜치가 자체 앞섬/뒤처짐 위치를 표시합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits die nooit de afstandsbediening hebben bereikt, worden geteld."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cada rama muestra su propia posición adelante/atrás."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liczone są zatwierdzenia, które nigdy nie dotarły do ​​miejsca zdalnego."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chaque branche affiche sa propre position en avance/retard."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các cam kết không bao giờ đến được điều khiển từ xa sẽ được tính."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jeder Branch zeigt seine eigene Voraus-/Zurück-Position."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คอมมิตที่ไม่เคยเข้าถึงรีโมตจะถูกนับ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komit yang tidak pernah mencapai jarak jauh akan dihitung."
           }
         }
       }
     },
-    "Gentle Reminders": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gentle Reminders"
+    "Compare refs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compare refs"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "温和提醒"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对比引用"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "溫和提醒"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對比引用"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "溫和提醒"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對比引用"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "溫和提醒"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對比引用"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "控えめなリマインダー"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "参照を比較"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "은은한 알림"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "참조 비교"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recordatorios discretos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comparar referencias"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rappels discrets"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comparer les références"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sanfte Erinnerungen"
-          }
-        }
-      }
-    },
-    "How It Works": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "How It Works"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referenzen vergleichen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confronta i rif"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comparar referências"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сравнить ссылки"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قارن المراجع"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仕組み"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referansları karşılaştır"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작동 방식"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vergelijk referenties"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cómo funciona"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Porównaj ref"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnement"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So sánh ref"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "So funktioniert es"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปรียบเทียบการอ้างอิง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bandingkan referensi"
           }
         }
       }
     },
-    "Local branches are compared with their remotes.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Local branches are compared with their remotes."
+    "Core Capabilities" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Capabilities"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本地分支与其远程对比。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本地分支與其遠程對比。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本地分支與其遠程對比。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本地分支與其遠程對比。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ローカルブランチがリモートと比較されます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主な機能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "로컬 브랜치가 원격과 비교됩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 기능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las ramas locales se comparan con sus remotos."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciones principales"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les branches locales sont comparées à leurs distants."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnalités clés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lokale Branches werden mit ihren Remotes verglichen."
-          }
-        }
-      }
-    },
-    "Never lose track of what hasn't reached the remote.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernfunktionen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "永远不丢失未到达远程的内容。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "永遠不丟失未到達遠程的內容。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "永遠不丟失未到達遠程的內容。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "永遠不丟失未到達遠程的內容。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リモートに届いていないものを見失いません。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "원격에 도달하지 않은 것을 놓치지 않습니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No pierdas nunca de vista lo que no ha llegado al remoto."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ne perdez jamais de vue ce qui n'a pas atteint le distant."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verliere nie aus den Augen, was das Remote nicht erreicht hat."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
           }
         }
       }
     },
-    "Per branch": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Per branch"
+    "Count commits" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Count commits"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按分支"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "统计提交"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按分支"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計提交"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按分支"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計提交"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按分支"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計提交"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ブランチごと"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミットを数える"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "브랜치별"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 계산"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Por rama"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contar commits"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Par branche"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compter les commits"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pro Branch"
-          }
-        }
-      }
-    },
-    "Per-Branch Clarity": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Per-Branch Clarity"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits zählen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分支级清晰"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conte si impegna"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分支級清晰"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contar confirmações"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分支級清晰"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсчет коммитов"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分支級清晰"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرتكب الكونت"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ブランチごとの明確さ"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taahhütleri say"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "브랜치별 명확성"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tel commits"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Claridad por rama"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Policz zatwierdzenia"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clarté par branche"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đếm số lần cam kết"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Klarheit pro Branch"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นับกระทำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hitungan komitmen"
           }
         }
       }
     },
-    "Reminder": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reminder"
+    "Each branch shows its own ahead/behind position." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each branch shows its own ahead/behind position."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提醒"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每个分支显示自己的领先/落后位置。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提醒"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每個分支顯示自己的領先/落後位置。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提醒"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每個分支顯示自己的領先/落後位置。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提醒"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每個分支顯示自己的領先/落後位置。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リマインダー"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各ブランチが独自の先行/遅延位置を表示します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "알림"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "각 브랜치가 자체 앞섬/뒤처짐 위치를 표시합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recordatorio"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada rama muestra su propia posición adelante/atrás."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rappel"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaque branche affiche sa propre position en avance/retard."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erinnerung"
-          }
-        }
-      }
-    },
-    "Show reminder": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show reminder"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeder Branch zeigt seine eigene Voraus-/Zurück-Position."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示提醒"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogni ramo mostra la propria posizione avanti/dietro."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示提醒"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada ramo mostra sua própria posição à frente/atrás."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示提醒"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждая ветвь показывает свое собственное положение впереди/позади."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示提醒"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يُظهر كل فرع موقعه الأمامي/الخلفي."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リマインダーを表示"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her dal kendi ileri/geri konumunu gösterir."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "알림 표시"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elke tak toont zijn eigen voor-/achterpositie."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar recordatorio"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każda gałąź pokazuje swoją własną pozycję do przodu/do tyłu."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher le rappel"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi nhánh hiển thị vị trí trước/sau của riêng mình."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erinnerung anzeigen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แต่ละสาขาจะแสดงตำแหน่งข้างหน้า/ข้างหลังของตัวเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setiap cabang menunjukkan posisi depan/belakangnya masing-masing."
           }
         }
       }
     },
-    "The ahead count is computed per branch.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The ahead count is computed per branch."
+    "Gentle Reminders" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gentle Reminders"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "逐分支计算领先数。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "温和提醒"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "逐分支計算領先數。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "溫和提醒"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "逐分支計算領先數。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "溫和提醒"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "逐分支計算領先數。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "溫和提醒"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "先行数はブランチごとに計算されます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控えめなリマインダー"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "앞선 수는 브랜치별로 계산됩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "은은한 알림"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El recuento de adelanto se calcula por rama."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recordatorios discretos"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le nombre en avance est calculé par branche."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rappels discrets"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Voraus-Zähler wird pro Branch berechnet."
-          }
-        }
-      }
-    },
-    "The status bar surfaces the unpushed count.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sanfte Erinnerungen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "状态栏呈现未推送计数。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promemoria delicati"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "狀態欄呈現未推送計數。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lembretes gentis"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "狀態欄呈現未推送計數。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нежные напоминания"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "狀態欄呈現未推送計數。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تذكير لطيف"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ステータスバーに未プッシュ件数が表示されます。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nazik Hatırlatmalar"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "상태 막대에 푸시되지 않은 수가 표시됩니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zachte herinneringen"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La barra de estado muestra el recuento sin enviar."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delikatne przypomnienia"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La barre d'état affiche le nombre non poussé."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhắc nhở nhẹ nhàng"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Statusleiste zeigt den nicht gepushten Zähler."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำเตือนที่อ่อนโยน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat Lembut"
           }
         }
       }
     },
-    "Unpushed": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unpushed"
+    "How It Works" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How It Works"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュ"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시 안 됨"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin enviar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non poussé"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnement"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht gepusht"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So funktioniert es"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
           }
         }
       }
     },
-    "Unpushed Commits": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unpushed Commits"
+    "Local branches are compared with their remotes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local branches are compared with their remotes."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送的提交"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地分支与其远程对比。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送的提交"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地分支與其遠程對比。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送的提交"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地分支與其遠程對比。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送的提交"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地分支與其遠程對比。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュコミット"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローカルブランチがリモートと比較されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시되지 않은 커밋"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로컬 브랜치가 원격과 비교됩니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commits sin enviar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las ramas locales se comparan con sus remotos."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commits non poussés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les branches locales sont comparées à leurs distants."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht gepushte Commits"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale Branches werden mit ihren Remotes verglichen."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le filiali locali vengono confrontate con le rispettive filiali remote."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As filiais locais são comparadas com suas remotas."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Местные филиалы сравниваются с их удаленными."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتم مقارنة الفروع المحلية مع أجهزة التحكم عن بعد الخاصة بهم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yerel şubeler uzaktan kumandalarıyla karşılaştırılır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale vestigingen worden vergeleken met hun afstandsbedieningen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oddziały lokalne są porównywane z oddziałami zdalnymi."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các chi nhánh địa phương được so sánh với điều khiển từ xa của họ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สาขาในพื้นที่จะถูกเปรียบเทียบกับรีโมท"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cabang lokal dibandingkan dengan cabang jarak jauhnya."
           }
         }
       }
     },
-    "Unpushed Detection": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unpushed Detection"
+    "Never lose track of what hasn't reached the remote." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Never lose track of what hasn't reached the remote."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送检测"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "永远不丢失未到达远程的内容。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送檢測"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "永遠不丟失未到達遠程的內容。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送檢測"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "永遠不丟失未到達遠程的內容。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送檢測"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "永遠不丟失未到達遠程的內容。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュ検出"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リモートに届いていないものを見失いません。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시 안 됨 감지"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원격에 도달하지 않은 것을 놓치지 않습니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Detección de commits sin enviar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No pierdas nunca de vista lo que no ha llegado al remoto."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Détection des commits non poussés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne perdez jamais de vue ce qui n'a pas atteint le distant."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erkennung nicht gepushter Commits"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verliere nie aus den Augen, was das Remote nicht erreicht hat."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non perdere mai traccia di ciò che non ha raggiunto il telecomando."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nunca perca o controle do que não chegou ao controle remoto."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Никогда не теряйте из виду то, что не дошло до пульта."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا تفقد أبدًا مسار ما لم يصل إلى جهاز التحكم عن بعد."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uzaktan kumandaya ulaşmayan şeyin izini asla kaybetmeyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlies nooit meer uit het oog wat de afstandsbediening niet heeft bereikt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nigdy nie trać kontroli nad tym, co nie dotarło do pilota."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không bao giờ mất dấu những gì chưa đến được điều khiển từ xa."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พลาดการติดตามสิ่งที่มาไม่ถึงระยะไกล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jangan pernah kehilangan jejak apa yang belum sampai ke remote."
           }
         }
       }
     },
-    "tracking": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "tracking"
+    "Per branch" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per branch"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟踪"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按分支"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按分支"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按分支"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跟蹤"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按分支"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "追跡"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチごと"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "추적"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브랜치별"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "seguimiento"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por rama"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "suivi"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par branche"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verfolgung"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro Branch"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per filiale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por filial"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "За филиал"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لكل فرع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şube başına"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per vestiging"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na oddział"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi chi nhánh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อสาขา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per cabang"
           }
         }
       }
     },
-    "unpushed commits": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "unpushed commits"
+    "Per-Branch Clarity" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per-Branch Clarity"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送提交"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分支级清晰"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送提交"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分支級清晰"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送提交"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分支級清晰"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未推送提交"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分支級清晰"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュコミット"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチごとの明確さ"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시되지 않은 커밋"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브랜치별 명확성"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "commits sin enviar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claridad por rama"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "commits non poussés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clarté par branche"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "nicht gepushte Commits"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klarheit pro Branch"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiarezza per ramo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clareza por filial"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ясность для каждой отрасли"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوضوح لكل فرع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şube Başına Netlik"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duidelijkheid per vestiging"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przejrzystość poszczególnych oddziałów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sự rõ ràng trên mỗi chi nhánh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความชัดเจนต่อสาขา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kejelasan Per Cabang"
           }
         }
       }
     },
-    "Show the unpushed commit count in the status bar": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在状态栏显示未推送的提交数量"
+    "Reminder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reminder"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在狀態列顯示未推送的提交數量"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提醒"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提醒"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在狀態列顯示未推送的提交數量"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提醒"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在狀態列顯示未推送的提交數量"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提醒"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未プッシュのコミット数をステータスバーに表示"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リマインダー"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "푸시되지 않은 커밋 수를 상태 막대에 표시"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar el recuento de commits sin enviar en la barra de estado"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recordatorio"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher le nombre de commits non poussés dans la barre d'état"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rappel"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Anzahl nicht gepushter Commits in der Statusleiste anzeigen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerung"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promemoria"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lembrete"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминание"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تذكير"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatma"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinnering"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypomnienie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lời nhắc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำเตือน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat"
+          }
+        }
+      }
+    },
+    "Show reminder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show reminder"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示提醒"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示提醒"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示提醒"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示提醒"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リマインダーを表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 표시"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar recordatorio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher le rappel"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerung anzeigen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra promemoria"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar lembrete"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать напоминание"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار التذكير"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatıcıyı göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinnering tonen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż przypomnienie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiển thị lời nhắc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงการช่วยเตือน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan pengingat"
+          }
+        }
+      }
+    },
+    "The ahead count is computed per branch." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ahead count is computed per branch."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "逐分支计算领先数。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "逐分支計算領先數。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "逐分支計算領先數。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "逐分支計算領先數。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先行数はブランチごとに計算されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앞선 수는 브랜치별로 계산됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El recuento de adelanto se calcula por rama."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le nombre en avance est calculé par branche."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Voraus-Zähler wird pro Branch berechnet."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il conteggio anticipato viene calcolato per ramo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A contagem antecipada é calculada por filial."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предварительный счет рассчитывается для каждой ветви."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم حساب العدد المسبق لكل فرع."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İleri sayım şube başına hesaplanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De vooruittelling wordt per vestiging berekend."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liczba wyprzedzających jest obliczana dla każdego oddziału."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số lượng trước được tính cho mỗi nhánh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การนับล่วงหน้าจะคำนวณตามสาขา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hitungan ke depan dihitung per cabang."
+          }
+        }
+      }
+    },
+    "The status bar surfaces the unpushed count." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The status bar surfaces the unpushed count."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状态栏呈现未推送计数。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "狀態欄呈現未推送計數。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "狀態欄呈現未推送計數。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "狀態欄呈現未推送計數。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステータスバーに未プッシュ件数が表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태 막대에 푸시되지 않은 수가 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La barra de estado muestra el recuento sin enviar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La barre d'état affiche le nombre non poussé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Statusleiste zeigt den nicht gepushten Zähler."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La barra di stato mostra il conteggio non inserito."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A barra de status mostra a contagem não enviada."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В строке состояния отображается количество неотправленных сообщений."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعرض شريط الحالة العدد الذي لم يتم دفعه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum çubuğu, gönderilmemiş sayımı gösterir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De statusbalk geeft de niet-geduwde telling weer."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na pasku stanu wyświetlana jest niewysunięta liczba."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanh trạng thái hiển thị số lượng chưa được đẩy."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แถบสถานะจะแสดงจำนวนที่ยังไม่ได้กด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilah status menampilkan hitungan yang tidak didorong."
+          }
+        }
+      }
+    },
+    "Unpushed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unpushed"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시 안 됨"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non poussé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gepusht"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non spinto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não empurrado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ненажатый"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير مدفوع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gönderilmedi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet geduwd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niepchnięty"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa được đẩy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ได้ผลักดัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak didorong"
+          }
+        }
+      }
+    },
+    "Unpushed Commits" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unpushed Commits"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送的提交"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送的提交"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送的提交"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送的提交"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュコミット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시되지 않은 커밋"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits sin enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commits non poussés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gepushte Commits"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit non applicati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmações não enviadas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ненажатые коммиты"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الالتزامات غير المدفوعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İtilmemiş Taahhütler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet-gepushte commits"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niewypchnięte zatwierdzenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cam kết chưa được đẩy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความมุ่งมั่นที่ไม่ได้ผลักดัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komitmen yang Tidak Didorong"
+          }
+        }
+      }
+    },
+    "Unpushed Detection" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unpushed Detection"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送检测"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送檢測"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送檢測"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送檢測"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュ検出"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시 안 됨 감지"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detección de commits sin enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Détection des commits non poussés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkennung nicht gepushter Commits"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rilevamento non spinto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detecção não enviada"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ненажатое обнаружение"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كشف غير مدفوعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zorunlu Olmayan Tespit"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet-geduwde detectie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niewypchnięte wykrywanie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phát hiện chưa được đẩy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตรวจจับที่ไม่ได้ผลักดัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deteksi Tidak Didorong"
+          }
+        }
+      }
+    },
+    "tracking" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tracking"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟踪"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟蹤"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追跡"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추적"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "seguimiento"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "suivi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfolgung"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tracciamento"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rastreamento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "отслеживание"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتبع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "izleme"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volgen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "śledzenie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "theo dõi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตาม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pelacakan"
+          }
+        }
+      }
+    },
+    "unpushed commits" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unpushed commits"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送提交"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送提交"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送提交"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未推送提交"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュコミット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시되지 않은 커밋"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commits sin enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commits non poussés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht gepushte Commits"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commit non inseriti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commits não enviados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "неотправленные коммиты"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ارتكابات غير مدفوعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "itilmeyen taahhütler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "niet-gepushte commits"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "niewypchnięte zatwierdzenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cam kết chưa được đẩy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กระทำที่ไม่ถูกผลักดัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "komitmen yang tidak didorong"
+          }
+        }
+      }
+    },
+    "Show the unpushed commit count in the status bar" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在状态栏显示未推送的提交数量"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在狀態列顯示未推送的提交數量"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the unpushed commit count in the status bar"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在狀態列顯示未推送的提交數量"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在狀態列顯示未推送的提交數量"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未プッシュのコミット数をステータスバーに表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "푸시되지 않은 커밋 수를 상태 막대에 표시"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar el recuento de commits sin enviar en la barra de estado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher le nombre de commits non poussés dans la barre d'état"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzahl nicht gepushter Commits in der Statusleiste anzeigen"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra il conteggio dei commit non eseguiti nella barra di stato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar a contagem de commits não enviados na barra de status"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать количество неотправленных коммитов в строке состояния"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار عدد الالتزامات التي لم يتم دفعها في شريط الحالة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum çubuğunda gönderilmemiş taahhüt sayısını göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toon het aantal niet-gepushte commits in de statusbalk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż liczbę niewypchniętych zatwierdzeń na pasku stanu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiển thị số lượng cam kết chưa được đẩy trên thanh trạng thái"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงจำนวนการกระทำที่ยังไม่ได้พุชในแถบสถานะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan jumlah komit yang tidak didorong di bilah status"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

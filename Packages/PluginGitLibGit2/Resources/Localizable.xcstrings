@@ -1,1414 +1,2734 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "An embedded Git engine, built into GitOK itself.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "An embedded Git engine, built into GitOK itself." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An embedded Git engine, built into GitOK itself."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "内嵌在 GitOK 中的 Git 引擎。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内嵌在 GitOK 中的 Git 引擎。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌在 GitOK 中的 Git 引擎。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌在 GitOK 中的 Git 引擎。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌在 GitOK 中的 Git 引擎。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌在 GitOK 中的 Git 引擎。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌在 GitOK 中的 Git 引擎。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌在 GitOK 中的 Git 引擎。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 自体に組み込まれた Git エンジン。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 自体に組み込まれた Git エンジン。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 자체에 내장된 Git 엔진입니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 자체에 내장된 Git 엔진입니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un motor Git integrado, dentro del propio GitOK."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un motor Git integrado, dentro del propio GitOK."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un moteur Git intégré, directement dans GitOK."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un moteur Git intégré, directement dans GitOK."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine eingebettete Git-Engine, fest in GitOK verbaut."
-          }
-        }
-      }
-    },
-    "Call the library": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Call the library"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine eingebettete Git-Engine, fest in GitOK verbaut."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "调用库"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un motore Git incorporato, integrato nello stesso GitOK."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "呼叫函式庫"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um mecanismo Git incorporado, integrado ao próprio GitOK."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "呼叫函式庫"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встроенный движок Git, встроенный в сам GitOK."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "呼叫函式庫"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محرك Git مضمن، مدمج في GitOK نفسه."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ライブラリを呼び出す"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK'un kendisinde yerleşik, yerleşik bir Git motoru."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "라이브러리 호출"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een ingebedde Git-engine, ingebouwd in GitOK zelf."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Llamar a la biblioteca"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wbudowany silnik Git, wbudowany w sam GitOK."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Appeler la bibliothèque"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Một công cụ Git nhúng, được tích hợp vào chính GitOK."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bibliothek aufrufen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เอ็นจิ้น Git ที่ฝังตัวซึ่งสร้างไว้ใน GitOK นั้นเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mesin Git yang tertanam, dibangun di dalam GitOK itu sendiri."
           }
         }
       }
     },
-    "Core Capabilities": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core Capabilities"
+    "Call the library" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call the library"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "调用库"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼叫函式庫"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼叫函式庫"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼叫函式庫"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主な機能"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリを呼び出す"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 기능"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "라이브러리 호출"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funciones principales"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Llamar a la biblioteca"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnalités clés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appeler la bibliothèque"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kernfunktionen"
-          }
-        }
-      }
-    },
-    "Core engine": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core engine"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothek aufrufen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心引擎"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiama la biblioteca"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心引擎"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ligue para a biblioteca"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心引擎"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позвонить в библиотеку"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心引擎"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتصل بالمكتبة"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コアエンジン"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kütüphaneyi arayın"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 엔진"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bel de bibliotheek"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Motor principal"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadzwoń do biblioteki"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Moteur principal"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gọi thư viện"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kern-Engine"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โทรหาห้องสมุด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hubungi perpustakaan"
           }
         }
       }
     },
-    "Embedded Engine": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Embedded Engine"
+    "Core Capabilities" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Capabilities"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "内嵌引擎"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌引擎"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌引擎"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "內嵌引擎"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "組み込みエンジン"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主な機能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "내장 엔진"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 기능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Motor integrado"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciones principales"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Moteur intégré"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnalités clés"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eingebettete Engine"
-          }
-        }
-      }
-    },
-    "Execute in-process": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Execute in-process"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernfunktionen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "进程内执行"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程序內執行"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程序內執行"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程序內執行"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プロセス内で実行"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "프로세스 내 실행"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ejecutar en proceso"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exécuter dans le processus"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Im Prozess ausführen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
           }
         }
       }
     },
-    "Fast repository operations with tight memory control and no process overhead.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+    "Core engine" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core engine"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仓库操作快速，内存可控，无进程开销。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心引擎"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫操作快速，記憶體可控，無程序開銷。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心引擎"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫操作快速，記憶體可控，無程序開銷。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心引擎"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存庫操作快速，記憶體可控，無程序開銷。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心引擎"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "メモリを厳密に管理し、プロセスオーバーヘッドのない高速なリポジトリ操作。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コアエンジン"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "메모리를 엄격히 관리하고 프로세스 오버헤드가 없는 빠른 저장소 작업."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 엔진"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Operaciones rápidas en el repositorio con control estricto de memoria y sin sobrecarga de procesos."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motor principal"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Des opérations rapides sur le dépôt avec un contrôle mémoire strict et sans surcharge de processus."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moteur principal"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schnelle Repository-Vorgänge mit strikter Speicherkontrolle und ohne Prozess-Overhead."
-          }
-        }
-      }
-    },
-    "GitOK requests an operation from the LibGit2Swift API.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kern-Engine"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 通过 LibGit2Swift API 发起操作请求。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motore principale"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 透過 LibGit2Swift API 發起操作請求。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motor principal"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 透過 LibGit2Swift API 發起操作請求。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основной двигатель"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK 透過 LibGit2Swift API 發起操作請求。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحرك الأساسي"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK が LibGit2Swift API に操作を要求します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çekirdek motor"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK가 LibGit2Swift API에 작업을 요청합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernmotor"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK solicita una operación a la API de LibGit2Swift."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silnik rdzeniowy"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK demande une opération à l'API LibGit2Swift."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Động cơ lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitOK fordert einen Vorgang über die LibGit2Swift-API an."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เครื่องยนต์หลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mesin inti"
           }
         }
       }
     },
-    "High Performance": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "High Performance"
+    "Embedded Engine" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Embedded Engine"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高性能"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内嵌引擎"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高效能"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌引擎"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高效能"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌引擎"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高效能"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內嵌引擎"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高性能"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "組み込みエンジン"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "고성능"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내장 엔진"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alto rendimiento"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motor integrado"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Haute performance"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moteur intégré"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hohe Leistung"
-          }
-        }
-      }
-    },
-    "How It Works": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "How It Works"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingebettete Engine"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motore incorporato"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mecanismo incorporado"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встроенный движок"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "工作原理"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحرك المدمج"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仕組み"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gömülü Motor"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작동 방식"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingebouwde motor"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cómo funciona"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wbudowany silnik"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionnement"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Công cụ nhúng"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "So funktioniert es"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เครื่องยนต์ฝังตัว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mesin Tertanam"
           }
         }
       }
     },
-    "LibGit2": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+    "Execute in-process" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Execute in-process"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "进程内执行"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程序內執行"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程序內執行"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程序內執行"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセス内で実行"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스 내 실행"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejecutar en proceso"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exécuter dans le processus"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2"
-          }
-        }
-      }
-    },
-    "LibGit2Swift links the mature libgit2 C library directly into the app.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Prozess ausführen"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift 将成熟的 libgit2 C 库直接链接进应用。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esegui in-process"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Executar em processo"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выполнить в процессе"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تنفيذ في العملية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift は成熟した libgit2 C ライブラリをアプリに直接リンクします。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Süreç içinde yürüt"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift는 성숙한 libgit2 C 라이브러리를 앱에 직접 연결합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer het proces uit"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift enlaza la madura biblioteca C libgit2 directamente en la app."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wykonaj w trakcie"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift lie la bibliothèque C libgit2 éprouvée directement dans l'app."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thực hiện trong quá trình"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift bindet die ausgereifte C-Bibliothek libgit2 direkt in die App ein."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดำเนินการในกระบวนการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jalankan dalam proses"
           }
         }
       }
     },
-    "No system git needed": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No system git needed"
+    "Fast repository operations with tight memory control and no process overhead." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast repository operations with tight memory control and no process overhead."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "无需系统 git"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仓库操作快速，内存可控，无进程开销。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無需系統 git"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫操作快速，記憶體可控，無程序開銷。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無需系統 git"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫操作快速，記憶體可控，無程序開銷。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無需系統 git"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存庫操作快速，記憶體可控，無程序開銷。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "システム git 不要"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモリを厳密に管理し、プロセスオーバーヘッドのない高速なリポジトリ操作。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "시스템 git 불필요"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모리를 엄격히 관리하고 프로세스 오버헤드가 없는 빠른 저장소 작업."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No se necesita git del sistema"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones rápidas en el repositorio con control estricto de memoria y sin sobrecarga de procesos."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pas besoin de git système"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Des opérations rapides sur le dépôt avec un contrôle mémoire strict et sans surcharge de processus."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kein System-git erforderlich"
-          }
-        }
-      }
-    },
-    "Return structured data": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Return structured data"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelle Repository-Vorgänge mit strikter Speicherkontrolle und ohne Prozess-Overhead."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "返回结构化数据"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazioni di repository veloci con stretto controllo della memoria e nessun sovraccarico del processo."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "返回結構化資料"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operações rápidas de repositório com controle rígido de memória e sem sobrecarga de processo."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "返回結構化資料"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрые операции с хранилищем с жестким контролем памяти и отсутствием накладных расходов на процессы."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "返回結構化資料"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عمليات مستودع سريعة مع تحكم محكم في الذاكرة وبدون أي عبء على العمليات."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構造化データを返す"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sıkı bellek kontrolüyle ve işlem ek yükü olmadan hızlı depo işlemleri."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구조화된 데이터 반환"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelle repositorybewerkingen met strakke geheugencontrole en geen procesoverhead."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Devolver datos estructurados"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szybkie operacje na repozytorium przy ścisłej kontroli pamięci i braku narzutów na proces."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Renvoyer des données structurées"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động kho lưu trữ nhanh với khả năng kiểm soát bộ nhớ chặt chẽ và không có chi phí xử lý."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Strukturierte Daten zurückgeben"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินการพื้นที่เก็บข้อมูลที่รวดเร็วพร้อมการควบคุมหน่วยความจำที่แน่นหนาและไม่มีค่าใช้จ่ายด้านกระบวนการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operasi repositori cepat dengan kontrol memori yang ketat dan tanpa overhead proses."
           }
         }
       }
     },
-    "Self-Contained": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Self-Contained"
+    "GitOK requests an operation from the LibGit2Swift API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK requests an operation from the LibGit2Swift API."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 通过 LibGit2Swift API 发起操作请求。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 透過 LibGit2Swift API 發起操作請求。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 透過 LibGit2Swift API 發起操作請求。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK 透過 LibGit2Swift API 發起操作請求。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自己完結"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK が LibGit2Swift API に操作を要求します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자체 완결"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK가 LibGit2Swift API에 작업을 요청합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autocontenido"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK solicita una operación a la API de LibGit2Swift."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autonome"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK demande une opération à l'API LibGit2Swift."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eigenständig"
-          }
-        }
-      }
-    },
-    "Self-contained": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Self-contained"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK fordert einen Vorgang über die LibGit2Swift-API an."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK richiede un'operazione dall'API LibGit2Swift."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK solicita uma operação da API LibGit2Swift."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK запрашивает операцию у API LibGit2Swift."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自包含"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يطلب GitOK عملية من LibGit2Swift API."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自己完結"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK, LibGit2Swift API'sinden bir işlem ister."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자체 완결"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK vraagt ​​een bewerking aan bij de LibGit2Swift API."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autocontenido"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK żąda operacji z interfejsu API LibGit2Swift."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autonome"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK yêu cầu một thao tác từ API LibGit2Swift."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eigenständig"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK ร้องขอการดำเนินการจาก LibGit2Swift API"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitOK meminta operasi dari LibGit2Swift API."
           }
         }
       }
     },
-    "The result is handed back to the UI as typed values.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+    "High Performance" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High Performance"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "结果以类型化值交回界面。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高性能"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果以型別化值交回介面。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高效能"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果以型別化值交回介面。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高效能"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果以型別化值交回介面。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高效能"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果は型付きの値として UI に返されます。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高性能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "결과는 형식화된 값으로 UI에 반환됩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고성능"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El resultado se devuelve a la interfaz como valores tipados."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alto rendimiento"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le résultat est renvoyé à l'interface sous forme de valeurs typées."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haute performance"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Das Ergebnis wird als typisierte Werte an die UI zurückgegeben."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hohe Leistung"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alte prestazioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alto desempenho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Высокая производительность"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أداء عالي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yüksek Performans"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoge prestaties"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wysoka wydajność"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiệu suất cao"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ประสิทธิภาพสูง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kinerja Tinggi"
           }
         }
       }
     },
-    "Works even when no git binary is installed on the system.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+    "How It Works" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How It Works"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "即使系统未安装 git 也可正常工作。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "即使系統未安裝 git 也可正常運作。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "即使系統未安裝 git 也可正常運作。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "即使系統未安裝 git 也可正常運作。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工作原理"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "システムに git バイナリがない場合でも動作します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "시스템에 git 바이너리가 없어도 작동합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funciona incluso si no hay ningún binario de git instalado en el sistema."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fonctionne même si aucun binaire git n'est installé sur le système."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionnement"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Funktioniert auch, wenn kein git-Binary auf dem System installiert ist."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So funktioniert es"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
           }
         }
       }
     },
-    "external commands": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "external commands"
+    "LibGit2" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部命令"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部命令"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部命令"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部命令"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "外部コマンド"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "외부 명령"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "comandos externos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "commandes externes"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "externe Befehle"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ليبجيت2"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2"
           }
         }
       }
     },
-    "libgit2 runs natively in the app process, no subprocess spawning.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+    "LibGit2Swift links the mature libgit2 C library directly into the app." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift links the mature libgit2 C library directly into the app."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 在应用进程内原生运行，不派生子进程。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift 将成熟的 libgit2 C 库直接链接进应用。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 在應用程式程序內原生執行，不派生子程序。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 在應用程式程序內原生執行，不派生子程序。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 在應用程式程序內原生執行，不派生子程序。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift 將成熟的 libgit2 C 函式庫直接連結進應用程式。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 はアプリプロセス内でネイティブに動作し、サブプロセスを起動しません。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift は成熟した libgit2 C ライブラリをアプリに直接リンクします。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2는 앱 프로세스에서 기본으로 실행되며 하위 프로세스를 생성하지 않습니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift는 성숙한 libgit2 C 라이브러리를 앱에 직접 연결합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 se ejecuta de forma nativa en el proceso de la app, sin lanzar subprocesos."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift enlaza la madura biblioteca C libgit2 directamente en la app."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 s'exécute nativement dans le processus de l'app, sans lancer de sous-processus."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift lie la bibliothèque C libgit2 éprouvée directement dans l'app."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "libgit2 läuft nativ im App-Prozess, ohne Subprozesse zu starten."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift bindet die ausgereifte C-Bibliothek libgit2 direkt in die App ein."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift collega la libreria C matura libgit2 direttamente nell'app."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift vincula a biblioteca libgit2 C madura diretamente ao aplicativo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift связывает зрелую библиотеку C libgit2 непосредственно с приложением."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم LibGit2Swift بربط مكتبة libgit2 C الناضجة مباشرةً بالتطبيق."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift, olgun libgit2 C kitaplığını doğrudan uygulamaya bağlar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift koppelt de volwassen libgit2 C-bibliotheek rechtstreeks aan de app."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift łączy dojrzałą bibliotekę C libgit2 bezpośrednio z aplikacją."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift liên kết trực tiếp thư viện libgit2 C hoàn thiện với ứng dụng."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift เชื่อมโยงไลบรารี libgit2 C ที่เป็นผู้ใหญ่เข้ากับแอปโดยตรง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift menghubungkan perpustakaan libgit2 C yang matang langsung ke aplikasi."
           }
         }
       }
     },
-    "Provides Git operations through LibGit2Swift.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "通过 LibGit2Swift 提供 Git 操作。"
+    "No system git needed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No system git needed"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "透過 LibGit2Swift 提供 Git 操作。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无需系统 git"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無需系統 git"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "透過 LibGit2Swift 提供 Git 操作。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無需系統 git"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "透過 LibGit2Swift 提供 Git 操作。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無需系統 git"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift を介して Git 操作を提供します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム git 不要"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LibGit2Swift를 통해 Git 작업을 제공합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 git 불필요"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proporciona operaciones de Git mediante LibGit2Swift."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se necesita git del sistema"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fournit les opérations Git via LibGit2Swift."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas besoin de git système"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bietet Git-Vorgänge über LibGit2Swift."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein System-git erforderlich"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non è necessario alcun git di sistema"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum sistema git necessário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Никакой системный git не требуется"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا حاجة إلى بوابة النظام"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem git'e gerek yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen systeemgit nodig"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie jest potrzebny git systemowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không cần git hệ thống"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่จำเป็นต้องมีคอมไพล์ของระบบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak diperlukan sistem git"
           }
         }
       }
     },
-    "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+    "Return structured data" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return structured data"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "请检查凭据、代理或 VPN 设置，或将远程地址切换为 SSH 后重试。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回结构化数据"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回結構化資料"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回結構化資料"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回結構化資料"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "認証情報、プロキシ、VPN の設定を確認するか、リモートを SSH に切り替えてから再試行してください。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構造化データを返す"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자격 증명, 프록시 또는 VPN 설정을 확인하거나 원격을 SSH로 전환한 후 다시 시도하세요."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구조화된 데이터 반환"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comprueba tus credenciales, la configuración de proxy o VPN, o cambia el remoto a SSH y vuelve a intentarlo."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devolver datos estructurados"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vérifiez vos identifiants, vos paramètres de proxy ou VPN, ou passez le distant en SSH, puis réessayez."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renvoyer des données structurées"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Prüfe deine Zugangsdaten, Proxy- oder VPN-Einstellungen oder stelle das Remote auf SSH um und versuche es erneut."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strukturierte Daten zurückgeben"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restituisce dati strutturati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retornar dados estruturados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Возвращать структурированные данные"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرجاع البيانات المنظمة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yapılandırılmış verileri döndür"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestructureerde gegevens retourneren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwróć uporządkowane dane"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trả về dữ liệu có cấu trúc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งคืนข้อมูลที่มีโครงสร้าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kembalikan data terstruktur"
+          }
+        }
+      }
+    },
+    "Self-Contained" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Self-Contained"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己完結"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자체 완결"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autocontenido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonome"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenständig"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autônomo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автономный"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مكتفية ذاتيا"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağımsız"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Op zichzelf staand"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samodzielny"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "khép kín"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีอยู่ในตัว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mandiri"
+          }
+        }
+      }
+    },
+    "Self-contained" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Self-contained"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自包含"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己完結"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자체 완결"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autocontenido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonome"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenständig"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autônomo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автономный"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مكتفية ذاتيا"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kendi kendine yeten"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Op zichzelf staand"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samodzielny"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "khép kín"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีอยู่ในตัว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mandiri"
+          }
+        }
+      }
+    },
+    "The result is handed back to the UI as typed values." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The result is handed back to the UI as typed values."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "结果以类型化值交回界面。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果以型別化值交回介面。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果以型別化值交回介面。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果以型別化值交回介面。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果は型付きの値として UI に返されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "결과는 형식화된 값으로 UI에 반환됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El resultado se devuelve a la interfaz como valores tipados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le résultat est renvoyé à l'interface sous forme de valeurs typées."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Ergebnis wird als typisierte Werte an die UI zurückgegeben."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il risultato viene restituito all'interfaccia utente come valori digitati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O resultado é devolvido à IU como valores digitados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Результат возвращается в пользовательский интерфейс в виде типизированных значений."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم إرجاع النتيجة إلى واجهة المستخدم كقيم مكتوبة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonuç, girilen değerler olarak kullanıcı arayüzüne geri gönderilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het resultaat wordt als getypte waarden teruggestuurd naar de gebruikersinterface."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wynik jest zwracany do interfejsu użytkownika w postaci wpisanych wartości."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kết quả được trả lại cho giao diện người dùng dưới dạng giá trị đã nhập."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผลลัพธ์จะถูกส่งกลับไปยัง UI ตามค่าที่พิมพ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hasilnya diserahkan kembali ke UI sebagai nilai yang diketik."
+          }
+        }
+      }
+    },
+    "Works even when no git binary is installed on the system." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works even when no git binary is installed on the system."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "即使系统未安装 git 也可正常工作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "即使系統未安裝 git 也可正常運作。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "即使系統未安裝 git 也可正常運作。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "即使系統未安裝 git 也可正常運作。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムに git バイナリがない場合でも動作します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템에 git 바이너리가 없어도 작동합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciona incluso si no hay ningún binario de git instalado en el sistema."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonctionne même si aucun binaire git n'est installé sur le système."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funktioniert auch, wenn kein git-Binary auf dem System installiert ist."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funziona anche quando sul sistema non è installato alcun binario git."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funciona mesmo quando nenhum binário git está instalado no sistema."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Работает, даже если в системе не установлен двоичный файл git."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل حتى في حالة عدم تثبيت git Binary على النظام."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistemde git ikili programı kurulu olmadığında bile çalışır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkt zelfs als er geen git binary op het systeem is geïnstalleerd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Działa nawet wtedy, gdy w systemie nie jest zainstalowany żaden plik binarny git."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động ngay cả khi không cài đặt nhị phân git trên hệ thống."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทำงานได้แม้ว่าจะไม่ได้ติดตั้งไบนารี git บนระบบก็ตาม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berfungsi bahkan ketika tidak ada biner git yang diinstal pada sistem."
+          }
+        }
+      }
+    },
+    "external commands" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "external commands"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部命令"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部命令"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部命令"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部命令"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部コマンド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "외부 명령"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comandos externos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "commandes externes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "externe Befehle"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comandi esterni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comandos externos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "внешние команды"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أوامر خارجية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "harici komutlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "externe commando's"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "polecenia zewnętrzne"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lệnh bên ngoài"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสั่งภายนอก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "perintah eksternal"
+          }
+        }
+      }
+    },
+    "libgit2 runs natively in the app process, no subprocess spawning." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 runs natively in the app process, no subprocess spawning."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 在应用进程内原生运行，不派生子进程。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 在應用程式程序內原生執行，不派生子程序。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 在應用程式程序內原生執行，不派生子程序。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 在應用程式程序內原生執行，不派生子程序。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 はアプリプロセス内でネイティブに動作し、サブプロセスを起動しません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2는 앱 프로세스에서 기본으로 실행되며 하위 프로세스를 생성하지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 se ejecuta de forma nativa en el proceso de la app, sin lanzar subprocesos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 s'exécute nativement dans le processus de l'app, sans lancer de sous-processus."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 läuft nativ im App-Prozess, ohne Subprozesse zu starten."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 viene eseguito in modo nativo nel processo dell'app, senza generazione di sottoprocessi."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 é executado nativamente no processo do aplicativo, sem geração de subprocesso."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 изначально запускается в процессе приложения, без создания подпроцессов."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل libgit2 أصلا في عملية التطبيق، ولا يوجد عملية فرعية."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 uygulama sürecinde yerel olarak çalışır, alt süreç ortaya çıkmaz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 draait native in het app-proces, er worden geen subprocessen gegenereerd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biblioteka libgit2 działa natywnie w procesie aplikacji, bez tworzenia podprocesów."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 chạy tự nhiên trong quy trình ứng dụng, không sinh ra quy trình con."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 ทำงานแบบเนทิฟในกระบวนการแอป ไม่มีกระบวนการย่อยวางไข่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libgit2 berjalan secara native dalam proses aplikasi, tidak ada subproses yang muncul."
+          }
+        }
+      }
+    },
+    "Provides Git operations through LibGit2Swift." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过 LibGit2Swift 提供 Git 操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透過 LibGit2Swift 提供 Git 操作。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provides Git operations through LibGit2Swift."
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透過 LibGit2Swift 提供 Git 操作。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透過 LibGit2Swift 提供 Git 操作。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift を介して Git 操作を提供します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift를 통해 Git 작업을 제공합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proporciona operaciones de Git mediante LibGit2Swift."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fournit les opérations Git via LibGit2Swift."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bietet Git-Vorgänge über LibGit2Swift."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornisce operazioni Git tramite LibGit2Swift."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornece operações Git por meio do LibGit2Swift."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обеспечивает операции Git через LibGit2Swift."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوفر عمليات Git من خلال LibGit2Swift."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LibGit2Swift aracılığıyla Git işlemlerini sağlar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biedt Git-bewerkingen via LibGit2Swift."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapewnia operacje Git poprzez LibGit2Swift."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cung cấp các hoạt động Git thông qua LibGit2Swift."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้การดำเนินงาน Git ผ่าน LibGit2Swift"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyediakan operasi Git melalui LibGit2Swift."
+          }
+        }
+      }
+    },
+    "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请检查凭据、代理或 VPN 设置，或将远程地址切换为 SSH 后重试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請檢查憑證、代理或 VPN 設定，或將遠端位址切換為 SSH 後重試。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証情報、プロキシ、VPN の設定を確認するか、リモートを SSH に切り替えてから再試行してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자격 증명, 프록시 또는 VPN 설정을 확인하거나 원격을 SSH로 전환한 후 다시 시도하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprueba tus credenciales, la configuración de proxy o VPN, o cambia el remoto a SSH y vuelve a intentarlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifiez vos identifiants, vos paramètres de proxy ou VPN, ou passez le distant en SSH, puis réessayez."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe deine Zugangsdaten, Proxy- oder VPN-Einstellungen oder stelle das Remote auf SSH um und versuche es erneut."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controlla le tue credenziali, le impostazioni proxy o VPN oppure passa il telecomando a SSH, quindi riprova."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifique suas credenciais, configurações de proxy ou VPN ou mude o controle remoto para SSH e tente novamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверьте свои учетные данные, настройки прокси-сервера или VPN или переключите пульт на SSH, а затем повторите попытку."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحقق من بيانات الاعتماد أو الخادم الوكيل أو إعدادات VPN، أو قم بتبديل جهاز التحكم عن بعد إلى SSH، ثم حاول مرة أخرى."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kimlik bilgilerinizi, proxy veya VPN ayarlarınızı kontrol edin veya uzaktan kumandayı SSH'ye geçirip tekrar deneyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleer uw inloggegevens, proxy- of VPN-instellingen, of schakel de afstandsbediening over naar SSH en probeer het vervolgens opnieuw."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź swoje dane uwierzytelniające, ustawienia proxy lub VPN lub przełącz pilota na SSH i spróbuj ponownie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hãy kiểm tra thông tin xác thực, cài đặt proxy hoặc VPN của bạn hoặc chuyển điều khiển từ xa sang SSH, sau đó thử lại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบข้อมูลรับรอง พร็อกซี หรือการตั้งค่า VPN หรือเปลี่ยนรีโมทเป็น SSH แล้วลองอีกครั้ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Periksa kredensial Anda, pengaturan proxy atau VPN, atau alihkan remote ke SSH, lalu coba lagi."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
