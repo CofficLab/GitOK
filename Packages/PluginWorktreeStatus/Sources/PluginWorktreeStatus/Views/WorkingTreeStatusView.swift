@@ -98,6 +98,7 @@ struct WorkingTreeStatusView: View {
     @State private var activityStatus: String?
     @State private var isSynchronizing = false
     @State private var isPushing = false
+    @State private var syncProgress: GitSyncProgress?
     @State private var actionFeedback: WorktreeActionFeedback = .idle
     @State private var reservedActionButtonWidth: CGFloat?
 
@@ -263,6 +264,7 @@ struct WorkingTreeStatusView: View {
             badge: syncBadgeText,
             isLoading: isLoading,
             activity: activityStatus,
+            progressText: syncProgressText,
             showsSuccess: actionFeedback == .success,
             reservedWidth: reservedActionButtonWidth,
             action: performPrimaryAction
@@ -310,11 +312,26 @@ struct WorkingTreeStatusView: View {
         beginRemoteAction()
         isSynchronizing = true
         activityStatus = loc("Synchronizing")
+        syncProgress = nil
         let url = project.url
+
+        // 远程传输进度由 libgit2 回调产生（在同步任务线程上），
+        // 通过 AsyncStream 汇入 MainActor，避免每次回调都新建 Task。
+        let (stream, continuation) = AsyncStream<GitSyncProgress>.makeStream()
+        Task { @MainActor in
+            for await progress in stream {
+                syncProgress = progress
+                activityStatus = activityLabel(for: progress)
+            }
+        }
         Task.detached(priority: .userInitiated) {
-            let result = Result { try git.synchronize(in: url) }
+            let result = Result {
+                try git.synchronize(in: url, onProgress: { continuation.yield($0) })
+            }
+            continuation.finish()
             await MainActor.run {
                 isSynchronizing = false
+                syncProgress = nil
                 activityStatus = nil
                 switch result {
                 case .success:
@@ -335,7 +352,16 @@ struct WorkingTreeStatusView: View {
         beginRemoteAction()
         isPushing = true
         activityStatus = loc("Pushing")
+        syncProgress = nil
         let url = project.url
+
+        let (stream, continuation) = AsyncStream<GitSyncProgress>.makeStream()
+        Task { @MainActor in
+            for await progress in stream {
+                syncProgress = progress
+                activityStatus = activityLabel(for: progress)
+            }
+        }
         Task.detached(priority: .userInitiated) {
             let result = Result<Void, Error> {
                 guard let branch = git.currentBranch(in: url) else {
@@ -354,11 +380,14 @@ struct WorkingTreeStatusView: View {
                     localBranch: branch,
                     remote: remote.name,
                     remoteBranch: branch,
-                    in: url
+                    in: url,
+                    onProgress: { continuation.yield($0) }
                 )
             }
+            continuation.finish()
             await MainActor.run {
                 isPushing = false
+                syncProgress = nil
                 activityStatus = nil
                 switch result {
                 case .success:
@@ -377,7 +406,40 @@ struct WorkingTreeStatusView: View {
 
     private func beginRemoteAction() {
         actionFeedback = .idle
-        reservedActionButtonWidth = WorktreeActionButton.width(for: syncBadgeText)
+        // 预留进度展示宽度（orbit loader + "100%"），避免传输中途按钮宽度跳动。
+        reservedActionButtonWidth = max(
+            WorktreeActionButton.width(for: syncBadgeText),
+            WorktreeActionButton.progressWidth
+        )
+    }
+
+    /// 远程传输阶段的活动标题，如 "Downloading · 45% · 4.2 MB/s"。
+    private func activityLabel(for progress: GitSyncProgress) -> String {
+        let base: String
+        switch progress.stage {
+        case .fetching: base = loc("Downloading")
+        case .integrating: base = loc("Applying updates")
+        case .pushing: base = loc("Uploading")
+        }
+        var parts = [base]
+        if let fraction = progress.fractionCompleted {
+            parts.append("\(Int((fraction * 100).rounded()))%")
+        }
+        if let rate = progress.bytesPerSecond {
+            parts.append(byteRateText(rate))
+        }
+        return parts.joined(separator: " · ")
+    }
+
+    private func byteRateText(_ bytesPerSecond: Double) -> String {
+        let formatter = ByteCountFormatter()
+        formatter.countStyle = .memory
+        return "\(formatter.string(fromByteCount: Int64(bytesPerSecond)))/s"
+    }
+
+    private var syncProgressText: String? {
+        guard let fraction = syncProgress?.fractionCompleted else { return nil }
+        return "\(Int((fraction * 100).rounded()))%"
     }
 
     private func showActionSuccess() {
@@ -545,9 +607,14 @@ private struct WorktreeActionButton: View {
     let badge: String?
     let isLoading: Bool
     let activity: String?
+    /// 远程传输进行中的百分比文本（如 "45%"）；nil 表示尚无可用进度。
+    let progressText: String?
     let showsSuccess: Bool
     let reservedWidth: CGFloat?
     let action: () -> Void
+
+    /// orbit loader + 三位数百分比的完整宽度，作为远程操作期间的按钮预留宽度。
+    static let progressWidth: CGFloat = 96
 
     @LumiTheme private var theme
     @LumiMotionPreferenceReader private var motionPreference
@@ -635,8 +702,19 @@ private struct WorktreeActionButton: View {
                     .font(.system(size: 14, weight: .bold))
                     .transition(contentTransition)
             case .loading:
-                WorktreeOrbitLoader()
+                if let progressText {
+                    HStack(spacing: 6) {
+                        WorktreeOrbitLoader()
+                        Text(progressText)
+                            .font(.system(size: 12, weight: .semibold, design: .monospaced))
+                            .monospacedDigit()
+                            .fixedSize()
+                    }
                     .transition(contentTransition)
+                } else {
+                    WorktreeOrbitLoader()
+                        .transition(contentTransition)
+                }
             case .badge:
                 badgeView
                     .transition(contentTransition)

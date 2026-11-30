@@ -19,7 +19,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
         .package(path: "../ProviderProjects"),
         .package(path: "../KitGit"),
-        .package(url: "https://github.com/nookery/LibGit2Swift.git", from: "1.1.1"),
+        .package(url: "https://github.com/nookery/LibGit2Swift.git", from: "1.2.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.27.0")
     ],
     targets: [

@@ -17,7 +17,7 @@ let package = Package(
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderGit"),
         .package(path: "../ProviderGitRepositoryWatch"),
-        .package(url: "https://github.com/nookery/LibGit2Swift.git", from: "1.1.1"),
+        .package(url: "https://github.com/nookery/LibGit2Swift.git", from: "1.2.0"),
     ],
     targets: [
         .target(

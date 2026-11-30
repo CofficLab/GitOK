@@ -580,6 +580,27 @@ public extension GitOperationProviding {
         )
     }
 
+    /// 默认兼容实现：不支持传输进度的后端静默退化为无进度的 synchronize。
+    func synchronize(
+        in repository: URL,
+        onProgress: @escaping @Sendable (GitSyncProgress) -> Void
+    ) throws -> GitRefReader.RemoteTrackingStatus {
+        _ = onProgress
+        return try synchronize(in: repository)
+    }
+
+    /// 默认兼容实现：不支持传输进度的后端静默退化为无进度的 publishBranch。
+    func publishBranch(
+        localBranch: String,
+        remote: String,
+        remoteBranch: String?,
+        in repository: URL,
+        onProgress: @escaping @Sendable (GitSyncProgress) -> Void
+    ) throws {
+        _ = onProgress
+        try publishBranch(localBranch: localBranch, remote: remote, remoteBranch: remoteBranch, in: repository)
+    }
+
     func clone(
         remoteURL: String,
         destination: URL,
