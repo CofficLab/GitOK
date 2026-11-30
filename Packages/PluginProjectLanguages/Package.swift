@@ -10,9 +10,9 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../KitGitOKLocalization"),
-        .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.2"),
+        .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(path: "../KitGit"),
-        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
         .package(path: "../ProviderProjectLanguages"),
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderGit"),

@@ -8,13 +8,13 @@ let package = Package(
     products: [.library(name: "PluginCommitStatusBar", targets: ["PluginCommitStatusBar"])],
     dependencies: [
         .package(path: "../KitGitOKLocalization"),
-        .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.2"),
+        .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(path: "../KitGit"),
-        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderWorkspaceScene"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.27.0")
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
     ],
     targets: [
         .target(

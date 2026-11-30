@@ -17,8 +17,8 @@ let package = Package(
     dependencies: [
         .package(path: "../KitGitOKLocalization"),
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
-        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.3"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.27.0")
+        .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
     ],
     targets: [
         .target(
