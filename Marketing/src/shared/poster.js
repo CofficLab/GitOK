@@ -259,6 +259,6 @@
 
   window.renderGitOK = (cfg) => {
     const p = PACKS[cfg.lang];
-    document.getElementById("screen").innerHTML = shell(cfg.view, p);
+    document.getElementById(cfg.target || "screen").innerHTML = shell(cfg.view, p);
   };
 })();

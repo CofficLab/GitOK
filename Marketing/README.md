@@ -39,9 +39,29 @@ cd Marketing/AppStoreScreenshots
 - `src/<lang>/mac/` — 各语言的页面
 - `src/shared/poster.css` — 共用海报样式（Mac 画布 + 窗口外壳 + 四种视图的界面部件）
 - `src/shared/poster.js` — 界面 HTML 模拟器；界面文案按语言存放在 `PACKS`，支持 projects / commit / diff / toolkit 四种视图
+- `src/readme/` — README 头图页面（`en.html`、`zh.html`）
+- `src/shared/readme.css` — README 头图样式（1400 × 700 画布）
 - `src/assets/gitok-icon.png` — 应用图标（品牌行与图标生成演示）
 
 新增一张海报：在各语言的 `src/<lang>/mac/` 下添加同名 HTML，并把文件名加进 `render.sh` 的 `posters` 数组。
+
+## README 插图
+
+README 头图复用海报的界面模拟器（`renderGitOK`），由 `ReadmeImages/render.sh` 渲染到仓库的 `docs/` 目录：
+
+| 源文件 | 输出 | 引用位置 |
+| --- | --- | --- |
+| `src/readme/en.html` | `../docs/hero-en.png` | `README.md` |
+| `src/readme/zh.html` | `../docs/hero-zh.png` | `README-zh.md` |
+
+页面按 1400 × 700 CSS 画布排版，渲染时以 2× 缩放输出 2800 × 1400。
+
+```sh
+cd Marketing/ReadmeImages
+./render.sh
+```
+
+依赖 Google Chrome。
 
 ## App Store 元数据
 
