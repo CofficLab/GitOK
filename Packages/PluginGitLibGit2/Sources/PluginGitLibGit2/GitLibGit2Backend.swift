@@ -72,6 +72,62 @@ private final class LibGit2CloneProgressTracker: @unchecked Sendable {
     }
 }
 
+/// 把 fetch/push 传输进度折算成 `GitSyncProgress`；速率估计与 clone tracker
+/// 保持同一套 EMA 平滑逻辑，避免两个界面出现不一致的速率跳动。
+private final class LibGit2SyncProgressTracker: @unchecked Sendable {
+    private let lock = NSLock()
+    private var lastTimestamp = Date()
+    private var lastBytes = 0
+    private var bytesPerSecond = 0.0
+
+    /// fetch：Receiving objects → Resolving deltas；Delta 阶段不再有字节传输，
+    /// 速率置空以免展示过期读数。
+    func fetchProgress(for value: LibGit2CloneProgress) -> GitSyncProgress {
+        if value.totalDeltas > 0, value.indexedDeltas < value.totalDeltas {
+            let fraction = min(max(Double(value.indexedDeltas) / Double(value.totalDeltas), 0), 1)
+            return GitSyncProgress(
+                stage: .fetching,
+                fractionCompleted: fraction,
+                transferredBytes: value.receivedBytes,
+                bytesPerSecond: nil
+            )
+        }
+        return GitSyncProgress(
+            stage: .fetching,
+            fractionCompleted: value.fractionCompleted,
+            transferredBytes: value.receivedBytes,
+            bytesPerSecond: smoothedRate(bytes: value.receivedBytes)
+        )
+    }
+
+    /// push：Writing objects。
+    func pushProgress(for value: LibGit2PushProgress) -> GitSyncProgress {
+        GitSyncProgress(
+            stage: .pushing,
+            fractionCompleted: value.fractionCompleted,
+            transferredBytes: value.writtenBytes,
+            bytesPerSecond: smoothedRate(bytes: value.writtenBytes)
+        )
+    }
+
+    private func smoothedRate(bytes: Int) -> Double? {
+        lock.lock()
+        defer { lock.unlock() }
+        let now = Date()
+        let elapsed = now.timeIntervalSince(lastTimestamp)
+        let byteDelta = max(0, bytes - lastBytes)
+        if elapsed >= 0.1, byteDelta > 0 {
+            let instantaneousRate = Double(byteDelta) / elapsed
+            bytesPerSecond = bytesPerSecond == 0
+                ? instantaneousRate
+                : bytesPerSecond * 0.7 + instantaneousRate * 0.3
+            lastTimestamp = now
+            lastBytes = bytes
+        }
+        return bytesPerSecond == 0 ? nil : bytesPerSecond
+    }
+}
+
 /// 使用 LibGit2Swift 实现 Git Provider 的后端。
 final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     let descriptor = GitBackendCatalog.libGit2
@@ -536,6 +592,25 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         )
     }
 
+    func publishBranch(
+        localBranch: String,
+        remote: String,
+        remoteBranch: String?,
+        in repository: URL,
+        onProgress: @escaping @Sendable (GitSyncProgress) -> Void
+    ) throws {
+        let tracker = LibGit2SyncProgressTracker()
+        try LibGit2.publishBranch(
+            localBranch: localBranch,
+            remote: remote,
+            remoteBranch: remoteBranch,
+            at: repository.path,
+            setUpstream: true,
+            verbose: false,
+            onProgress: { onProgress(tracker.pushProgress(for: $0)) }
+        )
+    }
+
     func deleteRemoteBranch(named branchName: String, remote: String, in repository: URL) throws {
         try LibGit2.deleteRemoteBranch(named: branchName, remote: remote, at: repository.path, verbose: false)
     }
@@ -893,6 +968,36 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         if status.behind > 0 { try pull(in: repository) }
         status = remoteTrackingStatus(in: repository)
         if status.ahead > 0 { _ = try push(in: repository) }
+        return remoteTrackingStatus(in: repository)
+    }
+
+    /// 带传输进度的同步：fetch 下载对象 → 整合 upstream → push 写出对象。
+    /// pull 的内部 fetch 通常只更新引用（对象已在首次 fetch 下载），不会再产生传输进度。
+    func synchronize(
+        in repository: URL,
+        onProgress: @escaping @Sendable (GitSyncProgress) -> Void
+    ) throws -> GitRefReader.RemoteTrackingStatus {
+        let tracker = LibGit2SyncProgressTracker()
+        try LibGit2.fetch(
+            at: repository.path,
+            verbose: false,
+            onProgress: { onProgress(tracker.fetchProgress(for: $0)) }
+        )
+        var status = remoteTrackingStatus(in: repository)
+        if status.behind > 0 {
+            onProgress(GitSyncProgress(stage: .integrating))
+            try pull(in: repository)
+        }
+        status = remoteTrackingStatus(in: repository)
+        if status.ahead > 0 {
+            try LibGit2PushRecovery.push(in: repository) {
+                try LibGit2.push(
+                    at: repository.path,
+                    verbose: false,
+                    onProgress: { onProgress(tracker.pushProgress(for: $0)) }
+                )
+            }
+        }
         return remoteTrackingStatus(in: repository)
     }
 

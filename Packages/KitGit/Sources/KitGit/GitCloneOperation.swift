@@ -27,6 +27,38 @@ public struct GitCloneProgress: Equatable, Sendable {
     }
 }
 
+/// Git 同步（fetch + 整合 + push）过程中的进度快照。
+public struct GitSyncProgress: Equatable, Sendable {
+    public enum Stage: String, Equatable, Sendable {
+        /// 从远程下载对象（Receiving objects / Resolving deltas）。
+        case fetching
+        /// 整合已获取的上游提交（merge / fast-forward）；通常很快且没有传输进度。
+        case integrating
+        /// 向远程写出对象（Writing objects）。
+        case pushing
+    }
+
+    public let stage: Stage
+    /// 当前阶段的 0...1 进度；Git 尚未报告可计算进度（如 Enumerating 阶段）时为 nil。
+    public let fractionCompleted: Double?
+    /// 累计传输字节数；未报告时为 nil。
+    public let transferredBytes: Int?
+    /// 传输速率（字节/秒）的平滑估计；未报告或阶段内无传输时为 nil。
+    public let bytesPerSecond: Double?
+
+    public init(
+        stage: Stage,
+        fractionCompleted: Double? = nil,
+        transferredBytes: Int? = nil,
+        bytesPerSecond: Double? = nil
+    ) {
+        self.stage = stage
+        self.fractionCompleted = fractionCompleted
+        self.transferredBytes = transferredBytes
+        self.bytesPerSecond = bytesPerSecond
+    }
+}
+
 /// Git 仓库克隆操作。
 public enum GitCloneOperation {
     /// 克隆远程仓库到本地目录。

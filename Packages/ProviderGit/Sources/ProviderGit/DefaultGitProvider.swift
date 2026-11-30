@@ -511,6 +511,24 @@ public final class DefaultGitProvider: @unchecked Sendable, GitProviding {
         try execute("publishBranch") { try $0.publishBranch(localBranch: localBranch, remote: remote, remoteBranch: remoteBranch, in: repository) }
     }
 
+    public func publishBranch(
+        localBranch: String,
+        remote: String,
+        remoteBranch: String?,
+        in repository: URL,
+        onProgress: @escaping @Sendable (KitGit.GitSyncProgress) -> Void
+    ) throws {
+        try execute("publishBranch") {
+            try $0.publishBranch(
+                localBranch: localBranch,
+                remote: remote,
+                remoteBranch: remoteBranch,
+                in: repository,
+                onProgress: onProgress
+            )
+        }
+    }
+
     public func deleteRemoteBranch(named branchName: String, remote: String, in repository: URL) throws {
         try execute("deleteRemoteBranch") { try $0.deleteRemoteBranch(named: branchName, remote: remote, in: repository) }
     }
@@ -727,6 +745,13 @@ public final class DefaultGitProvider: @unchecked Sendable, GitProviding {
 
     public func synchronize(in repository: URL) throws -> GitRefReader.RemoteTrackingStatus {
         try execute("synchronize") { try $0.synchronize(in: repository) }
+    }
+
+    public func synchronize(
+        in repository: URL,
+        onProgress: @escaping @Sendable (KitGit.GitSyncProgress) -> Void
+    ) throws -> GitRefReader.RemoteTrackingStatus {
+        try execute("synchronize") { try $0.synchronize(in: repository, onProgress: onProgress) }
     }
 
     public func webLink(for url: String) -> URL? {
