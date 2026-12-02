@@ -28,6 +28,7 @@ struct BranchPickerPopoverView: View {
     @State private var isRefreshing = false
     @State private var isPerformingAction = false
     @State private var errorMessage: String?
+    @State private var pendingDeletion: PendingBranchDeletion?
     @State private var loadGeneration = 0
     @State private var projectGeneration = 0
     @State private var loadTask: Task<Void, Never>?
@@ -92,6 +93,23 @@ struct BranchPickerPopoverView: View {
             }
         }
         .onDisappear(perform: cancelLoad)
+        .alert(
+            Text(pendingDeletion?.title ?? ""),
+            isPresented: Binding(
+                get: { pendingDeletion != nil },
+                set: { isPresented in
+                    if !isPresented { pendingDeletion = nil }
+                }
+            ),
+            presenting: pendingDeletion
+        ) { pending in
+            Button(pluginLocalization.string("Cancel"), role: .cancel) {}
+            Button(pluginLocalization.string("Delete"), role: .destructive) {
+                delete(pending)
+            }
+        } message: { pending in
+            Text(pending.message)
+        }
     }
 
     // MARK: - Header
@@ -183,26 +201,43 @@ struct BranchPickerPopoverView: View {
     private var remoteSection: some View {
         VStack(spacing: 2) {
             ForEach(remoteBranches) { branch in
-                Button {
-                    switchRemoteBranch(branch)
-                } label: {
-                    HStack(spacing: 8) {
-                        Image(systemName: "network")
-                            .foregroundStyle(.secondary)
-                        Text(branch.name)
-                            .font(.system(size: 13))
-                            .foregroundStyle(.secondary)
-                            .lineLimit(1)
-                        Spacer()
-                        Image(systemName: "arrow.down.to.line")
-                            .foregroundStyle(.secondary)
+                HStack(spacing: 2) {
+                    Button {
+                        switchRemoteBranch(branch)
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: "network")
+                                .foregroundStyle(.secondary)
+                            Text(branch.name)
+                                .font(.system(size: 13))
+                                .foregroundStyle(.secondary)
+                                .lineLimit(1)
+                            Spacer()
+                            Image(systemName: "arrow.down.to.line")
+                                .foregroundStyle(.secondary)
+                        }
+                        .contentShape(Rectangle())
+                        .padding(.leading, 10)
+                        .padding(.trailing, 6)
+                        .padding(.vertical, 6)
                     }
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 6)
+                    .buttonStyle(.plain)
+                    .disabled(isPerformingAction)
+                    .help(pluginLocalization.string("Checkout locally"))
+
+                    Button {
+                        pendingDeletion = .remote(branch.name)
+                    } label: {
+                        Image(systemName: "trash")
+                            .foregroundStyle(.secondary)
+                            .padding(6)
+                    }
+                    .buttonStyle(.plain)
+                    .disabled(isPerformingAction)
+                    .help(pluginLocalization.string("Delete Remote Branch"))
+                    .accessibilityIdentifier("gitok.git.branch.delete-remote.\(branch.name)")
                 }
-                .buttonStyle(.plain)
-                .disabled(isPerformingAction)
-                .help(pluginLocalization.string("Checkout locally"))
+                .padding(.trailing, 4)
             }
         }
     }
@@ -220,9 +255,10 @@ struct BranchPickerPopoverView: View {
         .padding(.vertical, 40)
     }
 
+    @ViewBuilder
     private func row(for branch: GitBranchSummary) -> some View {
-        let isCurrent = branch.name == viewModel.currentBranch
-        return Button {
+        let isCurrent = branch.isCurrent || branch.name == viewModel.currentBranch
+        let rowButton = Button {
             switchBranch(branch)
         } label: {
             HStack(spacing: 8) {
@@ -246,6 +282,19 @@ struct BranchPickerPopoverView: View {
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("gitok.git.branch.option.\(branch.name)")
+
+        if isCurrent {
+            rowButton
+        } else {
+            rowButton.contextMenu {
+                Button(role: .destructive) {
+                    pendingDeletion = .local(branch)
+                } label: {
+                    Label(pluginLocalization.string("Delete Local Branch"), systemImage: "trash")
+                }
+                .accessibilityIdentifier("gitok.git.branch.delete.\(branch.name)")
+            }
+        }
     }
 
     // MARK: - Actions
@@ -398,6 +447,88 @@ struct BranchPickerPopoverView: View {
             case .failure(let error):
                 errorMessage = error.localizedDescription
             }
+        }
+    }
+
+    @MainActor
+    private func delete(_ pending: PendingBranchDeletion) {
+        pendingDeletion = nil
+        guard let url = projects.currentProject?.url else { return }
+        let repositoryURL = url.standardizedFileURL
+        let requestProjectGeneration = projectGeneration
+        errorMessage = nil
+        isPerformingAction = true
+
+        let deletedName: String
+        switch pending {
+        case .local(let branch): deletedName = branch.name
+        case .remote(let name): deletedName = name
+        }
+
+        Task { @MainActor in
+            let result = await Task.detached(priority: .userInitiated) {
+                Result {
+                    switch pending {
+                    case .local(let branch):
+                        try git.deleteBranch(named: branch.name, in: repositoryURL)
+                    case .remote(let name):
+                        let parts = name.split(separator: "/", maxSplits: 1).map(String.init)
+                        let remote = parts.count == 2 ? parts[0] : "origin"
+                        try git.deleteRemoteBranch(named: name, remote: remote, in: repositoryURL)
+                    }
+                }
+            }.value
+
+            guard projectGeneration == requestProjectGeneration,
+                  projects.currentProject?.url.standardizedFileURL == repositoryURL else { return }
+            isPerformingAction = false
+            switch result {
+            case .success:
+                branches.removeAll { $0.name == deletedName }
+                cacheStore.save(branches, for: repositoryURL)
+                projects.notifyDataChanged()
+            case .failure(let error):
+                errorMessage = error.localizedDescription
+            }
+        }
+    }
+}
+
+/// 待确认的分支删除：本地走保守删除（未合并会被 git 拒绝），远程推 `--delete`。
+private enum PendingBranchDeletion: Identifiable {
+    case local(GitBranchSummary)
+    case remote(String)
+
+    var id: String {
+        switch self {
+        case .local(let branch): return "local/\(branch.id)"
+        case .remote(let name): return "remote/\(name)"
+        }
+    }
+
+    var title: String {
+        switch self {
+        case .local:
+            return pluginLocalization.string("Confirm Delete Branch")
+        case .remote:
+            return pluginLocalization.string("Confirm Delete Remote Branch?")
+        }
+    }
+
+    var message: String {
+        switch self {
+        case .local(let branch):
+            return String(
+                format: pluginLocalization.string(
+                    "Delete local branch \"%@\"? Git will prevent deleting unmerged branches."
+                ),
+                branch.name
+            )
+        case .remote(let name):
+            return String(
+                format: pluginLocalization.string("Delete remote branch \"%@\"?"),
+                name
+            )
         }
     }
 }

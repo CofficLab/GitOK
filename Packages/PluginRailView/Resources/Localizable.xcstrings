@@ -1,40 +1,130 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Provides the rail view layout, replacing the default provider": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提供侧边栏视图布局，替换默认实现"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Provides the rail view layout, replacing the default provider" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供侧边栏视图布局，替换默认实现"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提供側邊欄檢視版面，取代預設實作"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供側邊欄檢視版面，取代預設實作"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provides the rail view layout, replacing the default provider"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提供側邊欄檢視版面，取代預設實作"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供側邊欄檢視版面，取代預設實作"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提供側邊欄檢視版面，取代預設實作"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供側邊欄檢視版面，取代預設實作"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトのプロバイダを置き換えるレールビューレイアウトを提供します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 제공자를 대체하는 레일 보기 레이아웃을 제공합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proporciona el diseño de vista de barra lateral, reemplazando el proveedor predeterminado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fournit la disposition de vue en rail, en remplacement du fournisseur par défaut"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellt das Rail-Ansichtslayout bereit und ersetzt den Standardanbieter"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornisce il layout della vista della rotaia, sostituendo il provider predefinito"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornece o layout da vista ferroviária, substituindo o provedor padrão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предоставляет макет вида железной дороги, заменяя поставщика по умолчанию."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوفر تخطيط عرض السكك الحديدية، ليحل محل الموفر الافتراضي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan sağlayıcının yerine ray görünümü düzenini sağlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biedt de lay-out van de spoorweergave en vervangt de standaardprovider"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapewnia układ widoku szyny, zastępując domyślnego dostawcę"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cung cấp bố cục chế độ xem đường ray, thay thế nhà cung cấp mặc định"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จัดเตรียมเค้าโครงมุมมองราง แทนที่ผู้ให้บริการเริ่มต้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyediakan tata letak tampilan rel, menggantikan penyedia default"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
