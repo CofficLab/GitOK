@@ -14,10 +14,10 @@ let package = Package(
         .package(path: "../KitGitOKLocalization"),
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderWorkspaceScene"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
     targets: [
         .target(

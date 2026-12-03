@@ -19,8 +19,8 @@ let package = Package(
         .package(path: "../ProviderGitRepositoryWatch"),
         .package(path: "../ProviderProjects"),
         .package(path: "../KitGit"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
     targets: [
         .target(
