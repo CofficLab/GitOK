@@ -204,8 +204,8 @@
       "kind": "remoteSourceControl",
       "location": "https://github.com/lumi-softworks/LumiUI.git",
       "state": {
-        "revision": "f06ae8927628b2887109a92be7159fe7c7e78b1d",
-        "version": "1.22.0"
+        "revision": "476bede5aa487408d9b31cb6b8025d13f03f0892",
+        "version": "1.23.0"
       }
     },
     {
