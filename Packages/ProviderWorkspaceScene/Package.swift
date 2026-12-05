@@ -16,12 +16,14 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../KitGitOKLocalization"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
     ],
     targets: [
         .target(
             name: "ProviderWorkspaceScene",
             dependencies: [
                 .product(name: "KitGitOKLocalization", package: "KitGitOKLocalization"),
+                .product(name: "LumiUI", package: "LumiUI"),
             ],
             path: "Sources/ProviderWorkspaceScene",
             resources: [

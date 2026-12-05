@@ -291,7 +291,7 @@ private struct ContentWithTrailingPaneOverlay<Content: View>: View {
             .fill(theme.divider)
             .frame(width: 4)
             .contentShape(Rectangle().inset(by: -6))
-            .onHover { hovering in
+            .appHover { hovering in
                 #if os(macOS)
                 if hovering {
                     NSCursor.resizeLeftRight.set()

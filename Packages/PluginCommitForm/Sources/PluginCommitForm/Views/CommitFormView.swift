@@ -256,7 +256,7 @@ public struct CommitFormView: View {
                 .popover(isPresented: $isUserBadgePopoverPresented, arrowEdge: .bottom) {
                     userBadgePopoverContent
                 }
-                .onHover { isUserBadgeHovering = $0 }
+                .appHover { isUserBadgeHovering = $0 }
             } else {
                 AppTag(displayName, systemImage: "person.crop.circle")
                     .lineLimit(1)
@@ -380,7 +380,7 @@ public struct CommitFormView: View {
         .popover(isPresented: $isCoAuthorPopoverPresented, arrowEdge: .bottom) {
             coAuthorPopoverContent
         }
-        .onHover { isCoAuthorHovering = $0 }
+        .appHover { isCoAuthorHovering = $0 }
     }
 
     /// 共同作者弹出面板：多选 + 添加入口。

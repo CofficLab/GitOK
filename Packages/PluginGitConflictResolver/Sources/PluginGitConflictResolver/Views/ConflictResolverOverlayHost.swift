@@ -18,6 +18,9 @@ struct ConflictResolverOverlayHost: View {
     var body: some View {
         ZStack {
             content
+                // macOS 的 hover 由 NSTrackingArea 按坐标派发，暗色遮罩只挡
+                // 点击、不挡 hover；弹层呈现时必须显式抑制下层悬停。
+                .environment(\.appHoverSuppressed, viewModel.isPresented)
 
             if viewModel.isPresented {
                 Color.black

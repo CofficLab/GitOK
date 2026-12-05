@@ -606,7 +606,7 @@ private struct ConflictFileActionButton: View {
         .buttonStyle(.plain)
         .contentShape(Rectangle())
         .accessibilityIdentifier(identifier)
-        .onHover { hovering in
+        .appHover { hovering in
             LumiMotion.animate(
                 LumiMotion.enabled(LumiMotion.hover, preference: motionPreference)
             ) {
@@ -681,7 +681,7 @@ private struct ContinueMergeCardButton: View {
                 ? LumiMotion.hoverScale
                 : 1
         )
-        .onHover { hovering in
+        .appHover { hovering in
             LumiMotion.animate(
                 LumiMotion.enabled(LumiMotion.hover, preference: motionPreference)
             ) {

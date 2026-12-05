@@ -54,7 +54,7 @@ public struct ProjectToolbarControlView: View {
         ) { result in
             handleImport(result)
         }
-        .onHover { isHovering = $0 }
+        .appHover { isHovering = $0 }
     }
 
     /// 控件是否应显示高亮（悬停或弹层已展开）。
