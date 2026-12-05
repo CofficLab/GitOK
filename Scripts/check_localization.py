@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGUAGES = ("en", "zh-Hans", "zh-Hant", "zh-HK", "zh-TW")
+LANGUAGES = ("en", "zh-Hans", "zh-Hant", "zh-HK", "zh-TW", "ja", "ko", "es", "fr", "de")
 FORMAT_COMMENT_MARKER = "Runtime-assembled"
 BARE_UI_LITERAL = re.compile(
     r'\b(Text|Label|Button|Toggle|TextField|SecureField)\s*\(\s*"[^"\\]*"\s*\)'

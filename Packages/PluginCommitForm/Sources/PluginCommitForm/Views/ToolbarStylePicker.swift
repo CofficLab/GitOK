@@ -39,7 +39,7 @@ struct ToolbarStylePicker<T: Hashable>: View {
         .popover(isPresented: $isPopoverPresented, arrowEdge: .bottom) {
             popoverContent
         }
-        .onHover { isHovering = $0 }
+        .appHover { isHovering = $0 }
     }
     
     private var isHighlighted: Bool {

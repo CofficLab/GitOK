@@ -71,7 +71,7 @@ public struct BranchPickerView: View {
                 isPresented: $isPopoverPresented
             )
         }
-        .onHover { isHovering = $0 }
+        .appHover { isHovering = $0 }
         .help(pluginLocalization.string("Switch Branch"))
     }
 

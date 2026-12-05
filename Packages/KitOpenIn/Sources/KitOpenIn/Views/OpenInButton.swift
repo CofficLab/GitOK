@@ -83,7 +83,7 @@ private struct OpenInAppIconButton: View {
             .scaleEffect(isHovered && motionPreference.allowsMotion ? LumiMotion.hoverScale : 1.0)
         }
         .buttonStyle(.plain)
-        .onHover { hovering in
+        .appHover { hovering in
             LumiMotion.animate(LumiMotion.enabled(LumiMotion.hover, preference: motionPreference)) {
                 isHovered = hovering
             }

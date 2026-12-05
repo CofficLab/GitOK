@@ -1,0 +1,115 @@
+/* GitOK README hero — 1400 × 700 CSS px, rendered at 2× (2800 × 1400).
+   Reuses poster.css tokens and poster.js views. */
+
+body.readme {
+  width: 1400px;
+  height: 700px;
+}
+
+.readme .glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(600px 540px at 74% 50%, rgba(37, 99, 235, 0.10), rgba(37, 99, 235, 0) 68%),
+    radial-gradient(420px 380px at 96% 92%, rgba(5, 150, 105, 0.08), rgba(5, 150, 105, 0) 70%);
+}
+
+/* ===================== Copy ===================== */
+
+.copy {
+  position: absolute;
+  left: 72px;
+  top: 84px;
+  width: 480px;
+  z-index: 5;
+}
+
+.copy h1 {
+  font-size: 48px;
+  line-height: 1.24;
+  letter-spacing: -0.6px;
+}
+
+.copy .sub {
+  max-width: 404px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.platform-chips {
+  display: flex;
+  gap: 9px;
+  margin-top: 26px;
+}
+
+.pchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #374151;
+  box-shadow: 0 1px 2px rgba(30, 41, 59, 0.04);
+}
+
+.pchip i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.features {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.feat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.feat-ico {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feat-ico svg {
+  width: 10px;
+  height: 10px;
+}
+
+/* ===================== Window ===================== */
+
+.win-main {
+  position: absolute;
+  left: 620px;
+  top: 40px;
+  z-index: 2;
+}
+
+.win-main .mac-window {
+  left: 0;
+  top: 0;
+  transform: scale(1.2);
+  transform-origin: top left;
+}

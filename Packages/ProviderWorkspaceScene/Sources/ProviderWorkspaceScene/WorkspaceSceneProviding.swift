@@ -1,4 +1,5 @@
 import Foundation
+import LumiUI
 import SwiftUI
 
 // MARK: - Workspace Scene
@@ -287,7 +288,7 @@ public struct WorkspaceScenePickerView: View {
         .popover(isPresented: $isPopoverPresented, arrowEdge: .bottom) {
             WorkspaceScenePickerPopoverView(model: model, isPresented: $isPopoverPresented)
         }
-        .onHover { isHovering = $0 }
+        .appHover { isHovering = $0 }
         .help(WorkspaceSceneLocalization.string("Switch Scene", bundle: .module))
     }
 

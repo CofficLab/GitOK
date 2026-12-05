@@ -13,7 +13,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(path: "../ProviderProjectReadme"),
         .package(url: "https://github.com/gonzalezreal/swift-markdown-ui", from: "2.4.1"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4"),
     ],
     targets: [
         .target(
