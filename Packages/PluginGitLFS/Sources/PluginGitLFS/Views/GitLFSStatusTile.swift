@@ -1,3 +1,4 @@
+import AppKit
 import KitGit
 import LumiUI
 import ProviderProjects
@@ -12,8 +13,10 @@ public struct GitLFSStatusTile: View {
     @State private var isPresented = false
     @State private var isLoading = true
     @State private var isLFSAvailable = false
+    @State private var isLFSInitialized = false
     @State private var lfsVersion: String?
     @State private var largeFiles: [String] = []
+    @State private var actionMessage: String?
     @State private var scanTask: Task<Void, Never>?
     @State private var scanCancellation: GitProcessCancellation?
     @State private var refreshGeneration = 0
@@ -39,9 +42,12 @@ public struct GitLFSStatusTile: View {
                     .popover(isPresented: $isPresented) {
                         GitLFSContentView(
                             isLFSAvailable: isLFSAvailable,
+                            isLFSInitialized: isLFSInitialized,
                             lfsVersion: lfsVersion,
                             largeFiles: largeFiles,
-                            onInitialize: initializeLFS
+                            actionMessage: actionMessage,
+                            onInitialize: initializeLFS,
+                            onInstall: openInstallPage
                         )
                         .frame(width: 420)
                         .padding(16)
@@ -62,6 +68,7 @@ public struct GitLFSStatusTile: View {
         guard let projectURL = projects.currentProject?.url else {
             largeFiles = []
             isLFSAvailable = false
+            isLFSInitialized = false
             lfsVersion = nil
             isLoading = false
             return
@@ -72,6 +79,7 @@ public struct GitLFSStatusTile: View {
         isLoading = true
         scanTask = Task.detached(priority: .utility) {
             let lfsAvailable = Self.gitBinaryAvailable("git-lfs")
+            let initialized = lfsAvailable.0 && Self.isLFSInitialized(in: projectURL)
             let files = GitLFSLargeFileScanner.scan(
                 in: projectURL,
                 thresholdBytes: thresholdBytes,
@@ -80,6 +88,7 @@ public struct GitLFSStatusTile: View {
             await MainActor.run {
                 guard generation == refreshGeneration, !cancellation.isCancelled else { return }
                 isLFSAvailable = lfsAvailable.0
+                isLFSInitialized = initialized
                 lfsVersion = lfsAvailable.1
                 largeFiles = files
                 isLoading = false
@@ -100,12 +109,34 @@ public struct GitLFSStatusTile: View {
     @MainActor
     private func initializeLFS() {
         guard let projectURL = projects.currentProject?.url else { return }
+        actionMessage = nil
         Task.detached(priority: .userInitiated) {
-            _ = try? GitProcessRunner.run(["lfs", "install", "--local"], in: projectURL)
+            let failure: String?
+            do {
+                _ = try GitProcessRunner.run(["lfs", "install", "--local"], in: projectURL)
+                failure = nil
+            } catch {
+                failure = error.localizedDescription
+            }
             await MainActor.run {
+                actionMessage = failure
+                    ?? GitLFSLocalization.string("Git LFS initialized in this repository", bundle: .module)
                 refresh()
             }
         }
+    }
+
+    private func openInstallPage() {
+        guard let url = URL(string: "https://git-lfs.com") else { return }
+        NSWorkspace.shared.open(url)
+    }
+
+    private nonisolated static func isLFSInitialized(in repository: URL) -> Bool {
+        // `git lfs install --local` 会在仓库配置里写入 filter.lfs.*。
+        (try? GitProcessRunner.run(
+            ["config", "--local", "--get", "filter.lfs.process"],
+            in: repository
+        )) != nil
     }
 
     private nonisolated static func gitBinaryAvailable(_ name: String) -> (Bool, String?) {
@@ -131,9 +162,12 @@ public struct GitLFSStatusTile: View {
 
 private struct GitLFSContentView: View {
     let isLFSAvailable: Bool
+    let isLFSInitialized: Bool
     let lfsVersion: String?
     let largeFiles: [String]
+    let actionMessage: String?
     let onInitialize: () -> Void
+    let onInstall: () -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -150,9 +184,18 @@ private struct GitLFSContentView: View {
                 Spacer()
                 if !isLFSAvailable {
                     AppButton(GitLFSLocalization.string("Install", bundle: .module), systemImage: "square.and.arrow.down", style: .secondary, size: .small) {
-                        // 引导用户安装 git-lfs。
+                        onInstall()
+                    }
+                } else if !isLFSInitialized {
+                    AppButton(GitLFSLocalization.string("Initialize", bundle: .module), systemImage: "gearshape", style: .secondary, size: .small) {
+                        onInitialize()
                     }
                 }
+            }
+            if let actionMessage {
+                Text(actionMessage)
+                    .font(.caption)
+                    .foregroundStyle(theme.warning)
             }
             Divider()
             if largeFiles.isEmpty {
@@ -185,6 +228,9 @@ private struct GitLFSContentView: View {
 
     private var statusText: String {
         if isLFSAvailable {
+            if !isLFSInitialized {
+                return GitLFSLocalization.string("Available, not initialized in this repository", bundle: .module)
+            }
             if let lfsVersion {
                 return String(format: GitLFSLocalization.string("Available, %@", bundle: .module), lfsVersion)
             }
