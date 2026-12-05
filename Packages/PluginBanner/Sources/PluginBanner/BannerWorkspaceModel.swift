@@ -122,10 +122,13 @@ public final class BannerWorkspaceModel: ObservableObject {
         guard let project = capability.currentProject else { return }
         do {
             let imageID = try repository.importImage(from: sourceURL, for: project.url)
-            imageURL = repository.imageURL(for: imageID, in: project.url)
+            // 先建 banner 再写草稿：createBanner() 会 reload 并重置草稿，
+            // 反过来会把刚导入的图片丢掉。
             if selectedBanner == nil {
                 createBanner()
             }
+            guard selectedBanner != nil else { return }
+            imageURL = repository.imageURL(for: imageID, in: project.url)
             saveDraft()
             message = BannerLocalization.string("Banner image imported", bundle: .module)
         } catch {

@@ -98,9 +98,12 @@ public final class IconWorkspaceModel: ObservableObject {
                 case let .systemSymbol(symbol):
                     importedURL = try repository.importSystemSymbol(symbol, for: project.url)
                 }
+                // 先建 icon 再赋值：createIcon() 会 reload 并重置草稿，
+                // 反过来会把刚导入的素材丢掉。
+                if selectedIcon == nil { createIcon() }
+                guard selectedIcon != nil else { return }
                 selectedAssetID = asset.id
                 imageURL = importedURL
-                if selectedIcon == nil { createIcon() }
                 saveDraft()
                 message = String(format: IconLocalization.string("Icon imported from %@", bundle: .module), asset.title)
             } catch {
