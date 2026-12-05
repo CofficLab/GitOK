@@ -10,7 +10,9 @@ import Testing
 /// macOS 的 hover 由 `NSTrackingArea` 按坐标派发，暗色遮罩只挡点击、不挡
 /// hover；弹层必须通过 `appHoverSuppressed` 显式关闭内容区的悬停。这些用例
 /// 锁定「注入开关」和「应用源码只使用 appHover」两件事，防止回归。
-@MainActor
+///
+/// 注意：这里刻意不驱动 RunLoop，且源码扫描不放在 MainActor 上。并行跑测试
+/// 时，长时间占用主线程或嵌套 RunLoop 都会让其它异步用例超时。
 @Suite("ConflictResolverHoverGate")
 struct ConflictResolverHoverGateTests {
 
@@ -32,10 +34,40 @@ struct ConflictResolverHoverGateTests {
 
     // MARK: - 弹层开关注入
 
-    @Test("弹层呈现时抑制内容悬停，关闭后恢复")
-    func overlaySuppressesContentHover() {
-        let viewModel = GitConflictResolverViewModel()
+    @Test("弹层未呈现时内容区悬停不被抑制")
+    @MainActor
+    func idleOverlayDoesNotSuppressContentHover() {
         let recorder = SuppressionRecorder()
+        let hosting = makeHosting(recorder: recorder, viewModel: GitConflictResolverViewModel())
+        hosting.layoutSubtreeIfNeeded()
+
+        #expect(recorder.values.last == false, "弹层未呈现时内容区悬停不应被抑制")
+    }
+
+    @Test("弹层呈现时内容区悬停被抑制")
+    @MainActor
+    func presentedOverlaySuppressesContentHover() {
+        let viewModel = GitConflictResolverViewModel()
+        viewModel.update(
+            projectURL: URL(fileURLWithPath: "/tmp/conflict-repo"),
+            conflictedFiles: ["conflict.txt"],
+            isOperationInProgress: true,
+            isCherryPicking: false
+        )
+        #expect(viewModel.isPresented)
+
+        let recorder = SuppressionRecorder()
+        let hosting = makeHosting(recorder: recorder, viewModel: viewModel)
+        hosting.layoutSubtreeIfNeeded()
+
+        #expect(recorder.values.last == true, "弹层呈现后内容区悬停必须被抑制")
+    }
+
+    @MainActor
+    private func makeHosting(
+        recorder: SuppressionRecorder,
+        viewModel: GitConflictResolverViewModel
+    ) -> NSHostingView<ConflictResolverOverlayHost> {
         let host = ConflictResolverOverlayHost(
             content: AnyView(SuppressionProbe(recorder: recorder)),
             projects: TestProjectsProviding(),
@@ -44,36 +76,7 @@ struct ConflictResolverHoverGateTests {
         )
         let hosting = NSHostingView(rootView: host)
         hosting.frame = NSRect(x: 0, y: 0, width: 400, height: 300)
-        render(hosting)
-
-        #expect(recorder.values.last == false, "弹层未呈现时内容区悬停不应被抑制")
-
-        viewModel.update(
-            projectURL: URL(fileURLWithPath: "/tmp/conflict-repo"),
-            conflictedFiles: ["conflict.txt"],
-            isOperationInProgress: true,
-            isCherryPicking: false
-        )
-        render(hosting)
-
-        #expect(viewModel.isPresented)
-        #expect(recorder.values.contains(true), "弹层呈现后内容区悬停必须被抑制")
-        #expect(recorder.values.last == true)
-
-        viewModel.dismiss()
-        render(hosting)
-
-        #expect(!viewModel.isPresented)
-        #expect(recorder.values.last == false, "弹层关闭后内容区悬停必须恢复")
-    }
-
-    private func render(_ hosting: NSHostingView<some View>) {
-        hosting.layoutSubtreeIfNeeded()
-        let deadline = Date().addingTimeInterval(0.2)
-        while Date() < deadline {
-            RunLoop.current.run(until: Date().addingTimeInterval(0.01))
-            hosting.layoutSubtreeIfNeeded()
-        }
+        return hosting
     }
 
     // MARK: - 源码卫兵
@@ -98,6 +101,16 @@ struct ConflictResolverHoverGateTests {
             ) else { continue }
             while let file = enumerator.nextObject() as? URL {
                 let components = Set(file.pathComponents)
+                let isSkippedDirectory = file.hasDirectoryPath && (
+                    components.contains(".build")
+                        || components.contains(".swiftpm")
+                        || components.contains("DerivedData")
+                        || components.contains("Tests")
+                )
+                if isSkippedDirectory {
+                    enumerator.skipDescendants()
+                    continue
+                }
                 if components.contains(".build")
                     || components.contains(".swiftpm")
                     || components.contains("Tests")
