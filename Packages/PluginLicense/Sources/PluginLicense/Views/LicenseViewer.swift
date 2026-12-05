@@ -10,6 +10,7 @@ public struct LicenseViewer: View {
     @State private var content = ""
     @State private var isLoading = true
     @State private var exists = false
+    @State private var licenseName = "LICENSE"
 
     public init(projects: any ProjectProviding) {
         self.projects = projects
@@ -44,7 +45,7 @@ public struct LicenseViewer: View {
                 Image(systemName: "doc.plaintext")
                     .font(.title2)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(verbatim: "LICENSE")
+                    Text(verbatim: licenseName)
                         .font(.headline)
                         .fontWeight(.semibold)
                     Text(projects.currentProject?.title ?? "")
@@ -72,12 +73,12 @@ public struct LicenseViewer: View {
             isLoading = false
             return
         }
-        let license = url.appendingPathComponent("LICENSE")
+        let license = LicenseFile.find(in: url)
         Task.detached(priority: .userInitiated) {
-            let fileExists = FileManager.default.fileExists(atPath: license.path)
-            let text = fileExists ? ((try? String(contentsOf: license, encoding: .utf8)) ?? "") : ""
+            let text = license.flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? ""
             await MainActor.run {
-                exists = fileExists
+                licenseName = license?.lastPathComponent ?? "LICENSE"
+                exists = license != nil
                 content = text
                 isLoading = false
             }
@@ -86,6 +87,12 @@ public struct LicenseViewer: View {
 
     private func createLicense() {
         guard let url = projects.currentProject?.url else { return }
+        if let existing = LicenseFile.find(in: url) {
+            licenseName = existing.lastPathComponent
+            content = (try? String(contentsOf: existing, encoding: .utf8)) ?? ""
+            exists = true
+            return
+        }
         let license = url.appendingPathComponent("LICENSE")
         let placeholder = """
         Copyright (c) \(Calendar.current.component(.year, from: Date())) Your Name

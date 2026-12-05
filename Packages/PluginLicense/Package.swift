@@ -19,6 +19,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
         .package(path: "../ProviderProjects"),
+        .package(path: "../ProviderGitRepositoryWatch"),
         .package(path: "../KitGit"),
         .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
@@ -31,6 +32,7 @@ let package = Package(
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "LumiUI", package: "LumiUI"),
                 .product(name: "ProviderProjects", package: "ProviderProjects"),
+                .product(name: "ProviderGitRepositoryWatch", package: "ProviderGitRepositoryWatch"),
                 .product(name: "ProviderStatusBar", package: "LumiProviders"),
                 .product(name: "ProviderDocsView", package: "LumiProviders"),
             ],

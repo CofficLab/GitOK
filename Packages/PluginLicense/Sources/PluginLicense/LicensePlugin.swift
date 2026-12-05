@@ -2,6 +2,7 @@ import Foundation
 import KernelCore
 import LumiLoggingKit
 import os
+import ProviderGitRepositoryWatch
 import ProviderProjects
 import ProviderStatusBar
 import SwiftUI
@@ -52,6 +53,8 @@ public final class LicensePlugin: SuperPlugin, SuperLog {
             return
         }
 
+        let gitWatch = kernel.resolveProvider((any GitRepositoryWatching).self)
+
         statusBar.addStatusBarItems([
             StatusBarItem(
                 id: Self.itemID,
@@ -59,7 +62,7 @@ public final class LicensePlugin: SuperPlugin, SuperLog {
                 placement: .leading,
                 order: 22
             ) {
-                LicenseStatusIcon(projects: projects)
+                LicenseStatusIcon(projects: projects, gitWatch: gitWatch)
             },
         ])
     }
