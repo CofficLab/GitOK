@@ -119,26 +119,7 @@ struct DiagnosticReportTests {
     func constants() {
         #expect(DiagnosticReport.title == "GitOK Diagnostics")
         #expect(DiagnosticReport.placeholder == "-")
-        #expect(DiagnosticReport.applicationDirectoryName == "GitOK")
         #expect(DiagnosticReport.versionKey == "CFBundleShortVersionString")
         #expect(DiagnosticReport.buildKey == "CFBundleVersion")
-    }
-
-    // MARK: Application Support 路径
-
-    @Test("支持目录存在时追加应用子目录")
-    func appendsApplicationDirectory() throws {
-        let base = URL(fileURLWithPath: "/Users/test/Library/Application Support", isDirectory: true)
-
-        let url = DiagnosticReport.applicationSupportURL(base: base)
-
-        let resolved = try #require(url)
-        #expect(resolved.lastPathComponent == "GitOK")
-        #expect(resolved.deletingLastPathComponent() == base)
-    }
-
-    @Test("支持目录为 nil 时返回 nil")
-    func returnsNilWhenBaseIsNil() {
-        #expect(DiagnosticReport.applicationSupportURL(base: nil) == nil)
     }
 }

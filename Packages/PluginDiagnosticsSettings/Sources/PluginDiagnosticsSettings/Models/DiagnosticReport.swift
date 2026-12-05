@@ -11,9 +11,6 @@ enum DiagnosticReport {
     /// 信息缺失时使用的占位符。
     static let placeholder = "-"
 
-    /// 应用支持目录下的应用子目录名。
-    static let applicationDirectoryName = "GitOK"
-
     /// Info.plist 中表示版本号的键。
     static let versionKey = "CFBundleShortVersionString"
 
@@ -38,13 +35,5 @@ enum DiagnosticReport {
         Build: \(build)
         macOS: \(operatingSystemVersion)
         """
-    }
-
-    /// 解析应用的 Application Support 目录（不存在支持目录时返回 `nil`）。
-    ///
-    /// - Parameter base: Application Support 根目录；`nil` 表示系统未提供。
-    /// - Returns: 应用数据目录；`base` 为 `nil` 时同样返回 `nil`。
-    static func applicationSupportURL(base: URL?) -> URL? {
-        base?.appendingPathComponent(applicationDirectoryName, isDirectory: true)
     }
 }
