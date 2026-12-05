@@ -695,7 +695,10 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
 
     func listStashes(in repository: URL) -> [KitGit.GitStashEntry] {
         (try? LibGit2.getStashList(at: repository.path).map {
-            KitGit.GitStashEntry(index: $0.index, message: $0.message)
+            KitGit.GitStashEntry(
+                index: $0.index,
+                message: KitGit.GitStashEntry.displayMessage(from: $0.message)
+            )
         }) ?? []
     }
 
@@ -706,7 +709,10 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         guard cancellation?.isCancelled != true else { return [] }
         let stashes = (try? LibGit2.getStashList(at: repository.path)) ?? []
         return cancellation?.isCancelled == true ? [] : stashes.map {
-            KitGit.GitStashEntry(index: $0.index, message: $0.message)
+            KitGit.GitStashEntry(
+                index: $0.index,
+                message: KitGit.GitStashEntry.displayMessage(from: $0.message)
+            )
         }
     }
 

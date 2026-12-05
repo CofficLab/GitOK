@@ -12,6 +12,30 @@ public struct GitStashEntry: Equatable, Sendable, Identifiable {
 
     public var id: Int { index }
     public var stashRef: String { "stash@{\(index)}" }
+
+    /// 把 git reflog 原文转换成适合单行展示的 stash 描述。
+    ///
+    /// git 在未指定消息时会生成 `WIP on <branch>: <hash> <subject>`，指定
+    /// 消息时生成 `On <branch>: <message>`。展示时去掉分支名和缩写哈希，
+    /// 解析不出内容时回退原文。
+    public static func displayMessage(from reflogMessage: String) -> String {
+        let message = reflogMessage.trimmingCharacters(in: .whitespacesAndNewlines)
+        for prefix in ["WIP on ", "On branch ", "On "] where message.hasPrefix(prefix) {
+            guard let colon = message.range(of: ": ") else { break }
+            var rest = message[colon.upperBound...]
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+            if prefix == "WIP on ",
+               let space = rest.firstIndex(of: " ") {
+                let token = rest[..<space]
+                if token.count >= 7, token.allSatisfy(\.isHexDigit) {
+                    rest = rest[rest.index(after: space)...]
+                        .trimmingCharacters(in: .whitespacesAndNewlines)
+                }
+            }
+            return rest.isEmpty ? message : rest
+        }
+        return message
+    }
 }
 
 /// Stash 操作：列表、保存、应用、弹出、删除（对齐旧版 stash 能力）。
