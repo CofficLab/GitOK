@@ -140,8 +140,14 @@ struct GitDiffPaneView: View {
 
         let commit = viewModel.selectedCommit
         // 同一文件在「commit 上下文」与「工作区上下文」下的 diff 不同，
-        // 用 commit hash（无 commit 时用 "worktree"）区分缓存键。
-        let key = "\(projectURL.standardizedFileURL.path)|\(commit?.hash ?? "worktree")|\(path)"
+        // 用 commit hash（无 commit 时用 "worktree"）区分缓存键；版本号
+        // 让 `.dataChanged`（外部编辑 / 暂存 / 丢弃）强制重新加载。
+        let key = GitDiffLoadKey.make(
+            projectURL: projectURL,
+            commit: commit,
+            path: path,
+            revision: viewModel.revision
+        )
         guard loadedKey != key else { return }
         activeReadCancellation?.cancel()
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
@@ -187,5 +193,15 @@ struct GitDiffPaneView: View {
         loadedContent = nil
         isLoading = false
         loadError = nil
+    }
+}
+
+/// diff 加载去重键：项目 + commit 上下文 + 文件 + 数据版本。
+///
+/// 版本号来自 `GitDiffViewModel.revision`：同一文件在外部编辑 / 暂存 /
+/// 丢弃后内容已变化，必须重新加载而不是命中旧 diff。
+enum GitDiffLoadKey {
+    static func make(projectURL: URL, commit: GitCommit?, path: String, revision: Int) -> String {
+        "\(projectURL.standardizedFileURL.path)|\(commit?.hash ?? "worktree")|\(path)|\(revision)"
     }
 }
