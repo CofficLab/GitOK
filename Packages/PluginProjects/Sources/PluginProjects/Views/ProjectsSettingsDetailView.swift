@@ -95,9 +95,16 @@ struct ProjectsSettingsDetailView: View {
             }
         }
         .environment(\.appSettingsCardStyleOverride, .subtle)
-        .onAppear { selectedID = selectedProject?.id }
+        .onAppear {
+            refreshFilter()
+            selectedID = selectedProject?.id
+        }
+        .onChange(of: searchText) { _, _ in
+            refreshFilter()
+        }
         .onReceive(observation.$revision) { _ in
-            // 项目数据变化时重算 body，读取最新项目列表
+            // 项目数据变化（新增 / 移除 / 重命名）时重算过滤缓存。
+            refreshFilter()
         }
         .onChange(of: filterCache.ids) { _, ids in
             guard let selectedID, ids.contains(selectedID) else {
@@ -105,6 +112,19 @@ struct ProjectsSettingsDetailView: View {
                 return
             }
         }
+    }
+
+    private func refreshFilter() {
+        let keyword = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+        let all = projects.projects
+        let key = FilterCacheKey(projects: all, keyword: keyword)
+        guard filterCache.key != key else { return }
+        let filtered = ProjectsSettingsFilter.filter(all, keyword: keyword)
+        filterCache = FilterCache(
+            key: key,
+            projects: filtered,
+            ids: filtered.map(\.id)
+        )
     }
 
     // MARK: - Header
@@ -472,4 +492,15 @@ struct ProjectsSettingsDetailView: View {
         f.doesRelativeDateFormatting = true
         return f
     }()
+}
+
+/// 设置页项目列表的搜索过滤：标题或路径包含关键字（不区分大小写）。
+enum ProjectsSettingsFilter {
+    static func filter(_ projects: [Project], keyword: String) -> [Project] {
+        guard !keyword.isEmpty else { return projects }
+        return projects.filter {
+            $0.title.localizedCaseInsensitiveContains(keyword)
+                || $0.url.path.localizedCaseInsensitiveContains(keyword)
+        }
+    }
 }

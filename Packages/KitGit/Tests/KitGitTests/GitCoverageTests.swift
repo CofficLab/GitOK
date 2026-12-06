@@ -595,6 +595,36 @@ final class GitStashOperationTests: XCTestCase {
         XCTAssertTrue(entries[0].message.count > "main: ".count)
     }
 
+    func testDisplayMessageStripsReflogPrefixes() {
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "WIP on main: 1a2b3c4 Update README"),
+            "Update README"
+        )
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "On main: wip work"),
+            "wip work"
+        )
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "On branch main: wip work"),
+            "wip work"
+        )
+        // 自定义消息（无前缀）原样返回。
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "custom message"),
+            "custom message"
+        )
+        // 缺少哈希时只去前缀，保留完整消息。
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "WIP on main: fix typo"),
+            "fix typo"
+        )
+        // 解析不出内容时回退原文。
+        XCTAssertEqual(
+            GitStashEntry.displayMessage(from: "WIP on main:"),
+            "WIP on main:"
+        )
+    }
+
     func testListReadsHonorPreCancelledRequest() {
         let cancellation = GitProcessCancellation()
         cancellation.cancel()

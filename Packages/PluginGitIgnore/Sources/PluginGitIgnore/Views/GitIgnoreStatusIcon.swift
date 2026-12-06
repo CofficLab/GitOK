@@ -33,10 +33,13 @@ public struct GitIgnoreStatusIcon: View {
             }
         }
         .onReceive(observation.$lastEvent) { event in
-            // .gitignore 只在仓库数据变化时才可能增删；会话级选择
-            // （commit / 文件）不影响它，跳过可省去无谓的文件存在性检查。
-            if case .dataChanged = event {
+            // 切仓库（selectionChanged）和仓库数据变化都会影响 .gitignore
+            // 的存在性；会话级选择（commit / 文件）不受影响，跳过检查。
+            switch event {
+            case .dataChanged, .selectionChanged:
                 check()
+            default:
+                break
             }
         }
         .onAppear(perform: check)

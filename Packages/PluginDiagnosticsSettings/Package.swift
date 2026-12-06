@@ -30,6 +30,7 @@ let package = Package(
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "LumiUI", package: "LumiUI"),
                 .product(name: "ProviderSettingView", package: "LumiSettings"),
+                .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "ProviderDocsView", package: "LumiProviders"),
             ],
             path: "Sources/PluginDiagnosticsSettings",

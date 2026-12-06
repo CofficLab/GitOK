@@ -23,7 +23,7 @@ let package = Package(
         .package(path: "../ProviderActivity"),
         .package(path: "../ProviderCloneRepository"),
         .package(path: "../ProviderGit"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.23.0"),
         .package(path: "../ProviderProjects"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.3"),
         .package(path: "../ProviderSidebar"),
