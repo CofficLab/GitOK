@@ -6,8 +6,8 @@
       "kind": "remoteSourceControl",
       "location": "https://github.com/nookery/LibGit2Swift.git",
       "state": {
-        "revision": "e2d334a5fcc9325336e1dfe4d9c3ece619973364",
-        "version": "1.2.0"
+        "revision": "fb6cb9c7a78664f255ac01799626fdf37f38a0df",
+        "version": "1.2.1"
       }
     },
     {
