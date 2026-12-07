@@ -1,6 +1,5 @@
 import KernelCore
 import LumiUI
-import ProviderCommand
 import ProviderDocsView
 import ProviderSettingView
 import SwiftUI
@@ -48,27 +47,8 @@ public final class SettingGeneralPlugin: SuperPlugin, SuperLog {
     }
 
     public func onBoot(kernel: KernelCoreContainer) throws {
-        kernel.resolveProvider((any CommandProviding).self)?.registerCommandGroup(
-            CommandMenuGroup(
-                id: "\(id).commands",
-                name: "Settings",
-                items: [
-                    CommandItem(
-                        id: "\(id).openSettings",
-                        title: pluginLocalization.string("Settings..."),
-                        shortcut: ",",
-                        modifiers: .command
-                    ) {
-                        NotificationCenter.default.post(
-                            name: SettingViewNavigation.openSettingsNotification,
-                            object: nil
-                        )
-                    },
-                ],
-                placement: .appMenu
-            )
-        )
-
+        // App 菜单的「设置…」由宿主 LumiFactory 的 `.appSettings` 替换组统一
+        // 提供（含 ⌘, 快捷键）；这里再注册一份会产生两个相同快捷键的菜单项。
         guard let settings = kernel.resolveProvider((any SettingViewProviding).self) else {
             // 设置视图未注册：优雅降级，不贡献入口。
             return
@@ -90,8 +70,6 @@ public final class SettingGeneralPlugin: SuperPlugin, SuperLog {
     }
 
     public func onShutdown(kernel: KernelCoreContainer) throws {
-        kernel.resolveProvider((any CommandProviding).self)?
-            .unregisterCommandGroup(id: "\(id).commands")
         kernel.resolveProvider((any SettingViewProviding).self)?
             .removeEntries(ids: ["general"])
     }

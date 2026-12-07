@@ -144,6 +144,30 @@ func workspaceModelRoundTrip() throws {
 }
 
 @MainActor
+@Test("first image import keeps the imported image in the new banner")
+func workspaceModelFirstImportKeepsImage() throws {
+    let projectURL = FileManager.default.temporaryDirectory
+        .appendingPathComponent("BannerImport-\(UUID().uuidString)")
+    defer { try? FileManager.default.removeItem(at: projectURL) }
+    let sourceURL = FileManager.default.temporaryDirectory
+        .appendingPathComponent("banner-source-\(UUID().uuidString).png")
+    defer { try? FileManager.default.removeItem(at: sourceURL) }
+    try Data([0x89, 0x50, 0x4E, 0x47]).write(to: sourceURL)
+
+    let model = BannerWorkspaceModel(
+        capability: FakeBannerCapability(project: Project(url: projectURL))
+    )
+    #expect(model.banners.isEmpty)
+
+    model.importImage(from: sourceURL)
+
+    #expect(model.banners.count == 1)
+    #expect(model.imageURL != nil)
+    let banner = try #require(model.selectedBanner)
+    #expect(banner.classicData?.imageId?.hasPrefix(".gitok/banners/images/") == true)
+}
+
+@MainActor
 @Test("workspace model export paths produce message")
 func workspaceModelExportPaths() throws {
     let projectURL = FileManager.default.temporaryDirectory

@@ -1,12 +1,17 @@
 import AppKit
 import LumiUI
+import ProviderStorage
 import SwiftUI
 
 /// 诊断设置视图：状态 + 诊断信息操作（对齐旧版 DiagnosticsSettingView）。
 public struct DiagnosticsSettingView: View {
+    /// 真实数据根目录（由宿主注入 `StorageProviding.dataRootDirectory`）。
+    private let dataRootDirectory: URL?
     @State private var copiedReport = false
 
-    public init() {}
+    public init(dataRootDirectory: URL? = nil) {
+        self.dataRootDirectory = dataRootDirectory
+    }
 
     public var body: some View {
         AppSettingsContentScaffold(maxContentWidth: nil) {
@@ -71,8 +76,8 @@ public struct DiagnosticsSettingView: View {
     }
 
     private func openApplicationSupport() {
-        let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
-        guard let url = DiagnosticReport.applicationSupportURL(base: base) else { return }
+        let url = dataRootDirectory ?? DefaultStorageProvider.makeDefaultDataRootDirectory()
+        try? FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
         NSWorkspace.shared.activateFileViewerSelecting([url])
     }
 }

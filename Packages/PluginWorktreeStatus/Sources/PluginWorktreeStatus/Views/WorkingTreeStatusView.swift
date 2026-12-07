@@ -663,7 +663,7 @@ private struct WorktreeActionButton: View {
             LumiMotion.enabled(.easeInOut(duration: 0.22), preference: motionPreference),
             value: buttonWidth
         )
-        .onHover { hovering in
+        .appHover { hovering in
             LumiMotion.animate(
                 LumiMotion.enabled(LumiMotion.hover, preference: motionPreference)
             ) {

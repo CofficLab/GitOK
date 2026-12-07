@@ -15,7 +15,7 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../KitGitOKLocalization"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4"),
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(path: "../KitGit"),
         .package(path: "../KitOpenIn"),
@@ -23,7 +23,7 @@ let package = Package(
         .package(path: "../ProviderActivity"),
         .package(path: "../ProviderCloneRepository"),
         .package(path: "../ProviderGit"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.23.0"),
         .package(path: "../ProviderProjects"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.3"),
         .package(path: "../ProviderSidebar"),

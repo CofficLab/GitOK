@@ -2,9 +2,10 @@ import Foundation
 import KernelCore
 import LumiLoggingKit
 import os
+import ProviderDocsView
+import ProviderStorage
 import ProviderSettingView
 import SwiftUI
-import ProviderDocsView
 
 // MARK: - Diagnostics Settings SuperPlugin
 
@@ -44,6 +45,7 @@ public final class DiagnosticsSettingsPlugin: SuperPlugin, SuperLog {
             Self.logger.error("\(self.t)SettingViewProviding not registered; skip diagnostics entry")
             return
         }
+        let dataRoot = kernel.resolveProvider((any StorageProviding).self)?.dataRootDirectory
         settings.addEntries([
             SettingEntryItem(
                 id: "diagnostics",
@@ -51,7 +53,7 @@ public final class DiagnosticsSettingsPlugin: SuperPlugin, SuperLog {
                 systemImage: "stethoscope",
                 order: 60
             ) {
-                DiagnosticsSettingView()
+                DiagnosticsSettingView(dataRootDirectory: dataRoot)
             },
         ])
     }

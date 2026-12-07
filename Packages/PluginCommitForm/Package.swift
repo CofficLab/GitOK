@@ -18,7 +18,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(path: "../KitGit"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.23.0"),
         .package(path: "../ProviderCommitForm"),
         .package(path: "../ProviderCoAuthor"),
         .package(path: "../ProviderGit"),
@@ -27,7 +27,7 @@ let package = Package(
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderRootView"),
         .package(path: "../ProviderWorkspaceScene"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
     targets: [
         .target(

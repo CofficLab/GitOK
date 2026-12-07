@@ -19,14 +19,14 @@ let package = Package(
         .package(path: "../KitGit"),
         .package(path: "../KitOpenIn"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.23.0"),
         .package(path: "../ProviderGitRepositoryWatch"),
         .package(path: "../ProviderGit"),
         .package(path: "../ProviderProjects"),
         .package(path: "../ProviderRootView"),
         .package(path: "../ProviderWorkspaceScene"),
         .package(path: "../ProviderGitConflictResolver"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
     targets: [
         .target(
@@ -59,6 +59,7 @@ let package = Package(
                 "PluginGitConflictResolver",
                 .product(name: "KernelCore", package: "LumiKernel"),
                 .product(name: "KitGit", package: "KitGit"),
+                .product(name: "LumiUI", package: "LumiUI"),
                 .product(name: "ProviderGit", package: "ProviderGit"),
                 .product(name: "ProviderProjects", package: "ProviderProjects"),
                 .product(name: "ProviderGitRepositoryWatch", package: "ProviderGitRepositoryWatch"),

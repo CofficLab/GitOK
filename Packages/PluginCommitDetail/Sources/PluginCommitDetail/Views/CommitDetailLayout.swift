@@ -288,7 +288,7 @@ struct CommitInfoHeaderView: View {
             )
         }
         .buttonStyle(.plain)
-        .onHover { isHoveringCopy = $0 }
+        .appHover { isHoveringCopy = $0 }
         .help(didCopy ? loc("Copied") : loc("Copy full hash"))
         .accessibilityLabel(didCopy ? loc("Copied") : loc("Copy full hash"))
         .accessibilityIdentifier("gitok.commit.detail.hash-copy")

@@ -76,10 +76,16 @@ import PluginProjectReadme
 enum GitOKPluginCatalog {
 
     static func makePlugins() -> [any SuperPlugin] {
-        [
+        var plugins: [any SuperPlugin] = [
             // 基础服务必须先于业务插件启动。
             GitLibGit2Plugin(),
-            try! StorageSuperPlugin(),
+        ]
+        // 数据目录不可用（只读 / 路径被文件占用 / 磁盘满）时降级为
+        // 无持久化启动，而不是用 try! 终止进程。
+        if let storage = StorageSuperPlugin.makeIfAvailable() {
+            plugins.append(storage)
+        }
+        plugins += [
             CloneRepositoryPlugin(),
             RootViewPlugin(),
             RailViewPlugin(),
@@ -181,6 +187,7 @@ enum GitOKPluginCatalog {
             // 依赖它存在。
             PluginPluginManager(id: "com.coffic.gitok.plugin.plugin-manager", entryVisibility: .always),
         ]
+        return plugins
     }
 
     private static func makeToastPlugin() -> ToastSuperPlugin {

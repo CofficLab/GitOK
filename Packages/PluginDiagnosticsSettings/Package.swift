@@ -17,9 +17,9 @@ let package = Package(
         .package(path: "../KitGitOKLocalization"),
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.3"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.4"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.19.3"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.22.0"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.3"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.3")
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.4")
     ],
     targets: [
         .target(
@@ -30,6 +30,7 @@ let package = Package(
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "LumiUI", package: "LumiUI"),
                 .product(name: "ProviderSettingView", package: "LumiSettings"),
+                .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "ProviderDocsView", package: "LumiProviders"),
             ],
             path: "Sources/PluginDiagnosticsSettings",

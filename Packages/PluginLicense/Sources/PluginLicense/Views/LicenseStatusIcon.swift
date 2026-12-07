@@ -1,4 +1,5 @@
 import LumiUI
+import ProviderGitRepositoryWatch
 import ProviderProjects
 import ProviderStatusBar
 import SwiftUI
@@ -6,12 +7,18 @@ import SwiftUI
 /// LICENSE 状态图标：存在时点击查看内容（对齐旧版 LicenseStatusIcon）。
 public struct LicenseStatusIcon: View {
     let projects: any ProjectProviding
+    let gitWatch: (any GitRepositoryWatching)?
     @StateObject private var observation: ProjectObservationModel
     @State private var hasLicense = false
     @State private var isSheetPresented = false
+    @State private var gitWatchHandle: (any GitRepositoryWatchingObserverHandle)?
 
-    public init(projects: any ProjectProviding) {
+    public init(
+        projects: any ProjectProviding,
+        gitWatch: (any GitRepositoryWatching)? = nil
+    ) {
         self.projects = projects
+        self.gitWatch = gitWatch
         _observation = StateObject(wrappedValue: ProjectObservationModel(projects: projects))
     }
 
@@ -32,7 +39,21 @@ public struct LicenseStatusIcon: View {
                 check()
             }
         }
-        .onAppear(perform: check)
+        .onAppear {
+            check()
+            gitWatchHandle = gitWatch?.addObserver { event in
+                switch event {
+                case .workingTreeChanged, .headChanged, .refsChanged:
+                    check()
+                default:
+                    break
+                }
+            }
+        }
+        .onDisappear {
+            gitWatchHandle?.cancel()
+            gitWatchHandle = nil
+        }
     }
 
     private func check() {
@@ -40,8 +61,7 @@ public struct LicenseStatusIcon: View {
             hasLicense = false
             return
         }
-        let license = url.appendingPathComponent("LICENSE")
-        hasLicense = FileManager.default.fileExists(atPath: license.path)
+        hasLicense = LicenseFile.find(in: url) != nil
     }
 }
 
