@@ -3640,6 +3640,24 @@
             "state" : "translated",
             "value" : "사용 가능하지만 이 저장소에서 초기화되지 않았습니다"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible, pero no inicializado en este repositorio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible, mais non initialisé dans ce dépôt"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbar, aber in diesem Repository nicht initialisiert"
+          }
         }
       }
     },
@@ -3686,6 +3704,24 @@
             "state" : "translated",
             "value" : "이 저장소에서 Git LFS를 초기화했습니다"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS inicializado en este repositorio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS initialisé dans ce dépôt"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git LFS in diesem Repository initialisiert"
+          }
         }
       }
     },
@@ -3731,6 +3767,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "초기화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicializar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Initialiser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Initialisieren"
           }
         }
       }
