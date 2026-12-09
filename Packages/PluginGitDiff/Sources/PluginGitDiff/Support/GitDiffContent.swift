@@ -47,10 +47,10 @@ enum GitDiffContentDetector {
     static func kind(forPath path: String) -> GitDiffContentKind? {
         let fileExtension = URL(fileURLWithPath: path).pathExtension.lowercased()
 
-        // `.ts` is ambiguous on macOS: UniformTypeIdentifiers maps it to
-        // MPEG-2 transport stream even when the repository file is TypeScript.
-        // Defer these files to content inspection instead of treating them as
-        // video from the extension alone.
+        // `.ts` / `.mts` are ambiguous on macOS: UniformTypeIdentifiers maps
+        // both to MPEG-2 transport streams even when the repository file is
+        // TypeScript. Defer these files to content inspection instead of
+        // treating them as video from the extension alone.
         guard !contentInspectionExtensions.contains(fileExtension) else {
             return nil
         }
@@ -129,5 +129,5 @@ enum GitDiffContentDetector {
         "doc", "docx", "xls", "xlsx", "ppt", "pptx", "pages", "numbers", "key"
     ]
 
-    private static let contentInspectionExtensions: Set<String> = ["ts"]
+    private static let contentInspectionExtensions: Set<String> = ["ts", "mts"]
 }
