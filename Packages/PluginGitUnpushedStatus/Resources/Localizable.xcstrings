@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld sin enviar"
+            "value": "%ld sense pujar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld niewypchnięty"
+            "value": "%ld neodeslaných"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld ikke pushet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld μη προωθημένα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld sin enviar"
+            "value": "%ld sin subir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld lähettämätöntä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld non poussés"
+            "value": "%ld non poussé(s)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld לא נדחפו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld नहीं भेजे गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld neposlanih"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld fel nem küldött"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld tidak didorong"
+            "value": "%ld tidak ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld ikke pushet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld não enviado"
+            "value": "%ld não enviados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld annullato"
+            "value": "%ld netrimise"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld niewypchnięty"
+            "value": "%ld neodoslaných"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed"
+            "value": "%ld ej pushade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld не отправлено"
+            "value": "%ld не відправлено"
           }
         }
       }
@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld commits sin enviar"
+            "value": "%ld commit(s) sense pujar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld niewypchnięte zatwierdzenia"
+            "value": "%ld neodeslaných commitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld ikke pushede commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld μη προωθημένα commits"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld commits sin enviar"
+            "value": "%ld commit(s) sin subir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld lähettämätöntä committia"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld קומיטים שלא נדחפו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld नहीं भेजे गए कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld neposlanih commitova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld fel nem küldött commit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld komit yang belum didorong"
+            "value": "%ld komit tidak ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld ikke pushede commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld commit(s) não enviado(s)"
+            "value": "%ld commits não enviados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld commit non inviati"
+            "value": "%ld commit-uri netrimise"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld niewypchnięte zatwierdzenia"
+            "value": "%ld neodoslaných commitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld unpushed commit(s)"
+            "value": "%ld ej pushade commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld неотправленных коммитов"
+            "value": "%ld невідправлених комітів"
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un indicador discreto mantiene el estado visible."
+            "value": "Un indicador subtil manté l'estat visible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtelny wskaźnik utrzymuje stan widoczny."
+            "value": "Jemný indikátor udržuje stav viditelný."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "En subtil indikator holder tilstanden synlig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "Ένας διακριτικός δείκτης κρατά την κατάσταση ορατή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un indicador discreto mantiene el estado visible."
+            "value": "Un indicador sutil mantiene el estado visible."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "Hienovarainen ilmaisin pitää tilan näkyvissä."
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "מחוון עדין שומר על המצב גלוי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "एक सूक्ष्म संकेतक स्थिति दृश्यमान रखता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "Suptilni pokazatelj drži stanje vidljivim."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "Egy finom jelző láthatóvá teszi az állapotot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indikator halus membuat status tetap terlihat."
+            "value": "Penunjuk halus memastikan keadaan kekal kelihatan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "En subtil indikator holder tilstanden synlig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um indicador sutil mantém o estado visível."
+            "value": "Um indicador subtil mantém o estado visível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un indicatore sottile mantiene visibile lo stato."
+            "value": "Un indicator subtil menține starea vizibilă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtelny wskaźnik utrzymuje stan widoczny."
+            "value": "Jemný indikátor udržiava stav viditeľný."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A subtle indicator keeps the state visible."
+            "value": "En subtil indikator håller tillståndet synligt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тонкий индикатор сохраняет состояние видимым."
+            "value": "Делікатний індикатор зберігає стан видимим."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se cuentan los commits que nunca llegaron al remoto."
+            "value": "Es compten els commits que mai no han arribat al remot."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczone są zatwierdzenia, które nigdy nie dotarły do ​​miejsca zdalnego."
+            "value": "Počítají se commity, které nikdy nedorazily na remote."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Commits, der aldrig nåede fjernen, tælles med."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Μετρώνται τα commit που δεν έφτασαν ποτέ στο απομακρυσμένο."
           }
         },
         "es-419": {
@@ -852,79 +852,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Lasketaan commitit, jotka eivät koskaan saavuttaneet etäkohdetta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les commits qui n'ont jamais atteint le distant sont comptés."
+            "value": "Les commits qui n'ont jamais atteint le dépôt distant sont comptés."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "נספרים קומיטים שמעולם לא הגיעו למרוחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "वे कमिट गिने जाते हैं जो कभी रिमोट तक नहीं पहुँचे।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Broje se commitovi koji nikada nisu stigli na remote."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Azok a commitok számítanak, amelyek soha nem értek el a távoli tárhelyre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit yang tidak pernah mencapai jarak jauh akan dihitung."
+            "value": "Komit yang tidak pernah sampai ke jauh dikira."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Commits som aldri nådde ekstern telles med."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os commits que nunca chegaram ao controle remoto são contados."
+            "value": "Contam-se os commits que nunca chegaram ao remoto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vengono conteggiati i commit che non hanno mai raggiunto il remoto."
+            "value": "Sunt numărate commit-urile care nu au ajuns niciodată la depozitul la distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczone są zatwierdzenia, które nigdy nie dotarły do ​​miejsca zdalnego."
+            "value": "Počítajú sa commity, ktoré nikdy nedorazili na remote."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits that never reached the remote are counted."
+            "value": "Committar som aldrig nådde fjärren räknas."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Засчитываются коммиты, которые никогда не доходили до удаленного устройства."
+            "value": "Враховуються коміти, які так і не дійшли до remote."
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comparar referencias"
+            "value": "Compara refs"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Porównaj ref"
+            "value": "Porovnat refs"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Sammenlign refs"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Σύγκριση refs"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comparar referencias"
+            "value": "Comparar refs"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Vertaa refit"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comparer les références"
+            "value": "Comparer les refs"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "השווה refs"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "refs की तुलना करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Usporedi refove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Refek összehasonlítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bandingkan referensi"
+            "value": "Bandingkan ref"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Sammenlign refs"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comparar referências"
+            "value": "Comparar refs"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confronta i rif"
+            "value": "Compară ref-urile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Porównaj ref"
+            "value": "Porovnať refs"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compare refs"
+            "value": "Jämför refs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сравнить ссылки"
+            "value": "Порівняти refs"
           }
         }
       }
@@ -1286,79 +1286,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contar commits"
+            "value": "Compta els commits"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Policz zatwierdzenia"
+            "value": "Počítat commity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Tæl commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Μέτρηση commit"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Laske commitit"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "ספור קומיטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "कमिट गिनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Broji commitove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Commitok számlálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hitungan komitmen"
+            "value": "Kira komit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Tell commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contar confirmações"
+            "value": "Contar commits"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conte si impegna"
+            "value": "Numără commit-urile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Policz zatwierdzenia"
+            "value": "Počítať commity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count commits"
+            "value": "Räkna commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подсчет коммитов"
+            "value": "Порахувати коміти"
           }
         }
       }
@@ -1750,37 +1750,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada rama muestra su propia posición adelante/atrás."
+            "value": "Cada branca mostra la seva pròpia posició davant/darrere."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każda gałąź pokazuje swoją własną pozycję do przodu/do tyłu."
+            "value": "Každá větev zobrazuje svou vlastní pozici ahead/behind."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Hver gren viser sin egen ahead/behind-position."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Κάθε κλάδος εμφανίζει τη δική του θέση μπροστά/πίσω."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada rama muestra su propia posición adelante/atrás."
+            "value": "Cada rama muestra su propia posición delante/detrás."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Jokainen haara näyttää oman ahead/behind-asemansa."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "כל ענף מציג את מיקום ה-ahead/behind שלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "प्रत्येक शाखा अपनी ahead/behind स्थिति दिखाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Svaka grana prikazuje vlastiti položaj ahead/behind."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Minden ág a saját ahead/behind pozícióját mutatja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setiap cabang menunjukkan posisi depan/belakangnya masing-masing."
+            "value": "Setiap cawangan memaparkan kedudukan ahead/behind sendiri."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Hver gren viser sin egen ahead/behind-posisjon."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada ramo mostra sua própria posição à frente/atrás."
+            "value": "Cada ramo mostra a sua própria posição à frente/atrás."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ogni ramo mostra la propria posizione avanti/dietro."
+            "value": "Fiecare ramură își afișează propria poziție ahead/behind."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każda gałąź pokazuje swoją własną pozycję do przodu/do tyłu."
+            "value": "Každá vetva zobrazuje svoju vlastnú pozíciu ahead/behind."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each branch shows its own ahead/behind position."
+            "value": "Varje gren visar sin egen ahead/behind-position."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каждая ветвь показывает свое собственное положение впереди/позади."
+            "value": "Кожна гілка показує власну позицію ahead/behind."
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recordatorios discretos"
+            "value": "Recordatoris suaus"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delikatne przypomnienia"
+            "value": "Jemné připomínky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Blide påmindelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Απαλές υπενθυμίσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recordatorios discretos"
+            "value": "Recordatorios suaves"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Lempeät muistutukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rappels discrets"
+            "value": "Rappels doux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "תזכורות עדינות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "कोमल अनुस्मारक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Blagi podsjetnici"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Finom emlékeztetők"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengingat Lembut"
+            "value": "Peringatan Lembut"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Vennlige påminnelser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lembretes gentis"
+            "value": "Lembretes suaves"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Promemoria delicati"
+            "value": "Memento blânde"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delikatne przypomnienia"
+            "value": "Jemné pripomienky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gentle Reminders"
+            "value": "Vänliga påminnelser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нежные напоминания"
+            "value": "Делікатні нагадування"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2244,49 +2244,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las ramas locales se comparan con sus remotos."
+            "value": "Les branques locals es comparen amb els seus remots."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddziały lokalne są porównywane z oddziałami zdalnymi."
+            "value": "Místní větve se porovnávají s jejich remotes."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Lokale grene sammenlignes med deres fjerner."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Οι τοπικοί κλάδοι συγκρίνονται με τα απομακρυσμένα τους."
           }
         },
         "es-419": {
@@ -2476,79 +2476,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Paikallisia haaroja verrataan niiden etäkohteisiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les branches locales sont comparées à leurs distants."
+            "value": "Les branches locales sont comparées à leurs dépôts distants."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "ענפים מקומיים מושווים למרוחקים שלהם."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "स्थानीय शाखाओं की तुलना उनके रिमोट से की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Lokalne grane uspoređuju se s njihovim remoteovima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "A helyi ágak összehasonlításra kerülnek a távoli táraikkal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabang lokal dibandingkan dengan cabang jarak jauhnya."
+            "value": "Cawangan setempat dibandingkan dengan jauhnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Lokale grener sammenlignes med sine eksterne."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As filiais locais são comparadas com suas remotas."
+            "value": "Os ramos locais são comparados com os seus remotos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le filiali locali vengono confrontate con le rispettive filiali remote."
+            "value": "Ramurile locale sunt comparate cu depozitele lor la distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddziały lokalne są porównywane z oddziałami zdalnymi."
+            "value": "Miestne vetvy sa porovnávajú s ich remotemi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local branches are compared with their remotes."
+            "value": "Lokala grenar jämförs med sina fjärrar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Местные филиалы сравниваются с их удаленными."
+            "value": "Локальні гілки порівнюються з їхніми remote."
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No pierdas nunca de vista lo que no ha llegado al remoto."
+            "value": "No perdis mai de vista el que encara no ha arribat al remot."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nigdy nie trać kontroli nad tym, co nie dotarło do pilota."
+            "value": "Nikdy neztrácejte přehled o tom, co nedorazilo na remote."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Mist aldrig overblikket over, hvad der ikke er nået til fjernen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Μη χάνετε ποτέ την εποπτεία του τι δεν έφτασε στο απομακρυσμένο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No pierdas nunca de vista lo que no ha llegado al remoto."
+            "value": "Nunca pierdas de vista lo que aún no ha llegado al remoto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Älä koskaan menetä käsitystä siitä, mikä ei ole saavuttanut etäkohdetta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ne perdez jamais de vue ce qui n'a pas atteint le distant."
+            "value": "Ne perdez jamais de vue ce qui n'a pas atteint le dépôt distant."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "לעולם אל תאבד מעקב אחר מה שלא הגיע למרוחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "जो रिमोट तक नहीं पहुँचा उसका हिसाब कभी न खोएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Nikad ne izgubi pregled onoga što nije stiglo na remote."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Soha ne veszítse szem elől, ami nem ért el a távoli tárhelyre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jangan pernah kehilangan jejak apa yang belum sampai ke remote."
+            "value": "Jangan sekali-kali hilang jejak apa yang belum sampai ke jauh."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Mist aldri oversikten over det som ikke har nådd frem til fjernen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nunca perca o controle do que não chegou ao controle remoto."
+            "value": "Nunca percas de vista o que ainda não chegou ao remoto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non perdere mai traccia di ciò che non ha raggiunto il telecomando."
+            "value": "Nu pierde niciodată urma a ceea ce nu a ajuns la depozitul la distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nigdy nie trać kontroli nad tym, co nie dotarło do pilota."
+            "value": "Nikdy nestrácajte prehľad o tom, čo nedorazilo na remote."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Never lose track of what hasn't reached the remote."
+            "value": "Tappa aldrig koll på det som inte nått fjärren."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никогда не теряйте из виду то, что не дошло до пульта."
+            "value": "Ніколи не втрачайте з поля зору те, що не дійшло до remote."
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Por rama"
+            "value": "Per branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na oddział"
+            "value": "Podle větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Pr. gren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Ανά κλάδο"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Haarakohtainen"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "לפי ענף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "प्रति शाखा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Po grani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Ágonként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per cabang"
+            "value": "Setiap cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Per gren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Por filial"
+            "value": "Por ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per filiale"
+            "value": "Pe ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na oddział"
+            "value": "Podľa vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per branch"
+            "value": "Per gren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "За филиал"
+            "value": "За гілкою"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Claridad por rama"
+            "value": "Claredat per branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzystość poszczególnych oddziałów"
+            "value": "Přehlednost podle větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Klarhed pr. gren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Σαφήνεια ανά κλάδο"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Selkeys haaroittain"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "בהירות לפי ענף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "प्रति-शाखा स्पष्टता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Jasnoća po grani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Ágankénti átláthatóság"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kejelasan Per Cabang"
+            "value": "Kejelasan Setiap Cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Klarhet per gren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clareza por filial"
+            "value": "Clareza por ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiarezza per ramo"
+            "value": "Claritate pe ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzystość poszczególnych oddziałów"
+            "value": "Jasnosť podľa vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Branch Clarity"
+            "value": "Klarhet per gren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ясность для каждой отрасли"
+            "value": "Ясність за гілкою"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recordatorio"
+            "value": "Recordatori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypomnienie"
+            "value": "Připomínka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Påmindelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Υπενθύμιση"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Muistutus"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "תזכורת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "अनुस्मारक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Podsjetnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Emlékeztető"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengingat"
+            "value": "Peringatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Påminnelse"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Promemoria"
+            "value": "Memento"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypomnienie"
+            "value": "Pripomienka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reminder"
+            "value": "Påminnelse"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Напоминание"
+            "value": "Нагадування"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar recordatorio"
+            "value": "Mostra el recordatori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż przypomnienie"
+            "value": "Zobrazit připomínku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Vis påmindelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Εμφάνιση υπενθύμισης"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Näytä muistutus"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "הצג תזכורת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "अनुस्मारक दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Prikaži podsjetnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Emlékeztető megjelenítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan pengingat"
+            "value": "Tunjuk peringatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Vis påminnelse"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra promemoria"
+            "value": "Afișează memento"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż przypomnienie"
+            "value": "Zobraziť pripomienku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show reminder"
+            "value": "Visa påminnelse"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать напоминание"
+            "value": "Показати нагадування"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El recuento de adelanto se calcula por rama."
+            "value": "El recompte d'avançament es calcula per branca."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczba wyprzedzających jest obliczana dla każdego oddziału."
+            "value": "Počet napřed se počítá pro každou větev."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Antallet foran beregnes pr. gren."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Ο αριθμός προπορείας υπολογίζεται ανά κλάδο."
           }
         },
         "es-419": {
@@ -3868,79 +3868,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Edellä olon määrä lasketaan haaroittain."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le nombre en avance est calculé par branche."
+            "value": "Le nombre d'avance est calculé par branche."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "ספירת הקדימה מחושבת לפי ענף."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "आगे की गिनती प्रति शाखा गणना की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Broj ispred računa se po grani."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Az előretartás száma ágonként számítódik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hitungan ke depan dihitung per cabang."
+            "value": "Kiraan ke hadapan dikira setiap cawangan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Antallet foran beregnes per gren."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A contagem antecipada é calculada por filial."
+            "value": "A contagem de avanço é calculada por ramo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il conteggio anticipato viene calcolato per ramo."
+            "value": "Numărul de avans este calculat pe ramură."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczba wyprzedzających jest obliczana dla każdego oddziału."
+            "value": "Počet vpredu sa počíta pre každú vetvu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The ahead count is computed per branch."
+            "value": "Antalet före beräknas per gren."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предварительный счет рассчитывается для каждой ветви."
+            "value": "Кількість попереду обчислюється для кожної гілки."
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra de estado muestra el recuento sin enviar."
+            "value": "La barra d'estat mostra el recompte de commits no pujats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na pasku stanu wyświetlana jest niewysunięta liczba."
+            "value": "Stavový řádek zobrazuje počet neodeslaných."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Statuslinjen viser antallet af ikke-push'ede."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Η γραμμή κατάστασης εμφανίζει το πλήθος των μη απεσταλμένων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra de estado muestra el recuento sin enviar."
+            "value": "La barra de estado muestra el recuento de no subidos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Tilarivi näyttää pushaamattomien määrän."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barre d'état affiche le nombre non poussé."
+            "value": "La barre d'état affiche le nombre de commits non poussés."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "שורת המצב מציגה את מספר הלא-נדחפים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "स्टेटस बार अनपुश्ड गिनती दिखाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Statusna traka prikazuje broj neposlanih."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Az állapotsor megjeleníti a nem pusholtak számát."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah status menampilkan hitungan yang tidak didorong."
+            "value": "Bar status menunjukkan kiraan belum ditolak."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Statuslinjen viser antallet ikke-pushede."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A barra de status mostra a contagem não enviada."
+            "value": "A barra de estado mostra a contagem de não enviados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra di stato mostra il conteggio non inserito."
+            "value": "Bara de stare afișează numărul celor neîmpinse."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na pasku stanu wyświetlana jest niewysunięta liczba."
+            "value": "Stavový riadok zobrazuje počet neodoslaných."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status bar surfaces the unpushed count."
+            "value": "Statusraden visar antalet opushade."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В строке состояния отображается количество неотправленных сообщений."
+            "value": "Смуга стану показує кількість ненадісланих."
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin enviar"
+            "value": "No pujat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niepchnięty"
+            "value": "Neodeslané"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Ikke pushet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Μη απεσταλμένα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin enviar"
+            "value": "Sin subir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Pushaamaton"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "לא נדחף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "अनपुश्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Neposlano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Nem pusholt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak didorong"
+            "value": "Belum ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Ikke pushet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não empurrado"
+            "value": "Não enviado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non spinto"
+            "value": "Neîmpins"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niepchnięty"
+            "value": "Neodoslané"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed"
+            "value": "Opushad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ненажатый"
+            "value": "Ненадіслані"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits sin enviar"
+            "value": "Commits no pujats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niewypchnięte zatwierdzenia"
+            "value": "Neodeslané commity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Ikke-push'ede commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Μη απεσταλμένα commit"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits sin enviar"
+            "value": "Commits sin subir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Pushaamattomat commitit"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "קומיטים לא נדחפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "अनपुश्ड कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Neposlani commitovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Nem pusholt commitok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komitmen yang Tidak Didorong"
+            "value": "Komit Belum Ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Ikke-pushede commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmações não enviadas"
+            "value": "Commits não enviados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit non applicati"
+            "value": "Commit-uri neîmpinse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niewypchnięte zatwierdzenia"
+            "value": "Neodoslané commity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Commits"
+            "value": "Opushade commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ненажатые коммиты"
+            "value": "Ненадіслані коміти"
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detección de commits sin enviar"
+            "value": "Detecció de no pujats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niewypchnięte wykrywanie"
+            "value": "Detekce neodeslaných"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Registrering af ikke-push'ede"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Ανίχνευση μη απεσταλμένων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detección de commits sin enviar"
+            "value": "Detección de no subidos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Pushaamattomien tunnistus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Détection des commits non poussés"
+            "value": "Détection des non poussés"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "זיהוי לא-נדחפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "अनपुश्ड का पता लगाना"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Otkrivanje neposlanih"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Nem pusholtak észlelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deteksi Tidak Didorong"
+            "value": "Pengesanan Belum Ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Registrering av ikke-pushede"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detecção não enviada"
+            "value": "Deteção de não enviados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rilevamento non spinto"
+            "value": "Detectarea celor neîmpinse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niewypchnięte wykrywanie"
+            "value": "Detekcia neodoslaných"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed Detection"
+            "value": "Registrering av opushade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ненажатое обнаружение"
+            "value": "Виявлення ненадісланих"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "seguimiento"
+            "value": "seguiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "śledzenie"
+            "value": "sledování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "sporing"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "παρακολούθηση"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "seuranta"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "מעקב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "ट्रैकिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "praćenje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "követés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "pelacakan"
+            "value": "penjejakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "sporing"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracciamento"
+            "value": "urmărire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "śledzenie"
+            "value": "sledovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracking"
+            "value": "spårning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "отслеживание"
+            "value": "відстеження"
           }
         }
       }
@@ -5230,37 +5230,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "commits sin enviar"
+            "value": "commits sense pujar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "niewypchnięte zatwierdzenia"
+            "value": "neodeslané commity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "ikke-push'ede commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "commit που δεν έχουν σταλεί"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "commits sin enviar"
+            "value": "commits sin subir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "pushtamattomat commitit"
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "קומיטים שלא נדחפו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "अपुष्ड कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "neposlani commitovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "nem pusholt commitok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "komitmen yang tidak didorong"
+            "value": "komit belum ditolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "ikke-push-ede commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "commits não enviados"
+            "value": "commits por enviar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "commit non inseriti"
+            "value": "commit-uri neîmpinse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "niewypchnięte zatwierdzenia"
+            "value": "neodoslané commity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "unpushed commits"
+            "value": "ej pushade commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "неотправленные коммиты"
+            "value": "невідправлені коміти"
           }
         }
       }
@@ -5462,37 +5462,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar el recuento de commits sin enviar en la barra de estado"
+            "value": "Mostra el recompte de commits no pujats a la barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż liczbę niewypchniętych zatwierdzeń na pasku stanu"
+            "value": "Zobrazit počet neodeslaných commitů ve stavovém řádku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Vis antallet af ikke-push'ede commits i statuslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Εμφάνιση του πλήθους μη απεσταλμένων commit στη γραμμή κατάστασης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar el recuento de commits sin enviar en la barra de estado"
+            "value": "Mostrar el recuento de commits no subidos en la barra de estado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Näytä pushaamattomien commitien määrä tilarivillä"
           }
         },
         "fr-CA": {
@@ -5504,67 +5504,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "הצג את מספר הקומיטים שלא נדחפו בשורת המצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "स्टेटस बार में अनपुश्ड कमिट गिनती दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Prikaži broj neposlanih commitova u statusnoj traci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "A nem pusholt commitok számának megjelenítése az állapotsorban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan jumlah komit yang tidak didorong di bilah status"
+            "value": "Tunjuk kiraan komit belum ditolak dalam bar status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Vis antallet av ikke-pushede commits i statuslinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar a contagem de commits não enviados na barra de status"
+            "value": "Mostrar a contagem de commits não enviados na barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra il conteggio dei commit non eseguiti nella barra di stato"
+            "value": "Afișează numărul de commit-uri neîmpinse în bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż liczbę niewypchniętych zatwierdzeń na pasku stanu"
+            "value": "Zobraziť počet neodoslaných commitov v stavovom riadku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the unpushed commit count in the status bar"
+            "value": "Visa antalet opushade commits i statusraden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показывать количество неотправленных коммитов в строке состояния"
+            "value": "Показати кількість ненадісланих комітів у смузі стану"
           }
         }
       }

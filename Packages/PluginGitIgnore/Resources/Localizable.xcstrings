@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade patrones a .gitignore."
+            "value": "Afegeix patrons a .gitignore."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj wzorce do .gitignore."
+            "value": "Přidejte vzory do .gitignore."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Føj mønstre til .gitignore."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Προσθέστε μοτίβα στο .gitignore."
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Lisää kaavoja .gitignore-tiedostoon."
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "הוסף תבניות ל-.gitignore."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "पैटर्न .gitignore में जोड़ें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Dodaj obrasce u .gitignore."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Adjon hozzá mintákat a .gitignore fájlhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan pola ke .gitignore."
+            "value": "Tambah corak ke .gitignore."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Legg til mønstre i .gitignore."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione padrões a .gitignore."
+            "value": "Adiciona padrões ao .gitignore."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi modelli a .gitignore."
+            "value": "Adaugă modele în .gitignore."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj wzorce do .gitignore."
+            "value": "Pridajte vzory do .gitignore."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add patterns to .gitignore."
+            "value": "Lägg till mönster i .gitignore."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавьте шаблоны в .gitignore."
+            "value": "Додайте шаблони до .gitignore."
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar"
+            "value": "Tanca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Luk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Κλείσιμο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Sulje"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "סגור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Zatvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Bezárás"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть"
+            "value": "Закрити"
           }
         }
       }
@@ -822,79 +822,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar reglas"
+            "value": "Edita les regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj zasady"
+            "value": "Upravit pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Rediger regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Επεξεργασία κανόνων"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Muokkaa sääntöjä"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "ערוך כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "नियम संपादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Uredi pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Szabályok szerkesztése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunting aturan"
+            "value": "Edit peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Rediger regler"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica regole"
+            "value": "Editează regulile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj zasady"
+            "value": "Upraviť pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit rules"
+            "value": "Redigera regler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактировать правила"
+            "value": "Редагувати правила"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluar"
+            "value": "Avalua"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oceń"
+            "value": "Vyhodnotit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Evaluer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Αξιολόγηση"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Arvioi"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "הערך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "मूल्यांकन करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Procijeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Értékelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluasi"
+            "value": "Nilai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Evaluer"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Valutare"
+            "value": "Evaluează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oceń"
+            "value": "Vyhodnotiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evaluate"
+            "value": "Utvärdera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оценить"
+            "value": "Оцінити"
           }
         }
       }
@@ -1518,13 +1518,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ignorar en Git"
+            "value": "Git Ignore"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Ignoruj"
+            "value": "Git Ignore"
           }
         },
         "da": {
@@ -1542,7 +1542,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ignorar en Git"
+            "value": "Git Ignore"
           }
         },
         "fi": {
@@ -1554,7 +1554,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exclusions Git"
+            "value": "Git Ignore"
           }
         },
         "he": {
@@ -1584,7 +1584,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Abaikan"
+            "value": "Git Ignore"
           }
         },
         "nb": {
@@ -1596,19 +1596,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Ignorar"
+            "value": "Git Ignore"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Ignora"
+            "value": "Git Ignore"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Ignoruj"
+            "value": "Git Ignore"
           }
         },
         "sv": {
@@ -1620,7 +1620,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git игнорировать"
+            "value": "Git Ignore"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git vuelve a leer las reglas contra el árbol de trabajo."
+            "value": "Git torna a llegir les regles contra l'arbre de treball."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git ponownie odczytuje reguły względem działającego drzewa."
+            "value": "Git znovu načte pravidla proti pracovnímu stromu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git genlæser reglerne mod arbejdstræet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Το Git ξαναδιαβάζει τους κανόνες σε σχέση με το δέντρο εργασίας."
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git lukee säännöt uudelleen työpuuta vasten."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git קורא מחדש את הכללים מול עץ העבודה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git वर्किंग ट्री के विरुद्ध नियम फिर से पढ़ता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git ponovno čita pravila prema radnom stablu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "A Git újraolvassa a szabályokat a munkafával szemben."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git membaca ulang aturan terhadap pohon kerja."
+            "value": "Git membaca semula peraturan terhadap pokok kerja."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git leser reglene på nytt mot arbeidstreet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Git relê as regras na árvore de trabalho."
+            "value": "O Git volta a ler as regras em relação à árvore de trabalho."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git rilegge le regole contro l'albero di lavoro."
+            "value": "Git recitește regulile în raport cu arborele de lucru."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git ponownie odczytuje reguły względem działającego drzewa."
+            "value": "Git znova načíta pravidlá voči pracovnému stromu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git re-reads the rules against the working tree."
+            "value": "Git läser om reglerna mot arbetsträdet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git перечитывает правила рабочего дерева."
+            "value": "Git повторно зчитує правила щодо робочого дерева."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2012,49 +2012,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantén el ruido fuera de tu repositorio sin esfuerzo."
+            "value": "Mantén el soroll fora del teu repositori, sense esforç."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bez wysiłku wyeliminuj hałas z repozytorium."
+            "value": "Udržujte šum mimo své úložiště bez námahy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Hold støj ude af dit lager uden besvær."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Κρατήστε τον θόρυβο έξω από το αποθετήριό σας, χωρίς κόπο."
           }
         },
         "es-419": {
@@ -2244,79 +2244,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Pidä kohina poissa tietovarastostasi vaivatta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écartez le bruit de votre dépôt sans effort."
+            "value": "Gardez le bruit hors de votre dépôt, sans effort."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "הרחק רעש מהמאגר שלך בלי מאמץ."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "अपनी रिपॉज़िटरी से शोर आसानी से दूर रखें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Drži šum izvan svog spremišta bez muke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Tartsa távol a zajt a tárhelyétől erőfeszítés nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jauhkan kebisingan dari repositori Anda, dengan mudah."
+            "value": "Pastikan kekacauan keluar dari repositori anda tanpa usaha."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Hold støy ute av lageret ditt uten anstrengelse."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenha o ruído longe do seu repositório, sem esforço."
+            "value": "Mantém o ruído fora do teu repositório sem esforço."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantieni il rumore fuori dal tuo repository, senza sforzo."
+            "value": "Ține zgomotul în afara depozitului tău, fără efort."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bez wysiłku wyeliminuj hałas z repozytorium."
+            "value": "Udržujte šum mimo svojho úložiska bez námahy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep noise out of your repository, effortlessly."
+            "value": "Håll bruset borta från din lagringsplats utan ansträngning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Избавьтесь от шума в своем репозитории без особых усилий."
+            "value": "Тримайте шум поза своїм сховищем без зусиль."
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista previa en vivo"
+            "value": "Previsualització en directe"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd na żywo"
+            "value": "Živý náhled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Live-forhåndsvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Ζωντανή προεπισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista previa en vivo"
+            "value": "Vista previa en directo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Live-esikatselu"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "תצוגה מקדימה חיה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "लाइव पूर्वावलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Uživo pretpregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Élő előnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pratinjau Langsung"
+            "value": "Pratonton Langsung"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Live-forhåndsvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualização ao vivo"
+            "value": "Pré-visualização em direto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anteprima dal vivo"
+            "value": "Previzualizare live"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd na żywo"
+            "value": "Živý náhľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Preview"
+            "value": "Live-förhandsvisning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Живой просмотр"
+            "value": "Живий попередній перегляд"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista previa en vivo"
+            "value": "Previsualització en directe"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd na żywo"
+            "value": "Živý náhled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Live-forhåndsvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Ζωντανή προεπισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista previa en vivo"
+            "value": "Vista previa en directo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Live-esikatselu"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "תצוגה מקדימה חיה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "लाइव पूर्वावलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Uživo pretpregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Élő előnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pratinjau langsung"
+            "value": "Pratonton langsung"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Live-forhåndsvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualização ao vivo"
+            "value": "Pré-visualização em direto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anteprima dal vivo"
+            "value": "Previzualizare live"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd na żywo"
+            "value": "Živý náhľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live preview"
+            "value": "Live-förhandsvisning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предварительный просмотр в реальном времени"
+            "value": "Живий попередній перегляд"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los archivos coincidentes desaparecen del estado sin seguimiento."
+            "value": "Els fitxers coincidents desapareixen de l'estat no rastrejat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasujące pliki znikają i tracą status nieśledzonych."
+            "value": "Odpovídající soubory zmizí ze stavu nesledovaných."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Matchende filer forsvinder fra untracked-status."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Τα αρχεία που ταιριάζουν εξαφανίζονται από την κατάσταση untracked."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los archivos coincidentes desaparecen del estado sin seguimiento."
+            "value": "Los archivos coincidentes desaparecen del estado no rastreado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Vastaavat tiedostot poistuvat seuraamattomien tilasta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les fichiers correspondants disparaissent de l'état non suivi."
+            "value": "Les fichiers correspondants disparaissent du statut non suivi."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "קבצים תואמים נעלמים ממצב untracked."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "मेल खाने वाली फ़ाइलें untracked स्थिति से गायब हो जाती हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Podudarajuće datoteke nestaju iz untracked statusa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Az egyező fájlok eltűnnek az untracked állapotból."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File yang cocok hilang dari status tidak terlacak."
+            "value": "Fail yang sepadan hilang daripada status untracked."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Matchende filer forsvinner fra untracked-status."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os arquivos correspondentes desaparecem do status não rastreado."
+            "value": "Os ficheiros correspondentes desaparecem do estado não rastreado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I file corrispondenti scompaiono dallo stato non tracciato."
+            "value": "Fișierele corespunzătoare dispar din starea netratată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasujące pliki znikają i tracą status nieśledzonych."
+            "value": "Zodpovedajúce súbory zmiznú zo stavu nesledovaných."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matching files disappear from untracked status."
+            "value": "Matchande filer försvinner från untracked-status."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Соответствующие файлы исчезают из статуса «неотслеживаемые»."
+            "value": "Відповідні файли зникають зі статусу невідстежуваних."
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reglas anidadas"
+            "value": "Regles niuades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone reguły"
+            "value": "Vnořená pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Indlejrede regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Ενσωματωμένοι κανόνες"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Sisäkkäiset säännöt"
           }
         },
         "fr-CA": {
@@ -3184,37 +3184,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "כללים מקוננים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "नेस्टेड नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Ugniježđena pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Beágyazott szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan Bersarang"
+            "value": "Peraturan Bersarang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Innebygde regler"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regole nidificate"
+            "value": "Reguli imbricate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone reguły"
+            "value": "Vnorené pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested Rules"
+            "value": "Inbäddade regler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложенные правила"
+            "value": "Вкладені правила"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontró ningún archivo .gitignore"
+            "value": "No s'ha trobat cap fitxer .gitignore"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono pliku .gitignore"
+            "value": "Soubor .gitignore nenalezen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Ingen .gitignore-fil fundet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Δεν βρέθηκε αρχείο .gitignore"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": ".gitignore-tiedostoa ei löytynyt"
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "לא נמצא קובץ .gitignore"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "कोई .gitignore फ़ाइल नहीं मिली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Datoteka .gitignore nije pronađena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Nem található .gitignore fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada file .gitignore yang ditemukan"
+            "value": "Tiada fail .gitignore ditemui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Ingen .gitignore-fil funnet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum arquivo .gitignore encontrado"
+            "value": "Nenhum ficheiro .gitignore encontrado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun file .gitignore trovato"
+            "value": "Niciun fișier .gitignore găsit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono pliku .gitignore"
+            "value": "Súbor .gitignore sa nenašiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No .gitignore file found"
+            "value": "Ingen .gitignore-fil hittades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файл .gitignore не найден"
+            "value": "Файл .gitignore не знайдено"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Por ruta"
+            "value": "Per camí"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na ścieżkę"
+            "value": "Podle cesty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Pr. sti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Ανά διαδρομή"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Polkukohtainen"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "לפי נתיב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "प्रति-पथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Po putanji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Útvonalanként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per jalur"
+            "value": "Setiap laluan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Per sti"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per percorso"
+            "value": "Pe cale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na ścieżkę"
+            "value": "Podľa cesty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-path"
+            "value": "Per sökväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для каждого пути"
+            "value": "За шляхом"
           }
         }
       }
@@ -3838,37 +3838,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las reglas de exclusión del repositorio y globales se respetan juntas."
+            "value": "Les regles d'exclusió del repositori i les globals es respecten conjuntament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reguły ignorowania na poziomie repo i globalne są przestrzegane łącznie."
+            "value": "Pravidla ignorování na úrovni úložiště i globální se dodržují společně."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Lager- og globale ignoreringsregler respekteres sammen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Οι κανόνες παράβλεψης σε επίπεδο αποθετηρίου και παγκόσμιοι τηρούνται μαζί."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las reglas de exclusión del repositorio y globales se respetan juntas."
+            "value": "Las reglas de exclusión del repositorio y las globales se respetan conjuntamente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Tietovarasto- ja yleiset ohitussäännöt otetaan huomioon yhdessä."
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "כללי התעלמות ברמת המאגר וגלובליים מכובדים יחד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "रिपॉज़िटरी-स्तरीय और वैश्विक इग्नोर नियम एक साथ लागू होते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Pravila ignoriranja na razini spremišta i globalna poštuju se zajedno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "A tárhelyszintű és globális figyelmen kívül hagyási szabályok együtt érvényesek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan pengabaian di tingkat repo dan global dihormati bersama-sama."
+            "value": "Peraturan abaikan peringkat repositori dan global dihormati bersama."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Lager- og globale ignoreringsregler respekteres sammen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As regras de ignorar global e em nível de repositório são respeitadas juntas."
+            "value": "As regras de exclusão do repositório e globais são respeitadas em conjunto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le regole di ignoranza globale e a livello di repository vengono rispettate insieme."
+            "value": "Regulile de ignorare la nivel de depozit și cele globale sunt respectate împreună."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reguły ignorowania na poziomie repo i globalne są przestrzegane łącznie."
+            "value": "Pravidlá ignorovania na úrovni úložiska aj globálne sa dodržiavajú spoločne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo-level and global ignore rules are respected together."
+            "value": "Regler för ignorering på lagringsplats- och global nivå respekteras tillsammans."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Правила игнорирования на уровне репо и глобальные правила игнорируются вместе."
+            "value": "Правила ігнорування рівня репозиторію та глобальні дотримуються разом."
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver qué archivos se ignorarían mientras editas las reglas."
+            "value": "Consulta quins fitxers s'ignorarien mentre edites les regles."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz, które pliki zostaną zignorowane podczas edycji reguł."
+            "value": "Uvidíte, které soubory by byly ignorovány, zatímco upravujete pravidla."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Se hvilke filer der ville blive ignoreret, mens du redigerer reglerne."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Δείτε ποια αρχεία θα αγνοούνταν καθώς επεξεργάζεστε τους κανόνες."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver qué archivos se ignorarían mientras editas las reglas."
+            "value": "Consulta qué archivos se ignorarían mientras editas las reglas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Näe, mitkä tiedostot ohitettaisiin, kun muokkaat sääntöjä."
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "ראה אילו קבצים יתעלמו מהם בזמן שאתה עורך את הכללים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "नियम संपादित करते समय देखें कि कौन-सी फ़ाइलें अनदेखी होंगी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Vidi koje bi datoteke bile ignorirane dok uređuješ pravila."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Lássa, mely fájlok lennének figyelmen kívül hagyva, miközben szerkeszti a szabályokat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat file mana yang akan diabaikan saat Anda mengedit aturan."
+            "value": "Lihat fail mana yang akan diabaikan semasa anda mengedit peraturan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Se hvilke filer som ville bli ignorert mens du redigerer reglene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veja quais arquivos seriam ignorados ao editar as regras."
+            "value": "Vê que ficheiros seriam ignorados enquanto editas as regras."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scopri quali file verranno ignorati mentre modifichi le regole."
+            "value": "Vezi ce fișiere ar fi ignorate în timp ce editezi regulile."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz, które pliki zostaną zignorowane podczas edycji reguł."
+            "value": "Uvidíte, ktoré súbory by boli ignorované, kým upravujete pravidlá."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which files would be ignored as you edit the rules."
+            "value": "Se vilka filer som skulle ignoreras medan du redigerar reglerna."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Посмотрите, какие файлы будут игнорироваться при редактировании правил."
+            "value": "Бачте, які файли ігноруватимуться, поки ви редагуєте правила."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empieza con plantillas seleccionadas para lenguajes y herramientas habituales."
+            "value": "Comença amb plantilles seleccionades per a llenguatges i eines habituals."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od wybranych szablonów dla popularnych języków i narzędzi."
+            "value": "Začněte s vybranými šablonami pro běžné jazyky a nástroje."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Start fra kuraterede skabeloner til almindelige sprog og værktøjer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Ξεκινήστε από επιμελημένα πρότυπα για συνήθεις γλώσσες και εργαλεία."
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Aloita kuratoiduista malleista yleisille kielille ja työkaluille."
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "התחל מתבניות נבחרות לשפות וכלים נפוצים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "सामान्य भाषाओं और टूल के लिए चुने गए टेम्पलेट से शुरू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Započni s odabranim predlošcima za uobičajene jezike i alate."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Kezdjen válogatott sablonokkal a gyakori nyelvekhez és eszközökhöz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulai dari templat pilihan untuk bahasa dan alat umum."
+            "value": "Mulakan dengan templat terpilih untuk bahasa dan alat biasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Start fra kuraterte maler for vanlige språk og verktøy."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comece com modelos selecionados para linguagens e ferramentas comuns."
+            "value": "Começa com modelos selecionados para linguagens e ferramentas comuns."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia da modelli selezionati per linguaggi e strumenti comuni."
+            "value": "Începe cu șabloane selectate pentru limbaje și instrumente uzuale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od wybranych szablonów dla popularnych języków i narzędzi."
+            "value": "Začnite s vybranými šablónami pre bežné jazyky a nástroje."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start from curated templates for common languages and tools."
+            "value": "Börja från kurerade mallar för vanliga språk och verktyg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начните с тщательно подобранных шаблонов для распространенных языков и инструментов."
+            "value": "Почніть із дібраних шаблонів для поширених мов і інструментів."
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantener limpio"
+            "value": "Mantén-ho net"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pozostań czysty"
+            "value": "Zůstat čistý"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Hold det rent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Μείνετε καθαροί"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Pysy puhtaana"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "הישאר נקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "साफ़ रहें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Ostani čist"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Maradjon tiszta"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tetap bersih"
+            "value": "Kekal bersih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Hold det rent"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fique limpo"
+            "value": "Manter limpo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimani pulito"
+            "value": "Rămâi curat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pozostań czysty"
+            "value": "Zostať čistý"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay clean"
+            "value": "Håll dig ren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оставайтесь чистыми"
+            "value": "Тримайте чистоту"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biblioteca de plantillas"
+            "value": "Biblioteca de plantilles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biblioteka szablonów"
+            "value": "Knihovna šablon"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Skabelonbibliotek"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Βιβλιοθήκη προτύπων"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Mallikirjasto"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "ספריית תבניות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "टेम्पलेट लाइब्रेरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Knjižnica predložaka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Sablonkönyvtár"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perpustakaan Templat"
+            "value": "Pustaka Templat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Mal-bibliotek"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Libreria di modelli"
+            "value": "Biblioteca de șabloane"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biblioteka szablonów"
+            "value": "Knižnica šablón"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template Library"
+            "value": "Mallbibliotek"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Библиотека шаблонов"
+            "value": "Бібліотека шаблонів"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plantillas"
+            "value": "Plantilles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony"
+            "value": "Šablony"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Skabeloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Πρότυπα"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Mallit"
           }
         },
         "fr-CA": {
@@ -5040,25 +5040,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "תבניות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "टेम्पलेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Predlošci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Sablonok"
           }
         },
         "ms": {
@@ -5070,7 +5070,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Maler"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelli"
+            "value": "Șabloane"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony"
+            "value": "Šablóny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Mallar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны"
+            "value": "Шаблони"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver el archivo .gitignore"
+            "value": "Mostra el fitxer .gitignore"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl plik .gitignore"
+            "value": "Zobrazit soubor .gitignore"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Vis .gitignore-filen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Προβολή αρχείου .gitignore"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Näytä .gitignore-tiedosto"
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "הצג קובץ .gitignore"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "\\.gitignore फ़ाइल देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Prikaži datoteku .gitignore"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "\\.gitignore fájl megtekintése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat file .gitignore"
+            "value": "Lihat fail .gitignore"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Vis .gitignore-filen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver arquivo .gitignore"
+            "value": "Ver o ficheiro .gitignore"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza il file .gitignore"
+            "value": "Vezi fișierul .gitignore"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl plik .gitignore"
+            "value": "Zobraziť súbor .gitignore"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View .gitignore file"
+            "value": "Visa .gitignore-filen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Посмотреть файл .gitignore"
+            "value": "Показати файл .gitignore"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "el archivo que reina"
+            "value": "un fitxer per governar-los"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "plik, aby nimi rządzić"
+            "value": "jeden soubor vládne všem"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "én fil til at styre dem"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "ένα αρχείο να τα κυβερνά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "el archivo que reina"
+            "value": "un archivo para gobernarlos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "yksi tiedosto hallitsee niitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "le fichier maître"
+            "value": "un fichier pour les gouverner"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "קובץ אחד לשלוט בכולם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "उन्हें नियंत्रित करने वाली फ़ाइल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "jedna datoteka da vlada njima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "egy fájl uralja őket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "mengajukan untuk memerintah mereka"
+            "value": "satu fail menguasai semuanya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "én fil til å styre dem"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "arquivo para governá-los"
+            "value": "um ficheiro para os governar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "file per governarli"
+            "value": "un fișier să le stăpânească"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "plik, aby nimi rządzić"
+            "value": "jeden súbor vládne všetkým"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "file to rule them"
+            "value": "en fil att styra dem"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "файл, чтобы управлять ими"
+            "value": "один файл, щоб керувати ними"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "plantillas"
+            "value": "plantilles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "szablony"
+            "value": "šablony"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "skabeloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "πρότυπα"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "mallit"
           }
         },
         "fr-CA": {
@@ -5736,25 +5736,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "תבניות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "टेम्पलेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "predlošci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "sablonok"
           }
         },
         "ms": {
@@ -5766,7 +5766,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "maler"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "modelli"
+            "value": "șabloane"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "szablony"
+            "value": "šablóny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "templates"
+            "value": "mallar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "шаблоны"
+            "value": "шаблони"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver el archivo .gitignore desde la barra de estado"
+            "value": "Mostra el fitxer .gitignore des de la barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl plik .gitignore na pasku stanu"
+            "value": "Zobrazit soubor .gitignore ze stavového řádku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Vis .gitignore-filen fra statuslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Προβολή του αρχείου .gitignore από τη γραμμή κατάστασης"
           }
         },
         "es-419": {
@@ -5956,79 +5956,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Näytä .gitignore-tiedosto tilariviltä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le fichier .gitignore depuis la barre d'état"
+            "value": "Voir le fichier .gitignore depuis la barre d'état"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "הצג את קובץ ה-.gitignore משורת המצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "स्टेटस बार से .gitignore फ़ाइल देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Prikaži datoteku .gitignore iz statusne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "A .gitignore fájl megtekintése az állapotsorból"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat file .gitignore dari bilah status"
+            "value": "Lihat fail .gitignore dari bar status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Vis .gitignore-filen fra statuslinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veja o arquivo .gitignore na barra de status"
+            "value": "Ver o ficheiro .gitignore a partir da barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza il file .gitignore dalla barra di stato"
+            "value": "Vezi fișierul .gitignore din bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl plik .gitignore na pasku stanu"
+            "value": "Zobraziť súbor .gitignore zo stavového riadka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the .gitignore file from the status bar"
+            "value": "Visa .gitignore-filen från statusraden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите файл .gitignore из строки состояния."
+            "value": "Показати файл .gitignore зі смуги стану"
           }
         }
       }

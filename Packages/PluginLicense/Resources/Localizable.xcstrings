@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atribución"
+            "value": "Atribució"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atrybucja"
+            "value": "Atribuce"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Kreditering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Απόδοση"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Nimeäminen"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "ייחוס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "श्रेय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Pripisivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Hozzárendelés"
           }
         },
         "ms": {
@@ -198,7 +198,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Kreditering"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribuzione"
+            "value": "Atribuire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atrybucja"
+            "value": "Prisúdenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution"
+            "value": "Tillskrivning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Атрибуция"
+            "value": "Атрибуція"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explora la vista de licencias desde los ajustes."
+            "value": "Navega per la vista de llicència des de la configuració."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj widok licencji w ustawieniach."
+            "value": "Prohlížejte zobrazení licence z nastavení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Gennemse licensvisningen fra indstillingerne."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Περιηγηθείτε στην προβολή άδειας από τις ρυθμίσεις."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explora la vista de licencias desde los ajustes."
+            "value": "Explora la vista de licencia desde los ajustes."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Selaa lisenssinäkymää asetuksista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parcourez la vue des licences depuis les réglages."
+            "value": "Parcourez la vue de licence depuis les réglages."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "עיין בתצוגת הרישיון מההגדרות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "सेटिंग्स से लाइसेंस दृश्य ब्राउज़ करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Pregledaj prikaz licence iz postavki."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Böngéssze a licencnézetet a beállításokból."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Telusuri tampilan lisensi dari pengaturan."
+            "value": "Layari paparan lesen dari tetapan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Bla gjennom lisensvisningen fra innstillingene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pela visualização da licença nas configurações."
+            "value": "Explora a vista de licença a partir das definições."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia la visualizzazione della licenza dalle impostazioni."
+            "value": "Răsfoiește vizualizarea licenței din setări."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj widok licencji w ustawieniach."
+            "value": "Prechádzajte zobrazenie licencie z nastavení."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the license view from settings."
+            "value": "Bläddra i licensvyn från inställningarna."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите вид лицензии в настройках."
+            "value": "Перегляньте подання ліцензії з налаштувань."
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar"
+            "value": "Tanca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Luk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Κλείσιμο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Sulje"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "סגור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Zatvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Bezárás"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть"
+            "value": "Закрити"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La información de cumplimiento está a un clic."
+            "value": "La informació de compliment normatiu és a un clic."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o zgodności są dostępne za jednym kliknięciem."
+            "value": "Informace o shodě jsou vzdáleny jedno kliknutí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Compliance-oplysninger er ét klik væk."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Οι πληροφορίες συμμόρφωσης απέχουν ένα κλικ."
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Vaatimustenmukaisuustiedot ovat yhden napsautuksen päässä."
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "פרטי התאימות במרחק לחיצה אחת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "अनुपालन जानकारी एक क्लिक दूर है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Informacije o usklađenosti su jedan klik daleko."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "A megfelelőségi információ egy kattintásra van."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informasi kepatuhan hanya berjarak satu klik saja."
+            "value": "Maklumat pematuhan hanya satu klik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Samsvar informasjon er ett klikk unna."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As informações de conformidade estão a um clique de distância."
+            "value": "As informações de conformidade estão a um clique."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le informazioni sulla conformità sono a portata di clic."
+            "value": "Informațiile de conformitate sunt la un clic distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o zgodności są dostępne za jednym kliknięciem."
+            "value": "Informácie o zhode sú vzdialené jedno kliknutie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compliance information is one click away."
+            "value": "Efterlevnadsinformation är ett klick bort."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Информация о соответствии находится на расстоянии одного клика."
+            "value": "Інформація про відповідність — за один клік."
           }
         }
       }
@@ -1054,79 +1054,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crear"
+            "value": "Crea"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvořit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Δημιουργία"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Luo"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "צור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "बनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Stvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Létrehozás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat"
+            "value": "Cipta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opprett"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea"
+            "value": "Creează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Skapa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создать"
+            "value": "Створити"
           }
         }
       }
@@ -1518,37 +1518,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El texto de licencia de cada componente está disponible."
+            "value": "El text de la llicència de cada component està disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępny jest tekst licencji każdego komponentu."
+            "value": "Text licence každé komponenty je k dispozici."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Hver komponents licenstekst er tilgængelig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Το κείμενο άδειας κάθε στοιχείου είναι διαθέσιμο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El texto de licencia de cada componente está disponible."
+            "value": "El texto de la licencia de cada componente está disponible."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Jokaisen komponentin lisenssiteksti on saatavilla."
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "טקסט הרישיון של כל רכיב זמין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "प्रत्येक घटक का लाइसेंस टेक्स्ट उपलब्ध है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Tekst licence svake komponente dostupan je."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Minden komponens licencszövege elérhető."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Teks lisensi setiap komponen tersedia."
+            "value": "Teks lesen setiap komponen tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Hver komponents lisens tekst er tilgjengelig."
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È disponibile il testo della licenza di ciascun componente."
+            "value": "Textul licenței fiecărei componente este disponibil."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępny jest tekst licencji każdego komponentu."
+            "value": "Text licencie každého komponentu je k dispozícii."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Each component's license text is available."
+            "value": "Varje komponents licenstext är tillgänglig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текст лицензии каждого компонента доступен."
+            "value": "Текст ліцензії кожного компонента доступний."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada dependencia se acredita con sus términos de licencia."
+            "value": "Cada dependència és acreditada amb els seus termes de llicència."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każdej zależności przypisane są warunki licencji."
+            "value": "Každá závislost je uvedena s podmínkami své licence."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Hver afhængighed krediteres med sine licensvilkår."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Κάθε εξάρτηση πιστώνεται με τους όρους άδειάς της."
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Jokainen riippuvuus mainitaan lisenssiehtoineen."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "כל תלות מזוכה עם תנאי הרישיון שלה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "प्रत्येक निर्भरता को उसके लाइसेंस शर्तों के साथ श्रेय दिया जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Svaka ovisnost navedena je s uvjetima svoje licence."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Minden függőség feltüntetésre kerül a licencfeltételeivel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setiap ketergantungan dikreditkan dengan persyaratan lisensinya."
+            "value": "Setiap kebergantungan diberi penghargaan dengan terma lesennya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Hver avhengighet krediteres med sine lisensvilkår."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada dependência é creditada com seus termos de licença."
+            "value": "Cada dependência é creditada com os seus termos de licença."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ad ogni dipendenza vengono accreditati i relativi termini di licenza."
+            "value": "Fiecare dependență este creditată cu termenii licenței sale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każdej zależności przypisane są warunki licencji."
+            "value": "Každá závislosť je uvedená s podmienkami svojej licencie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every dependency is credited with its license terms."
+            "value": "Varje beroende krediteras med sina licensvillkor."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каждой зависимости соответствуют условия лицензии."
+            "value": "Кожна залежність згадується з умовами її ліцензії."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2012,49 +2012,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En la app"
+            "value": "A l'app"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W aplikacji"
+            "value": "V aplikaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "I appen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "Εντός εφαρμογής"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "Sovelluksessa"
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "בתוך האפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "ऐप में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "U aplikaciji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "Az alkalmazásban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dalam aplikasi"
+            "value": "Dalam apl"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "I appen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "No aplicativo"
+            "value": "Na app"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nell'app"
+            "value": "În aplicație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W aplikacji"
+            "value": "V aplikácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In-app"
+            "value": "I appen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В приложении"
+            "value": "У застосунку"
           }
         }
       }
@@ -2452,7 +2452,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENCJA"
+            "value": "LICENSE"
           }
         },
         "da": {
@@ -2512,7 +2512,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "LISENSI"
+            "value": "LICENSE"
           }
         },
         "nb": {
@@ -2524,19 +2524,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENÇA"
+            "value": "LICENSE"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENZA"
+            "value": "LICENSE"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENCJA"
+            "value": "LICENSE"
           }
         },
         "sv": {
@@ -2548,7 +2548,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ЛИЦЕНЗИЯ"
+            "value": "LICENSE"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE no encontrado; haz clic para crearlo"
+            "value": "No s'ha trobat LICENSE, fes clic per crear-lo"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono LICENCJI. Kliknij, aby utworzyć"
+            "value": "LICENSE nenalezena, klikněte pro vytvoření"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE blev ikke fundet, klik for at oprette"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "Το LICENSE δεν βρέθηκε, κάντε κλικ για δημιουργία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE no encontrado; haz clic para crearlo"
+            "value": "LICENSE no encontrado, haz clic para crearlo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE-tiedostoa ei löytynyt, luo napsauttamalla"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE לא נמצא, לחץ ליצירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE नहीं मिला, बनाने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE nije pronađen, klikni za stvaranje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE nem található, kattintson a létrehozáshoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "LISENSI tidak ditemukan, klik untuk membuat"
+            "value": "LICENSE tidak ditemui, klik untuk cipta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE ble ikke funnet, klikk for å opprette"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENÇA não encontrada, clique para criar"
+            "value": "LICENSE não encontrado, clica para criar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENZA non trovata, fare clic per creare"
+            "value": "LICENSE negăsit, fă clic pentru a-l crea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono LICENCJI. Kliknij, aby utworzyć"
+            "value": "LICENSE sa nenašiel, kliknite na vytvorenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LICENSE not found, click to create"
+            "value": "LICENSE hittades inte, klicka för att skapa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ЛИЦЕНЗИЯ не найдена, нажмите, чтобы создать"
+            "value": "LICENSE не знайдено, натисніть, щоб створити"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencia"
+            "value": "Llicència"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencja"
+            "value": "Licence"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Licens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Άδεια"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Lisenssi"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "רישיון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "लाइसेंस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Licenca"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Licenc"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lisensi"
+            "value": "Lesen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Lisens"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licenza"
+            "value": "Licență"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencja"
+            "value": "Licencia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "License"
+            "value": "Licens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Лицензия"
+            "value": "Ліцензія"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencias transparentes, para GitOK y tus proyectos."
+            "value": "Llicències transparents, per a GitOK i els teus projectes."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyste licencjonowanie dla GitOK i Twoich projektów."
+            "value": "Licencování transparentně, pro GitOK i vaše projekty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Licensering gjort gennemsigtig, for GitOK og dine projekter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Αδειοδότηση με διαφάνεια, για το GitOK και τα έργα σας."
           }
         },
         "es-419": {
@@ -3172,79 +3172,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Lisensointi tehty läpinäkyväksi, GitOKille ja projekteillesi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Des licences transparentes, pour GitOK et vos projets."
+            "value": "Licences transparentes, pour GitOK et vos projets."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "רישוי שקוף, עבור GitOK והפרויקטים שלך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "GitOK और आपके प्रोजेक्ट के लिए लाइसेंसिंग पारदर्शी बनाई गई।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Licenciranje učinjeno transparentnim, za GitOK i tvoje projekte."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Átlátható licencelés a GitOK-hoz és a projektjeihez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemberian lisensi dibuat transparan, untuk GitOK dan proyek Anda."
+            "value": "Pelesenan dijadikan telus, untuk GitOK dan projek anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Lisensiering gjort gjennomsiktig, for GitOK og prosjektene dine."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licenciamento transparente para o GitOK e seus projetos."
+            "value": "Licenciamento tornado transparente, para o GitOK e os teus projetos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le licenze diventano trasparenti, per GitOK e i tuoi progetti."
+            "value": "Licențierea făcută transparentă, pentru GitOK și proiectele tale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyste licencjonowanie dla GitOK i Twoich projektów."
+            "value": "Licencovanie transparentné, pre GitOK aj vaše projekty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licensing made transparent, for GitOK and your projects."
+            "value": "Licensiering gjord transparent, för GitOK och dina projekt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Лицензирование стало прозрачным для GitOK и ваших проектов."
+            "value": "Ліцензування зроблено прозорим для GitOK і ваших проєктів."
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código abierto"
+            "value": "Codi obert"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarte źródło"
+            "value": "Open source"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Open source"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Ανοιχτός κώδικας"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Avoin lähdekoodi"
           }
         },
         "fr-CA": {
@@ -3416,25 +3416,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "קוד פתוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "ओपन सोर्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Otvoreni kod"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Nyílt forráskód"
           }
         },
         "ms": {
@@ -3446,7 +3446,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Åpen kildekode"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Open source"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarte źródło"
+            "value": "Open source"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Source"
+            "value": "Öppen källkod"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытый исходный код"
+            "value": "Відкритий код"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir licencias"
+            "value": "Obre les llicències"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencje otwarte"
+            "value": "Otevřít licence"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Åbn licenser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Άνοιγμα αδειών"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Avaa lisenssit"
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "פתח רישיונות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "लाइसेंस खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Otvori licence"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Licencek megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lisensi terbuka"
+            "value": "Buka lesen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Åpne lisenser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licenças abertas"
+            "value": "Abrir licenças"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licenze aperte"
+            "value": "Deschide licențele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencje otwarte"
+            "value": "Otvoriť licencie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open licenses"
+            "value": "Öppna licenser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытые лицензии"
+            "value": "Відкрити ліцензії"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencia del proyecto"
+            "value": "Llicència del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencja na projekt"
+            "value": "Licence projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Projektlicens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Άδεια έργου"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Projektin lisenssi"
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "רישיון הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "प्रोजेक्ट लाइसेंस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Licenca projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Projektlicenc"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lisensi Proyek"
+            "value": "Lesen Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Prosjektlisens"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licença do Projeto"
+            "value": "Licença do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licenza di progetto"
+            "value": "Licența proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Licencja na projekt"
+            "value": "Licencia projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project License"
+            "value": "Projektlicens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Лицензия проекта"
+            "value": "Ліцензія проєкту"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lee la licencia de GitOK y los avisos de código abierto en la app."
+            "value": "Llegeix la llicència de GitOK i els avisos de codi obert dins l'app."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj informacje o licencji GitOK i o otwartym kodzie źródłowym w aplikacji."
+            "value": "Přečtěte si licenci GitOK a oznámení o open-source přímo v aplikaci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Læs GitOK's licens og open source-meddelelser i appen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Διαβάστε την άδεια του GitOK και τις σημειώσεις ανοιχτού κώδικα εντός της εφαρμογής."
           }
         },
         "es-419": {
@@ -4100,79 +4100,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Lue GitOKin lisenssi ja avoimen lähdekoodin ilmoitukset sovelluksessa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lisez la licence de GitOK et les mentions open source dans l'app."
+            "value": "Lisez la licence de GitOK et les mentions open-source dans l'app."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "קרא את הרישיון וההערות על קוד פתוח של GitOK בתוך האפליקציה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "ऐप के अंदर GitOK का लाइसेंस और ओपन-सोर्स सूचनाएँ पढ़ें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Pročitaj licencu GitOK-a i obavijesti o otvorenom kodu u aplikaciji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Olvassa el a GitOK licencét és nyílt forráskódú közleményeit az alkalmazásban."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baca lisensi GitOK dan pemberitahuan sumber terbuka dalam aplikasi."
+            "value": "Baca lesen GitOK dan notis sumber terbuka dalam apl."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Les GitOKs lisens og åpen kildekode-merknader i appen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leia a licença do GitOK e os avisos de código aberto no aplicativo."
+            "value": "Lê a licença do GitOK e os avisos de código aberto na app."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggi la licenza di GitOK e gli avvisi open source nell'app."
+            "value": "Citește licența GitOK și mențiunile open-source din aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj informacje o licencji GitOK i o otwartym kodzie źródłowym w aplikacji."
+            "value": "Prečítajte si licenciu GitOK a oznámenia o open-source priamo v aplikácii."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read GitOK's license and open-source notices in-app."
+            "value": "Läs GitOK:s licens och öppen källkod-meddelanden i appen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прочтите лицензию GitOK и уведомления об открытом исходном коде в приложении."
+            "value": "Прочитайте ліцензію GitOK і повідомлення про відкритий код у застосунку."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leer términos"
+            "value": "Llegeix els termes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj warunki"
+            "value": "Číst podmínky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Læs vilkår"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Ανάγνωση όρων"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Lue ehdot"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "קרא תנאים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "शर्तें पढ़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Pročitaj uvjete"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Feltételek olvasása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baca ketentuan"
+            "value": "Baca terma"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Les vilkår"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leia os termos"
+            "value": "Ler termos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggi i termini"
+            "value": "Citește termenii"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj warunki"
+            "value": "Čítať podmienky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read terms"
+            "value": "Läs villkor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Читать условия"
+            "value": "Прочитати умови"
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantente informado"
+            "value": "Mantén-te informat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bądź na bieżąco"
+            "value": "Zůstat informován"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Hold dig informeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Μείνετε ενημερωμένοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantente informado"
+            "value": "Mantenerte informado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Pysy tiedotettuna"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restez informé"
+            "value": "Rester informé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "הישאר מעודכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "सूचित रहें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Ostani informiran"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Maradjon tájékozott"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tetap terinformasi"
+            "value": "Kekal dimaklumkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Hold deg informert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenha-se informado"
+            "value": "Manter informado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimani informato"
+            "value": "Rămâi informat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bądź na bieżąco"
+            "value": "Zostať informovaný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay informed"
+            "value": "Håll dig informerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Будьте в курсе"
+            "value": "Будьте поінформовані"
           }
         }
       }
@@ -4766,67 +4766,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Créditos de terceros"
+            "value": "Crèdit de tercers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kredyt strony trzeciej"
+            "value": "Uznání třetích stran"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Tredjepartskreditering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Πίστωση τρίτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Créditos de terceros"
+            "value": "Crédito de terceros"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Kolmannen osapuolen krediitti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crédits tiers"
+            "value": "Crédit tiers"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "קרדיט צד שלישי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "तृतीय-पक्ष श्रेय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Zasluga trećih strana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Harmadik féltől származó kredit"
           }
         },
         "ms": {
@@ -4838,37 +4838,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Tredjepartskreditering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crédito de Terceiros"
+            "value": "Crédito de terceiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Credito di terzi"
+            "value": "Credit terț"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kredyt strony trzeciej"
+            "value": "Uznanie tretích strán"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Third-Party Credit"
+            "value": "Tredjepartskredit"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сторонний кредит"
+            "value": "Подяка третім сторонам"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparencia"
+            "value": "Transparència"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzystość"
+            "value": "Průhlednost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Gennemsigtighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Διαφάνεια"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Läpinäkyvyys"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "שקיפות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "पारदर्शिता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Prozirnost"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Átlátszóság"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparansi"
+            "value": "Ketelusan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Gjennomsiktighet"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasparenza"
+            "value": "Transparență"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzystość"
+            "value": "Priehľadnosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transparency"
+            "value": "Transparens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прозрачность"
+            "value": "Прозорість"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las actualizaciones mantienen la atribución al día."
+            "value": "Les actualitzacions mantenen l'atribució al dia."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacje zapewniają aktualność przypisania."
+            "value": "Aktualizace udržují autorství aktuální."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Opdateringer holder tilskrivelsen ajour."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Οι ενημερώσεις διατηρούν την απόδοση επίκαιρη."
           }
         },
         "es-419": {
@@ -5260,49 +5260,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Päivitykset pitävät kreditoinnin ajan tasalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les mises à jour tiennent l'attribution à jour."
+            "value": "Les mises à jour maintiennent l'attribution à jour."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "עדכונים שומרים על הייחוס מעודכן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "अपडेट श्रेय को अद्यतित रखते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Ažuriranja drže atribuciju ažurnom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "A frissítések naprakészen tartják a szerzőséget."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan menjaga atribusi tetap terkini."
+            "value": "Kemas kini memastikan atribusi sentiasa terkini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Oppdateringer holder tilskrivningen oppdatert."
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gli aggiornamenti mantengono aggiornata l'attribuzione."
+            "value": "Actualizările păstrează atribuirea la curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacje zapewniają aktualność przypisania."
+            "value": "Aktualizácie udržiavajú autorstvo aktuálne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates keep attribution current."
+            "value": "Uppdateringar håller tillskrivningen aktuell."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновления поддерживают актуальность атрибуции."
+            "value": "Оновлення підтримують авторство в актуальному стані."
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver LICENSE"
+            "value": "Mostra la LICENSE"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz LICENCJĘ"
+            "value": "Zobrazit LICENSE"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Vis LICENSE"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Προβολή LICENSE"
           }
         },
         "es-419": {
@@ -5492,79 +5492,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Näytä LICENSE"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voir LICENSE"
+            "value": "Voir la LICENSE"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "הצג LICENSE"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "LICENSE देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Prikaži LICENSE"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "LICENSE megtekintése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat LISENSI"
+            "value": "Lihat LICENSE"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Vis LICENSE"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver LICENÇA"
+            "value": "Ver LICENSE"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza LICENZA"
+            "value": "Vezi LICENSE"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz LICENCJĘ"
+            "value": "Zobraziť LICENSE"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View LICENSE"
+            "value": "Visa LICENSE"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Посмотреть ЛИЦЕНЗИЮ"
+            "value": "Показати LICENSE"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "atribución"
+            "value": "atribució"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "przypisanie"
+            "value": "autorství"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "tilskrivning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "απόδοση"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "kreditointi"
           }
         },
         "fr-CA": {
@@ -5736,25 +5736,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "ייחוס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "श्रेय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "atribucija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "szerzőség"
           }
         },
         "ms": {
@@ -5766,7 +5766,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "tilskrivning"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribuzione"
+            "value": "atribuire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "przypisanie"
+            "value": "autorstvo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "attribution"
+            "value": "tillskrivning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "атрибуция"
+            "value": "авторство"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "lugar para leer"
+            "value": "lloc per llegir"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "miejsce do czytania"
+            "value": "místo pro čtení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "sted at læse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "μέρος για ανάγνωση"
           }
         },
         "es-419": {
@@ -5956,37 +5956,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "paikka lukea"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "lieu de lecture"
+            "value": "endroit pour lire"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "מקום לקרוא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "पढ़ने का स्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "mjesto za čitanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "hely az olvasáshoz"
           }
         },
         "ms": {
@@ -5998,37 +5998,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "sted for å lese"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "lugar para ler"
+            "value": "local para ler"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "posto dove leggere"
+            "value": "loc pentru citit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "miejsce do czytania"
+            "value": "miesto na čítanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to read"
+            "value": "plats att läsa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "место для чтения"
+            "value": "місце для читання"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver o crear el archivo LICENSE"
+            "value": "Mostra o crea el fitxer LICENSE"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl lub utwórz plik LICENSE"
+            "value": "Zobrazit nebo vytvořit soubor LICENSE"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Vis eller opret LICENSE-filen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Προβολή ή δημιουργία του αρχείου LICENSE"
           }
         },
         "es-419": {
@@ -6188,79 +6188,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Näytä tai luo LICENSE-tiedosto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher ou créer le fichier LICENSE"
+            "value": "Voir ou créer le fichier LICENSE"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "הצג או צור את קובץ LICENSE"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "LICENSE फ़ाइल देखें या बनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Prikaži ili stvori datoteku LICENSE"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "A LICENSE fájl megtekintése vagy létrehozása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat atau buat file LISENSI"
+            "value": "Lihat atau cipta fail LICENSE"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Vis eller opprett LICENSE-filen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualize ou crie o arquivo LICENSE"
+            "value": "Ver ou criar o ficheiro LICENSE"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza o crea il file LICENZA"
+            "value": "Vezi sau creează fișierul LICENSE"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl lub utwórz plik LICENSE"
+            "value": "Zobraziť alebo vytvoriť súbor LICENSE"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View or create the LICENSE file"
+            "value": "Visa eller skapa LICENSE-filen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите или создайте файл ЛИЦЕНЗИИ"
+            "value": "Показати або створити файл LICENSE"
           }
         }
       }

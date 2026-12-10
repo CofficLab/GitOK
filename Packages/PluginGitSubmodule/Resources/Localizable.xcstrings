@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configurados"
+            "value": "%ld configurats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld skonfigurowany"
+            "value": "%ld nakonfigurováno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld konfigureret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld διαμορφωμένα"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld määritetty"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld מוגדרים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld कॉन्फ़िगर किए गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld konfigurirano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld beállítva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld dikonfigurasi"
+            "value": "%ld dikonfigurasikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld konfigurert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configurado"
+            "value": "%ld configurados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configurato"
+            "value": "%ld configurate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld skonfigurowany"
+            "value": "%ld nakonfigurovaných"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld configured"
+            "value": "%ld konfigurerade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld настроен"
+            "value": "%ld налаштовано"
           }
         }
       }
@@ -358,67 +358,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submódulos"
+            "value": "%ld submòdul(s)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld podmoduły"
+            "value": "%ld submodulů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld undermodul(er)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld υπομονάδες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submódulos"
+            "value": "%ld submódulo(s)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld alimoduuli(a)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld sous-modules"
+            "value": "%ld sous-module(s)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld מודולים משניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld सबमॉड्यूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld podmodula"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld almodul"
           }
         },
         "ms": {
@@ -430,37 +430,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld undermodul(er)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submódulo(s)"
+            "value": "%ld submódulos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld sottomodulo/i"
+            "value": "%ld submodule"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld podmoduły"
+            "value": "%ld podmodulov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld submodule(s)"
+            "value": "%ld undermoduler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld подмодулей"
+            "value": "%ld підмодулів"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se añade un submódulo al índice y a .gitmodules."
+            "value": "S'afegeix un submòdul a l'índex i a .gitmodules."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do indeksu i .gitmodules dodawany jest podmoduł."
+            "value": "Submodul se přidá do indexu a .gitmodules."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "Et undermodul føjes til indekset og .gitmodules."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "Προστίθεται μια υπομονάδα στο ευρετήριο και στο .gitmodules."
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "Alimoduuli lisätään indeksiin ja .gitmodules-tiedostoon."
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "מודול משנה מתווסף לאינדקס ול-.gitmodules."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "इंडेक्स और .gitmodules में एक सबमॉड्यूल जोड़ा जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "Podmodul se dodaje u indeks i .gitmodules."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "Almodul kerül az indexbe és a .gitmodules fájlba."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodul ditambahkan ke indeks dan .gitmodules."
+            "value": "Submodul ditambah ke indeks dan .gitmodules."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "En undermodul legges til i indeksen og .gitmodules."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um submódulo é adicionado ao índice e .gitmodules."
+            "value": "É adicionado um submódulo ao índice e ao .gitmodules."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un sottomodulo viene aggiunto all'indice e a .gitmodules."
+            "value": "Se adaugă un submodul în index și în .gitmodules."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do indeksu i .gitmodules dodawany jest podmoduł."
+            "value": "Podmodul sa pridá do indexu a .gitmodules."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A submodule is added to the index and .gitmodules."
+            "value": "En undermodul läggs till i indexet och .gitmodules."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В индекс и .gitmodules добавляется подмодуль."
+            "value": "Підмодуль додається до індексу та .gitmodules."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir submódulo"
+            "value": "Afegeix submòdul"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj podmoduł"
+            "value": "Přidat submodul"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Tilføj undermodul"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Προσθήκη υπομονάδας"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Lisää alimoduuli"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "הוסף מודול משנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "सबमॉड्यूल जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Dodaj podmodul"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Almodul hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Submodul"
+            "value": "Tambah Submodul"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Legg til undermodul"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi sottomodulo"
+            "value": "Adaugă submodul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj podmoduł"
+            "value": "Pridať podmodul"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Submodule"
+            "value": "Lägg till undermodul"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить подмодуль"
+            "value": "Додати підмодуль"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los commits fijan el submódulo; las actualizaciones lo avanzan."
+            "value": "Els commits fixen el submòdul; les actualitzacions l'avança."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdza przypinanie podmodułu; aktualizacje posuwają go do przodu."
+            "value": "Commity připnou podmodul; aktualizace jej posunou vpřed."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Commits fastholder undermodulet; opdateringer flytter det fremad."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Τα commit κλειδώνουν το υπομοντέλο· οι ενημερώσεις το προωθούν."
           }
         },
         "es-419": {
@@ -1316,79 +1316,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Commitit kiinnittävät alimoduulin; päivitykset siirtävät sitä eteenpäin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les commits épinglent le sous-module ; les mises à jour le font avancer."
+            "value": "Les commits figent le sous-module ; les mises à jour l'avancent."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "הקומיטים מצמידים את מודול המשנה; עדכונים מקדמים אותו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "कमिट सबमॉड्यूल को पिन करते हैं; अपडेट उसे आगे बढ़ाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Commitovi prikvačuju podmodul; ažuriranja ga pomiču naprijed."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "A commitok rögzítik az almodult; a frissítések előremozdítják."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Melakukan pin pada submodul; pembaruan memajukannya."
+            "value": "Komit menyematkan submodul; kemas kini menggerakkannya ke hadapan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Commits fester undermodulen; oppdateringer flytter den fremover."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os commits fixam o submódulo; as atualizações o levam adiante."
+            "value": "Os commits fixam o submódulo; as atualizações avançam-no."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esegue il pin del sottomodulo; gli aggiornamenti lo spostano avanti."
+            "value": "Commit-urile fixează submodulul; actualizările îl avansează."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdza przypinanie podmodułu; aktualizacje posuwają go do przodu."
+            "value": "Commity pripnú podmodul; aktualizácie ho posunú vpred."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits pin the submodule; updates move it forward."
+            "value": "Committar fäster undermodulen; uppdateringar flyttar den framåt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фиксирует закрепление подмодуля; обновления продвигают его вперед."
+            "value": "Коміти закріплюють підмодуль; оновлення просувають його вперед."
           }
         }
       }
@@ -1518,79 +1518,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -1780,49 +1780,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inicializar"
+            "value": "Inicialitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zainicjuj"
+            "value": "Inicializovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initialiser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Αρχικοποίηση"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Alusta"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "אתחל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "प्रारंभ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicijaliziraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicializálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inisialisasi"
+            "value": "Mulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initialiser"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizializza"
+            "value": "Inițializează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zainicjuj"
+            "value": "Inicializovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Инициализировать"
+            "value": "Ініціалізувати"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anida un repositorio externo en cualquier ruta."
+            "value": "Encasta un repositori extern a qualsevol camí."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieźdź zewnętrzne repozytorium w dowolnej ścieżce."
+            "value": "Vneste externí úložiště na libovolnou cestu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Indlejr et eksternt lager på enhver sti."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Ενσωματώστε ένα εξωτερικό αποθετήριο σε οποιαδήποτε διαδρομή."
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Sisäkkäinen ulkoinen tietovarasto mihin tahansa polkuun."
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "קנן מאגר חיצוני בכל נתיב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "किसी भी पथ पर बाह्य रिपॉज़िटरी नेस्ट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "UgniJezdi vanjsko spremište na bilo kojoj putanji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Ágyazzon be egy külső tárhelyet bármilyen útvonalon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempatkan repositori eksternal di jalur mana pun."
+            "value": "Sarang repositori luaran pada mana-mana laluan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Bygg inn et eksternt lager på en hvilken som helst sti."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aninhe um repositório externo em qualquer caminho."
+            "value": "Aninha um repositório externo em qualquer caminho."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nidifica un repository esterno in qualsiasi percorso."
+            "value": "Imbrică un depozit extern la orice cale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieźdź zewnętrzne repozytorium w dowolnej ścieżce."
+            "value": "Vnorenie externého úložiska na ľubovoľnú cestu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nest an external repository at any path."
+            "value": "Bädda in en extern lagringsplats på valfri sökväg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложите внешний репозиторий по любому пути."
+            "value": "Вкладіть зовнішнє сховище за будь-яким шляхом."
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositorios anidados, gestionados con cuidado."
+            "value": "Repositoris niuats, gestionats amb cura."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone repozytoria, zarządzane ostrożnie."
+            "value": "Vnořená úložiště spravovaná s péčí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Indlejrede lagre, administreret med omhu."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Ενσωματωμένα αποθετήρια, διαχειριζόμενα με φροντίδα."
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Sisäkkäiset tietovarastot, huolellisesti hallinnoituna."
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "מאגרים מקוננים, מנוהלים בקפידה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "नेस्टेड रिपॉज़िटरी, सावधानी से प्रबंधित।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Ugniježđena spremišta, pažljivo vođena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Beágyazott tárhelyek, gondosan kezelve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori bersarang, dikelola dengan hati-hati."
+            "value": "Repositori bersarang, diurus dengan teliti."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Innebygde lagre, administrert med omhu."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositórios aninhados, gerenciados com cuidado."
+            "value": "Repositórios aninhados, geridos com cuidado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository nidificati, gestiti con cura."
+            "value": "Depozite imbricate, gestionate cu grijă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone repozytoria, zarządzane ostrożnie."
+            "value": "Vnorené úložiská, spravované s rozvahou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nested repositories, managed with care."
+            "value": "Inbäddade lagringsplatser, hanterade med omsorg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложенные репозитории, управление которыми осуществляется с осторожностью."
+            "value": "Вкладені сховища, якими керують дбайливо."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin submódulos"
+            "value": "Sense submòduls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak podmodułów"
+            "value": "Žádné podmoduly"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Ingen undermoduler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Χωρίς υπομοντούλ"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Ei alimoduuleita"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "אין מודולי משנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "कोई सबमॉड्यूल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Nema podmodula"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Nincsenek almodulok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada submodul"
+            "value": "Tiada submodul"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Ingen undermoduler"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun sottomodulo"
+            "value": "Niciun submodul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak podmodułów"
+            "value": "Žiadne podmoduly"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules"
+            "value": "Inga undermoduler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет подмодулей"
+            "value": "Немає підмодулів"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay submódulos configurados"
+            "value": "No hi ha submòduls configurats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano żadnych podmodułów"
+            "value": "Nejsou nakonfigurovány žádné podmoduly"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Ingen undermoduler konfigureret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Δεν έχει διαμορφωθεί κανένα υπομοντούλ"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Alimoduuleita ei ole määritetty"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "לא הוגדרו מודולי משנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "कोई सबमॉड्यूल कॉन्फ़िगर नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Nije konfiguriran nijedan podmodul"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Nincs beállítva almodul"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada submodul yang dikonfigurasi"
+            "value": "Tiada submodul dikonfigurasikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Ingen undermoduler konfigurert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum submódulo configurado"
+            "value": "Não há submódulos configurados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun sottomodulo configurato"
+            "value": "Nu există submodule configurate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano żadnych podmodułów"
+            "value": "Nie sú nakonfigurované žiadne podmoduly"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No submodules configured"
+            "value": "Inga undermoduler konfigurerade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подмодули не настроены"
+            "value": "Підмодулі не налаштовано"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trae los submódulos registrados al commit registrado."
+            "value": "Estira els submòduls registrats fins al commit registrat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pociągnij zarejestrowane podmoduły do zarejestrowanego zatwierdzenia."
+            "value": "Stáhněte registrované submoduly na zaznamenaný commit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Træk registrerede undermoduler til den registrerede commit."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Τραβήξτε τα καταχωρισμένα υπο-μονάδια στο καταγεγραμμένο commit."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trae los submódulos registrados al commit registrado."
+            "value": "Trae los submódulos registrados hasta el commit registrado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Vedä rekisteröidyt alimoduulit tallennettuun committiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Récupère les sous-modules enregistrés au commit enregistré."
+            "value": "Tirez les sous-modules enregistrés vers le commit enregistré."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "משוך תת-מודולים רשומים לקומיט הרשום."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "पंजीकृत सबमॉड्यूल को रिकॉर्ड किए गए कमिट पर खींचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Povuci registrirane podmodule na zabilježeni commit."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Húzza a regisztrált almodulokat a rögzített commitra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarik submodul terdaftar ke komit yang direkam."
+            "value": "Tarik submodul berdaftar ke komit yang direkodkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Trekk registrerte undermoduler til den registrerte commiten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extraia os submódulos registrados para o commit registrado."
+            "value": "Puxa os submódulos registados para o commit registado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estrarre i sottomoduli registrati nel commit registrato."
+            "value": "Trage submodulele înregistrate la commit-ul înregistrat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pociągnij zarejestrowane podmoduły do zarejestrowanego zatwierdzenia."
+            "value": "Potiahnite registrované podmoduly na zaznamenaný commit."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pull registered submodules to the recorded commit."
+            "value": "Dra registrerade undermoduler till den registrerade commiten."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перенесите зарегистрированные подмодули в записанный коммит."
+            "value": "Підтягніть зареєстровані підмодулі до записаного коміту."
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registrar"
+            "value": "Registra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarejestruj się"
+            "value": "Registrovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Registrér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Καταχώριση"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Rekisteröi"
           }
         },
         "fr-CA": {
@@ -3416,25 +3416,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "רשום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "पंजीकृत करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Registriraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Regisztrálás"
           }
         },
         "ms": {
@@ -3446,37 +3446,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Registrer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cadastre-se"
+            "value": "Registar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registrati"
+            "value": "Înregistrează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarejestruj się"
+            "value": "Registrovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Register"
+            "value": "Registrera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зарегистрироваться"
+            "value": "Зареєструвати"
           }
         }
       }
@@ -3606,37 +3606,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ve qué submódulos están desactualizados o con cambios."
+            "value": "Consulta quins submòduls estan desactualitzats o bruts."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz, które podmoduły są nieaktualne lub brudne."
+            "value": "Podívejte se, které submoduly jsou zastaralé nebo změněné."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Se hvilke undermoduler der er forældede eller beskidte."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Δείτε ποια υπο-μονάδια είναι παρωχημένα ή τροποποιημένα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ve qué submódulos están desactualizados o con cambios."
+            "value": "Consulta qué submódulos están desactualizados o sucios."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Näe, mitkä alimoduulit ovat vanhentuneita tai likaisia."
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "ראה אילו תת-מודולים מיושנים או מזוהמים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "देखें कि कौन-से सबमॉड्यूल पुराने या गंदे हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Vidi koji su podmoduli zastarjeli ili prljavi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Lássa, mely almodulok elavultak vagy piszkosak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat submodul mana yang kedaluwarsa atau kotor."
+            "value": "Lihat submodul mana yang lapuk atau kotor."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Se hvilke undermoduler som er utdaterte eller skitne."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veja quais submódulos estão desatualizados ou sujos."
+            "value": "Vê que submódulos estão desatualizados ou sujos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scopri quali sottomoduli non sono aggiornati o sono sporchi."
+            "value": "Vezi care submodule sunt învechite sau murdare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz, które podmoduły są nieaktualne lub brudne."
+            "value": "Pozrite sa, ktoré podmoduly sú zastarané alebo znečistené."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "See which submodules are out of date or dirty."
+            "value": "Se vilka undermoduler som är inaktuella eller smutsiga."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Посмотрите, какие подмодули устарели или загрязнены."
+            "value": "Перегляньте, які підмодулі застарілі або брудні."
           }
         }
       }
@@ -3838,13 +3838,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado"
+            "value": "Estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan"
+            "value": "Stav"
           }
         },
         "da": {
@@ -3856,7 +3856,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Κατάσταση"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Tila"
           }
         },
         "fr-CA": {
@@ -3880,13 +3880,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "מצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "स्थिति"
           }
         },
         "hr": {
@@ -3898,7 +3898,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Állapot"
           }
         },
         "ms": {
@@ -3922,13 +3922,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato"
+            "value": "Stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan"
+            "value": "Stav"
           }
         },
         "sv": {
@@ -3940,7 +3940,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус"
+            "value": "Стан"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumen de estado"
+            "value": "Resum d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd stanu"
+            "value": "Přehled stavu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Statusoversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Επισκόπηση κατάστασης"
           }
         },
         "es-419": {
@@ -4100,79 +4100,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Tilayleiskatsaus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vue d'ensemble de l'état"
+            "value": "Aperçu de l'état"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "סקירת מצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "स्थिति अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Pregled statusa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Állapotáttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar Status"
+            "value": "Gambaran Status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Statusoversikt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visão geral do status"
+            "value": "Visão geral do estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica dello stato"
+            "value": "Prezentare generală a stării"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd stanu"
+            "value": "Prehľad stavu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Overview"
+            "value": "Statusöversikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор статуса"
+            "value": "Огляд стану"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submódulo"
+            "value": "Submòdul"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podmoduł"
+            "value": "Submodul"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Undermodul"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Υπο-μονάδα"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Alimoduuli"
           }
         },
         "fr-CA": {
@@ -4344,25 +4344,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "תת-מודול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "सबमॉड्यूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Podmodul"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Almodul"
           }
         },
         "ms": {
@@ -4374,7 +4374,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Undermodul"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sottomodulo"
+            "value": "Submodul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podmoduł"
+            "value": "Podmodul"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodule"
+            "value": "Undermodul"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Субмодуль"
+            "value": "Підмодуль"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submódulos"
+            "value": "Submòduls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podmoduły"
+            "value": "Submoduly"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Undermoduler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Υπο-μονάδες"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Alimoduulit"
           }
         },
         "fr-CA": {
@@ -4576,25 +4576,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "תת-מודולים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "सबमॉड्यूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Podmoduli"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Almodulok"
           }
         },
         "ms": {
@@ -4606,7 +4606,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Undermoduler"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sottomoduli"
+            "value": "Submodule"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podmoduły"
+            "value": "Podmoduly"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Submodules"
+            "value": "Undermoduler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Субмодули"
+            "value": "Підмодулі"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizar y actualizar"
+            "value": "Sincronitza i actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizuj i aktualizuj"
+            "value": "Synchronizovat a aktualizovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Synkroniser og opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Συγχρονισμός και ενημέρωση"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Synkronoi ja päivitä"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "סנכרן ועדכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "सिंक करें और अपडेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Sinkroniziraj i ažuriraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Szinkronizálás és frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sinkronisasi & Perbarui"
+            "value": "Segerak & Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Synkroniser og oppdater"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizza e aggiorna"
+            "value": "Sincronizează și actualizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizuj i aktualizuj"
+            "value": "Synchronizovať a aktualizovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sync & Update"
+            "value": "Synka och uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Синхронизация и обновление"
+            "value": "Синхронізувати й оновити"
           }
         }
       }
@@ -4998,37 +4998,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El repositorio anidado se obtiene a demanda."
+            "value": "El repositori imbricat es descarrega a demanda."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone repozytorium jest pobierane na żądanie."
+            "value": "Vnořené úložiště se stahuje na vyžádání."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Det indlejrede lager hentes efter behov."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Το ένθετο αποθετήριο αντλείται κατ' απαίτηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El repositorio anidado se obtiene a demanda."
+            "value": "El repositorio anidado se descarga bajo demanda."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Sisäkkäinen tietovarasto haetaan tarpeen mukaan."
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "המאגר המקונן נמשך לפי דרישה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "नेस्टेड रिपॉज़िटरी माँग पर प्राप्त की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Ugniježđeno spremište povlači se na zahtjev."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "A beágyazott tárhely igény szerint töltődik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori bersarang diambil berdasarkan permintaan."
+            "value": "Repositori bersarang diambil atas permintaan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Det nestende lageret hentes ved behov."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O repositório aninhado é obtido sob demanda."
+            "value": "O repositório aninhado é obtido a pedido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il repository nidificato viene recuperato su richiesta."
+            "value": "Depozitul imbricat este preluat la cerere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagnieżdżone repozytorium jest pobierane na żądanie."
+            "value": "Vnorené úložisko sa sťahuje na požiadanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The nested repository is fetched on demand."
+            "value": "Den nästlade lagringsplatsen hämtas vid behov."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложенный репозиторий извлекается по требованию."
+            "value": "Вкладений репозиторій отримується за потреби."
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rastrear y actualizar"
+            "value": "Segueix i actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź i aktualizuj"
+            "value": "Sledovat a aktualizovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Spor og opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Παρακολούθηση και ενημέρωση"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Seuraa ja päivitä"
           }
         },
         "fr-CA": {
@@ -5272,37 +5272,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "עקוב ועדכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "ट्रैक करें और अपडेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Prati i ažuriraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Követés és frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lacak & perbarui"
+            "value": "Jejak & kemas kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Spor og oppdater"
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traccia e aggiorna"
+            "value": "Urmărește și actualizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź i aktualizuj"
+            "value": "Sledovať a aktualizovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track & update"
+            "value": "Spåra och uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отслеживать и обновлять"
+            "value": "Відстежувати й оновлювати"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacja"
+            "value": "Aktualizovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Ενημέρωση"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -5504,37 +5504,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "עדכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "अपडेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Ažuriraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan"
+            "value": "Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Actualizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacja"
+            "value": "Aktualizovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para añadir"
+            "value": "clic per afegir"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby dodać"
+            "value": "klikněte pro přidání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klik for at tilføje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "κλικ για προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para añadir"
+            "value": "clic para añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "napsauta lisätäksesi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "cliquer pour ajouter"
+            "value": "cliquez pour ajouter"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "לחץ להוספה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "जोड़ने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klikni za dodavanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "kattintson a hozzáadáshoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "klik untuk menambahkan"
+            "value": "klik untuk tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klikk for å legge til"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique para adicionar"
+            "value": "clicar para adicionar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic per aggiungere"
+            "value": "clic pentru a adăuga"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby dodać"
+            "value": "kliknite na pridanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klicka för att lägga till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нажмите, чтобы добавить"
+            "value": "клацніть, щоб додати"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "control de submódulos"
+            "value": "control de submòduls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "sterowanie podmodułem"
+            "value": "správa podmodulů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "kontrol af undermoduler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "έλεγχος υπομονάδων"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "alimoduulien hallinta"
           }
         },
         "fr-CA": {
@@ -5968,67 +5968,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "שליטת תת-מודולים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "सबमॉड्यूल नियंत्रण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "kontrola podmodula"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "almodul-vezérlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "kontrol submodul"
+            "value": "kawalan submodul"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "kontroll av undermoduler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "controle de submódulo"
+            "value": "controlo de submódulos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "controllo del sottomodulo"
+            "value": "controlul submodulelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "sterowanie podmodułem"
+            "value": "správa podmodulov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "submodule control"
+            "value": "kontroll av undermoduler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "управление субмодулем"
+            "value": "керування підмодулями"
           }
         }
       }
@@ -6158,37 +6158,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado y actualizaciones de submódulos de Git"
+            "value": "Estat i actualitzacions dels submòduls de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status i aktualizacje podmodułu Git"
+            "value": "Stav a aktualizace podmodulů Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Git-undermodulstatus og opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Κατάσταση και ενημερώσεις υπομοντούλ του Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado y actualizaciones de submódulos de Git"
+            "value": "Estado y actualizaciones de los submódulos de Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Gitin alimoduulien tila ja päivitykset"
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "מצב ועדכונים של מודולי משנה של Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Git सबमॉड्यूल स्थिति और अपडेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Status i ažuriranja Git podmodula"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Git-almodulok állapota és frissítései"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status dan pembaruan submodul Git"
+            "value": "Status dan kemas kini submodul Git"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Git-undermodulstatus og oppdateringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status e atualizações do submódulo Git"
+            "value": "Estado e atualizações dos submódulos Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato e aggiornamenti del sottomodulo Git"
+            "value": "Starea și actualizările submodulelor Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status i aktualizacje podmodułu Git"
+            "value": "Stav a aktualizácie podmodulov Gitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git submodule status and updates"
+            "value": "Git-undermodulstatus och uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус и обновления подмодуля Git"
+            "value": "Стан і оновлення підмодулів Git"
           }
         }
       }

@@ -126,13 +126,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Bàner"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sztandar"
+            "value": "Banner"
           }
         },
         "da": {
@@ -144,7 +144,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Πανό"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Banneri"
           }
         },
         "fr-CA": {
@@ -168,31 +168,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "באנר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "बैनर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Natpis"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Szalaghirdetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk"
+            "value": "Sepanduk"
           }
         },
         "nb": {
@@ -204,19 +204,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bandeira"
+            "value": "Banner"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stendardo"
+            "value": "Banner"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sztandar"
+            "value": "Banner"
           }
         },
         "sv": {
@@ -228,7 +228,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннер"
+            "value": "Банер"
           }
         }
       }
@@ -442,7 +442,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Va bene"
+            "value": "Git"
           }
         },
         "sk": {
@@ -460,7 +460,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Гит"
+            "value": "Git"
           }
         }
       }
@@ -590,7 +590,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icono"
+            "value": "Icona"
           }
         },
         "cs": {
@@ -602,13 +602,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Ikon"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Εικονίδιο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Kuvake"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "סמל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "आइकॉन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Ikona"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Ikon"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Ikon"
           }
         },
         "pt-PT": {
@@ -674,7 +674,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icona"
+            "value": "Pictogramă"
           }
         },
         "sk": {
@@ -686,7 +686,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icon"
+            "value": "Ikon"
           }
         },
         "uk": {
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar escena"
+            "value": "Canvia d'escena"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz scenę"
+            "value": "Přepnout scénu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Skift scene"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Αλλαγή σκηνής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar escena"
+            "value": "Cambiar de escena"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Vaihda näkymä"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "החלף סצנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "दृश्य बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Prebaci prizor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Jelenet váltása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti Adegan"
+            "value": "Tukar Babak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Bytt scene"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia scena"
+            "value": "Schimbă scena"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz scenę"
+            "value": "Prepnúť scénu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Scene"
+            "value": "Byt scen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключить сцену"
+            "value": "Перемкнути сцену"
           }
         }
       }

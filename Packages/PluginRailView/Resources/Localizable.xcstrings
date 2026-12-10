@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona el diseño de vista de barra lateral, reemplazando el proveedor predeterminado"
+            "value": "Proporciona el disseny de la vista de barra lateral, substituint el proveïdor predeterminat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia układ widoku szyny, zastępując domyślnego dostawcę"
+            "value": "Poskytuje rozvržení zobrazení postranního panelu a nahrazuje výchozího poskytovatele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Tilbyder skinnevisningslayoutet og erstatter standardudbyderen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Παρέχει τη διάταξη προβολής πλευρικής ράγας, αντικαθιστώντας τον προεπιλεγμένο πάροχο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona el diseño de vista de barra lateral, reemplazando el proveedor predeterminado"
+            "value": "Proporciona el diseño de la vista de barra lateral, sustituyendo al proveedor predeterminado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Tarjoaa sivupalkkinäkymän asettelun korvaten oletustarjoajan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fournit la disposition de vue en rail, en remplacement du fournisseur par défaut"
+            "value": "Fournit la disposition de la vue en rail, en remplacement du fournisseur par défaut"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "מספק את פריסת תצוגת המסילה, ומחליף את הספק המוגדר כברירת מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "रेल व्यू लेआउट प्रदान करता है, डिफ़ॉल्ट प्रदाता को प्रतिस्थापित करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Pruža izgled prikaza tračnice, zamjenjujući zadanog pružatelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "A sávnézet elrendezését biztosítja, lecserélve az alapértelmezett szolgáltatót"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyediakan tata letak tampilan rel, menggantikan penyedia default"
+            "value": "Menyediakan susun atur paparan rel, menggantikan penyedia lalai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Tilbyr skinnevisningslayoutet og erstatter standardleverandøren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornece o layout da vista ferroviária, substituindo o provedor padrão"
+            "value": "Fornece o layout da vista em barra, substituindo o fornecedor predefinido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornisce il layout della vista della rotaia, sostituendo il provider predefinito"
+            "value": "Oferă aspectul vizualizării tip bară laterală, înlocuind furnizorul implicit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia układ widoku szyny, zastępując domyślnego dostawcę"
+            "value": "Poskytuje rozloženie zobrazenia postranného panelu a nahrádza predvoleného poskytovateľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides the rail view layout, replacing the default provider"
+            "value": "Tillhandahåller skenvyns layout och ersätter standardleverantören"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предоставляет макет вида железной дороги, заменяя поставщика по умолчанию."
+            "value": "Надає макет подання бічної панелі, замінюючи типовий постачальник"
           }
         }
       }

@@ -133,7 +133,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld%%"
+            "value": "%lld %%"
           }
         },
         "da": {
@@ -163,7 +163,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld%%"
+            "value": "%lld %%"
           }
         },
         "he": {
@@ -181,7 +181,7 @@
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld%%"
+            "value": "%lld %%"
           }
         },
         "hu": {
@@ -217,7 +217,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld%%"
+            "value": "%lld %%"
           }
         },
         "sv": {
@@ -359,25 +359,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -389,7 +389,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -401,37 +401,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -443,25 +443,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -591,25 +591,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelando"
+            "value": "S'està cancel·lant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulowanie"
+            "value": "Ruší se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Annullerer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Ακύρωση"
           }
         },
         "es-419": {
@@ -621,7 +621,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Peruutetaan"
           }
         },
         "fr-CA": {
@@ -633,25 +633,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "מבטל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "रद्द किया जा रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Otkazivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Megszakítás"
           }
         },
         "ms": {
@@ -663,37 +663,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Avbryter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelando"
+            "value": "A cancelar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annullamento"
+            "value": "Se anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulowanie"
+            "value": "Ruší sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelling"
+            "value": "Avbryter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасування"
           }
         }
       }
@@ -823,25 +823,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonación cancelada"
+            "value": "Clonació cancel·lada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klon anulowany"
+            "value": "Klonování zrušeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Klon annulleret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Η κλωνοποίηση ακυρώθηκε"
           }
         },
         "es-419": {
@@ -853,7 +853,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Kloonaus peruutettu"
           }
         },
         "fr-CA": {
@@ -865,25 +865,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "השכפול בוטל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "क्लोन रद्द किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Kloniranje otkazano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Klónozás megszakítva"
           }
         },
         "ms": {
@@ -895,37 +895,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Klon avbrutt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelado"
+            "value": "Clonagem cancelada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonazione annullata"
+            "value": "Clonare anulată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klon anulowany"
+            "value": "Klonovanie zrušené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone cancelled"
+            "value": "Kloning avbruten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Клонирование отменено"
+            "value": "Клонування скасовано"
           }
         }
       }
@@ -1055,25 +1055,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonación completada"
+            "value": "Clonació completada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klonowanie zakończone"
+            "value": "Klonování dokončeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Klon fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Η κλωνοποίηση ολοκληρώθηκε"
           }
         },
         "es-419": {
@@ -1085,7 +1085,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Kloonaus valmis"
           }
         },
         "fr-CA": {
@@ -1097,25 +1097,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "השכפול הושלם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "क्लोन पूर्ण हुआ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Kloniranje dovršeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Klónozás befejezve"
           }
         },
         "ms": {
@@ -1127,7 +1127,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Klon fullført"
           }
         },
         "pt-PT": {
@@ -1139,25 +1139,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonazione completata"
+            "value": "Clonare finalizată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klonowanie zakończone"
+            "value": "Klonovanie dokončené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone completed"
+            "value": "Kloning slutförd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Клонирование завершено"
+            "value": "Клонування завершено"
           }
         }
       }
@@ -1287,67 +1287,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al clonar"
+            "value": "La clonació ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klon nie powiódł się"
+            "value": "Klonování se nezdařilo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Klon mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Η κλωνοποίηση απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al clonar"
+            "value": "La clonación falló"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Kloonaus epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du clonage"
+            "value": "Le clonage a échoué"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "השכפול נכשל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "क्लोन विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Kloniranje nije uspjelo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "A klónozás sikertelen"
           }
         },
         "ms": {
@@ -1359,37 +1359,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Klon mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na clonagem"
+            "value": "A clonagem falhou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonazione non riuscita"
+            "value": "Clonarea a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klon nie powiódł się"
+            "value": "Klonovanie zlyhalo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clone failed"
+            "value": "Kloning misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Клонировать не удалось"
+            "value": "Клонування не вдалося"
           }
         }
       }
@@ -1519,25 +1519,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonando"
+            "value": "S'està clonant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klonowanie"
+            "value": "Klonuje se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Kloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Κλωνοποίηση"
           }
         },
         "es-419": {
@@ -1549,7 +1549,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Kloonataan"
           }
         },
         "fr-CA": {
@@ -1561,67 +1561,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "משכפל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "क्लोन किया जा रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Klonira se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Klónozás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kloning"
+            "value": "Mengklon"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Kloner"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonagem"
+            "value": "A clonar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonazione"
+            "value": "Se clonează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klonowanie"
+            "value": "Klonuje sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloning"
+            "value": "Klonar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Клонирование"
+            "value": "Клонування"
           }
         }
       }
@@ -1751,25 +1751,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completado"
+            "value": "Completat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukończono"
+            "value": "Dokončeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Ολοκληρώθηκε"
           }
         },
         "es-419": {
@@ -1781,7 +1781,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
@@ -1793,25 +1793,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "הושלם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "पूर्ण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Dovršeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Befejezve"
           }
         },
         "ms": {
@@ -1823,7 +1823,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Fullført"
           }
         },
         "pt-PT": {
@@ -1835,19 +1835,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completato"
+            "value": "Finalizat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukończono"
+            "value": "Dokončené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Slutförd"
           }
         },
         "uk": {
@@ -1983,25 +1983,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operación actual"
+            "value": "Operació actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca operacja"
+            "value": "Aktuální operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Aktuel handling"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Τρέχουσα λειτουργία"
           }
         },
         "es-419": {
@@ -2013,7 +2013,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Nykyinen toiminto"
           }
         },
         "fr-CA": {
@@ -2025,37 +2025,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "פעולה נוכחית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "वर्तमान संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Trenutačna radnja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Jelenlegi művelet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi saat ini"
+            "value": "Operasi semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Gjeldende operasjon"
           }
         },
         "pt-PT": {
@@ -2067,25 +2067,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazione attuale"
+            "value": "Operația actuală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca operacja"
+            "value": "Aktuálna operácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current operation"
+            "value": "Aktuell åtgärd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущая операция"
+            "value": "Поточна операція"
           }
         }
       }
@@ -2215,13 +2215,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destino"
+            "value": "Destinació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miejsce docelowe"
+            "value": "Cíl"
           }
         },
         "da": {
@@ -2233,7 +2233,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Προορισμός"
           }
         },
         "es-419": {
@@ -2245,7 +2245,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Kohde"
           }
         },
         "fr-CA": {
@@ -2257,37 +2257,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "יעד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "गंतव्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Odredište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Cél"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tujuan"
+            "value": "Destinasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Mål"
           }
         },
         "pt-PT": {
@@ -2299,25 +2299,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destinazione"
+            "value": "Destinație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miejsce docelowe"
+            "value": "Cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destination"
+            "value": "Mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пункт назначения"
+            "value": "Призначення"
           }
         }
       }
@@ -2447,25 +2447,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Última actualización"
+            "value": "Última actualització"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnia aktualizacja"
+            "value": "Poslední aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Seneste opdatering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Τελευταία ενημέρωση"
           }
         },
         "es-419": {
@@ -2477,7 +2477,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Viimeisin päivitys"
           }
         },
         "fr-CA": {
@@ -2489,37 +2489,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "עדכון אחרון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "अंतिम अपडेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Posljednje ažuriranje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Utolsó frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan terakhir"
+            "value": "Kemas kini terakhir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Siste oppdatering"
           }
         },
         "pt-PT": {
@@ -2531,25 +2531,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ultimo aggiornamento"
+            "value": "Ultima actualizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnia aktualizacja"
+            "value": "Posledná aktualizácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last update"
+            "value": "Senaste uppdatering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Последнее обновление"
+            "value": "Останнє оновлення"
           }
         }
       }
@@ -2679,109 +2679,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparando clonación..."
+            "value": "Preparant el clonatge..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przygotowanie klonu..."
+            "value": "Příprava klonu..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Forbereder klon..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Προετοιμασία κλώνου..."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparando clonación..."
+            "value": "Preparando el clon..."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Valmistellaan kloonia..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Préparation du clonage…"
+            "value": "Préparation du clone..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "מכין שיבוט..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "क्लोन तैयार हो रहा है..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Priprema klona..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Klon előkészítése..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mempersiapkan klon..."
+            "value": "Menyediakan klon..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Forbereder klone..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparando clone..."
+            "value": "A preparar o clone..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparazione del clone..."
+            "value": "Se pregătește clona..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przygotowanie klonu..."
+            "value": "Príprava klonu..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing clone..."
+            "value": "Förbereder klon..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Готовим клон..."
+            "value": "Підготовка клону..."
           }
         }
       }
@@ -2911,25 +2911,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En cola"
+            "value": "En cua"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W kolejce"
+            "value": "Ve frontě"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kø"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Σε ουρά"
           }
         },
         "es-419": {
@@ -2941,7 +2941,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Jonossa"
           }
         },
         "fr-CA": {
@@ -2953,67 +2953,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "בתור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "कतार में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "U redu čekanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Sorban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengantri"
+            "value": "Dalam baris gilir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kø"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na fila"
+            "value": "Em fila"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In coda"
+            "value": "În coadă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W kolejce"
+            "value": "Vo fronte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kö"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В очереди"
+            "value": "У черзі"
           }
         }
       }
@@ -3143,25 +3143,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remoto"
+            "value": "Remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalny"
+            "value": "Vzdálené"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Απομακρυσμένο"
           }
         },
         "es-419": {
@@ -3173,7 +3173,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Etätietovarasto"
           }
         },
         "fr-CA": {
@@ -3185,37 +3185,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "रिमोट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Udaljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Távoli"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terpencil"
+            "value": "Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Eksternt"
           }
         },
         "pt-PT": {
@@ -3227,25 +3227,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remoto"
+            "value": "La distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalny"
+            "value": "Vzdialené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Fjärr"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный"
+            "value": "Віддалене"
           }
         }
       }
@@ -3375,25 +3375,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reintentar"
+            "value": "Torna-ho a provar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Zkusit znovu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Επανάληψη"
           }
         },
         "es-419": {
@@ -3405,7 +3405,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Yritä uudelleen"
           }
         },
         "fr-CA": {
@@ -3417,37 +3417,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "נסה שוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "पुनः प्रयास करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Pokušaj ponovno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Újrapróbálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Coba lagi"
+            "value": "Cuba Semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igjen"
           }
         },
         "pt-PT": {
@@ -3459,25 +3459,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riprova"
+            "value": "Reîncearcă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Skúsiť znova"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Försök igen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторить попытку"
+            "value": "Повторити"
           }
         }
       }
@@ -3607,25 +3607,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciado"
+            "value": "Iniciat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozpoczęło się"
+            "value": "Spuštěno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Startet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Ξεκίνησε"
           }
         },
         "es-419": {
@@ -3637,7 +3637,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Aloitettu"
           }
         },
         "fr-CA": {
@@ -3649,37 +3649,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "הותחל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "आरंभ हुआ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Pokrenuto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Elindítva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimulai"
+            "value": "Dimulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Startet"
           }
         },
         "pt-PT": {
@@ -3691,25 +3691,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniziato"
+            "value": "Pornit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozpoczęło się"
+            "value": "Spustené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Started"
+            "value": "Startad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Началось"
+            "value": "Запущено"
           }
         }
       }
@@ -3839,109 +3839,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecuta las tareas de clonación en segundo plano y mantiene su progreso disponible."
+            "value": "Executa feines de clonatge en segon pla i manté el progrés disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia zadania klonowania w tle i udostępnia ich postęp"
+            "value": "Spouští klonovací úlohy na pozadí a udržuje jejich průběh dostupný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Kører klonjob i baggrunden og holder deres fremdrift tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Εκτελεί εργασίες κλωνοποίησης στο παρασκήνιο και κρατά την πρόοδό τους διαθέσιμη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecuta las tareas de clonación en segundo plano y mantiene su progreso disponible."
+            "value": "Ejecuta tareas de clonado en segundo plano y mantiene su progreso disponible"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Ajaa kloonaustehtäviä taustalla ja pitää edistymisen saatavilla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exécute les tâches de clonage en arrière-plan et garde leur progression disponible."
+            "value": "Exécute les tâches de clonage en arrière-plan et garde leur progression disponible"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "מריץ משימות שיבוט ברקע ושומר על התקדמותן זמינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "क्लोन कार्यों को पृष्ठभूमि में चलाता है और उनकी प्रगति उपलब्ध रखता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Pokreće poslove kloniranja u pozadini i održava njihov napredak dostupnim"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "A háttérben futtatja a klónozási feladatokat, és elérhetővé teszi azok előrehaladását"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menjalankan pekerjaan kloning di latar belakang dan menjaga kemajuannya tetap tersedia"
+            "value": "Menjalankan tugas klon di latar belakang dan menyimpan kemajuannya tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Kjører klonejobber i bakgrunnen og holder fremdriften tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executa tarefas clonadas em segundo plano e mantém seu progresso disponível"
+            "value": "Executa tarefas de clonagem em segundo plano e mantém o progresso disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esegue lavori di clonazione in background e ne mantiene disponibili i progressi"
+            "value": "Rulează sarcini de clonare în fundal și păstrează progresul disponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia zadania klonowania w tle i udostępnia ich postęp"
+            "value": "Spúšťa klonovacie úlohy na pozadí a udržiava ich priebeh dostupný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs clone jobs in the background and keeps their progress available"
+            "value": "Kör klonjobb i bakgrunden och håller deras förlopp tillgängligt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запускает задания клонирования в фоновом режиме и сохраняет доступность их хода."
+            "value": "Виконує завдання клонування у фоні та зберігає їхній прогрес доступним"
           }
         }
       }

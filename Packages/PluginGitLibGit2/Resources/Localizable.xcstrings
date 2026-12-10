@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un motor Git integrado, dentro del propio GitOK."
+            "value": "Un motor Git integrat, construït dins del mateix GitOK."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany silnik Git, wbudowany w sam GitOK."
+            "value": "Vestavěný Git engine zabudovaný přímo do GitOK."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "En indbygget Git-motor, bygget ind i GitOK selv."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "Μια ενσωματωμένη μηχανή Git, χτισμένη στο ίδιο το GitOK."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un motor Git integrado, dentro del propio GitOK."
+            "value": "Un motor Git integrado, construido dentro del propio GitOK."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "Sisäänrakennettu Git-moottori, rakennettu suoraan GitOKiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un moteur Git intégré, directement dans GitOK."
+            "value": "Un moteur Git intégré, conçu dans GitOK lui-même."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "מנוע Git מובנה, שנבנה בתוך GitOK עצמו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "GitOK में ही निर्मित एक एम्बेडेड Git इंजन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "Ugrađeni Git mehanizam, izgrađen u sam GitOK."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "Beépített Git-motor, magába a GitOK-ba építve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesin Git yang tertanam, dibangun di dalam GitOK itu sendiri."
+            "value": "Enjin Git terbenam, dibina dalam GitOK sendiri."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "En innebygd Git-motor, bygget inn i GitOK selv."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um mecanismo Git incorporado, integrado ao próprio GitOK."
+            "value": "Um motor Git incorporado, construído dentro do próprio GitOK."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un motore Git incorporato, integrato nello stesso GitOK."
+            "value": "Un motor Git integrat, construit în GitOK însuși."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany silnik Git, wbudowany w sam GitOK."
+            "value": "Vstavaný Git engine zabudovaný priamo do GitOK."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "An embedded Git engine, built into GitOK itself."
+            "value": "En inbyggd Git-motor, inbyggd i GitOK självt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встроенный движок Git, встроенный в сам GitOK."
+            "value": "Вбудований рушій Git, вбудований у сам GitOK."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Llamar a la biblioteca"
+            "value": "Crida la biblioteca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadzwoń do biblioteki"
+            "value": "Volat knihovnu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Kald biblioteket"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Κλήση βιβλιοθήκης"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Kutsu kirjasto"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "קרא לספרייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "लाइब्रेरी को कॉल करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Pozovi knjižnicu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Hívd a könyvtárat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hubungi perpustakaan"
+            "value": "Panggil pustaka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Kall biblioteket"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ligue para a biblioteca"
+            "value": "Chamar a biblioteca"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiama la biblioteca"
+            "value": "Apelează biblioteca"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadzwoń do biblioteki"
+            "value": "Volaj knižnicu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Call the library"
+            "value": "Anropa biblioteket"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Позвонить в библиотеку"
+            "value": "Викликати бібліотеку"
           }
         }
       }
@@ -590,79 +590,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -828,19 +828,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Silnik rdzeniowy"
+            "value": "Jádro"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Kernemotor"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Βασική μηχανή"
           }
         },
         "es-419": {
@@ -852,79 +852,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Ydinmoottori"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moteur principal"
+            "value": "Moteur central"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "מנוע ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "मुख्य इंजन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Osnovni pogon"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Alapmotor"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesin inti"
+            "value": "Enjin Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Kjernemotor"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Motor principal"
+            "value": "Motor central"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Motore principale"
+            "value": "Motor de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Silnik rdzeniowy"
+            "value": "Jadro"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core engine"
+            "value": "Kärnmotor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основной двигатель"
+            "value": "Основне ядро"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Motor integrado"
+            "value": "Motor incrustat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany silnik"
+            "value": "Vestavěný engine"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Indlejret motor"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Ενσωματωμένη μηχανή"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Sulautettu moottori"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "מנוע מוטבע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "अंतर्निहित इंजन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Ugrađeni pogon"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Beágyazott motor"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesin Tertanam"
+            "value": "Enjin Terbenam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Innebygd motor"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mecanismo incorporado"
+            "value": "Motor integrado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Motore incorporato"
+            "value": "Motor încorporat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany silnik"
+            "value": "Vstavaný engine"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Embedded Engine"
+            "value": "Inbäddad motor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встроенный движок"
+            "value": "Вбудоване ядро"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecutar en proceso"
+            "value": "Executa en procés"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wykonaj w trakcie"
+            "value": "Spustit v procesu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Udfør i proces"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Εκτέλεση εντός διεργασίας"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Suorita prosessissa"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "הרץ בתהליך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "प्रक्रिया में निष्पादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Izvrši unutar procesa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Végrehajtás a folyamatban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalankan dalam proses"
+            "value": "Laksanakan dalam proses"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Kjør i prosess"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executar em processo"
+            "value": "Executar no processo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esegui in-process"
+            "value": "Execută în proces"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wykonaj w trakcie"
+            "value": "Spustiť v procese"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Execute in-process"
+            "value": "Kör i processen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выполнить в процессе"
+            "value": "Виконувати в процесі"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones rápidas en el repositorio con control estricto de memoria y sin sobrecarga de procesos."
+            "value": "Operacions de repositori ràpides amb un control estricte de la memòria i sense sobrecàrrega de processos."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie operacje na repozytorium przy ścisłej kontroli pamięci i braku narzutów na proces."
+            "value": "Rychlé operace s úložištěm s přísnou kontrolou paměti a bez režie procesů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Hurtige lageroperationer med stram hukommelseskontrol og ingen procesoverhead."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Γρήγορες λειτουργίες αποθετηρίου με αυστηρό έλεγχο μνήμης και χωρίς επιβάρυνση διεργασιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones rápidas en el repositorio con control estricto de memoria y sin sobrecarga de procesos."
+            "value": "Operaciones de repositorio rápidas con un control estricto de la memoria y sin sobrecarga de procesos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Nopeat tietovarastotoiminnot tiukalla muistinhallinnalla ja ilman prosessikuormaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Des opérations rapides sur le dépôt avec un contrôle mémoire strict et sans surcharge de processus."
+            "value": "Opérations de dépôt rapides avec un contrôle strict de la mémoire et sans surcharge de processus."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "פעולות מאגר מהירות עם בקרת זיכרון הדוקה וללא תקורת תהליכים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "कड़े मेमोरी नियंत्रण और बिना प्रक्रिया ओवरहेड के साथ तेज़ रिपॉज़िटरी संचालन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Brze operacije spremišta uz strogu kontrolu memorije i bez opterećenja procesa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Gyors tárhelyműveletek szigorú memóriakezeléssel és folyamat-terhelés nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi repositori cepat dengan kontrol memori yang ketat dan tanpa overhead proses."
+            "value": "Operasi repositori pantas dengan kawalan memori ketat dan tanpa overhed proses."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Raske lageroperasjoner med stram minnekontroll og uten prosessoverhead."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações rápidas de repositório com controle rígido de memória e sem sobrecarga de processo."
+            "value": "Operações de repositório rápidas com controlo rigoroso da memória e sem sobrecarga de processos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di repository veloci con stretto controllo della memoria e nessun sovraccarico del processo."
+            "value": "Operațiuni rapide cu depozitul, cu control strict al memoriei și fără suprasarcină de procese."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie operacje na repozytorium przy ścisłej kontroli pamięci i braku narzutów na proces."
+            "value": "Rýchle operácie s úložiskom s prísnou kontrolou pamäte a bez réžie procesov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast repository operations with tight memory control and no process overhead."
+            "value": "Snabba lagringsplatsoperationer med strikt minneskontroll och ingen processoverhead."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрые операции с хранилищем с жестким контролем памяти и отсутствием накладных расходов на процессы."
+            "value": "Швидкі операції зі сховищем, суворий контроль пам'яті та відсутність накладних витрат процесів."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK solicita una operación a la API de LibGit2Swift."
+            "value": "GitOK sol·licita una operació a l'API de LibGit2Swift."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK żąda operacji z interfejsu API LibGit2Swift."
+            "value": "GitOK požaduje operaci z API LibGit2Swift."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK anmoder om en handling fra LibGit2Swift-API'et."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "Το GitOK ζητά μια λειτουργία από το API του LibGit2Swift."
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK pyytää toimintoa LibGit2Swift-API:lta."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK מבקש פעולה מה-API של LibGit2Swift."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK LibGit2Swift API से संचालन का अनुरोध करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK traži radnju od LibGit2Swift API-ja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "A GitOK műveletet kér a LibGit2Swift API-tól."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK meminta operasi dari LibGit2Swift API."
+            "value": "GitOK meminta operasi daripada API LibGit2Swift."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK ber om en operasjon fra LibGit2Swift-API-et."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK solicita uma operação da API LibGit2Swift."
+            "value": "O GitOK solicita uma operação à API do LibGit2Swift."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK richiede un'operazione dall'API LibGit2Swift."
+            "value": "GitOK solicită o operațiune de la API-ul LibGit2Swift."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK żąda operacji z interfejsu API LibGit2Swift."
+            "value": "GitOK požaduje operáciu z API LibGit2Swift."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK requests an operation from the LibGit2Swift API."
+            "value": "GitOK begär en åtgärd från LibGit2Swift-API:t."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitOK запрашивает операцию у API LibGit2Swift."
+            "value": "GitOK запитує операцію в API LibGit2Swift."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alto rendimiento"
+            "value": "Alt rendiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysoka wydajność"
+            "value": "Vysoký výkon"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Høj ydeevne"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Υψηλή απόδοση"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Korkea suorituskyky"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "ביצועים גבוהים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "उच्च प्रदर्शन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Visoke performanse"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Nagy teljesítmény"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kinerja Tinggi"
+            "value": "Prestasi Tinggi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Høy ytelse"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alte prestazioni"
+            "value": "Performanță ridicată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysoka wydajność"
+            "value": "Vysoký výkon"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "High Performance"
+            "value": "Hög prestanda"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Высокая производительность"
+            "value": "Висока продуктивність"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2244,49 +2244,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift enlaza la madura biblioteca C libgit2 directamente en la app."
+            "value": "LibGit2Swift enllaça la madura biblioteca C libgit2 directament a l'app."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift łączy dojrzałą bibliotekę C libgit2 bezpośrednio z aplikacją."
+            "value": "LibGit2Swift propojuje zralou knihovnu C libgit2 přímo do aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift linker det modne libgit2 C-bibliotek direkte ind i appen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "Το LibGit2Swift συνδέει την ώριμη βιβλιοθήκη C libgit2 απευθείας στην εφαρμογή."
           }
         },
         "es-419": {
@@ -2708,79 +2708,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift linkittää kypsän libgit2 C-kirjaston suoraan sovellukseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift lie la bibliothèque C libgit2 éprouvée directement dans l'app."
+            "value": "LibGit2Swift lie directement la bibliothèque C libgit2 mature dans l'app."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift מקשר את ספריית ה-C הבוגרת libgit2 ישירות לאפליקציה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift परिपक्व libgit2 C लाइब्रेरी को सीधे ऐप में लिंक करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift povezuje zrelu libgit2 C biblioteku izravno u aplikaciju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "A LibGit2Swift közvetlenül az alkalmazásba linkeli az érett libgit2 C-könyvtárat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift menghubungkan perpustakaan libgit2 C yang matang langsung ke aplikasi."
+            "value": "LibGit2Swift memaut perpustakaan C libgit2 yang matang terus ke dalam apl."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift kobler det modne libgit2 C-biblioteket direkte inn i appen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift vincula a biblioteca libgit2 C madura diretamente ao aplicativo."
+            "value": "O LibGit2Swift liga a madura biblioteca C libgit2 diretamente à app."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift collega la libreria C matura libgit2 direttamente nell'app."
+            "value": "LibGit2Swift leagă direct biblioteca C matură libgit2 în aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift łączy dojrzałą bibliotekę C libgit2 bezpośrednio z aplikacją."
+            "value": "LibGit2Swift pripája zrelú knižnicu C libgit2 priamo do aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift links the mature libgit2 C library directly into the app."
+            "value": "LibGit2Swift länkar det mogna libgit2 C-biblioteket direkt in i appen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LibGit2Swift связывает зрелую библиотеку C libgit2 непосредственно с приложением."
+            "value": "LibGit2Swift безпосередньо компонує зрілу бібліотеку C libgit2 у застосунок."
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se necesita git del sistema"
+            "value": "No cal git del sistema"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie jest potrzebny git systemowy"
+            "value": "Systémový git není potřeba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Ingen system-git nødvendig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Δεν απαιτείται git συστήματος"
           }
         },
         "es-419": {
@@ -2940,79 +2940,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Järjestelmän gitiä ei tarvita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas besoin de git système"
+            "value": "Aucun git système requis"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "לא נדרש git של המערכת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "सिस्टम git की आवश्यकता नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Nije potreban sistemski git"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Nincs szükség rendszergitre"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak diperlukan sistem git"
+            "value": "Tiada git sistem diperlukan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Ingen system-git nødvendig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum sistema git necessário"
+            "value": "Não é necessário git do sistema"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non è necessario alcun git di sistema"
+            "value": "Nu este nevoie de git de sistem"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie jest potrzebny git systemowy"
+            "value": "Systémový git nie je potrebný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No system git needed"
+            "value": "Ingen system-git behövs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никакой системный git не требуется"
+            "value": "Системний git не потрібен"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Devolver datos estructurados"
+            "value": "Retorna dades estructurades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwróć uporządkowane dane"
+            "value": "Vrátit strukturovaná data"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Returner strukturerede data"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Επιστροφή δομημένων δεδομένων"
           }
         },
         "es-419": {
@@ -3172,79 +3172,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Palauta jäsennetty data"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renvoyer des données structurées"
+            "value": "Renvoie des données structurées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "החזר נתונים מובנים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "संरचित डेटा लौटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Vrati strukturirane podatke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Strukturált adatok visszaadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kembalikan data terstruktur"
+            "value": "Pulangkan data berstruktur"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Returner strukturerte data"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retornar dados estruturados"
+            "value": "Devolver dados estruturados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restituisce dati strutturati"
+            "value": "Returnează date structurate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwróć uporządkowane dane"
+            "value": "Vrátiť štruktúrované dáta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Return structured data"
+            "value": "Returnera strukturerad data"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Возвращать структурированные данные"
+            "value": "Повертати структуровані дані"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autocontenido"
+            "value": "Autònom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Samodzielny"
+            "value": "Samostatný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Selvstændig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Αυτόνομο"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Itsenäinen"
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "עצמאי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "स्व-निहित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Samostalan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Önálló"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mandiri"
+            "value": "Berasaskan Diri"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Selvstendig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autônomo"
+            "value": "Autónomo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomo"
+            "value": "Autonom"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Samodzielny"
+            "value": "Samostatný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-Contained"
+            "value": "Fristående"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автономный"
+            "value": "Самодостатній"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autocontenido"
+            "value": "Autònom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Samodzielny"
+            "value": "Samostatný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Selvstændig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Αυτόνομο"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Itsenäinen"
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "עצמאי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "स्व-निहित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Samostalan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Önálló"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mandiri"
+            "value": "Berasaskan diri"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Selvstendig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autônomo"
+            "value": "Autónomo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomo"
+            "value": "Autonom"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Samodzielny"
+            "value": "Samostatný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Self-contained"
+            "value": "Fristående"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автономный"
+            "value": "Самодостатній"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El resultado se devuelve a la interfaz como valores tipados."
+            "value": "El resultat es retorna a la interfície com a valors tipats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wynik jest zwracany do interfejsu użytkownika w postaci wpisanych wartości."
+            "value": "Výsledek se vrací do rozhraní jako typované hodnoty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Resultatet returneres til brugerfladen som typede værdier."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Το αποτέλεσμα επιστρέφεται στη διεπαφή ως τυποποιημένες τιμές."
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Tulos palautetaan käyttöliittymälle tyypitettyinä arvoina."
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "התוצאה מוחזרת לממשק כערכים מוקלדים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "परिणाम को टाइप किए गए मानों के रूप में UI को लौटाया जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Rezultat se vraća sučelju kao tipizirane vrijednosti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Az eredmény tipizált értékként kerül vissza a felületre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hasilnya diserahkan kembali ke UI sebagai nilai yang diketik."
+            "value": "Hasil dikembalikan kepada UI sebagai nilai bertaip."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Resultatet returneres til brukergrensesnittet som typede verdier."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O resultado é devolvido à IU como valores digitados."
+            "value": "O resultado é devolvido à interface como valores tipados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il risultato viene restituito all'interfaccia utente come valori digitati."
+            "value": "Rezultatul este returnat interfeței ca valori tipizate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wynik jest zwracany do interfejsu użytkownika w postaci wpisanych wartości."
+            "value": "Výsledok sa vráti do rozhrania ako typované hodnoty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The result is handed back to the UI as typed values."
+            "value": "Resultatet returneras till gränssnittet som typade värden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Результат возвращается в пользовательский интерфейс в виде типизированных значений."
+            "value": "Результат повертається інтерфейсу як типізовані значення."
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciona incluso si no hay ningún binario de git instalado en el sistema."
+            "value": "Funciona fins i tot quan no hi ha cap binari git instal·lat al sistema."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działa nawet wtedy, gdy w systemie nie jest zainstalowany żaden plik binarny git."
+            "value": "Funguje, i když v systému není nainstalován žádný binární soubor git."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Virker, selv når ingen git-binærfil er installeret på systemet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Λειτουργεί ακόμη και όταν δεν είναι εγκατεστημένο δυαδικό αρχείο git στο σύστημα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciona incluso si no hay ningún binario de git instalado en el sistema."
+            "value": "Funciona incluso cuando no hay ningún binario git instalado en el sistema."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Toimii, vaikka järjestelmään ei olisi asennettu git-binääriä."
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "עובד גם כשאין קובץ הפעלה של git מותקן במערכת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "तब भी काम करता है जब सिस्टम पर कोई git बाइनरी स्थापित न हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Radi čak i kad na sustavu nije instaliran git binarni program."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Akkor is működik, ha nincs git bináris telepítve a rendszerre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berfungsi bahkan ketika tidak ada biner git yang diinstal pada sistem."
+            "value": "Berfungsi walaupun tiada binari git dipasang pada sistem."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Funger selv når ingen git-binær er installert på systemet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciona mesmo quando nenhum binário git está instalado no sistema."
+            "value": "Funciona mesmo quando não há nenhum binário git instalado no sistema."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funziona anche quando sul sistema non è installato alcun binario git."
+            "value": "Funcționează chiar dacă nu este instalat niciun binar git pe sistem."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działa nawet wtedy, gdy w systemie nie jest zainstalowany żaden plik binarny git."
+            "value": "Funguje, aj keď v systéme nie je nainštalovaný žiadny binárny súbor git."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Works even when no git binary is installed on the system."
+            "value": "Fungerar även när ingen git-binär är installerad på systemet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Работает, даже если в системе не установлен двоичный файл git."
+            "value": "Працює навіть тоді, коли в системі не встановлено двійковий файл git."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "comandos externos"
+            "value": "ordres externes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "polecenia zewnętrzne"
+            "value": "externí příkazy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "eksterne kommandoer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "εξωτερικές εντολές"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "ulkoiset komennot"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "פקודות חיצוניות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "बाहरी कमांड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "vanjske naredbe"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "külső parancsok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "perintah eksternal"
+            "value": "perintah luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "eksterne kommandoer"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "comandi esterni"
+            "value": "comenzi externe"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "polecenia zewnętrzne"
+            "value": "externé príkazy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "external commands"
+            "value": "externa kommandon"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "внешние команды"
+            "value": "зовнішні команди"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 se ejecuta de forma nativa en el proceso de la app, sin lanzar subprocesos."
+            "value": "libgit2 s'executa de manera nativa al procés de l'app, sense crear subprocessos."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biblioteka libgit2 działa natywnie w procesie aplikacji, bez tworzenia podprocesów."
+            "value": "libgit2 běží nativně v procesu aplikace, bez spouštění podprocesů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 kører indbygget i app-processen, uden opstart af underprocesser."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "Το libgit2 εκτελείται εγγενώς στη διεργασία της εφαρμογής, χωρίς εκκίνηση υποδιεργασιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 se ejecuta de forma nativa en el proceso de la app, sin lanzar subprocesos."
+            "value": "libgit2 se ejecuta de forma nativa en el proceso de la app, sin crear subprocesos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 toimii natiivisti sovellusprosessissa ilman aliprosessien käynnistystä."
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 פועל באופן מקורי בתהליך האפליקציה, בלי להפעיל תהליכי משנה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 ऐप प्रक्रिया में मूल रूप से चलता है, कोई सबप्रोसेस नहीं बनता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 radi izvorno u procesu aplikacije, bez pokretanja podprocesa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "A libgit2 natívan fut az alkalmazásfolyamatban, alfolyamat indítása nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 berjalan secara native dalam proses aplikasi, tidak ada subproses yang muncul."
+            "value": "libgit2 berjalan secara asli dalam proses apl, tanpa melancarkan subproses."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 kjører nativt i app-prosessen, uten å starte underprosesser."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 é executado nativamente no processo do aplicativo, sem geração de subprocesso."
+            "value": "O libgit2 corre nativamente no processo da app, sem criar subprocessos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 viene eseguito in modo nativo nel processo dell'app, senza generazione di sottoprocessi."
+            "value": "libgit2 rulează nativ în procesul aplicației, fără a porni subprocese."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biblioteka libgit2 działa natywnie w procesie aplikacji, bez tworzenia podprocesów."
+            "value": "libgit2 beží natívne v procese aplikácie, bez spúšťania podprocesov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 runs natively in the app process, no subprocess spawning."
+            "value": "libgit2 kör nativt i app-processen, utan att starta subprocesser."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "libgit2 изначально запускается в процессе приложения, без создания подпроцессов."
+            "value": "libgit2 працює нативно в процесі застосунку, без запуску підпроцесів."
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona operaciones de Git mediante LibGit2Swift."
+            "value": "Proporciona operacions de Git mitjançant LibGit2Swift."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia operacje Git poprzez LibGit2Swift."
+            "value": "Poskytuje operace Git prostřednictvím LibGit2Swift."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Tilbyder Git-operationer via LibGit2Swift."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Παρέχει λειτουργίες Git μέσω του LibGit2Swift."
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Tarjoaa Git-toimintoja LibGit2Swiftin kautta."
           }
         },
         "fr-CA": {
@@ -4808,25 +4808,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "מספק פעולות Git דרך LibGit2Swift."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "LibGit2Swift के माध्यम से Git संचालन प्रदान करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Pruža Git radnje putem LibGit2Swift."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Git-műveleteket biztosít a LibGit2Swift révén."
           }
         },
         "ms": {
@@ -4838,37 +4838,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Tilbyr Git-operasjoner via LibGit2Swift."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornece operações Git por meio do LibGit2Swift."
+            "value": "Fornece operações de Git através do LibGit2Swift."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornisce operazioni Git tramite LibGit2Swift."
+            "value": "Oferă operațiuni Git prin LibGit2Swift."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia operacje Git poprzez LibGit2Swift."
+            "value": "Poskytuje operácie Git prostredníctvom LibGit2Swift."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides Git operations through LibGit2Swift."
+            "value": "Tillhandahåller Git-operationer via LibGit2Swift."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обеспечивает операции Git через LibGit2Swift."
+            "value": "Надає операції Git через LibGit2Swift."
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprueba tus credenciales, la configuración de proxy o VPN, o cambia el remoto a SSH y vuelve a intentarlo."
+            "value": "Comprova les credencials, la configuració de proxy o VPN, o canvia el remot a SSH i torna-ho a provar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź swoje dane uwierzytelniające, ustawienia proxy lub VPN lub przełącz pilota na SSH i spróbuj ponownie."
+            "value": "Zkontrolujte přihlašovací údaje, nastavení proxy nebo VPN, nebo přepněte remote na SSH a zkuste to znovu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Kontroller dine legitimationsoplysninger, proxy- eller VPN-indstillinger, eller skift fjernen til SSH, og prøv igen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Ελέγξτε τα διαπιστευτήριά σας, τις ρυθμίσεις proxy ή VPN, ή αλλάξτε το απομακρυσμένο σε SSH και δοκιμάστε ξανά."
           }
         },
         "es-419": {
@@ -5028,79 +5028,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Tarkista kirjautumistietosi, välityspalvelin- tai VPN-asetukset tai vaihda etäkohde SSH:ksi ja yritä uudelleen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vérifiez vos identifiants, vos paramètres de proxy ou VPN, ou passez le distant en SSH, puis réessayez."
+            "value": "Vérifiez vos identifiants, vos réglages de proxy ou de VPN, ou passez le dépôt distant en SSH, puis réessayez."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "בדוק את פרטי הכניסה, הגדרות ה-proxy או ה-VPN, או החלף את המרוחק ל-SSH, ואז נסה שוב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "अपने क्रेडेंशियल, प्रॉक्सी या VPN सेटिंग्स जाँचें, या रिमोट को SSH में बदलें, फिर पुनः प्रयास करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Provjeri svoje vjerodajnice, postavke proxyja ili VPN-a ili prebaci remote na SSH pa pokušaj ponovno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Ellenőrizze a hitelesítő adatait, a proxy- vagy VPN-beállításokat, vagy váltson a távoli tárhelyet SSH-ra, majd próbálja újra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa kredensial Anda, pengaturan proxy atau VPN, atau alihkan remote ke SSH, lalu coba lagi."
+            "value": "Semak kelayakan anda, tetapan proksi atau VPN, atau tukar jauh kepada SSH, kemudian cuba lagi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Kontroller påloggingsinformasjonen, proxy- eller VPN-innstillingene, eller bytt den eksterne til SSH, og prøv igjen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique suas credenciais, configurações de proxy ou VPN ou mude o controle remoto para SSH e tente novamente."
+            "value": "Verifica as tuas credenciais, as definições de proxy ou VPN, ou muda o remoto para SSH e tenta novamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla le tue credenziali, le impostazioni proxy o VPN oppure passa il telecomando a SSH, quindi riprova."
+            "value": "Verifică acreditările, setările de proxy sau VPN ori comută depozitul la distanță pe SSH, apoi încearcă din nou."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź swoje dane uwierzytelniające, ustawienia proxy lub VPN lub przełącz pilota na SSH i spróbuj ponownie."
+            "value": "Skontrolujte prihlasovacie údaje, nastavenia proxy alebo VPN, alebo prepnite remote na SSH a skúste to znova."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check your credentials, proxy or VPN settings, or switch the remote to SSH, then try again."
+            "value": "Kontrollera dina inloggningsuppgifter, proxy- eller VPN-inställningar, eller byt fjärren till SSH och försök igen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте свои учетные данные, настройки прокси-сервера или VPN или переключите пульт на SSH, а затем повторите попытку."
+            "value": "Перевірте свої облікові дані, налаштування проксі чи VPN або перемкніть remote на SSH і спробуйте ще раз."
           }
         }
       }

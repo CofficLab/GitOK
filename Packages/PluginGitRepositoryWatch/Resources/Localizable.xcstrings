@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmitir eventos"
+            "value": "Esdeveniments de difusió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmisje wydarzeń"
+            "value": "Události vysílání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Udsendelsesbegivenheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Γεγονότα μετάδοσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmitir eventos"
+            "value": "Eventos de difusión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Lähetystapahtumat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diffuser les événements"
+            "value": "Événements de diffusion"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "אירועי שידור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "प्रसारण ईवेंट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Događaji emitiranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Sugárzási események"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acara siaran"
+            "value": "Peristiwa penyiaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Kringkastingshendelser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmitir eventos"
+            "value": "Eventos de transmissão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasmettere eventi"
+            "value": "Evenimente de difuzare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmisje wydarzeń"
+            "value": "Udalosti vysielania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Broadcast events"
+            "value": "Sändningshändelser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Трансляции событий"
+            "value": "Події трансляції"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios se transmiten por dimensión para que cada vista se actualice con precisión."
+            "value": "Els canvis es difonen per dimensió perquè cada vista s'actualitzi amb precisió."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany są transmitowane według wymiarów, dzięki czemu każdy widok jest dokładnie odświeżany."
+            "value": "Změny jsou vysílány po dimenzích, takže se každé zobrazení obnoví přesně."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Ændringer udsendes pr. dimension, så hver visning opdateres præcist."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Οι αλλαγές μεταδίδονται ανά διάσταση, ώστε κάθε προβολή να ανανεώνεται με ακρίβεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios se transmiten por dimensión para que cada vista se actualice con precisión."
+            "value": "Los cambios se difunden por dimensión para que cada vista se actualice con precisión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Muutokset lähetetään ulottuvuuksittain, joten jokainen näkymä päivittyy täsmällisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les modifications sont diffusées par dimension pour que chaque vue s'actualise précisément."
+            "value": "Les modifications sont diffusées par dimension afin que chaque vue s'actualise précisément."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "השינויים משודרים לפי מימד כך שכל תצוגה מתרעננת במדויק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "परिवर्तन प्रति आयाम प्रसारित होते हैं ताकि प्रत्येक दृश्य सटीक रूप से ताज़ा हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Promjene se emitiraju po dimenziji pa se svaki prikaz osvježava precizno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "A módosítások dimenziónként kerülnek sugárzásra, így minden nézet pontosan frissül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan disiarkan per dimensi sehingga setiap tampilan disegarkan secara tepat."
+            "value": "Perubahan disiarkan mengikut dimensi supaya setiap paparan disegarkan dengan tepat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Endringer kringkastes per dimensjon slik at hver visning oppdateres presist."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As alterações são transmitidas por dimensão para que cada visualização seja atualizada com precisão."
+            "value": "As alterações são transmitidas por dimensão para que cada vista se atualize com precisão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche vengono trasmesse per dimensione in modo che ogni visualizzazione venga aggiornata in modo preciso."
+            "value": "Modificările sunt difuzate pe dimensiuni astfel încât fiecare vizualizare se reîmprospătează precis."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany są transmitowane według wymiarów, dzięki czemu każdy widok jest dokładnie odświeżany."
+            "value": "Zmeny sú vysielané po dimenziách, takže sa každé zobrazenie obnoví presne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are broadcast per dimension so each view refreshes precisely."
+            "value": "Ändringar sänds per dimension så att varje vy uppdateras exakt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения передаются по каждому измерению, поэтому каждое представление точно обновляется."
+            "value": "Зміни транслюються за вимірами, тож кожен перегляд оновлюється точно."
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La lista de commits, el estado de rama y las vistas del espacio de trabajo se actualizan a demanda."
+            "value": "La llista de commits, l'estat de les branques i les vistes de l'espai de treball s'actualitzen sota demanda."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista zatwierdzeń, status gałęzi i widoki obszaru roboczego odświeżają się na żądanie."
+            "value": "Seznam commitů, stav větví a zobrazení pracovního prostoru se obnovují na vyžádání."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Commit-liste, grenstatus og arbejdsområdevisninger opdateres efter behov."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Η λίστα commit, η κατάσταση κλάδων και οι προβολές χώρου εργασίας ανανεώνονται κατά απαίτηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La lista de commits, el estado de rama y las vistas del espacio de trabajo se actualizan a demanda."
+            "value": "La lista de commits, el estado de las ramas y las vistas del espacio de trabajo se actualizan a demanda."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Commit-luettelo, haarojen tila ja työtilanäkymät päivittyvät pyydettäessä."
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "רשימת הקומיטים, מצב הענפים ותצוגות סביבת העבודה מתרעננים לפי דרישה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "कमिट सूची, शाखा स्थिति और वर्कस्पेस दृश्य माँग पर ताज़ा होते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Popis commita, stanje grana i prikazi radnog prostora osvježavaju se na zahtjev."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "A commit-lista, az ágak állapota és a munkaterület-nézetek igény szerint frissülnek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar komit, status cabang, dan tampilan ruang kerja disegarkan sesuai permintaan."
+            "value": "Senarai komit, status cawangan dan paparan ruang kerja disegarkan atas permintaan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Commit-listen, grenstatus og arbeidsområdevisninger oppdateres på forespørsel."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A lista de commits, o status da ramificação e as visualizações do espaço de trabalho são atualizados sob demanda."
+            "value": "A lista de commits, o estado dos ramos e as vistas da área de trabalho atualizam-se a pedido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'elenco dei commit, lo stato del ramo e le visualizzazioni dell'area di lavoro si aggiornano su richiesta."
+            "value": "Lista commit-urilor, starea ramurilor și vizualizările spațiului de lucru se reîmprospătează la cerere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista zatwierdzeń, status gałęzi i widoki obszaru roboczego odświeżają się na żądanie."
+            "value": "Zoznam commitov, stav vetiev a zobrazenia pracovného priestoru sa obnovujú na požiadanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit list, branch status, and workspace views refresh on demand."
+            "value": "Commit-listan, grenstatus och arbetsytans vyer uppdateras på begäran."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список коммитов, статус ветки и представления рабочей области обновляются по требованию."
+            "value": "Список комітів, стан гілок і подання робочого простору оновлюються за запитом."
           }
         }
       }
@@ -822,79 +822,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Difusión de eventos"
+            "value": "Difusió d'esdeveniments"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmisja wydarzenia"
+            "value": "Vysílání událostí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Hændelsesudsendelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Μετάδοση συμβάντων"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Tapahtumalähetys"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "שידור אירועים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "इवेंट प्रसारण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Emitiranje događaja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Eseménysugárzás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siaran Acara"
+            "value": "Siaran Peristiwa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Hendelsesutsending"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmissão de evento"
+            "value": "Difusão de eventos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasmissione dell'evento"
+            "value": "Difuzarea evenimentelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transmisja wydarzenia"
+            "value": "Vysielanie udalostí"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Event Broadcast"
+            "value": "Händelseutsändning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Трансляция событий"
+            "value": "Трансляція подій"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conciencia externa"
+            "value": "Consciència externa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomość zewnętrzna"
+            "value": "Vědomí vnějších změn"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Ekstern opmærksomhed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Επίγνωση εξωτερικών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conciencia externa"
+            "value": "Consciencia externa"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Ulkoisten muutosten seuranta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veille externe"
+            "value": "Conscience des changements externes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "מודעות לשינויים חיצוניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "बाह्य जागरूकता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Svijest o vanjskim promjenama"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Külső változások érzékelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesadaran Eksternal"
+            "value": "Kesedaran Luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Bevissthet om eksterne endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conscientização Externa"
+            "value": "Consciência externa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consapevolezza esterna"
+            "value": "Conștientizare externă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomość zewnętrzna"
+            "value": "Vedomie vonkajších zmien"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "External Awareness"
+            "value": "Medvetenhet om externa ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Внешняя осведомленность"
+            "value": "Обізнаність про зовнішні зміни"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambios externos"
+            "value": "Canvis externs"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany zewnętrzne"
+            "value": "Vnější změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Eksterne ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Εξωτερικές αλλαγές"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Ulkoiset muutokset"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "שינויים חיצוניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "बाह्य परिवर्तन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Vanjske promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Külső változások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan eksternal"
+            "value": "Perubahan luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Eksterne endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudanças externas"
+            "value": "Alterações externas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiamenti esterni"
+            "value": "Modificări externe"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany zewnętrzne"
+            "value": "Vonkajšie zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "External changes"
+            "value": "Externa ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Внешние изменения"
+            "value": "Зовнішні зміни"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream informa de cada cambio dentro de .git."
+            "value": "FSEventStream informa de cada canvi dins de .git."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream raportuje każdą zmianę wewnątrz .git."
+            "value": "FSEventStream hlásí každou změnu uvnitř .git."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream rapporterer hver ændring i .git."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "Το FSEventStream αναφέρει κάθε αλλαγή μέσα στο .git."
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream ilmoittaa jokaisesta .git-kansion muutoksesta."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream מדווח על כל שינוי בתוך .git."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream .git के अंदर हर परिवर्तन की रिपोर्ट करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream prijavljuje svaku promjenu unutar .git."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "Az FSEventStream minden .git-en belüli változást jelent."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream melaporkan setiap perubahan di dalam .git."
+            "value": "FSEventStream melaporkan setiap perubahan dalam .git."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream rapporterer hver endring i .git."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream relata todas as alterações dentro de .git."
+            "value": "O FSEventStream reporta cada alteração dentro de .git."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream segnala ogni modifica all'interno di .git."
+            "value": "FSEventStream raportează fiecare modificare din .git."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream raportuje każdą zmianę wewnątrz .git."
+            "value": "FSEventStream hlási každú zmenu v .git."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream reports every change inside .git."
+            "value": "FSEventStream rapporterar varje ändring i .git."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "FSEventStream сообщает обо всех изменениях внутри .git."
+            "value": "FSEventStream повідомляє про кожну зміну всередині .git."
           }
         }
       }
@@ -1988,7 +1988,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wydarzenia FSE"
+            "value": "FSEvents"
           }
         },
         "da": {
@@ -2048,7 +2048,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acara FS"
+            "value": "FSEvents"
           }
         },
         "nb": {
@@ -2060,19 +2060,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eventos FSE"
+            "value": "FSEvents"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eventi FSE"
+            "value": "FSEvents"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wydarzenia FSE"
+            "value": "FSEvents"
           }
         },
         "sv": {
@@ -2084,7 +2084,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ФСЕвенты"
+            "value": "FSEvents"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sigue el proyecto"
+            "value": "Segueix el projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź projekt"
+            "value": "Sledovat projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Følg projektet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Παρακολούθηση έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sigue el proyecto"
+            "value": "Seguir el proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Seuraa projektia"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suivez le projet"
+            "value": "Suivre le projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "עקוב אחר הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "प्रोजेक्ट का अनुसरण करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Prati projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Projekt követése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikuti proyeknya"
+            "value": "Ikut projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Følg prosjektet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acompanhe o projeto"
+            "value": "Seguir o projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segui il progetto"
+            "value": "Urmărește proiectul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź projekt"
+            "value": "Sledovať projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the project"
+            "value": "Följ projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Следите за проектом"
+            "value": "Стежити за проєктом"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2476,49 +2476,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escucha el disco"
+            "value": "Escolta el disc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posłuchaj dysku"
+            "value": "Naslouchat disku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Lyt til disken"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Ακρόαση του δίσκου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escucha el disco"
+            "value": "Escuchar el disco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Kuuntele levyä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écoutez le disque"
+            "value": "Écouter le disque"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "הקשב לדיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "डिस्क सुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Slušaj disk"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "A lemez figyelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dengarkan disknya"
+            "value": "Dengar cakera"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Lytt til disken"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouça o disco"
+            "value": "Ouvir o disco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ascolta il disco"
+            "value": "Ascultă discul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posłuchaj dysku"
+            "value": "Načúvať disku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listen to the disk"
+            "value": "Lyssna på disken"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прослушайте диск."
+            "value": "Слухати диск"
           }
         }
       }
@@ -2910,13 +2910,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En vivo"
+            "value": "En directe"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na żywo"
+            "value": "Živě"
           }
         },
         "da": {
@@ -2928,7 +2928,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live"
+            "value": "Ζωντανά"
           }
         },
         "es-419": {
@@ -2952,31 +2952,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live"
+            "value": "חי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live"
+            "value": "लाइव"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live"
+            "value": "Uživo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live"
+            "value": "Élő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hidup"
+            "value": "Langsung"
           }
         },
         "nb": {
@@ -2988,19 +2988,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ao vivo"
+            "value": "Em direto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vivi"
+            "value": "În direct"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na żywo"
+            "value": "Naživo"
           }
         },
         "sv": {
@@ -3012,7 +3012,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Живи"
+            "value": "Наживо"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisa el directorio .git real con eventos del sistema de archivos, sin sondeo."
+            "value": "Supervisa el directori .git real amb esdeveniments del sistema de fitxers, no amb sondeig."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruje prawdziwy katalog .git ze zdarzeniami systemu plików, a nie odpytywanie."
+            "value": "Sleduje skutečný adresář .git pomocí událostí systému souborů, nikoli dotazováním."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Overvåger den rigtige .git-mappe med filsystemhændelser, ikke polling."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Παρακολουθεί τον πραγματικό κατάλογο .git με συμβάντα συστήματος αρχείων, όχι με polling."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisa el directorio .git real con eventos del sistema de archivos, sin sondeo."
+            "value": "Supervisa el directorio .git real con eventos del sistema de archivos, no con sondeos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Tarkkailee todellista .git-hakemistoa tiedostojärjestelmän tapahtumilla, ei kyselyllä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surveille le vrai dossier .git avec des événements du système de fichiers, sans interrogation."
+            "value": "Surveille le vrai répertoire .git avec des événements du système de fichiers, sans interrogation."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "מנטר את ספריית ה-.git האמיתית עם אירועי מערכת קבצים, לא בסקרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "फ़ाइल सिस्टम इवेंट के साथ असली .git निर्देशिका की निगरानी करता है, पोलिंग से नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Nadzire stvarni .git direktorij događajima datotečnog sustava, a ne anketiranjem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "A valódi .git könyvtárat fájlrendszer-eseményekkel figyeli, nem lekérdezéssel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pantau direktori .git sebenarnya dengan kejadian sistem file, bukan polling."
+            "value": "Memantau direktori .git sebenar dengan peristiwa sistem fail, bukan pengundian."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Overvåker den virkelige .git-katalogen med filsystemhendelser, ikke polling."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitora o diretório .git real com eventos do sistema de arquivos, não com pesquisa."
+            "value": "Monitoriza o diretório .git real com eventos do sistema de ficheiros, não por sondagem."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitora la directory .git reale con eventi del file system, senza polling."
+            "value": "Monitorizează directorul .git real cu evenimente ale sistemului de fișiere, nu prin interogare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruje prawdziwy katalog .git ze zdarzeniami systemu plików, a nie odpytywanie."
+            "value": "Sleduje skutočný adresár .git pomocou udalostí systému súborov, nie dopytovaním."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors the real .git directory with file system events, not polling."
+            "value": "Övervakar den riktiga .git-katalogen med filsystemshändelser, inte polling."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отслеживает реальный каталог .git с помощью событий файловой системы, а не опроса."
+            "value": "Стежить за справжнім каталогом .git через події файлової системи, а не опитуванням."
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ve los cambios del repositorio en el momento en que ocurren, incluso desde fuera de GitOK."
+            "value": "Consulta els canvis del repositori en el moment que es produeixen — fins i tot des de fora de GitOK."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz zmiany w repozytorium w momencie ich wystąpienia — nawet spoza GitOK."
+            "value": "Sledujte změny úložiště ve chvíli, kdy nastanou — i mimo GitOK."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Se lagerændringer i det øjeblik, de sker — selv uden for GitOK."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Δείτε τις αλλαγές του αποθετηρίου τη στιγμή που συμβαίνουν — ακόμη και εκτός GitOK."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ve los cambios del repositorio en el momento en que ocurren, incluso desde fuera de GitOK."
+            "value": "Consulta los cambios del repositorio en el momento en que se producen — incluso desde fuera de GitOK."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Näe tietovaraston muutokset heti, kun ne tapahtuvat — jopa GitOKin ulkopuolelta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voyez les modifications du dépôt au moment où elles se produisent, même hors de GitOK."
+            "value": "Voyez les changements du dépôt au moment où ils se produisent — même depuis l'extérieur de GitOK."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "ראה שינויים במאגר ברגע שהם קורים — אפילו מחוץ ל-GitOK."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "रिपॉज़िटरी परिवर्तन उसी क्षण देखें जब वे हों — GitOK के बाहर से भी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Vidi promjene spremišta u trenutku kada se dogode — čak i izvan GitOK-a."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Lássa a tárhelyváltozásokat abban a pillanatban, amikor megtörténnek — még a GitOKon kívülről is."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat perubahan repositori saat terjadi — bahkan dari luar GitOK."
+            "value": "Lihat perubahan repositori sebaik sahaja berlaku — walaupun dari luar GitOK."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Se lagerendringer i det øyeblikket de skjer — selv utenfor GitOK."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veja as alterações no repositório no momento em que elas acontecem — mesmo fora do GitOK."
+            "value": "Vê as alterações do repositório no momento em que acontecem — mesmo fora do GitOK."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza le modifiche al repository nel momento in cui si verificano, anche dall'esterno di GitOK."
+            "value": "Vezi modificările depozitului în momentul în care se produc — chiar și din afara GitOK."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zobacz zmiany w repozytorium w momencie ich wystąpienia — nawet spoza GitOK."
+            "value": "Sledujte zmeny úložiska vo chvíli, keď nastanú — aj mimo GitOK."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "See repository changes the moment they happen — even from outside GitOK."
+            "value": "Se lagringsplatsändringar i samma stund som de sker — även utanför GitOK."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просматривайте изменения в репозитории в тот момент, когда они происходят — даже вне GitOK."
+            "value": "Бачте зміни репозиторію тієї ж миті — навіть поза GitOK."
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El stash o checkout en terminal, o herramientas de terceros, refrescan la interfaz al instante."
+            "value": "El stash, el checkout o les eines de tercers del terminal refresquen la interfície a l'instant."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schowek terminala, realizacja transakcji lub narzędzia innych firm natychmiast odświeżają interfejs użytkownika."
+            "value": "Stash, checkout nebo nástroje třetích stran v terminálu okamžitě obnoví rozhraní."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Stash, checkout eller tredjepartsværktøjer i terminalen opdaterer straks brugerfladen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Το stash, το checkout ή εργαλεία τρίτων στο τερματικό ανανεώνουν αμέσως τη διεπαφή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El stash o checkout en terminal, o herramientas de terceros, refrescan la interfaz al instante."
+            "value": "El stash, el checkout o las herramientas de terceros del terminal refrescan la interfaz al instante."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Päätteen stash, checkout tai kolmannen osapuolen työkalut päivittävät käyttöliittymän heti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un stash ou checkout dans le terminal, ou des outils tiers, actualisent instantanément l'interface."
+            "value": "Le stash, le checkout ou les outils tiers du terminal actualisent instantanément l'interface."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "stash, checkout או כלים חיצוניים בטרמינל מרעננים את הממשק מיד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "टर्मिनल स्टैश, चेकआउट या तृतीय-पक्ष टूल UI को तुरंत रीफ़्रेश करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Stash, checkout ili alati trećih strana u terminalu odmah osvježe sučelje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "A terminál stash, checkout vagy harmadik féltől származó eszközök azonnal frissítik a felületet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal simpanan, checkout, atau alat pihak ketiga langsung menyegarkan UI."
+            "value": "Stash, checkout atau alat pihak ketiga terminal menyegarkan UI serta-merta."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Stash, checkout eller tredjepartsverktøy i terminalen oppdaterer brukergrensesnittet umiddelbart."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ferramentas de terminal, checkout ou de terceiros atualizam instantaneamente a IU."
+            "value": "O stash, o checkout ou ferramentas de terceiros no terminal atualizam a interface de imediato."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La scorta del terminale, il checkout o gli strumenti di terze parti aggiornano istantaneamente l'interfaccia utente."
+            "value": "Stash-ul, checkout-ul sau instrumentele terțe din terminal reîmprospătează imediat interfața."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schowek terminala, realizacja transakcji lub narzędzia innych firm natychmiast odświeżają interfejs użytkownika."
+            "value": "Stash, checkout alebo nástroje tretích strán v termináli okamžite obnovia rozhranie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal stash, checkout, or third-party tools instantly refresh the UI."
+            "value": "Stash, checkout eller tredjepartsverktyg i terminalen uppdaterar gränssnittet omedelbart."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Терминал, касса или сторонние инструменты мгновенно обновляют пользовательский интерфейс."
+            "value": "Stash, checkout або сторонні інструменти в терміналі миттєво оновлюють інтерфейс."
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El observador apunta al directorio .git del proyecto actual."
+            "value": "El vigilant apunta al directori .git del projecte actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obserwator wybiera katalog .git bieżącego projektu."
+            "value": "Sledovač cílí na adresář .git aktuálního projektu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Overvågeren retter sig mod det aktuelle projekts .git-mappe."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Ο παρατηρητής στοχεύει στον κατάλογο .git του τρέχοντος έργου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El observador apunta al directorio .git del proyecto actual."
+            "value": "El vigilante apunta al directorio .git del proyecto actual."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Tarkkailija kohdistuu nykyisen projektin .git-kansioon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le surveillant cible le dossier .git du projet actuel."
+            "value": "Le surveillant cible le répertoire .git du projet actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "המנטר מכוון לספריית ה-.git של הפרויקט הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "वॉचर वर्तमान प्रोजेक्ट की .git निर्देशिका को लक्षित करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Promatrač cilja na .git mapu trenutačnog projekta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "A figyelő az aktuális projekt .git könyvtárára irányul."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengamat menargetkan direktori .git proyek saat ini."
+            "value": "Pemantau menyasarkan direktori .git projek semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Overvåkeren retter seg mot gjeldende prosjekts .git-katalog."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O observador tem como alvo o diretório .git do projeto atual."
+            "value": "O vigilante aponta para o diretório .git do projeto atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'osservatore prende di mira la directory .git del progetto corrente."
+            "value": "Monitorul vizează directorul .git al proiectului actual."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obserwator wybiera katalog .git bieżącego projektu."
+            "value": "Sledovač cieli na adresár .git aktuálneho projektu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The watcher targets the current project's .git directory."
+            "value": "Övervakaren riktar sig mot det aktuella projektets .git-katalog."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Наблюдатель нацелен на каталог .git текущего проекта."
+            "value": "Спостерігач націлений на каталог .git поточного проєкту."
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vigilancia real de archivos"
+            "value": "Vigilància real de fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prawdziwe oglądanie plików"
+            "value": "Skutečné sledování souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Ægte filovervågning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Πραγματική παρακολούθηση αρχείων"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Todellinen tiedostojen tarkkailu"
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "מעקב קבצים אמיתי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "वास्तविक फ़ाइल निगरानी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Stvarno praćenje datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Valódi fájlfigyelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menonton File Sejati"
+            "value": "Pemantauan Fail Sebenar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Ekte filovervåking"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Observação de arquivos reais"
+            "value": "Vigilância real de ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizzazione di file reali"
+            "value": "Monitorizare reală a fișierelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prawdziwe oglądanie plików"
+            "value": "Skutočné sledovanie súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "True File Watching"
+            "value": "Äkta filövervakning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настоящий просмотр файлов"
+            "value": "Справжнє відстеження файлів"
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "supervisión"
+            "value": "monitoratge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitorowanie"
+            "value": "monitorování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "overvågning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "παρακολούθηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "supervisión"
+            "value": "monitorización"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "valvonta"
           }
         },
         "fr-CA": {
@@ -4344,25 +4344,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "ניטור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "निगरानी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "praćenje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "megfigyelés"
           }
         },
         "ms": {
@@ -4374,37 +4374,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "overvåking"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoramento"
+            "value": "monitorização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoraggio"
+            "value": "monitorizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitorowanie"
+            "value": "monitorovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "monitoring"
+            "value": "övervakning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "мониторинг"
+            "value": "моніторинг"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "objetivo de vigilancia"
+            "value": "objectiu de seguiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "obserwuj cel"
+            "value": "cíl sledování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "overvågningsmål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "στόχος παρακολούθησης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "objetivo de vigilancia"
+            "value": "objetivo de seguimiento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "seurantakohde"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "יעד מעקב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "निगरानी लक्ष्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "cilj praćenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "figyelési cél"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "sasaran tontonan"
+            "value": "sasaran pantau"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "overvåkingsmål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "assistir alvo"
+            "value": "alvo de monitorização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "guarda il bersaglio"
+            "value": "țintă de urmărire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "obserwuj cel"
+            "value": "cieľ sledovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "watch target"
+            "value": "bevakningsmål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "смотреть цель"
+            "value": "ціль відстеження"
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vigilar los cambios del directorio .git y transmitir eventos por dimensión"
+            "value": "Vigila els canvis del directori .git i emet esdeveniments per dimensió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obserwuj zmiany w katalogu .git i emituj zdarzenia według wymiarów"
+            "value": "Sleduje změny adresáře .git a vysílá události po dimenzích"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Overvåger ændringer i .git-mappen og udsender hændelser pr. dimension"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Παρακολουθεί αλλαγές στον κατάλογο .git και εκπέμπει συμβάντα ανά διάσταση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vigilar los cambios del directorio .git y transmitir eventos por dimensión"
+            "value": "Vigila los cambios del directorio .git y emite eventos por dimensión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Tarkkailee .git-kansion muutoksia ja lähettää tapahtumia ulottuvuuksittain"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surveiller les modifications du dossier .git et diffuser des événements par dimension"
+            "value": "Surveille les changements du répertoire .git et diffuse des événements par dimension"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "מנטר שינויים בספריית .git ומשדר אירועים לפי מימד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "\\.git निर्देशिका परिवर्तन देखता है और प्रति-आयाम इवेंट प्रसारित करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Promatra promjene .git mape i emitira događaje po dimenziji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Figyeli a .git könyvtár változásait, és dimenziónként sugároz eseményeket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tonton perubahan direktori .git dan siarkan peristiwa per dimensi"
+            "value": "Memantau perubahan direktori .git dan menyiarkan peristiwa setiap dimensi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Overvåker endringer i .git-katalogen og kringkaster hendelser per dimensjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Observe as alterações do diretório .git e transmita eventos por dimensão"
+            "value": "Vigia as alterações do diretório .git e emite eventos por dimensão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guarda le modifiche alla directory .git e trasmetti eventi per dimensione"
+            "value": "Monitorizează modificările din directorul .git și difuzează evenimente pe dimensiune"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obserwuj zmiany w katalogu .git i emituj zdarzenia według wymiarów"
+            "value": "Sleduje zmeny adresára .git a vysiela udalosti po dimenziách"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Watch .git directory changes and broadcast per-dimension events"
+            "value": "Övervakar ändringar i .git-katalogen och sänder händelser per dimension"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Следите за изменениями каталога .git и транслируйте события каждого измерения."
+            "value": "Стежить за змінами каталогу .git і транслює події за вимірами"
           }
         }
       }

@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir remoto"
+            "value": "Afegeix un remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj pilota"
+            "value": "Přidat remote"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Tilføj fjern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Προσθήκη απομακρυσμένου"
           }
         },
         "es-419": {
@@ -388,49 +388,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Lisää etä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajouter un distant"
+            "value": "Ajouter un dépôt distant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "הוסף מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "रिमोट जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Dodaj remote"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Távoli hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Jarak Jauh"
+            "value": "Tambah Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Legg til ekstern"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi telecomando"
+            "value": "Adaugă depozit la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj pilota"
+            "value": "Pridať remote"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote"
+            "value": "Lägg till fjärr"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить удаленный"
+            "value": "Додати remote"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir repositorio remoto"
+            "value": "Afegeix un repositori remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium"
+            "value": "Přidat vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Tilføj fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Προσθήκη απομακρυσμένου αποθετηρίου"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Lisää etätietovarasto"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "הוסף מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "रिमोट रिपॉज़िटरी जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Dodaj udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Távoli tárhely hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Repositori Jarak Jauh"
+            "value": "Tambah Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Legg til eksternt lager"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi archivio remoto"
+            "value": "Adaugă depozit la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium"
+            "value": "Pridať vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Lägg till fjärrlagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить удаленный репозиторий"
+            "value": "Додати віддалене сховище"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade, renombra o elimina entradas."
+            "value": "Afegeix, canvia el nom o elimina entrades."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj, zmień nazwę lub usuń wpisy."
+            "value": "Přidávejte, přejmenovávejte nebo odstraňujte položky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Tilføj, omdøb eller fjern poster."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Προσθέστε, μετονομάστε ή αφαιρέστε καταχωρίσεις."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade, renombra o elimina entradas."
+            "value": "Añade, cambia el nombre o elimina entradas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Lisää, nimeä uudelleen tai poista merkintöjä."
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "הוסף, שנה שם או הסר רשומות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "प्रविष्टियाँ जोड़ें, नाम बदलें या हटाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Dodaj, preimenuj ili ukloni unose."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Bejegyzések hozzáadása, átnevezése vagy eltávolítása."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menambah, mengganti nama, atau menghapus entri."
+            "value": "Tambah, namakan semula atau buang entri."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Legg til, gi nytt navn eller fjern oppføringer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione, renomeie ou remova entradas."
+            "value": "Adiciona, renomeia ou remove entradas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi, rinomina o rimuovi voci."
+            "value": "Adaugă, redenumește sau elimină intrări."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj, zmień nazwę lub usuń wpisy."
+            "value": "Pridávajte, premenúvajte alebo odstraňujte položky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add, rename, or remove entries."
+            "value": "Lägg till, byt namn på eller ta bort poster."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавляйте, переименовывайте или удаляйте записи."
+            "value": "Додавайте, перейменовуйте або видаляйте записи."
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecta nuevos remotos con cualquier nombre y URL."
+            "value": "Adjunta remots nous amb qualsevol nom i URL."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dołącz nowe piloty z dowolną nazwą i adresem URL."
+            "value": "Připojte nové remotes s libovolným názvem a URL."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Vedhæft nye fjerner med et vilkårligt navn og URL."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Συνδέστε νέα απομακρυσμένα με οποιοδήποτε όνομα και URL."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecta nuevos remotos con cualquier nombre y URL."
+            "value": "Adjunta remotos nuevos con cualquier nombre y URL."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Liitä uusia etäkohteita millä tahansa nimellä ja URL-osoitteella."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachez de nouveaux distants avec n'importe quel nom et URL."
+            "value": "Attachez de nouveaux dépôts distants avec n'importe quel nom et URL."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "צרף מרוחקים חדשים עם כל שם וכתובת URL."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "किसी भी नाम और URL के साथ नए रिमोट संलग्न करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Priključi nove remote s bilo kojim nazivom i URL-om."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Csatoljon új távoli tárhelyeket bármilyen névvel és URL-lel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lampirkan remote baru dengan nama dan URL apa pun."
+            "value": "Lampirkan jauh baharu dengan mana-mana nama dan URL."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Fest nye eksterne med et valgfritt navn og URL."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anexe novos controles remotos com qualquer nome e URL."
+            "value": "Anexa remotos novos com qualquer nome e URL."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allega nuovi telecomandi con qualsiasi nome e URL."
+            "value": "Atașează depozite la distanță noi cu orice nume și URL."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dołącz nowe piloty z dowolną nazwą i adresem URL."
+            "value": "Pripojte nové remotes s ľubovoľným názvom a URL."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach new remotes with any name and URL."
+            "value": "Bifoga nya fjärrar med valfritt namn och URL."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прикрепите новые пульты с любым именем и URL-адресом."
+            "value": "Приєднуйте нові remote з будь-якою назвою та URL."
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios se guardan en el repositorio."
+            "value": "Els canvis es desen al repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany są utrwalane w repozytorium."
+            "value": "Změny jsou uloženy do úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Ændringer gemmes i lageret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Οι αλλαγές διατηρούνται στο αποθετήριο."
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Muutokset tallennetaan tietovarastoon."
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "השינויים נשמרים במאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "परिवर्तन रिपॉज़िटरी में सहेजे जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Promjene se trajno spremaju u spremište."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "A módosítások a tárhelyen maradnak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan dipertahankan pada repositori."
+            "value": "Perubahan disimpan ke repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Endringer lagres i lageret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As alterações são persistidas no repositório."
+            "value": "As alterações são guardadas no repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche vengono mantenute nel repository."
+            "value": "Modificările sunt salvate în depozit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany są utrwalane w repozytorium."
+            "value": "Zmeny sú uložené do úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes are persisted to the repository."
+            "value": "Ändringar sparas i lagringsplatsen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения сохраняются в репозитории."
+            "value": "Зміни зберігаються у сховищі."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar"
+            "value": "Tanca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Luk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Κλείσιμο"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Sulje"
           }
         },
         "fr-CA": {
@@ -1792,25 +1792,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "סגור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Zatvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Bezárás"
           }
         },
         "ms": {
@@ -1822,7 +1822,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть"
+            "value": "Закрити"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar URL"
+            "value": "Copia l'URL"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj adres URL"
+            "value": "Kopírovat URL"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Kopier URL"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Αντιγραφή URL"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Kopioi URL"
           }
         },
         "fr-CA": {
@@ -2024,25 +2024,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "העתק URL"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "URL कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Kopiraj URL"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "URL másolása"
           }
         },
         "ms": {
@@ -2054,7 +2054,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Kopier URL"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia l'URL"
+            "value": "Copiază URL-ul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj adres URL"
+            "value": "Kopírovať URL"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy URL"
+            "value": "Kopiera URL"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать URL"
+            "value": "Копіювати URL"
           }
         }
       }
@@ -2214,79 +2214,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los remotos actuales se leen de la configuración del repositorio."
+            "value": "Els remots actuals es llegeixen de la configuració del repo."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżące piloty są odczytywane z konfiguracji repo."
+            "value": "Aktuální remotes se čtou z konfigurace repa."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Aktuelle fjerner læses fra repo-konfigurationen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Τα τρέχοντα απομακρυσμένα διαβάζονται από τη ρύθμιση παραμέτρων του repo."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los remotos actuales se leen de la configuración del repositorio."
+            "value": "Los remotos actuales se leen de la configuración del repo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Nykyiset etäkohteet luetaan repon asetuksista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les distants actuels sont lus depuis la config du dépôt."
+            "value": "Les dépôts distants actuels sont lus dans la configuration du dépôt."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "המרוחקים הנוכחיים נקראים מהגדרות ה-repo."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "वर्तमान रिमोट repo कॉन्फ़िग से पढ़े जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Trenutačni remoteovi čitaju se iz konfiguracije repozitorija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "A jelenlegi távoli tárak a repo konfigurációjából olvashatók."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote saat ini dibaca dari konfigurasi repo."
+            "value": "Jauh semasa dibaca daripada konfigurasi repo."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Gjeldende eksterne leses fra repo-konfigurasjonen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os controles remotos atuais são lidos na configuração do repositório."
+            "value": "Os remotos atuais são lidos da configuração do repo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I telecomandi attuali vengono letti dalla configurazione del repository."
+            "value": "Depozitele la distanță actuale sunt citite din configurația repo-ului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżące piloty są odczytywane z konfiguracji repo."
+            "value": "Aktuálne remote sa čítajú z konfigurácie repozitára."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current remotes are read from the repo config."
+            "value": "Aktuella fjärrar läses från repo-konfigurationen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущие пульты считываются из конфигурации репо."
+            "value": "Поточні remote зчитуються з конфігурації репозиторію."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Elimina"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desconecta remotos con una confirmación clara."
+            "value": "Desvincula els remots amb una confirmació clara."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłącz piloty z wyraźnym potwierdzeniem."
+            "value": "Odpojte remotes s jasným potvrzením."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Frakobl fjerner med klar bekræftelse."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Αποσυνδέστε τα απομακρυσμένα με σαφή επιβεβαίωση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desconecta remotos con una confirmación clara."
+            "value": "Desvincula los remotos con una confirmación clara."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Irrota etäkohteet selkeällä vahvistuksella."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Détachez les distants avec une confirmation claire."
+            "value": "Détachez les dépôts distants avec une confirmation claire."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "נתק מרוחקים באישור ברור."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "स्पष्ट पुष्टि के साथ रिमोट अलग करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Odvoji remoteove uz jasnu potvrdu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Válassza le a távoli tárakat egyértelmű megerősítéssel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lepaskan remote dengan konfirmasi yang jelas."
+            "value": "Tanggalkan jauh dengan pengesahan yang jelas."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Koble fra eksterne med tydelig bekreftelse."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desconecte os controles remotos com confirmação clara."
+            "value": "Desvincula os remotos com confirmação clara."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scollegare i telecomandi con conferma chiara."
+            "value": "Detașează depozitele la distanță cu confirmare clară."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłącz piloty z wyraźnym potwierdzeniem."
+            "value": "Odpojte remote s jasným potvrdením."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detach remotes with clear confirmation."
+            "value": "Koppla loss fjärrar med tydlig bekräftelse."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отсоедините пульты с четким подтверждением."
+            "value": "Від'єднайте remote із чітким підтвердженням."
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar y renombrar"
+            "value": "Edita i canvia el nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj i zmień nazwę"
+            "value": "Upravit a přejmenovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Rediger og omdøb"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Επεξεργασία και μετονομασία"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Muokkaa ja nimeä uudelleen"
           }
         },
         "fr-CA": {
@@ -3184,37 +3184,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "ערוך ושנה שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "संपादित करें और नाम बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Uredi i preimenuj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Szerkesztés és átnevezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Ganti Nama"
+            "value": "Edit & Namakan Semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Rediger og gi nytt navn"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica e rinomina"
+            "value": "Editează și redenumește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj i zmień nazwę"
+            "value": "Upraviť a premenovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit & Rename"
+            "value": "Redigera och byt namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактировать и переименовывать"
+            "value": "Редагувати й перейменувати"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -3404,49 +3404,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listar remotos"
+            "value": "Llista els remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista pilotów"
+            "value": "Vypsat remotes"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Vis fjerner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Λίστα απομακρυσμένων"
           }
         },
         "es-419": {
@@ -3636,79 +3636,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Luettele etäkohteet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lister les distants"
+            "value": "Lister les dépôts distants"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "רשימת מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "रिमोट सूचीबद्ध करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Prikaži remoteove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Távoli tárak felsorolása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar remote"
+            "value": "Senaraikan jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "List eksterne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listar controles remotos"
+            "value": "Listar remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenca i telecomandi"
+            "value": "Listează depozitele la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista pilotów"
+            "value": "Zobraziť remote"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "List remotes"
+            "value": "Lista fjärrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список пультов"
+            "value": "Показати remote"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar repositorios remotos"
+            "value": "Gestiona els repositoris remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj zdalnymi repozytoriami"
+            "value": "Spravovat vzdálená úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Administrer fjernlagre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Διαχείριση απομακρυσμένων αποθετηρίων"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Hallinnoi etätietovarastoja"
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "נהל מאגרים מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "रिमोट रिपॉज़िटरी प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Upravljaj udaljenim spremištima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Távoli tárhelyek kezelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola Repositori Jarak Jauh"
+            "value": "Urus Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Administrer eksterne lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciar repositórios remotos"
+            "value": "Gerir repositórios remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci repository remoti"
+            "value": "Gestionează depozitele la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj zdalnymi repozytoriami"
+            "value": "Spravovať vzdialené úložiská"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Remote Repositories"
+            "value": "Hantera fjärrlagringsplatser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление удаленными репозиториями"
+            "value": "Керування віддаленими сховищами"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modificar"
+            "value": "Modifica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modyfikuj"
+            "value": "Upravit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Rediger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Τροποποίηση"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Muokkaa"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "שנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "संशोधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Izmijeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Módosítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memodifikasi"
+            "value": "Ubah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Endre"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica"
+            "value": "Modifică"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modyfikuj"
+            "value": "Upraviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modify"
+            "value": "Ändra"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменить"
+            "value": "Змінити"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay ningún repositorio remoto configurado"
+            "value": "No hi ha cap repositori remot configurat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano zdalnego repozytorium"
+            "value": "Není nakonfigurováno žádné vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Intet fjernlager konfigureret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Δεν έχει διαμορφωθεί απομακρυσμένο αποθετήριο"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Etätietovarastoa ei ole määritetty"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "לא הוגדר מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "कोई रिमोट रिपॉज़िटरी कॉन्फ़िगर नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Nije konfigurirano udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Nincs beállítva távoli tárhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada repositori jarak jauh yang dikonfigurasi"
+            "value": "Tiada repositori jauh dikonfigurasikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Ingen eksternt lager konfigurert"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun repository remoto configurato"
+            "value": "Niciun depozit la distanță configurat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano zdalnego repozytorium"
+            "value": "Nie je nakonfigurované žiadne vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No remote repository configured"
+            "value": "Ingen fjärrlagringsplats konfigurerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный репозиторий не настроен"
+            "value": "Віддалене сховище не налаштовано"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en el navegador"
+            "value": "Obre al navegador"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w przeglądarce"
+            "value": "Otevřít v prohlížeči"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Åbn i browser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Άνοιγμα στο πρόγραμμα περιήγησης"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Avaa selaimessa"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "פתח בדפדפן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "ब्राउज़र में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Otvori u pregledniku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Megnyitás böngészőben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di Peramban"
+            "value": "Buka dalam Pelayar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Åpne i nettleser"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri nel browser"
+            "value": "Deschide în browser"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w przeglądarce"
+            "value": "Otvoriť v prehliadači"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Browser"
+            "value": "Öppna i webbläsare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть в браузере"
+            "value": "Відкрити в браузері"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositorios remotos"
+            "value": "Repositoris remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytoria"
+            "value": "Vzdálená úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Fjernlagre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Απομακρυσμένα αποθετήρια"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Etätietovarastot"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "מאגרים מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "रिमोट रिपॉज़िटरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Udaljena spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Távoli tárhelyek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori Jarak Jauh"
+            "value": "Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Eksterne lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositórios Remotos"
+            "value": "Repositórios remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository remoti"
+            "value": "Depozite la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytoria"
+            "value": "Vzdialené úložiská"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repositories"
+            "value": "Fjärrlagringsplatser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленные репозитории"
+            "value": "Віддалені сховища"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositorio remoto"
+            "value": "Repositori remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytorium"
+            "value": "Vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Απομακρυσμένο αποθετήριο"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Etätietovarasto"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "रिमोट रिपॉज़िटरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Távoli tárhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori Jarak Jauh"
+            "value": "Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Eksternt lager"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositório Remoto"
+            "value": "Repositório remoto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivio remoto"
+            "value": "Depozit la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytorium"
+            "value": "Vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Fjärrlagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный репозиторий"
+            "value": "Віддалене сховище"
           }
         }
       }
@@ -5230,37 +5230,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre remoto (p. ej. origin)"
+            "value": "Nom del remot (p. ex. origin)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalna nazwa (np. pochodzenie)"
+            "value": "Název vzdáleného (např. origin)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjernnavn (f.eks. origin)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Όνομα απομακρυσμένου (π.χ. origin)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre remoto (p. ej. origin)"
+            "value": "Nombre del remoto (p. ej. origin)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Etänimi (esim. origin)"
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "שם המרוחק (למשל origin)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "रिमोट नाम (जैसे origin)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Naziv udaljenog (npr. origin)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Távoli neve (pl. origin)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama jarak jauh (misalnya asal)"
+            "value": "Nama jauh (cth. origin)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjernnavn (f.eks. origin)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome remoto (por exemplo, origem)"
+            "value": "Nome do remoto (p. ex. origin)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome remoto (ad esempio origine)"
+            "value": "Numele depozitului la distanță (de ex. origin)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalna nazwa (np. pochodzenie)"
+            "value": "Názov vzdialeného (napr. origin)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjärrnamn (t.ex. origin)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленное имя (например, источник)"
+            "value": "Назва віддаленого (напр. origin)"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotos gestionados con control total."
+            "value": "Remots gestionats amb control total."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piloty zarządzane z pełną kontrolą."
+            "value": "Vzdálená úložiště spravovaná s plnou kontrolou."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Fjernlagre administreret med fuld kontrol."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Απομακρυσμένα διαχειριζόμενα με πλήρη έλεγχο."
           }
         },
         "es-419": {
@@ -5492,79 +5492,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Etätietovarastot hallinnassa täydellä kontrollilla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Des distants gérés avec un contrôle total."
+            "value": "Distants gérés avec un contrôle total."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "מרוחקים מנוהלים בשליטה מלאה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "रिमोट को पूर्ण नियंत्रण के साथ प्रबंधित किया गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Udaljena spremišta upravljana s potpunom kontrolom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "A távoliak teljes kontrollal kezelve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote dikelola dengan kontrol penuh."
+            "value": "Jauh diurus dengan kawalan penuh."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Eksterne lagre administrert med full kontroll."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotos gerenciados com controle total."
+            "value": "Remotos geridos com controlo total."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Telecomandi gestiti con pieno controllo."
+            "value": "Depozitele la distanță sunt gestionate cu control deplin."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piloty zarządzane z pełną kontrolą."
+            "value": "Vzdialené úložiská spravované s plnou kontrolou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remotes managed with full control."
+            "value": "Fjärrar hanterade med full kontroll."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пульты управляются с полным контролем."
+            "value": "Віддалені керуються з повним контролем."
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Elimina"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odebrat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Fjern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Αφαίρεση"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -5736,37 +5736,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "הסר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Ukloni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Eltávolítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Alih Keluar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Fjern"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimuovi"
+            "value": "Elimină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Ta bort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar de forma segura"
+            "value": "Elimina de manera segura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń bezpiecznie"
+            "value": "Bezpečně odebrat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Fjern sikkert"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Ασφαλής αφαίρεση"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Poista turvallisesti"
           }
         },
         "fr-CA": {
@@ -5968,67 +5968,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "הסר בבטחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "सुरक्षित रूप से हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Ukloni sigurno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Biztonságos eltávolítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus dengan Aman"
+            "value": "Alih Keluar Selamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Fjern trygt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remover com segurança"
+            "value": "Remover em segurança"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimuovi in sicurezza"
+            "value": "Elimină în siguranță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń bezpiecznie"
+            "value": "Bezpečne odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove Safely"
+            "value": "Ta bort säkert"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить безопасно"
+            "value": "Видалити безпечно"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renombrar"
+            "value": "Reanomena"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień nazwę"
+            "value": "Přejmenovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Omdøb"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Μετονομασία"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Nimeä uudelleen"
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "שנה שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "नाम बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Preimenuj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Átnevezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti nama"
+            "value": "Namakan Semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Gi nytt navn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renomear"
+            "value": "Mudar o nome"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rinominare"
+            "value": "Redenumește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień nazwę"
+            "value": "Premenovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Byt namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переименовать"
+            "value": "Перейменувати"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL del repositorio"
+            "value": "URL del repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres URL repozytorium"
+            "value": "URL úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lager-URL"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "URL αποθετηρίου"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Tietovaraston URL"
           }
         },
         "fr-CA": {
@@ -6432,37 +6432,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "כתובת URL של המאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "रिपॉज़िटरी URL"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "URL spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Tárhely URL"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL repositori"
+            "value": "URL Repositori"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lager-URL"
           }
         },
         "pt-PT": {
@@ -6474,25 +6474,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL dell'archivio"
+            "value": "URL-ul depozitului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres URL repozytorium"
+            "value": "URL úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lagringsplats-URL"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL-адрес репозитория"
+            "value": "URL репозиторію"
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar configuración"
+            "value": "Desa la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz konfigurację"
+            "value": "Uložit konfiguraci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Arkivér konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Αποθήκευση ρυθμίσεων"
           }
         },
         "es-419": {
@@ -6652,79 +6652,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Tallenna asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enregistrer la config"
+            "value": "Enregistrer la configuration"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "שמור תצורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "कॉन्फ़िग सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Spremi konfiguraciju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Konfiguráció mentése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Simpan konfigurasi"
+            "value": "Simpan konfig"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Lagre konfigurasjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar configuração"
+            "value": "Guardar configuração"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva configurazione"
+            "value": "Salvează configurația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz konfigurację"
+            "value": "Uložiť konfiguráciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save config"
+            "value": "Spara konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить конфигурацию"
+            "value": "Зберегти конфігурацію"
           }
         }
       }
@@ -6854,37 +6854,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualiza URL o renombra remotos sin perder el seguimiento."
+            "value": "Actualitza les URL o reanomena els remots sense perdre el seguiment."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizuj adresy URL lub zmieniaj nazwy pilotów bez utraty śledzenia."
+            "value": "Aktualizujte URL nebo přejmenujte vzdálená úložiště bez ztráty sledování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Opdater URL'er, eller omdøb fjernlagre uden at miste sporingen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Ενημερώστε τα URL ή μετονομάστε τα απομακρυσμένα χωρίς να χάσετε την παρακολούθηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualiza URL o renombra remotos sin perder el seguimiento."
+            "value": "Actualiza las URL o renombra los remotos sin perder el seguimiento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Päivitä URL-osoitteet tai nimeä etätietovarastot uudelleen menettämättä seurantaa."
           }
         },
         "fr-CA": {
@@ -6896,67 +6896,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "עדכן כתובות URL או שנה שמות של מרוחקים בלי לאבד מעקב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "ट्रैकिंग खोए बिना URL अपडेट करें या रिमोट का नाम बदलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Ažuriraj URL-ove ili preimenuj udaljena bez gubitka praćenja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Frissítse az URL-eket, vagy nevezze át a távoliakat a követés elvesztése nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbarui URL atau ganti nama remote tanpa kehilangan pelacakan."
+            "value": "Kemas kini URL atau namakan semula jauh tanpa kehilangan penjejakan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Oppdater URL-er eller gi nytt navn til eksterne lagre uten å miste sporingen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atualize URLs ou renomeie controles remotos sem perder o rastreamento."
+            "value": "Atualiza os URL ou muda o nome dos remotos sem perderes o rastreio."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna gli URL o rinomina i telecomandi senza perdere il tracciamento."
+            "value": "Actualizează URL-urile sau redenumește depozitele la distanță fără a pierde urmărirea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizuj adresy URL lub zmieniaj nazwy pilotów bez utraty śledzenia."
+            "value": "Aktualizujte URL alebo premenujte vzdialené úložiská bez straty sledovania."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update URLs or rename remotes without losing tracking."
+            "value": "Uppdatera URL:er eller döp om fjärrar utan att tappa spårningen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновляйте URL-адреса или переименовывайте пульты без потери отслеживания."
+            "value": "Оновіть URL-адреси або перейменуйте віддалені, не втрачаючи відстеження."
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para añadir"
+            "value": "clic per afegir"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby dodać"
+            "value": "klikněte pro přidání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klik for at tilføje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "κλικ για προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para añadir"
+            "value": "clic para añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "napsauta lisätäksesi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "cliquer pour ajouter"
+            "value": "cliquez pour ajouter"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "לחץ להוספה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "जोड़ने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klikni za dodavanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "kattintson a hozzáadáshoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "klik untuk menambahkan"
+            "value": "klik untuk tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klikk for å legge til"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique para adicionar"
+            "value": "clicar para adicionar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic per aggiungere"
+            "value": "clic pentru a adăuga"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby dodać"
+            "value": "kliknite na pridanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to add"
+            "value": "klicka för att lägga till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нажмите, чтобы добавить"
+            "value": "клацніть, щоб додати"
           }
         }
       }
@@ -7318,25 +7318,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotos"
+            "value": "remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "piloty"
+            "value": "vzdálené"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "fjernlagre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "απομακρυσμένα"
           }
         },
         "es-419": {
@@ -7348,7 +7348,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "etätietovarastot"
           }
         },
         "fr-CA": {
@@ -7360,67 +7360,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "रिमोट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "udaljeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "távoliak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "remote"
+            "value": "jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "eksterne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "controles remotos"
+            "value": "remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "telecomandi"
+            "value": "depozite la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "piloty"
+            "value": "vzdialené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "remotes"
+            "value": "fjärrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "пульты"
+            "value": "віддалені"
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar repositorios remotos desde la barra de estado"
+            "value": "Gestiona els repositoris remots des de la barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj zdalnymi repozytoriami z paska stanu"
+            "value": "Spravujte vzdálená úložiště z řádku stavu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Administrer fjernlagre fra statuslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Διαχειριστείτε τα απομακρυσμένα αποθετήρια από τη γραμμή κατάστασης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar repositorios remotos desde la barra de estado"
+            "value": "Gestiona los repositorios remotos desde la barra de estado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Hallinnoi etätietovarastoja tilariviltä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gérer les dépôts distants depuis la barre d'état"
+            "value": "Gérez les dépôts distants depuis la barre d'état"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "נהל מאגרים מרוחקים משורת המצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "स्टेटस बार से रिमोट रिपॉज़िटरी प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Upravljaj udaljenim spremištima iz statusne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Távoli tárhelyek kezelése az állapotsorból"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola repositori jarak jauh dari bilah status"
+            "value": "Urus repositori jauh dari bar status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Administrer eksterne lagre fra statuslinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerencie repositórios remotos na barra de status"
+            "value": "Gere os repositórios remotos a partir da barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci repository remoti dalla barra di stato"
+            "value": "Gestionează depozitele la distanță din bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj zdalnymi repozytoriami z paska stanu"
+            "value": "Spravujte vzdialené úložiská zo stavového riadka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage remote repositories from the status bar"
+            "value": "Hantera fjärrlagringsplatser från statusraden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление удаленными репозиториями из строки состояния"
+            "value": "Керуйте віддаленими сховищами з рядка стану"
           }
         }
       }

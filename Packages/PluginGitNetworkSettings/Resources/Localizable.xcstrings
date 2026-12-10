@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustar la configuración"
+            "value": "Ajusta la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj ustawienia"
+            "value": "Upravit nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Juster indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Προσαρμογή ρυθμίσεων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustar la configuración"
+            "value": "Ajustar ajustes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Säädä asetuksia"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "התאם הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "सेटिंग्स समायोजित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Prilagodi postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Beállítások módosítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesuaikan pengaturan"
+            "value": "Laras tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Juster innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustar configurações"
+            "value": "Ajustar definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regola le impostazioni"
+            "value": "Ajustează setările"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj ustawienia"
+            "value": "Upraviť nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjust settings"
+            "value": "Justera inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отрегулируйте настройки"
+            "value": "Налаштувати параметри"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas las operaciones de red aplican los nuevos valores."
+            "value": "Totes les operacions de xarxa respecten els nous valors."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie operacje sieciowe honorują nowe wartości."
+            "value": "Všechny síťové operace respektují nové hodnoty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Alle netværkshandlinger respekterer de nye værdier."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Όλες οι λειτουργίες δικτύου σέβονται τις νέες τιμές."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas las operaciones de red aplican los nuevos valores."
+            "value": "Todas las operaciones de red respetan los nuevos valores."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Kaikki verkkotoiminnot noudattavat uusia arvoja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toutes les opérations réseau appliquent les nouvelles valeurs."
+            "value": "Toutes les opérations réseau respectent les nouvelles valeurs."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "כל פעולות הרשת מכבדות את הערכים החדשים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "सभी नेटवर्क संचालन नए मानों का पालन करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Sve mrežne radnje poštuju nove vrijednosti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Minden hálózati művelet az új értékeket használja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Semua operasi jaringan menghormati nilai-nilai baru."
+            "value": "Semua operasi rangkaian mematuhi nilai baharu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Alle nettverksoperasjoner følger de nye verdiene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas as operações da rede respeitam os novos valores."
+            "value": "Todas as operações de rede respeitam os novos valores."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutte le operazioni di rete onorano i nuovi valori."
+            "value": "Toate operațiunile de rețea respectă noile valori."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie operacje sieciowe honorują nowe wartości."
+            "value": "Všetky sieťové operácie rešpektujú nové hodnoty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All network operations honor the new values."
+            "value": "Alla nätverksåtgärder följer de nya värdena."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все сетевые операции соблюдают новые значения."
+            "value": "Усі мережеві операції враховують нові значення."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicar a los remotos"
+            "value": "Aplica als remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj do pilotów"
+            "value": "Použít na remotes"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Anvend på fjerner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Εφαρμογή στα απομακρυσμένα"
           }
         },
         "es-419": {
@@ -852,79 +852,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Käytä etäkohteisiin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appliquer aux distants"
+            "value": "Appliquer aux dépôts distants"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "החל על מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "रिमोट पर लागू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Primijeni na remote"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Alkalmazás a távoli tárhelyekre"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berlaku untuk remote"
+            "value": "Guna pada jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Bruk på eksterne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicar em controles remotos"
+            "value": "Aplicar aos remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicare ai telecomandi"
+            "value": "Aplică la depozitele la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj do pilotów"
+            "value": "Použiť na remotes"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply to remotes"
+            "value": "Tillämpa på fjärrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применить к пультам"
+            "value": "Застосувати до remote"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta del archivo CA"
+            "value": "Camí del fitxer CA"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka pliku CA"
+            "value": "Cesta k souboru CA"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA-filsti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "Διαδρομή αρχείου CA"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA-tiedostopolku"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "נתיב קובץ CA"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA फ़ाइल पथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "Putanja CA datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA-fájl útvonala"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "jalur file CA"
+            "value": "Laluan fail CA"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA-filsti"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caminho do arquivo CA"
+            "value": "Caminho do ficheiro CA"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso del file CA"
+            "value": "Calea fișierului CA"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka pliku CA"
+            "value": "Cesta k súboru CA"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "CA file path"
+            "value": "CA-filsökväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Путь к файлу CA"
+            "value": "Шлях до файлу CA"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificado"
+            "value": "Certificat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certyfikat"
+            "value": "Certifikát"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Certifikat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Πιστοποιητικό"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Varmenne"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "תעודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "प्रमाणपत्र"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Certifikat"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Tanúsítvány"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sertifikat"
+            "value": "Sijil"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Sertifikat"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificato"
+            "value": "Certificat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certyfikat"
+            "value": "Certifikát"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certificate"
+            "value": "Certifikat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сертификат"
+            "value": "Сертифікат"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elegir"
+            "value": "Tria"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz"
+            "value": "Zvolit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Vælg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Επιλογή"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Valitse"
           }
         },
         "fr-CA": {
@@ -1560,25 +1560,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "בחר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Odaberi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Kiválasztás"
           }
         },
         "ms": {
@@ -1590,37 +1590,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Velg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha"
+            "value": "Escolher"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli"
+            "value": "Alege"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz"
+            "value": "Zvoliť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose"
+            "value": "Välj"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите"
+            "value": "Вибрати"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar"
+            "value": "Esborra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Ryd"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Καθαρισμός"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tyhjennä"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "נקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Očisti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelas"
+            "value": "Kosongkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tøm"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiaro"
+            "value": "Golește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Rensa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить"
+            "value": "Очистити"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar el proxy y SSL de git"
+            "value": "Configura el proxy de git i la configuració SSL"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj ustawienia proxy git i protokołu SSL"
+            "value": "Nastavte proxy git a SSL"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Konfigurer git-proxy og SSL-indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Διαμόρφωση proxy και ρυθμίσεων SSL του git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar el proxy y SSL de git"
+            "value": "Configura el proxy de git y los ajustes SSL"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Määritä gitiin välityspalvelin ja SSL-asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurer le proxy et SSL de git"
+            "value": "Configurez le proxy git et les paramètres SSL"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "הגדר proxy של git והגדרות SSL"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "git प्रॉक्सी और SSL सेटिंग्स कॉन्फ़िगर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Konfiguriraj git proxy i SSL postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Konfigurálja a git proxy- és SSL-beállításokat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan proksi git dan pengaturan SSL"
+            "value": "Konfigurasikan proksi git dan tetapan SSL"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Konfigurer git-proxy og SSL-innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Definir configurações de proxy git e SSL"
+            "value": "Configura o proxy git e as definições SSL"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura il proxy git e le impostazioni SSL"
+            "value": "Configurează proxy-ul git și setările SSL"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj ustawienia proxy git i protokołu SSL"
+            "value": "Nastavte proxy git a SSL"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure git proxy and SSL settings"
+            "value": "Konfigurera git-proxy och SSL-inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте параметры git proxy и SSL"
+            "value": "Налаштуйте проксі git і параметри SSL"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura los valores de proxy, SSL y tiempo de espera."
+            "value": "Configura els valors de proxy, SSL i temps d'espera."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj wartości proxy, SSL i limitu czasu."
+            "value": "Nastavte hodnoty proxy, SSL a časového limitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Konfigurer proxy-, SSL- og timeout-værdier."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Διαμορφώστε τιμές proxy, SSL και χρονικού ορίου."
           }
         },
         "es-419": {
@@ -2244,79 +2244,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Määritä välityspalvelimen, SSL:n ja aikakatkaisun arvot."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurez les valeurs de proxy, SSL et délai d'attente."
+            "value": "Configurez les valeurs de proxy, SSL et de délai d'expiration."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "הגדר ערכי proxy, SSL ופסק זמן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "प्रॉक्सी, SSL और टाइमआउट मान कॉन्फ़िगर करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Konfiguriraj vrijednosti proxyja, SSL-a i vremenskog ograničenja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Konfigurálja a proxy-, SSL- és időtúllépési értékeket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan nilai proxy, SSL, dan batas waktu."
+            "value": "Konfigurasikan nilai proksi, SSL dan tamat masa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Konfigurer proxy-, SSL- og tidsavbruddsverdier."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure valores de proxy, SSL e tempo limite."
+            "value": "Configura os valores de proxy, SSL e tempo limite."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura i valori proxy, SSL e timeout."
+            "value": "Configurează valorile de proxy, SSL și de timeout."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj wartości proxy, SSL i limitu czasu."
+            "value": "Nastavte hodnoty proxy, SSL a časového limitu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure proxy, SSL, and timeout values."
+            "value": "Konfigurera proxy-, SSL- och tidsgränsvärden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте значения прокси, SSL и времени ожидания."
+            "value": "Налаштуйте значення проксі, SSL і тайм-ауту."
           }
         }
       }
@@ -2446,79 +2446,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activar la verificación de certificados SSL de Git"
+            "value": "Activa la verificació de certificats SSL de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz weryfikację certyfikatu Git SSL"
+            "value": "Povolit ověřování SSL certifikátů Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Aktivér SSL-certifikatvalidering for Git"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Ενεργοποίηση επαλήθευσης πιστοποιητικού SSL του Git"
           }
         },
         "es-419": {
@@ -2708,79 +2708,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Ota Gitin SSL-varmenteen vahvistus käyttöön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activer la vérification des certificats SSL Git"
+            "value": "Activer la vérification des certificats SSL de Git"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "הפעל אימות תעודות SSL של Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Git SSL प्रमाणपत्र सत्यापन सक्षम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Omogući provjeru Git SSL certifikata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Git SSL-tanúsítvány-ellenőrzés engedélyezése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan verifikasi sertifikat Git SSL"
+            "value": "Dayakan pengesahan sijil SSL Git"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Aktiver Git SSL-sertifikatvalidering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar verificação de certificado Git SSL"
+            "value": "Ativar a verificação de certificados SSL do Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita la verifica del certificato SSL Git"
+            "value": "Activează verificarea certificatelor SSL Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz weryfikację certyfikatu Git SSL"
+            "value": "Povoliť overenie SSL certifikátov Gitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Git SSL certificate verification"
+            "value": "Aktivera SSL-certifikatvalidering för Git"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включить проверку SSL-сертификата Git"
+            "value": "Увімкнути перевірку SSL-сертифікатів Git"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración de red de Git guardada"
+            "value": "Configuració de xarxa de Git desada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja sieci Git została zapisana"
+            "value": "Konfigurace sítě Gitu uložena"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git-netværkskonfiguration gemt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Η ρύθμιση δικτύου του Git αποθηκεύτηκε"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Gitin verkkoasetukset tallennettu"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "תצורת הרשת של Git נשמרה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git नेटवर्क कॉन्फ़िगरेशन सहेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git mrežna konfiguracija spremljena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git-hálózati konfiguráció mentve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasi jaringan Git disimpan"
+            "value": "Konfigurasi rangkaian Git disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git-nettverkskonfigurasjon lagret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuração de rede Git salva"
+            "value": "Configuração de rede do Git guardada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurazione di rete Git salvata"
+            "value": "Configurația de rețea Git salvată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja sieci Git została zapisana"
+            "value": "Konfigurácia siete Gitu uložená"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git network configuration saved"
+            "value": "Git-nätverkskonfiguration sparad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конфигурация сети Git сохранена."
+            "value": "Конфігурацію мережі Git збережено"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "configuración global"
+            "value": "configuració global"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "konfiguracja globalna"
+            "value": "globální konfigurace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "global konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "καθολική διαμόρφωση"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "yleiset asetukset"
           }
         },
         "fr-CA": {
@@ -3184,25 +3184,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "תצורה גלובלית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "वैश्विक कॉन्फ़िग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "globalna konfiguracija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "globális konfiguráció"
           }
         },
         "ms": {
@@ -3214,7 +3214,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "global konfigurasjon"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "configurazione globale"
+            "value": "configurație globală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "konfiguracja globalna"
+            "value": "globálna konfigurácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "global config"
+            "value": "global konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "глобальная конфигурация"
+            "value": "глобальна конфігурація"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -3404,49 +3404,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -3612,19 +3612,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer proxy HTTP"
+            "value": "HTTP proxy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "HTTP-proxy"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "Proxy HTTP"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "HTTP-välityspalvelin"
           }
         },
         "fr-CA": {
@@ -3648,13 +3648,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "proxy HTTP"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "HTTP प्रॉक्सी"
           }
         },
         "hr": {
@@ -3678,7 +3678,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "HTTP-proxy"
           }
         },
         "pt-PT": {
@@ -3696,19 +3696,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer proxy HTTP"
+            "value": "HTTP proxy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP proxy"
+            "value": "HTTP-proxy"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTP-прокси"
+            "value": "Проксі HTTP"
           }
         }
       }
@@ -3844,19 +3844,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer proxy HTTPS"
+            "value": "HTTPS proxy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "HTTPS-proxy"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "Proxy HTTPS"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "HTTPS-välityspalvelin"
           }
         },
         "fr-CA": {
@@ -3880,13 +3880,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "proxy HTTPS"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "HTTPS प्रॉक्सी"
           }
         },
         "hr": {
@@ -3910,7 +3910,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "HTTPS-proxy"
           }
         },
         "pt-PT": {
@@ -3928,19 +3928,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer proxy HTTPS"
+            "value": "HTTPS proxy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS proxy"
+            "value": "HTTPS-proxy"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTTPS-прокси"
+            "value": "Проксі HTTPS"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Red"
+            "value": "Xarxa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sieć"
+            "value": "Síť"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Netværk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Δίκτυο"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Verkko"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "רשת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "नेटवर्क"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Mreža"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Hálózat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jaringan"
+            "value": "Rangkaian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Nettverk"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rete"
+            "value": "Rețea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sieć"
+            "value": "Sieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network"
+            "value": "Nätverk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сеть"
+            "value": "Мережа"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Acceso a Llaveros"
+            "value": "Obre Accés a clauers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz dostęp do pęku kluczy"
+            "value": "Otevřít Přístup ke klíčence"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Åbn Nøglering-adgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Άνοιγμα Πρόσβασης Keychain"
           }
         },
         "es-419": {
@@ -4332,79 +4332,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Avaa Avainnipun käyttöoikeus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir Trousseau d'accès"
+            "value": "Ouvrir l'accès au trousseau"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "פתח גישה ל-Keychain"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Keychain Access खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Otvori Pristup privjesku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Kulcskarikus-hozzáférés megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Akses Rantai Kunci"
+            "value": "Buka Akses Keychain"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Åpne Nøkkelringtilgang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra o acesso às chaves"
+            "value": "Abrir Acesso às Chaves"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri Accesso Portachiavi"
+            "value": "Deschide Acces la Keychain"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz dostęp do pęku kluczy"
+            "value": "Otvoriť Prístup k zväzku kľúčov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Keychain Access"
+            "value": "Öppna Åtkomst till nyckelring"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть доступ к связке ключей"
+            "value": "Відкрити «Доступ до зв'язки ключів»"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistir"
+            "value": "Persisteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Bevar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Διατήρηση"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Säilytä"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "बनाए रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Zadrži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Megőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bertahan"
+            "value": "Kekalkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behold"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistere"
+            "value": "Păstrează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "упорствовать"
+            "value": "Зберегти"
           }
         }
       }
@@ -4772,7 +4772,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pełnomocnik"
+            "value": "Proxy"
           }
         },
         "da": {
@@ -4784,7 +4784,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy"
+            "value": "Διαμεσολαβητής"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy"
+            "value": "Välityspalvelin"
           }
         },
         "fr-CA": {
@@ -4808,13 +4808,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy"
+            "value": "פרוקסי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy"
+            "value": "प्रॉक्सी"
           }
         },
         "hr": {
@@ -4844,19 +4844,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Procurador"
+            "value": "Proxy"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Procura"
+            "value": "Proxy"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pełnomocnik"
+            "value": "Proxy"
           }
         },
         "sv": {
@@ -4868,7 +4868,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прокси"
+            "value": "Проксі"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatibilidad con proxy"
+            "value": "Suport de proxy"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie proxy"
+            "value": "Podpora proxy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Proxy-understøttelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Υποστήριξη διαμεσολαβητή"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Välityspalvelintuki"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "תמיכת פרוקסי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "प्रॉक्सी समर्थन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Podrška za proxy"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Proxy-támogatás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dukungan Proksi"
+            "value": "Sokongan Proksi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Proxy-støtte"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suporte proxy"
+            "value": "Suporte a proxy"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supporto proxy"
+            "value": "Suport proxy"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie proxy"
+            "value": "Podpora proxy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proxy Support"
+            "value": "Proxy-stöd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поддержка прокси"
+            "value": "Підтримка проксі"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enruta el tráfico de Git a través de proxies HTTP o SOCKS."
+            "value": "Encamina el trànsit de Git a través de proxys HTTP o SOCKS."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kieruj ruch Git przez proxy HTTP lub SOCKS."
+            "value": "Směrujte provoz Gitu přes proxy HTTP nebo SOCKS."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Rut Git-trafik gennem HTTP- eller SOCKS-proxyer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Δρομολογήστε την κίνηση Git μέσω διαμεσολαβητών HTTP ή SOCKS."
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Reititä Git-liikenne HTTP- tai SOCKS-välityspalvelinten kautta."
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "העבר תעבורת Git דרך פרוקסי HTTP או SOCKS."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Git ट्रैफ़िक को HTTP या SOCKS प्रॉक्सी के माध्यम से रूट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Usmjeri Git promet kroz HTTP ili SOCKS proxyje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "A Git-forgalom irányítása HTTP- vagy SOCKS-proxyn keresztül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rutekan lalu lintas Git melalui proxy HTTP atau SOCKS."
+            "value": "Laluan trafik Git melalui proksi HTTP atau SOCKS."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Rut Git-trafikk gjennom HTTP- eller SOCKS-proxyer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Roteie o tráfego Git por meio de proxies HTTP ou SOCKS."
+            "value": "Encaminha o tráfego Git através de proxies HTTP ou SOCKS."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrada il traffico Git tramite proxy HTTP o SOCKS."
+            "value": "Direcționează traficul Git prin proxy HTTP sau SOCKS."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kieruj ruch Git przez proxy HTTP lub SOCKS."
+            "value": "Smerujte prevádzku Gitu cez proxy HTTP alebo SOCKS."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Route Git traffic through HTTP or SOCKS proxies."
+            "value": "Dirigera Git-trafik genom HTTP- eller SOCKS-proxyer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Маршрутизируйте трафик Git через прокси-серверы HTTP или SOCKS."
+            "value": "Спрямовуйте трафік Git через проксі HTTP або SOCKS."
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -5504,25 +5504,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -5534,37 +5534,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -5694,37 +5694,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura los tiempos de espera de conexión y operación según tu red."
+            "value": "Defineix temps d'espera de connexió i operació segons la teva xarxa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw limity czasu połączenia i operacji, aby dopasować je do swojej sieci."
+            "value": "Nastavte časové limity připojení a operací podle své sítě."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Angiv tidsgrænser for forbindelse og handling, så de passer til dit netværk."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Ορίστε χρονικά όρια σύνδεσης και λειτουργίας για το δίκτυό σας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura los tiempos de espera de conexión y operación según tu red."
+            "value": "Define tiempos de espera de conexión y operación según tu red."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Aseta yhteys- ja toimintoaikakatkaisut verkkoosi sopiviksi."
           }
         },
         "fr-CA": {
@@ -5736,67 +5736,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "הגדר פסקי זמן לחיבור ולפעולה בהתאם לרשת שלך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "अपने नेटवर्क के अनुसार कनेक्शन और ऑपरेशन टाइमआउट सेट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Postavi vremenska ograničenja veze i radnje prema svojoj mreži."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Állítsa be a kapcsolati és műveleti időtúllépéseket hálózatához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atur batas waktu koneksi dan pengoperasian agar sesuai dengan jaringan Anda."
+            "value": "Tetapkan tamat masa sambungan dan operasi mengikut rangkaian anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Angi tidsbegrensninger for tilkobling og operasjon etter nettverket ditt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Defina os tempos limite de conexão e operação de acordo com sua rede."
+            "value": "Define tempos limite de ligação e operação para a tua rede."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imposta i timeout di connessione e funzionamento in base alla tua rete."
+            "value": "Setează limite de timp pentru conexiune și operare potrivit rețelei tale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw limity czasu połączenia i operacji, aby dopasować je do swojej sieci."
+            "value": "Nastavte časové limity pripojenia a operácií podľa svojej siete."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set connection and operation timeouts to match your network."
+            "value": "Ange tidsgränser för anslutning och åtgärd efter ditt nätverk."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Установите таймауты подключения и работы в соответствии с вашей сетью."
+            "value": "Налаштуйте тайм-аути з'єднання та операцій відповідно до вашої мережі."
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La configuración se escribe en la config de Git."
+            "value": "La configuració s'escriu a la configuració de Git."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia są zapisywane w konfiguracji Git."
+            "value": "Nastavení se zapisují do konfigurace Gitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Indstillinger skrives til Git-konfigurationen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Οι ρυθμίσεις γράφονται στη διαμόρφωση του Git."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La configuración se escribe en la config de Git."
+            "value": "Los ajustes se escriben en la configuración de Git."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Asetukset kirjoitetaan Gitin asetuksiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les réglages sont écrits dans la config Git."
+            "value": "Les réglages sont écrits dans la configuration de Git."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "ההגדרות נכתבות לתצורת ה-Git."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "सेटिंग्स Git कॉन्फ़िग में लिखी जाती हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Postavke se upisuju u Git konfiguraciju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "A beállítások a Git-konfigurációba íródnak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan ditulis ke konfigurasi Git."
+            "value": "Tetapan ditulis ke konfigurasi Git."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Innstillinger skrives til Git-konfigurasjonen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As configurações são gravadas na configuração do Git."
+            "value": "As definições são escritas na configuração do Git."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le impostazioni vengono scritte nella configurazione Git."
+            "value": "Setările sunt scrise în configurația Git."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia są zapisywane w konfiguracji Git."
+            "value": "Nastavenia sa zapisujú do konfigurácie Gitu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings are written to the Git config."
+            "value": "Inställningar skrivs till Git-konfigurationen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки записываются в конфиг Git."
+            "value": "Налаштування записуються в конфігурацію Git."
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verificación SSL"
+            "value": "Verificació SSL"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Weryfikacja SSL"
+            "value": "Ověření SSL"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL-bekræftelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "Επαλήθευση SSL"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL-vahvistus"
           }
         },
         "fr-CA": {
@@ -6432,37 +6432,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "אימות SSL"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL सत्यापन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL provjera"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL-ellenőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifikasi SSL"
+            "value": "Pengesahan SSL"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL-bekreftelse"
           }
         },
         "pt-PT": {
@@ -6474,25 +6474,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifica SSL"
+            "value": "Verificare SSL"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Weryfikacja SSL"
+            "value": "Overenie SSL"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL Verification"
+            "value": "SSL-verifiering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "SSL-верификация"
+            "value": "Перевірка SSL"
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comunícate con los remotos como espera tu red."
+            "value": "Comunica amb els remots tal com espera la teva xarxa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmawiaj z pilotami w sposób, jakiego oczekuje Twoja sieć."
+            "value": "Komunikujte se vzdálenými podle očekávání vaší sítě."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Tal med fjernlagre, som dit netværk forventer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Επικοινωνήστε με τα απομακρυσμένα όπως περιμένει το δίκτυό σας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comunícate con los remotos como espera tu red."
+            "value": "Comunícate con los remotos tal como espera tu red."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Keskustele etätietovarastojen kanssa verkkosi odottamalla tavalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Communiquez avec les distants comme votre réseau l'attend."
+            "value": "Parlez aux distants comme votre réseau l'attend."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "דבר עם מרוחקים כפי שהרשת שלך מצפה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "रिमोट से वैसे बात करें जैसे आपका नेटवर्क अपेक्षा करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Razgovaraj s udaljenima kako tvoja mreža očekuje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Beszéljen a távoliakkal úgy, ahogy a hálózata elvárja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bicaralah dengan remote seperti yang diharapkan jaringan Anda."
+            "value": "Berhubung dengan jauh seperti yang dijangka rangkaian anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Snakk med eksterne lagre slik nettverket ditt forventer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fale com os controles remotos da maneira que sua rede espera."
+            "value": "Comunica com os remotos como a tua rede espera."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parla con i telecomandi nel modo previsto dalla tua rete."
+            "value": "Comunică cu depozitele la distanță așa cum așteaptă rețeaua ta."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmawiaj z pilotami w sposób, jakiego oczekuje Twoja sieć."
+            "value": "Komunikujte so vzdialenými podľa očakávaní vašej siete."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Talk to remotes the way your network expects."
+            "value": "Tala med fjärrar som ditt nätverk förväntar sig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общайтесь с удаленными пользователями так, как того ожидает ваша сеть."
+            "value": "Спілкуйтеся з віддаленими так, як очікує ваша мережа."
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El archivo CA se escribe en `http.sslCAInfo`. Desactivar la verificación SSL solo es adecuado para diagnósticos temporales; las redes corporativas deberían priorizar la importación de certificados CA de confianza."
+            "value": "El fitxer CA s'escriu a `http.sslCAInfo`. Desactivar la verificació SSL només és adequat per a la resolució de problemes temporal; les xarxes empresarials haurien de prioritzar la importació de certificats CA de confiança."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik CA jest zapisywany w `http.sslCAInfo`. Wyłączenie weryfikacji SSL nadaje się tylko do tymczasowego rozwiązywania problemów; sieci korporacyjne powinny priorytetowo traktować importowanie certyfikatów zaufanych ośrodków CA."
+            "value": "Soubor CA se zapisuje do `http.sslCAInfo`. Vypnutí ověření SSL je vhodné jen pro dočasné řešení potíží; podnikové sítě by měly upřednostnit import důvěryhodných certifikátů CA."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA-filen skrives til `http.sslCAInfo`. Deaktivering af SSL-bekræftelse er kun egnet til midlertidig fejlfinding; virksomhedsnetværk bør prioritere import af betroede CA-certifikater."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "Το αρχείο CA γράφεται στο `http.sslCAInfo`. Η απενεργοποίηση της επαλήθευσης SSL ενδείκνυται μόνο για προσωρινή αντιμετώπιση προβλημάτων· τα εταιρικά δίκτυα θα πρέπει να προτιμούν την εισαγωγή αξιόπιστων πιστοποιητικών CA."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El archivo CA se escribe en `http.sslCAInfo`. Desactivar la verificación SSL solo es adecuado para diagnósticos temporales; las redes corporativas deberían priorizar la importación de certificados CA de confianza."
+            "value": "El archivo CA se escribe en `http.sslCAInfo`. Desactivar la verificación SSL solo es adecuado para la resolución temporal de problemas; las redes empresariales deberían priorizar la importación de certificados CA de confianza."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA-tiedosto kirjoitetaan kohtaan `http.sslCAInfo`. SSL-vahvistuksen poistaminen käytöstä sopii vain väliaikaiseen vianmääritykseen; yritysverkkojen tulisi ensisijaisesti tuoda luotetut CA-varmenteet."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fichier CA est écrit dans `http.sslCAInfo`. Désactiver la vérification SSL ne convient qu'au dépannage temporaire ; les réseaux d'entreprise doivent privilégier l'importation de certificats CA approuvés."
+            "value": "Le fichier CA est écrit dans `http.sslCAInfo`. Désactiver la vérification SSL ne convient qu'au dépannage temporaire ; les réseaux d'entreprise devraient privilégier l'importation de certificats CA de confiance."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "קובץ ה-CA נכתב ל-`http.sslCAInfo`. השבתת אימות SSL מתאימה רק לפתרון תקלות זמני; רשתות ארגוניות צריכות לתעדף ייבוא תעודות CA מהימנות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA फ़ाइल `http.sslCAInfo` में लिखी जाती है। SSL सत्यापन बंद करना केवल अस्थायी समस्या-निवारण के लिए उपयुक्त है; एंटरप्राइज़ नेटवर्क को विश्वसनीय CA प्रमाणपत्र आयात करने को प्राथमिकता देनी चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA datoteka upisuje se u `http.sslCAInfo`. Onemogućivanje SSL provjere prikladno je samo za privremeno rješavanje problema; poslovne mreže trebale bi dati prednost uvozu pouzdanih CA certifikata."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "A CA-fájl a `http.sslCAInfo` helyre íródik. Az SSL-ellenőrzés letiltása csak ideiglenes hibaelhárításhoz alkalmas; a vállalati hálózatoknak a megbízható CA-tanúsítványok importálását kell előnyben részesíteniük."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File CA ditulis ke `http.sslCAInfo`. Menonaktifkan verifikasi SSL hanya cocok untuk pemecahan masalah sementara; jaringan perusahaan harus memprioritaskan impor sertifikat CA tepercaya."
+            "value": "Fail CA ditulis ke `http.sslCAInfo`. Melumpuhkan pengesahan SSL hanya sesuai untuk penyelesaian masalah sementara; rangkaian perusahaan harus mengutamakan pengimportan sijil CA yang dipercayai."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA-filen skrives til `http.sslCAInfo`. Deaktivering av SSL-bekreftelse egner seg bare for midlertidig feilsøking; bedriftsnettverk bør prioritere import av klarerte CA-sertifikater."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O arquivo CA é gravado em `http.sslCAInfo`. Desativar a verificação SSL é adequado apenas para solução de problemas temporários; as redes corporativas devem priorizar a importação de certificados de CA confiáveis."
+            "value": "O ficheiro CA é escrito em `http.sslCAInfo`. Desativar a verificação SSL só é adequado para resolução de problemas temporária; as redes empresariais devem dar prioridade à importação de certificados CA de confiança."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il file CA viene scritto in \"http.sslCAInfo\". La disabilitazione della verifica SSL è adatta solo per la risoluzione temporanea dei problemi; le reti aziendali dovrebbero dare priorità all'importazione di certificati CA attendibili."
+            "value": "Fișierul CA este scris în `http.sslCAInfo`. Dezactivarea verificării SSL este potrivită doar pentru depanare temporară; rețelele de întreprindere ar trebui să prioritizeze importul certificatelor CA de încredere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik CA jest zapisywany w `http.sslCAInfo`. Wyłączenie weryfikacji SSL nadaje się tylko do tymczasowego rozwiązywania problemów; sieci korporacyjne powinny priorytetowo traktować importowanie certyfikatów zaufanych ośrodków CA."
+            "value": "Súbor CA sa zapisuje do `http.sslCAInfo`. Vypnutie overenia SSL je vhodné len na dočasné riešenie problémov; podnikové siete by mali uprednostniť import dôveryhodných certifikátov CA."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The CA file is written to `http.sslCAInfo`. Disabling SSL verification is only suitable for temporary troubleshooting; enterprise networks should prioritize importing trusted CA certificates."
+            "value": "CA-filen skrivs till `http.sslCAInfo`. Att inaktivera SSL-verifiering är bara lämpligt för tillfällig felsökning; företagsnätverk bör prioritera import av betrodda CA-certifikat."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файл CA записывается в http.sslCAInfo. Отключение проверки SSL подходит только для временного устранения неполадок; корпоративные сети должны отдавать приоритет импорту доверенных сертификатов CA."
+            "value": "Файл CA записується в `http.sslCAInfo`. Вимкнення перевірки SSL придатне лише для тимчасового усунення несправностей; корпоративним мережам слід надавати перевагу імпорту довірених сертифікатів CA."
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control de tiempos de espera"
+            "value": "Control de temps d'espera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola limitu czasu"
+            "value": "Řízení časových limitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Tidsgrænsekontrol"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Έλεγχος χρονικών ορίων"
           }
         },
         "es-419": {
@@ -7116,7 +7116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Aikakatkaisujen hallinta"
           }
         },
         "fr-CA": {
@@ -7128,67 +7128,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "שליטת פסק זמן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "टाइमआउट नियंत्रण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Kontrola vremenskih ograničenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Időtúllépés-vezérlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrol Batas Waktu"
+            "value": "Kawalan Tamat Masa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Tidsbegrensningskontroll"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle de tempo limite"
+            "value": "Controlo de tempos limite"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controllo del timeout"
+            "value": "Controlul limitelor de timp"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola limitu czasu"
+            "value": "Riadenie časových limitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout Control"
+            "value": "Tidsgränskontroll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контроль тайм-аута"
+            "value": "Контроль тайм-аутів"
           }
         }
       }
@@ -7318,25 +7318,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempos de espera"
+            "value": "Temps d'espera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limity czasu"
+            "value": "Časové limity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Tidsgrænser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Χρονικά όρια"
           }
         },
         "es-419": {
@@ -7348,7 +7348,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Aikakatkaisut"
           }
         },
         "fr-CA": {
@@ -7360,37 +7360,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "פסקי זמן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "टाइमआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Vremenska ograničenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Időtúllépések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batas waktu"
+            "value": "Tamat Masa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Tidsbegrensninger"
           }
         },
         "pt-PT": {
@@ -7402,25 +7402,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout"
+            "value": "Limite de timp"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limity czasu"
+            "value": "Časové limity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeouts"
+            "value": "Tidsgränser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Таймауты"
+            "value": "Тайм-аути"
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajusta la verificación de certificados para entornos corporativos."
+            "value": "Ajusta la verificació de certificats per a entorns corporatius."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj weryfikację certyfikatów do środowisk korporacyjnych."
+            "value": "Nalaďte ověřování certifikátů pro podniková prostředí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Tilpas certifikatbekræftelse til virksomhedsmiljøer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Ρυθμίστε την επαλήθευση πιστοποιητικών για εταιρικά περιβάλλοντα."
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Säädä varmennevahvistusta yritysympäristöihin."
           }
         },
         "fr-CA": {
@@ -7592,67 +7592,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "התאם אימות תעודות לסביבות ארגוניות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "कॉर्पोरेट वातावरण के लिए प्रमाणपत्र सत्यापन समायोजित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Prilagodi provjeru certifikata poslovnim okruženjima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Hangoldja a tanúsítvány-ellenőrzést vállalati környezetekhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesuaikan verifikasi sertifikat untuk lingkungan perusahaan."
+            "value": "Laras pengesahan sijil untuk persekitaran perusahaan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Tilpass sertifikatbekreftelse for bedriftsmiljøer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajuste a verificação de certificados para ambientes corporativos."
+            "value": "Ajusta a verificação de certificados para ambientes empresariais."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottimizza la verifica dei certificati per gli ambienti aziendali."
+            "value": "Ajustează verificarea certificatelor pentru medii de întreprindere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj weryfikację certyfikatów do środowisk korporacyjnych."
+            "value": "Prispôsobte overovanie certifikátov podnikovým prostrediam."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune certificate verification for corporate environments."
+            "value": "Justera certifikatverifiering för företagsmiljöer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте проверку сертификатов для корпоративных сред."
+            "value": "Налаштуйте перевірку сертифікатів для корпоративних середовищ."
           }
         }
       }
@@ -7782,25 +7782,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "áreas de ajuste"
+            "value": "àrees d'ajust"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "obszary tuningu"
+            "value": "oblasti ladění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "justeringsområder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "περιοχές συντονισμού"
           }
         },
         "es-419": {
@@ -7812,7 +7812,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "säätöalueet"
           }
         },
         "fr-CA": {
@@ -7824,37 +7824,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "אזורי כיוונון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "ट्यूनिंग क्षेत्र"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "područja ugađanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "hangolási területek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "area penyetelan"
+            "value": "kawasan penalaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "justeringsområder"
           }
         },
         "pt-PT": {
@@ -7866,25 +7866,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "aree di sintonizzazione"
+            "value": "zone de reglare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "obszary tuningu"
+            "value": "oblasti ladenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "tuning areas"
+            "value": "justeringsområden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "области настройки"
+            "value": "ділянки налаштування"
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifica el certificado de los hosts remotos por HTTPS"
+            "value": "Verifica el certificat dels amfitrions remots per HTTPS"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Weryfikuje certyfikat hostów zdalnych za pośrednictwem protokołu HTTPS"
+            "value": "Ověřuje certifikát vzdálených hostitelů přes HTTPS"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Bekræfter certifikatet for fjernværter over HTTPS"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Επαληθεύει το πιστοποιητικό απομακρυσμένων κεντρικών υπολογιστών μέσω HTTPS"
           }
         },
         "es-419": {
@@ -8044,7 +8044,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Vahvistaa etäisäntien varmenteen HTTPS:n kautta"
           }
         },
         "fr-CA": {
@@ -8056,67 +8056,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "מאמת את התעודה של מארחים מרוחקים דרך HTTPS"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "HTTPS पर रिमोट होस्ट का प्रमाणपत्र सत्यापित करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Provjerava certifikat udaljenih hostova putem HTTPS-a"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Ellenőrzi a távoli hosztok tanúsítványát HTTPS-en keresztül"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memverifikasi sertifikat host jarak jauh melalui HTTPS"
+            "value": "Mengesahkan sijil hos jauh melalui HTTPS"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Bekrefter sertifikatet til eksterne verter over HTTPS"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifica o certificado de hosts remotos por HTTPS"
+            "value": "Verifica o certificado dos anfitriões remotos por HTTPS"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifica il certificato degli host remoti su HTTPS"
+            "value": "Verifică certificatul gazdelor la distanță prin HTTPS"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Weryfikuje certyfikat hostów zdalnych za pośrednictwem protokołu HTTPS"
+            "value": "Overuje certifikát vzdialených hostiteľov cez HTTPS"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifies the certificate of remote hosts over HTTPS"
+            "value": "Verifierar certifikatet för fjärrvärdar över HTTPS"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверяет сертификат удаленных хостов через HTTPS"
+            "value": "Перевіряє сертифікат віддалених хостів через HTTPS"
           }
         }
       }
@@ -8246,109 +8246,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe en la configuración global de Git `http.proxy` y `https.proxy`. Si el proxy requiere autenticación, usa el formato `http://user:password@host:port`."
+            "value": "S'escriu a la configuració global de Git `http.proxy` i `https.proxy`. Si el proxy requereix autenticació, utilitza el format `http://usuari:contrasenya@host:port`."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisuje w globalnej konfiguracji Git `http.proxy` i `https.proxy`. Jeśli serwer proxy wymaga uwierzytelnienia, użyj formatu `http://użytkownik:hasło@host:port`."
+            "value": "Zapisuje do globální konfigurace Gitu `http.proxy` a `https.proxy`. Pokud proxy vyžaduje ověření, použijte formát `http://user:password@host:port`."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Skriver til Git global konfiguration `http.proxy` og `https.proxy`. Hvis proxyen kræver godkendelse, brug formatet `http://user:password@host:port`."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Γράφει στη καθολική διαμόρφωση του Git `http.proxy` και `https.proxy`. Αν ο διαμεσολαβητής απαιτεί έλεγχο ταυτότητας, χρησιμοποιήστε τη μορφή `http://user:password@host:port`."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe en la configuración global de Git `http.proxy` y `https.proxy`. Si el proxy requiere autenticación, usa el formato `http://user:password@host:port`."
+            "value": "Escribe en la configuración global de Git `http.proxy` y `https.proxy`. Si el proxy requiere autenticación, usa el formato `http://usuario:contraseña@host:puerto`."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Kirjoittaa Gitin yleisiin asetuksiin `http.proxy` ja `https.proxy`. Jos välityspalvelin vaatii todennuksen, käytä muotoa `http://user:password@host:port`."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écrit dans la config globale Git `http.proxy` et `https.proxy`. Si le proxy exige une authentification, utilisez le format `http://user:password@host:port`."
+            "value": "Écrit dans la configuration globale de Git `http.proxy` et `https.proxy`. Si le proxy nécessite une authentification, utilisez le format `http://user:password@host:port`."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "כותב לתצורת ה-Git הגלובלית `http.proxy` ו-`https.proxy`. אם הפרוקסי דורש אימות, השתמש בפורמט `http://user:password@host:port`."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Git वैश्विक कॉन्फ़िग `http.proxy` और `https.proxy` में लिखता है। यदि प्रॉक्सी को प्रमाणीकरण चाहिए, तो `http://user:password@host:port` प्रारूप का उपयोग करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Upisuje u Git globalnu konfiguraciju `http.proxy` i `https.proxy`. Ako proxy zahtijeva autentifikaciju, koristi format `http://user:password@host:port`."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "A Git globális konfigurációjába ír: `http.proxy` és `https.proxy`. Ha a proxy hitelesítést igényel, használja a `http://user:password@host:port` formátumot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menulis ke konfigurasi global Git `http.proxy` dan `https.proxy`. Jika proxy memerlukan autentikasi, gunakan format `http://user:password@host:port`."
+            "value": "Menulis ke konfigurasi global Git `http.proxy` dan `https.proxy`. Jika proksi memerlukan pengesahan, gunakan format `http://user:password@host:port`."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Skriver til Git global konfigurasjon `http.proxy` og `https.proxy`. Hvis proxyen krever autentisering, bruk formatet `http://user:password@host:port`."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grava na configuração global do Git `http.proxy` e `https.proxy`. Se o proxy exigir autenticação, use o formato `http://user:password@host:port`."
+            "value": "Escreve na configuração global do Git `http.proxy` e `https.proxy`. Se o proxy exigir autenticação, usa o formato `http://user:password@host:port`."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrive nella configurazione globale di Git \"http.proxy\" e \"https.proxy\". Se il proxy richiede l'autenticazione, utilizzare il formato `http://utente:password@host:porta`."
+            "value": "Scrie în configurația globală Git `http.proxy` și `https.proxy`. Dacă proxy-ul necesită autentificare, folosește formatul `http://user:password@host:port`."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisuje w globalnej konfiguracji Git `http.proxy` i `https.proxy`. Jeśli serwer proxy wymaga uwierzytelnienia, użyj formatu `http://użytkownik:hasło@host:port`."
+            "value": "Zapisuje do globálnej konfigurácie Gitu `http.proxy` a `https.proxy`. Ak proxy vyžaduje overenie, použite formát `http://user:password@host:port`."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writes to Git global config `http.proxy` and `https.proxy`. If the proxy requires authentication, use the format `http://user:password@host:port`."
+            "value": "Skriver till Git global konfiguration `http.proxy` och `https.proxy`. Om proxyn kräver autentisering, använd formatet `http://user:password@host:port`."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Записывает в глобальную конфигурацию Git `http.proxy` и `https.proxy`. Если прокси-сервер требует аутентификации, используйте формат «http://user:password@host:port»."
+            "value": "Записує в глобальну конфігурацію Git `http.proxy` і `https.proxy`. Якщо проксі вимагає автентифікації, використовуйте формат `http://user:password@host:port`."
           }
         }
       }

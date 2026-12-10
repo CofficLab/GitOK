@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona estadísticas locales de lenguajes de programación del proyecto actual"
+            "value": "Proporciona estadístiques de llenguatges de programació locals per al projecte actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia statystyki lokalnego języka programowania dla bieżącego projektu"
+            "value": "Poskytuje statistiky místních programovacích jazyků pro aktuální projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Tilbyder lokal statistik over programmeringssprog for det aktuelle projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Παρέχει τοπικά στατιστικά γλωσσών προγραμματισμού για το τρέχον έργο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona estadísticas locales de lenguajes de programación del proyecto actual"
+            "value": "Proporciona estadísticas de lenguajes de programación locales para el proyecto actual"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Tarjoaa paikallisia ohjelmointikielitilastoja nykyiselle projektille"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fournit des statistiques locales de langages de programmation pour le projet actuel"
+            "value": "Fournit des statistiques locales des langages de programmation pour le projet actuel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "מספק סטטיסטיקות שפות תכנות מקומיות עבור הפרויקט הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "वर्तमान प्रोजेक्ट के लिए स्थानीय प्रोग्रामिंग भाषा आँकड़े प्रदान करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Pruža lokalne statistike programskih jezika za trenutačni projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Helyi programozási nyelvi statisztikákat biztosít az aktuális projekthez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyediakan statistik bahasa pemrograman lokal untuk proyek saat ini"
+            "value": "Menyediakan statistik bahasa pengaturcaraan tempatan untuk projek semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Tilbyr lokal statistikk over programmeringsspråk for gjeldende prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornece estatísticas de linguagem de programação local para o projeto atual"
+            "value": "Fornece estatísticas locais de linguagens de programação para o projeto atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornisce statistiche sul linguaggio di programmazione locale per il progetto corrente"
+            "value": "Oferă statistici locale despre limbajele de programare pentru proiectul actual"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia statystyki lokalnego języka programowania dla bieżącego projektu"
+            "value": "Poskytuje štatistiky miestnych programovacích jazykov pre aktuálny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides local programming language statistics for the current project"
+            "value": "Tillhandahåller lokal statistik över programmeringsspråk för det aktuella projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предоставляет статистику по локальному языку программирования для текущего проекта."
+            "value": "Надає локальну статистику мов програмування для поточного проєкту"
           }
         }
       }

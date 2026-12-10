@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir nuevo preset"
+            "value": "Afegeix un ajust predefinit nou"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nowe ustawienie wstępne"
+            "value": "Přidat novou předvolbu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Tilføj ny forudindstilling"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Προσθήκη νέας προεπιλογής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir nuevo preset"
+            "value": "Añadir ajuste predefinido nuevo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Lisää uusi esiasetus"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "הוסף הגדרה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "नया प्रीसेट जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Dodaj novu unaprijed postavku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Új beállításkészlet hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Prasetel Baru"
+            "value": "Tambah Praset Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Legg til ny forhåndsinnstilling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar nova predefinição"
+            "value": "Adicionar predefinição nova"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi nuova preimpostazione"
+            "value": "Adaugă o presetare nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nowe ustawienie wstępne"
+            "value": "Pridať novú predvoľbu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Preset"
+            "value": "Lägg till ny förinställning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить новый пресет"
+            "value": "Додати новий пресет"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de usuario aplicada"
+            "value": "Informació d'usuari aplicada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosowane informacje o użytkowniku"
+            "value": "Uživatelské informace použity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Brugeroplysninger anvendt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Εφαρμόστηκαν πληροφορίες χρήστη"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Käyttäjätiedot otettu käyttöön"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "פרטי המשתמש הוחלו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "उपयोगकर्ता जानकारी लागू की गई"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Korisnički podaci primijenjeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Felhasználói adatok alkalmazva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Info Pengguna Terapan"
+            "value": "Maklumat Pengguna digunakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Brukerinfo brukt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações do usuário aplicadas"
+            "value": "Informações do utilizador aplicadas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni utente applicate"
+            "value": "Informații de utilizator aplicate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosowane informacje o użytkowniku"
+            "value": "Používateľské informácie použité"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applied User Info"
+            "value": "Användarinformation tillämpad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применяемая информация о пользователе"
+            "value": "Інформацію користувача застосовано"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicar"
+            "value": "Aplica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj"
+            "value": "Použít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Anvend"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Εφαρμογή"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Käytä"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "החל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "लागू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Primijeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Alkalmaz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terapkan"
+            "value": "Guna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Bruk"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicare"
+            "value": "Aplică"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj"
+            "value": "Použiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Tillämpa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применить"
+            "value": "Застосувати"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identidad del autor"
+            "value": "Identitat de l'autor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tożsamość autora"
+            "value": "Identita autora"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Forfatteridentitet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Ταυτότητα συγγραφέα"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Tekijän identiteetti"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "זהות המחבר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "लेखक पहचान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Identitet autora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Szerzői identitás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identitas Penulis"
+            "value": "Identiti Pengarang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Forfatteridentitet"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identità dell'autore"
+            "value": "Identitatea autorului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tożsamość autora"
+            "value": "Identita autora"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Author Identity"
+            "value": "Författaridentitet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Личность автора"
+            "value": "Особа автора"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma de commits"
+            "value": "Signatura de commits"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź podpisanie"
+            "value": "Podepisování commitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Commit-signering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Υπογραφή commit"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Commit-allekirjoitus"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "חתימת קומיט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "कमिट हस्ताक्षर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Potpisivanje commita"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Commit-aláírás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penandatanganan Komit"
+            "value": "Permatangan Komit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Commit-signering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assinatura de compromisso"
+            "value": "Assinatura de commits"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma dell'impegno"
+            "value": "Semnarea commit-urilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź podpisanie"
+            "value": "Podpisovanie commitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Signing"
+            "value": "Commit-signering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подписание фиксации"
+            "value": "Підписування комітів"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit con identidad"
+            "value": "Fes commit amb identitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaangażuj się w tożsamość"
+            "value": "Commit s identitou"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commit med identitet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commit με ταυτότητα"
           }
         },
         "es-419": {
@@ -1548,79 +1548,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commitea identiteetillä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit avec identité"
+            "value": "Commiter avec identité"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "קומיט עם זהות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "पहचान के साथ कमिट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commitaj s identitetom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commit identitással"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berkomitmen dengan identitas"
+            "value": "Komit dengan identiti"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commit med identitet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprometa-se com a identidade"
+            "value": "Faz commit com identidade"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegnarsi con identità"
+            "value": "Fă commit cu identitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaangażuj się w tożsamość"
+            "value": "Commitnite s identitou"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit with identity"
+            "value": "Commitea med identitet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фиксируйтесь с идентификацией"
+            "value": "Зробіть коміт з ідентичністю"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura el nombre y el correo usados en cada commit."
+            "value": "Configura el nom i el correu electrònic usats a cada commit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj nazwę i adres e-mail używany przy każdym zatwierdzeniu."
+            "value": "Nastavte jméno a e-mail používané u každého commitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Konfigurer det navn og den e-mail, der bruges ved hver commit."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Διαμορφώστε το όνομα και το email που χρησιμοποιούνται σε κάθε commit."
           }
         },
         "es-419": {
@@ -1780,79 +1780,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Määritä nimi ja sähköposti, joita käytetään joka commitissa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurez le nom et l'e-mail utilisés pour chaque commit."
+            "value": "Configurez le nom et l'e-mail utilisés à chaque commit."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "הגדר את השם והדוא\"ל המשמשים בכל קומיט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "प्रत्येक कमिट में उपयोग किया जाने वाला नाम और ईमेल कॉन्फ़िगर करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Konfiguriraj ime i e-poštu koji se koriste u svakom commitu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Konfigurálja az egyes commitoknál használt nevet és e-mailt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan nama dan email yang digunakan pada setiap komit."
+            "value": "Konfigurasikan nama dan e-mel yang digunakan pada setiap komit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Konfigurer navnet og e-posten som brukes ved hver commit."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure o nome e o email usados ​​em cada commit."
+            "value": "Configura o nome e o email usados em cada commit."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura il nome e l'e-mail utilizzati per ogni commit."
+            "value": "Configurează numele și e-mailul folosite la fiecare commit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj nazwę i adres e-mail używany przy każdym zatwierdzeniu."
+            "value": "Nastavte meno a e-mail používané pri každom commite."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure the name and email used on every commit."
+            "value": "Konfigurera namnet och e-postadressen som används vid varje commit."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте имя и адрес электронной почты, используемые при каждом коммите."
+            "value": "Налаштуйте ім'я та ел. пошту, які використовуються в кожному коміті."
           }
         }
       }
@@ -1982,79 +1982,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -2214,37 +2214,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar este preset"
+            "value": "Elimina aquesta predefinició"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń to ustawienie wstępne"
+            "value": "Smazat tuto předvolbu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Slet denne forudindstilling"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Διαγραφή αυτής της προεπιλογής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar este preset"
+            "value": "Eliminar este preajuste"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Poista tämä esiasetus"
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "מחק קביעה מוגדרת מראש זו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "यह प्रीसेट हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Izbriši ovu unaprijed postavku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Ennek az előbeállításnak a törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus preset ini"
+            "value": "Padam pratetapan ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Slett denne forhåndsinnstillingen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir esta predefinição"
+            "value": "Eliminar esta predefinição"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina questa preimpostazione"
+            "value": "Șterge această presetare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń to ustawienie wstępne"
+            "value": "Odstrániť túto predvoľbu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete this preset"
+            "value": "Radera denna förinställning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить этот пресет"
+            "value": "Видалити цей пресет"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar ajustes"
+            "value": "Edita la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj ustawienia"
+            "value": "Upravit nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Rediger indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Επεξεργασία ρυθμίσεων"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Muokkaa asetuksia"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "ערוך הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "सेटिंग्स संपादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Uredi postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Beállítások szerkesztése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit pengaturan"
+            "value": "Edit tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Rediger innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar configurações"
+            "value": "Editar definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica impostazioni"
+            "value": "Editează setările"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj ustawienia"
+            "value": "Upraviť nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit settings"
+            "value": "Redigera inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменить настройки"
+            "value": "Редагувати налаштування"
           }
         }
       }
@@ -2678,7 +2678,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correo"
+            "value": "Correu electrònic"
           }
         },
         "cs": {
@@ -2690,7 +2690,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-mail"
           }
         },
         "el": {
@@ -2702,13 +2702,13 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correo"
+            "value": "Correo electrónico"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Sähköposti"
           }
         },
         "fr-CA": {
@@ -2720,43 +2720,43 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "דוא\"ל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "ईमेल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-pošta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-mail"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surel"
+            "value": "E-mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-post"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "Email"
           }
         },
         "ro": {
@@ -2774,13 +2774,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-post"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "электронная почта"
+            "value": "Ел. пошта"
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Introduce el correo"
+            "value": "Introdueix el correu electrònic"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz adres e-mail"
+            "value": "Zadejte e-mail"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Indtast e-mail"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Εισαγάγετε email"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Introduce el correo"
+            "value": "Introduce el correo electrónico"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Anna sähköposti"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "הזן דוא\"ל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "ईमेल दर्ज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Unesi e-poštu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Adja meg az e-mailt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukkan email"
+            "value": "Masukkan e-mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Angi e-post"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite o e-mail"
+            "value": "Introduz o email"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inserisci l'e-mail"
+            "value": "Introdu e-mailul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz adres e-mail"
+            "value": "Zadajte e-mail"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter email"
+            "value": "Ange e-post"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите адрес электронной почты"
+            "value": "Введіть ел. пошту"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Introduce el nombre de usuario"
+            "value": "Introdueix el nom d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz nazwę użytkownika"
+            "value": "Zadejte uživatelské jméno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Indtast brugernavn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Εισαγάγετε όνομα χρήστη"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Anna käyttäjänimi"
           }
         },
         "fr-CA": {
@@ -3184,25 +3184,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "הזן שם משתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "उपयोगकर्ता नाम दर्ज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Unesi korisničko ime"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Adja meg a felhasználónevet"
           }
         },
         "ms": {
@@ -3214,37 +3214,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Angi brukernavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite o nome de usuário"
+            "value": "Introduz o nome de utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inserisci il nome utente"
+            "value": "Introdu numele de utilizator"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz nazwę użytkownika"
+            "value": "Zadajte používateľské meno"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter username"
+            "value": "Ange användarnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите имя пользователя"
+            "value": "Введіть ім'я користувача"
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presets existentes"
+            "value": "Predefinicions existents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Istniejące ustawienia wstępne"
+            "value": "Existující předvolby"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Eksisterende forudindstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Υπάρχουσες προεπιλογές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presets existentes"
+            "value": "Preajustes existentes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Olemassa olevat esiasetukset"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "קביעות מוגדרות מראש קיימות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "मौजूदा प्रीसेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Postojeće unaprijed postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Meglévő előbeállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset yang Ada"
+            "value": "Pratetapan Sedia Ada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Eksisterende forhåndsinnstillinger"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset esistenti"
+            "value": "Presetări existente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Istniejące ustawienia wstępne"
+            "value": "Existujúce predvoľby"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Existing Presets"
+            "value": "Befintliga förinställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Существующие пресеты"
+            "value": "Наявні пресети"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "campos"
+            "value": "camps"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "pola"
+            "value": "pole"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "felter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "πεδία"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "kentät"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "שדות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "फ़ील्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "polja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "mezők"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "bidang"
+            "value": "medan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "felt"
           }
         },
         "pt-PT": {
@@ -3690,19 +3690,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "campi"
+            "value": "câmpuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "pola"
+            "value": "polia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "fields"
+            "value": "fält"
           }
         },
         "uk": {
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La config de Git se actualiza de forma segura."
+            "value": "La configuració de Git s'actualitza de manera segura."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja Git jest bezpiecznie aktualizowana."
+            "value": "Konfigurace Gitu se aktualizuje bezpečně."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Git-konfigurationen opdateres sikkert."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Η ρύθμιση του Git ενημερώνεται με ασφάλεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La config de Git se actualiza de forma segura."
+            "value": "La configuración de Git se actualiza de forma segura."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Gitin asetukset päivitetään turvallisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La config Git est mise à jour en toute sécurité."
+            "value": "La configuration Git est mise à jour en toute sécurité."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "תצורת Git מתעדכנת בבטחה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Git कॉन्फ़िग सुरक्षित रूप से अपडेट होता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Git konfiguracija ažurira se sigurno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "A Git-konfiguráció biztonságosan frissül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasi Git diperbarui dengan aman."
+            "value": "Konfigurasi Git dikemas kini dengan selamat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Git-konfigurasjonen oppdateres trygt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A configuração do Git é atualizada com segurança."
+            "value": "A configuração do Git é atualizada em segurança."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La configurazione di Git viene aggiornata in modo sicuro."
+            "value": "Configurația Git este actualizată în siguranță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja Git jest bezpiecznie aktualizowana."
+            "value": "Konfigurácia Gitu sa aktualizuje bezpečne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git config is updated safely."
+            "value": "Git-konfigurationen uppdateras säkert."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конфигурация Git обновляется безопасно."
+            "value": "Конфігурація Git оновлюється безпечно."
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correo"
+            "value": "Correu electrònic de l'usuari de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "E-mail uživatele Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Git-brugerens e-mail"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Email χρήστη Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correo"
+            "value": "Correo del usuario de Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Gitin käyttäjän sähköposti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "E-mail de l'utilisateur Git"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "דוא\"ל משתמש Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Git उपयोगकर्ता ईमेल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "E-pošta Git korisnika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Git-felhasználó e-mailje"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surel"
+            "value": "E-mel Pengguna Git"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Git-brukerens e-post"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "Email do utilizador Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "E-mailul utilizatorului Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail"
+            "value": "E-mail používateľa Gitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email"
+            "value": "Git-användarens e-post"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "электронная почта"
+            "value": "Ел. пошта користувача Git"
           }
         }
       }
@@ -4302,109 +4302,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre"
+            "value": "Nom de l'usuari de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Jméno uživatele Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Git-brugerens navn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Όνομα χρήστη Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre"
+            "value": "Nombre del usuario de Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Gitin käyttäjän nimi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nom"
+            "value": "Nom de l'utilisateur Git"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "שם משתמש Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Git उपयोगकर्ता नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Ime Git korisnika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Git-felhasználó neve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama"
+            "value": "Nama Pengguna Git"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Git-brukerens navn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome"
+            "value": "Nome do utilizador Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome"
+            "value": "Numele utilizatorului Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Meno používateľa Gitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Git-användarens namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя"
+            "value": "Ім'я користувача Git"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -4564,49 +4564,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "identidad"
+            "value": "identitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "tożsamość"
+            "value": "identita"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identitet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "ταυτότητα"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identiteetti"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "זהות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "पहचान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identitet"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identitás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "identitas"
+            "value": "identiti"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identitet"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "identità"
+            "value": "identitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "tożsamość"
+            "value": "identita"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "identity"
+            "value": "identitet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "личность"
+            "value": "ідентичність"
           }
         }
       }
@@ -4998,37 +4998,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestiona los presets de usuario de Git y aplícalos al proyecto actual"
+            "value": "Gestiona les predefinicions d'usuari de Git i aplica-les al projecte actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj ustawieniami użytkownika Git i stosuj je w bieżącym projekcie"
+            "value": "Spravujte předvolby uživatele Gitu a použijte je na aktuální projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Administrer forudindstillinger for Git-bruger, og anvend dem på det aktuelle projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Διαχειριστείτε τις προεπιλογές χρήστη Git και εφαρμόστε τις στο τρέχον έργο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestiona los presets de usuario de Git y aplícalos al proyecto actual"
+            "value": "Gestiona los preajustes de usuario de Git y aplícalos al proyecto actual"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Hallinnoi Gitin käyttäjän esiasetuksia ja käytä niitä nykyiseen projektiin"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "נהל קביעות משתמש Git מוגדרות מראש והחל אותן על הפרויקט הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Git उपयोगकर्ता प्रीसेट प्रबंधित करें और उन्हें वर्तमान प्रोजेक्ट पर लागू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Upravljaj unaprijed postavkama Git korisnika i primijeni ih na trenutačni projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Kezelje a Git-felhasználó előbeállításait, és alkalmazza őket az aktuális projektre"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola preset pengguna Git dan terapkan pada proyek saat ini"
+            "value": "Urus pratetapan pengguna Git dan gunakannya pada projek semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Administrer forhåndsinnstillinger for Git-bruker, og bruk dem på gjeldende prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerencie predefinições de usuário do Git e aplique-as ao projeto atual"
+            "value": "Gere as predefinições de utilizador Git e aplica-as ao projeto atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci le preimpostazioni utente Git e applicale al progetto corrente"
+            "value": "Gestionează presetările de utilizator Git și aplică-le proiectului actual"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj ustawieniami użytkownika Git i stosuj je w bieżącym projekcie"
+            "value": "Spravujte predvoľby používateľa Gitu a použite ich na aktuálny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Git user presets and apply them to the current project"
+            "value": "Hantera förinställningar för Git-användare och tillämpa dem på det aktuella projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляйте пользовательскими пресетами Git и применяйте их к текущему проекту."
+            "value": "Керуйте пресетами користувача Git і застосовуйте їх до поточного проєкту"
           }
         }
       }
@@ -5231,25 +5231,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre"
+            "value": "Nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Jméno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Navn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Όνομα"
           }
         },
         "es-419": {
@@ -5261,7 +5261,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Nimi"
           }
         },
         "fr-CA": {
@@ -5273,25 +5273,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Ime"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Név"
           }
         },
         "ms": {
@@ -5303,7 +5303,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Navn"
           }
         },
         "pt-PT": {
@@ -5315,25 +5315,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome"
+            "value": "Nume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Meno"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя"
+            "value": "Ім'я"
           }
         }
       }
@@ -5463,37 +5463,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los nuevos commits llevan el autor configurado."
+            "value": "Els commits nous porten l'autor configurat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowe zatwierdzenia zawierają skonfigurowanego autora."
+            "value": "Nové commity nesou nakonfigurovaného autora."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Nye commits bærer den konfigurerede forfatter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Τα νέα commit φέρουν τον διαμορφωμένο συγγραφέα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los nuevos commits llevan el autor configurado."
+            "value": "Los commits nuevos llevan el autor configurado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Uudet commitit kantavat määritetyn tekijän."
           }
         },
         "fr-CA": {
@@ -5505,67 +5505,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "קומיטים חדשים נושאים את המחבר המוגדר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "नए कमिट कॉन्फ़िगर किए गए लेखक को ले जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Novi commitovi nose konfiguriranog autora."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Az új commitok a beállított szerzőt hordozzák."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit baru membawa penulis yang dikonfigurasi."
+            "value": "Komit baharu membawa pengarang yang dikonfigurasikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Nye commits bærer den konfigurerte forfatteren."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novos commits carregam o autor configurado."
+            "value": "Os novos commits trazem o autor configurado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I nuovi commit portano l'autore configurato."
+            "value": "Commit-urile noi poartă autorul configurat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowe zatwierdzenia zawierają skonfigurowanego autora."
+            "value": "Nové commity nesú nakonfigurovaného autora."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New commits carry the configured author."
+            "value": "Nya commits bär den konfigurerade författaren."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новые коммиты содержат настроенного автора."
+            "value": "Нові коміти несуть налаштованого автора."
           }
         }
       }
@@ -5695,25 +5695,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin proyecto"
+            "value": "Sense projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žádný projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Intet projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Χωρίς έργο"
           }
         },
         "es-419": {
@@ -5725,7 +5725,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Ei projektia"
           }
         },
         "fr-CA": {
@@ -5737,67 +5737,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "אין פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "कोई प्रोजेक्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Nema projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Nincs projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Proyek"
+            "value": "Tiada Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Ingen prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum projeto"
+            "value": "Sem projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto"
+            "value": "Niciun proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žiadny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Inget projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет проекта"
+            "value": "Немає проєкту"
           }
         }
       }
@@ -5927,25 +5927,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre un proyecto para aplicar la información de usuario de git."
+            "value": "Obre un projecte per aplicar la informació d'usuari de git."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz projekt, aby zastosować informacje o użytkowniku git."
+            "value": "Otevřete projekt pro použití uživatelských údajů gitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Åbn et projekt for at anvende git-brugeroplysninger."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Ανοίξτε ένα έργο για να εφαρμόσετε πληροφορίες χρήστη git."
           }
         },
         "es-419": {
@@ -5957,79 +5957,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Avaa projekti käyttääksesi gitin käyttäjätietoja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrez un projet pour appliquer les informations utilisateur git."
+            "value": "Ouvrez un projet pour appliquer les infos d'utilisateur git."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "פתח פרויקט כדי להחיל פרטי משתמש git."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "git उपयोगकर्ता जानकारी लागू करने के लिए प्रोजेक्ट खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Otvori projekt za primjenu git korisničkih podataka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Nyisson meg egy projektet a git-felhasználói adatok alkalmazásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka proyek untuk menerapkan info pengguna git."
+            "value": "Buka projek untuk menggunakan maklumat pengguna git."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Åpne et prosjekt for å bruke git-brukerinfo."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra um projeto para aplicar as informações do usuário git."
+            "value": "Abre um projeto para aplicar as informações de utilizador git."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri un progetto per applicare le informazioni utente git."
+            "value": "Deschide un proiect pentru a aplica informațiile de utilizator git."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz projekt, aby zastosować informacje o użytkowniku git."
+            "value": "Otvorte projekt na použitie používateľských údajov gitu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to apply git user info."
+            "value": "Öppna ett projekt för att tillämpa git-användarinfo."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте проект, чтобы применить информацию о пользователе git."
+            "value": "Відкрийте проєкт, щоб застосувати дані користувача git."
           }
         }
       }
@@ -6159,37 +6159,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma opcionalmente los commits con tu clave GPG o SSH."
+            "value": "Opcionalment, signa els commits amb la teva clau GPG o SSH."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalnie podpisuj zatwierdzenia kluczem GPG lub SSH."
+            "value": "Volitelně podepisujte commity svým klíčem GPG nebo SSH."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Signér om ønsket commits med din GPG- eller SSH-nøgle."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Προαιρετικά υπογράψτε τα commit με το κλειδί GPG ή SSH σας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma opcionalmente los commits con tu clave GPG o SSH."
+            "value": "Opcionalmente, firma los commits con tu clave GPG o SSH."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Allekirjoita commitit halutessasi GPG- tai SSH-avaimellasi."
           }
         },
         "fr-CA": {
@@ -6201,67 +6201,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "בחר אם לחתום על קומיטים עם מפתח GPG או SSH שלך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "वैकल्पिक रूप से अपने GPG या SSH कुंजी से कमिट पर हस्ताक्षर करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Po želji potpiši commitove svojim GPG ili SSH ključem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Igény szerint aláírhatja a commitokat GPG- vagy SSH-kulcsával."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secara opsional, tandatangani komitmen dengan kunci GPG atau SSH Anda."
+            "value": "Pilihan untuk menandatangani komit dengan kunci GPG atau SSH anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Signer eventuelt commits med din GPG- eller SSH-nøkkel."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcionalmente, assine commits com sua chave GPG ou SSH."
+            "value": "Opcionalmente, assina os commits com a tua chave GPG ou SSH."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Facoltativamente firma i commit con la tua chiave GPG o SSH."
+            "value": "Opțional, semnează commit-urile cu cheia ta GPG sau SSH."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalnie podpisuj zatwierdzenia kluczem GPG lub SSH."
+            "value": "Voliteľne podpisujte commity svojím kľúčom GPG alebo SSH."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally sign commits with your GPG or SSH key."
+            "value": "Signera valfritt commits med din GPG- eller SSH-nyckel."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "При желании подпишите коммиты с помощью ключа GPG или SSH."
+            "value": "За бажанням підписуйте коміти своїм ключем GPG або SSH."
           }
         }
       }
@@ -6391,25 +6391,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las identidades por repositorio anulan el valor global predeterminado."
+            "value": "Les identitats per repositori substitueixen el valor global predeterminat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tożsamości dla poszczególnych repozytoriów zastępują globalne ustawienia domyślne."
+            "value": "Identity podle úložiště přepisují globální výchozí hodnotu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Identiteter pr. lager tilsidesætter den globale standard."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Οι ταυτότητες ανά αποθετήριο υπερισχύουν της καθολικής προεπιλογής."
           }
         },
         "es-419": {
@@ -6421,7 +6421,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Tietovarastokohtaiset identiteetit ohittavat yleisen oletuksen."
           }
         },
         "fr-CA": {
@@ -6433,67 +6433,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "זהויות לפי מאגר עוקפות את ברירת המחדל הגלובלית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "प्रति-रिपॉज़िटरी पहचान वैश्विक डिफ़ॉल्ट को ओवरराइड करती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Identiteti po spremištu nadjačavaju globalnu zadanu vrijednost."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "A tárhelyenkénti identitások felülírják a globális alapértelmezést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identitas per repositori menggantikan default global."
+            "value": "Identiti setiap repositori mengatasi lalai global."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Identiteter per lager overstyrer den globale standarden."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As identidades por repositório substituem o padrão global."
+            "value": "As identidades por repositório substituem o valor global predefinido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le identità per repository sovrascrivono l'impostazione predefinita globale."
+            "value": "Identitățile pe depozit suprascriu valoarea globală implicită."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tożsamości dla poszczególnych repozytoriów zastępują globalne ustawienia domyślne."
+            "value": "Identity podľa úložiska prepisujú globálnu predvolenú hodnotu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-repository identities override the global default."
+            "value": "Identiteter per lagringsplats åsidosätter det globala standardvärdet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Идентификаторы каждого репозитория переопределяют глобальное значение по умолчанию."
+            "value": "Ідентичності для кожного репо перевизначають глобальне типове значення."
           }
         }
       }
@@ -6623,109 +6623,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulaciones por repositorio"
+            "value": "Substitucions del repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastąpienia repozytorium"
+            "value": "Přepisy úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Lager-tilsidesættelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Παρακάμψεις αποθετηρίου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulaciones por repositorio"
+            "value": "Anulaciones del repositorio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Tietovaraston ohitukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remplacements par dépôt"
+            "value": "Remplacements du dépôt"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "עקיפות מאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "रिपॉज़िटरी ओवरराइड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Nadjačavanja spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Tárhely-felülírások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penggantian Repo"
+            "value": "Atasan Repositori"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Lager-overstyringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Substituições de repositório"
+            "value": "Substituições do repositório"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sostituzioni del repository"
+            "value": "Suprascrieri depozit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastąpienia repozytorium"
+            "value": "Prepisy úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repo Overrides"
+            "value": "Åsidosättningar för lagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переопределения репо"
+            "value": "Перевизначення репозиторію"
           }
         }
       }
@@ -6855,109 +6855,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al guardar: %@"
+            "value": "El desament ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisanie nie powiodło się: %@"
+            "value": "Uložení selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Arkivering mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Η αποθήκευση απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al guardar: %@"
+            "value": "El guardado ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Tallennus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'enregistrement : %@"
+            "value": "L'enregistrement a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "השמירה נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "सहेजना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Spremanje nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "A mentés sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal menyimpan: %@"
+            "value": "Simpan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Lagring mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao salvar: %@"
+            "value": "O guardar falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvataggio non riuscito: %@"
+            "value": "Salvarea a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisanie nie powiodło się: %@"
+            "value": "Uloženie zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save failed: %@"
+            "value": "Sparande misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось сохранить: %@"
+            "value": "Збереження не вдалося: %@"
           }
         }
       }
@@ -7087,37 +7087,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset de usuario guardado"
+            "value": "Predefinit d'usuari desat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisane ustawienie wstępne użytkownika"
+            "value": "Uložená předvolba uživatele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Gemt brugerforudindstilling"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Αποθηκευμένη προεπιλογή χρήστη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset de usuario guardado"
+            "value": "Preajuste de usuario guardado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Tallennettu käyttäjäesiasetus"
           }
         },
         "fr-CA": {
@@ -7129,67 +7129,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "הגדרה שמורה של המשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "सहेजी गई उपयोगकर्ता प्रीसेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Spremljena korisnička pretpostavka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Mentett felhasználói beállítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset Pengguna Tersimpan"
+            "value": "Pratetap Pengguna Disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Lagret brukerforhåndsinnstilling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Predefinição de usuário salva"
+            "value": "Predefinição de utilizador guardada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preimpostazione utente salvata"
+            "value": "Preset de utilizator salvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisane ustawienie wstępne użytkownika"
+            "value": "Uložená používateľská predvoľba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved User Preset"
+            "value": "Sparad användarförinställning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохраненная пользовательская предустановка"
+            "value": "Збережений користувацький пресет"
           }
         }
       }
@@ -7319,25 +7319,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma"
+            "value": "Signatura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podpisywanie"
+            "value": "Podepisování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Signering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Υπογραφή"
           }
         },
         "es-419": {
@@ -7349,7 +7349,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Allekirjoitus"
           }
         },
         "fr-CA": {
@@ -7361,37 +7361,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "חתימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "हस्ताक्षर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Potpisivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Aláírás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penandatanganan"
+            "value": "Tandatangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Signering"
           }
         },
         "pt-PT": {
@@ -7403,25 +7403,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firma"
+            "value": "Semnare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podpisywanie"
+            "value": "Podpisovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing"
+            "value": "Signering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подписание"
+            "value": "Підписування"
           }
         }
       }
@@ -7551,37 +7551,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualiza el nombre, el correo o la clave de firma."
+            "value": "Actualitza el nom, el correu electrònic o la clau de signatura."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizuj imię i nazwisko, adres e-mail lub klucz podpisu."
+            "value": "Aktualizujte jméno, e-mail nebo podpisový klíč."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Opdater navn, e-mail eller signeringsnøgle."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Ενημερώστε όνομα, email ή κλειδί υπογραφής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualiza el nombre, el correo o la clave de firma."
+            "value": "Actualiza el nombre, el correo electrónico o la clave de firma."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Päivitä nimi, sähköposti tai allekirjoitusavain."
           }
         },
         "fr-CA": {
@@ -7593,67 +7593,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "עדכן שם, דוא\"ל או מפתח חתימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "नाम, ईमेल या हस्ताक्षर कुंजी अपडेट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Ažuriraj ime, e-poštu ili ključ za potpisivanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Frissítse nevet, e-mailt vagy aláírókulcsot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbarui nama, email, atau kunci penandatanganan."
+            "value": "Kemas kini nama, e-mel atau kunci tandatangan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Oppdater navn, e-post eller signeringsnøkkel."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atualize nome, e-mail ou chave de assinatura."
+            "value": "Atualiza o nome, o email ou a chave de assinatura."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna nome, email o chiave di firma."
+            "value": "Actualizează numele, e-mailul sau cheia de semnare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizuj imię i nazwisko, adres e-mail lub klucz podpisu."
+            "value": "Aktualizujte meno, e-mail alebo podpisový kľúč."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update name, email, or signing key."
+            "value": "Uppdatera namn, e-post eller signeringsnyckel."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновите имя, адрес электронной почты или ключ подписи."
+            "value": "Оновіть ім'я, електронну пошту або ключ підпису."
           }
         }
       }
@@ -7783,25 +7783,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de usuario"
+            "value": "Informació d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o użytkowniku"
+            "value": "Informace o uživateli"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Brugeroplysninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Πληροφορίες χρήστη"
           }
         },
         "es-419": {
@@ -7813,79 +7813,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Käyttäjätiedot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations utilisateur"
+            "value": "Infos utilisateur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "פרטי משתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "उपयोगकर्ता जानकारी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Korisnički podaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Felhasználói adatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Info Pengguna"
+            "value": "Maklumat Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Brukerinfo"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações do usuário"
+            "value": "Informações do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni utente"
+            "value": "Informații utilizator"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o użytkowniku"
+            "value": "Používateľské údaje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Info"
+            "value": "Användarinfo"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Информация о пользователе"
+            "value": "Дані користувача"
           }
         }
       }
@@ -8015,25 +8015,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre de usuario"
+            "value": "Nom d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa użytkownika"
+            "value": "Uživatelské jméno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Brugernavn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Όνομα χρήστη"
           }
         },
         "es-419": {
@@ -8045,7 +8045,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Käyttäjänimi"
           }
         },
         "fr-CA": {
@@ -8057,67 +8057,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "שם משתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "उपयोगकर्ता नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Korisničko ime"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Felhasználónév"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama pengguna"
+            "value": "Nama Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Brukernavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome de usuário"
+            "value": "Nome de utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome utente"
+            "value": "Nume de utilizator"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa użytkownika"
+            "value": "Používateľské meno"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Username"
+            "value": "Användarnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя пользователя"
+            "value": "Ім'я користувача"
           }
         }
       }
@@ -8247,25 +8247,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribir configuración"
+            "value": "Escriu la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Napisz konfigurację"
+            "value": "Zapsat konfiguraci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Skriv konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Εγγραφή ρυθμίσεων"
           }
         },
         "es-419": {
@@ -8277,79 +8277,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Kirjoita asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écrire la config"
+            "value": "Écrire la configuration"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "כתוב תצורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "कॉन्फ़िग लिखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Upiši konfiguraciju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Konfiguráció írása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tulis konfigurasi"
+            "value": "Tulis konfig"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Skriv konfigurasjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gravar configuração"
+            "value": "Escrever configuração"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrivi config"
+            "value": "Scrie configurația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Napisz konfigurację"
+            "value": "Zapísať konfiguráciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write config"
+            "value": "Skriv konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Написать конфигурацию"
+            "value": "Записати конфігурацію"
           }
         }
       }
@@ -8479,37 +8479,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu identidad de Git, configurada una vez y usada en todas partes."
+            "value": "La teva identitat de Git, configurada un cop, utilitzada a tot arreu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoja tożsamość Git, ustawiona raz, używana wszędzie."
+            "value": "Vaše identita Gitu, nastavená jednou, používaná všude."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Din Git-identitet, angivet én gang, brugt overalt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Η ταυτότητα Git σας, ορισμένη μία φορά, χρησιμοποιείται παντού."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu identidad de Git, configurada una vez y usada en todas partes."
+            "value": "Tu identidad de Git, configurada una vez, usada en todas partes."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Git-identiteettisi, asetettu kerran, käytössä kaikkialla."
           }
         },
         "fr-CA": {
@@ -8521,67 +8521,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "זהות ה-Git שלך, מוגדרת פעם אחת, בשימוש בכל מקום."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "आपकी Git पहचान, एक बार सेट, हर जगह उपयोग।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Tvoj Git identitet, postavljen jednom, korišten posvuda."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Git-identitása, egyszer beállítva, mindenhol használva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identitas Git Anda, ditetapkan satu kali, digunakan di mana saja."
+            "value": "Identiti Git anda, ditetapkan sekali, digunakan di merata tempat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Git-identiteten din, angitt én gang, brukt overalt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sua identidade Git, definida uma vez, usada em qualquer lugar."
+            "value": "A tua identidade Git, definida uma vez, usada em todo o lado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La tua identità Git, impostata una volta, utilizzata ovunque."
+            "value": "Identitatea ta Git, setată o dată, folosită peste tot."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoja tożsamość Git, ustawiona raz, używana wszędzie."
+            "value": "Vaša identita Gitu, nastavená raz, používaná všade."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your Git identity, set once, used everywhere."
+            "value": "Din Git-identitet, angiven en gång, använd överallt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ваш идентификатор Git, установленный один раз, будет использоваться повсюду."
+            "value": "Ваша ідентичність Git, задана один раз, використовується всюди."
           }
         }
       }

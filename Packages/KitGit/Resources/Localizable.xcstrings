@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un commit para la etiqueta."
+            "value": "Es necessita un commit per a l'etiqueta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag wymaga zatwierdzenia."
+            "value": "Pro tag je vyžadován commit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "Der kræves en commit for tagget."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "Απαιτείται commit για την ετικέτα."
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "Tagi vaatii commitin."
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "נדרש קומיט עבור התג."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "टैग के लिए कमिट आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "Potreban je commit za oznaku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "A címkéhez commit szükséges."
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "En commit kreves for taggen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um commit é necessário para a tag."
+            "value": "É necessário um commit para a etiqueta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un commit per il tag."
+            "value": "Este necesar un commit pentru etichetă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag wymaga zatwierdzenia."
+            "value": "Pre tag je potrebný commit."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required for the tag."
+            "value": "En commit krävs för taggen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для тега требуется фиксация."
+            "value": "Для тегу потрібен коміт."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un commit para revertir."
+            "value": "Es necessita un commit per revertir."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby cofnąć, wymagane jest zatwierdzenie."
+            "value": "Pro vrácení je vyžadován commit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "Der kræves en commit for at fortryde."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "Απαιτείται commit για επαναφορά."
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "Palauttaminen vaatii commitin."
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "נדרש קומיט לביטול."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "पूर्ववत करने के लिए कमिट आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "Za vraćanje je potreban commit."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "A visszaállításhoz commit szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit diperlukan untuk kembali."
+            "value": "Komit diperlukan untuk membalikkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "En commit kreves for å tilbakestille."
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per ripristinare è necessario un commit."
+            "value": "Este necesar un commit pentru revenire."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby cofnąć, wymagane jest zatwierdzenie."
+            "value": "Na vrátenie je potrebný commit."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A commit is required to revert."
+            "value": "En commit krävs för att återställa."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для возврата требуется фиксация."
+            "value": "Для скасування потрібен коміт."
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere la ruta de un archivo en conflicto."
+            "value": "Es necessita un camí de fitxer en conflicte."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest ścieżka pliku powodująca konflikt."
+            "value": "Je vyžadována cesta ke konfliktnímu souboru."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "Der kræves en filsti med konflikt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "Απαιτείται διαδρομή αρχείου σε διένεξη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere la ruta de un archivo en conflicto."
+            "value": "Se requiere una ruta de archivo en conflicto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "Ristiriitaisen tiedoston polku vaaditaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le chemin d'un fichier en conflit est requis."
+            "value": "Un chemin de fichier en conflit est requis."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "נדרש נתיב קובץ בקונפליקט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "विवादित फ़ाइल पथ आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "Potrebna je putanja datoteke s konfliktom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "Ütköző fájl útvonala szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diperlukan jalur file yang konflik."
+            "value": "Laluan fail bercanggah diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "En filsti med konflikt kreves."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "É necessário um caminho de arquivo conflitante."
+            "value": "É necessário um caminho de ficheiro em conflito."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un percorso file in conflitto."
+            "value": "Este necesară o cale de fișier în conflict."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest ścieżka pliku powodująca konflikt."
+            "value": "Je potrebná cesta ku konfliktnému súboru."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A conflicted file path is required."
+            "value": "En filväg med konflikt krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется конфликтный путь к файлу."
+            "value": "Потрібен шлях до конфліктного файлу."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un nombre remoto para la etiqueta."
+            "value": "Es necessita un nom remot per a l'etiqueta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dla tagu wymagana jest zdalna nazwa."
+            "value": "Pro tag je vyžadován název vzdáleného úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Der kræves et fjernnavn for tagget."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Απαιτείται όνομα απομακρυσμένου για την ετικέτα."
           }
         },
         "es-419": {
@@ -852,79 +852,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Tag vaatii etänimen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un nom de dépôt distant est requis pour l'étiquette."
+            "value": "Un nom distant est requis pour l'étiquette."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "נדרש שם מרוחק עבור התג."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "टैग के लिए रिमोट नाम आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Za oznaku je potreban naziv udaljenog repozitorija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "A címkéhez távoli név szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama jarak jauh diperlukan untuk tag tersebut."
+            "value": "Nama jauh diperlukan untuk tag."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Et eksternt navn kreves for taggen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um nome remoto é necessário para a tag."
+            "value": "É necessário um nome remoto para a etiqueta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per il tag è richiesto un nome remoto."
+            "value": "Este necesar un nume la distanță pentru etichetă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dla tagu wymagana jest zdalna nazwa."
+            "value": "Pre tag je potrebný názov vzdialeného úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required for the tag."
+            "value": "Ett fjärrnamn krävs för taggen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для тега требуется удаленное имя."
+            "value": "Для тегу потрібна назва віддаленого сховища."
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un nombre remoto."
+            "value": "Es necessita un nom remot."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest zdalna nazwa."
+            "value": "Je vyžadován název vzdáleného úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Der kræves et fjernnavn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Απαιτείται όνομα απομακρυσμένου."
           }
         },
         "es-419": {
@@ -1084,49 +1084,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Etänimi vaaditaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un nom de dépôt distant est requis."
+            "value": "Un nom distant est requis."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "נדרש שם מרוחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "रिमोट नाम आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Potreban je naziv udaljenog repozitorija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Távoli név szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama jarak jauh diperlukan."
+            "value": "Nama jauh diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Et eksternt navn kreves."
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un nome remoto."
+            "value": "Este necesar un nume la distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest zdalna nazwa."
+            "value": "Je potrebný názov vzdialeného úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote name is required."
+            "value": "Ett fjärrnamn krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется удаленное имя."
+            "value": "Потрібна назва віддаленого сховища."
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un nombre de rama válido."
+            "value": "Es necessita un nom de branca vàlid."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest prawidłowa nazwa oddziału."
+            "value": "Je vyžadován platný název větve."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Der kræves et gyldigt grennavn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Απαιτείται έγκυρο όνομα κλάδου."
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Kelvollinen haaran nimi vaaditaan."
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "נדרש שם ענף חוקי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "मान्य ब्रांच नाम आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Potreban je valjani naziv grane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Érvényes ágnév szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama cabang yang valid diperlukan."
+            "value": "Nama cawangan yang sah diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Et gyldig grennavn kreves."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "É necessário um nome de filial válido."
+            "value": "É necessário um nome de ramo válido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un nome di filiale valido."
+            "value": "Este necesar un nume de ramură valid."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest prawidłowa nazwa oddziału."
+            "value": "Je potrebný platný názov vetvy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid branch name is required."
+            "value": "Ett giltigt grennamn krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется допустимое имя ветки."
+            "value": "Потрібна дійсна назва гілки."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un nombre de etiqueta válido."
+            "value": "Es necessita un nom d'etiqueta vàlid."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest prawidłowa nazwa tagu."
+            "value": "Je vyžadován platný název tagu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Der kræves et gyldigt tag-navn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Απαιτείται έγκυρο όνομα ετικέτας."
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Kelvollinen tagin nimi vaaditaan."
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "נדרש שם תג חוקי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "मान्य टैग नाम आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Potreban je valjani naziv oznake."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Érvényes címkenév szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama tag yang valid diperlukan."
+            "value": "Nama tag yang sah diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Et gyldig taggnavn kreves."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "É necessário um nome de tag válido."
+            "value": "É necessário um nome de etiqueta válido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un nome di tag valido."
+            "value": "Este necesar un nume de etichetă valid."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest prawidłowa nazwa tagu."
+            "value": "Je potrebný platný názov tagu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A valid tag name is required."
+            "value": "Ett giltigt taggnamn krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется допустимое имя тега."
+            "value": "Потрібна дійсна назва тегу."
           }
         }
       }
@@ -1750,37 +1750,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un mensaje para la etiqueta anotada."
+            "value": "Es necessita un missatge d'etiqueta anotada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagany jest komunikat tagu z adnotacjami."
+            "value": "Je vyžadována zpráva anotovaného tagu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Der kræves en besked til det annoterede tag."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Απαιτείται μήνυμα σχολιασμένης ετικέτας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un mensaje para la etiqueta anotada."
+            "value": "Se requiere un mensaje de etiqueta anotada."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Annotoidun tagin viesti vaaditaan."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "נדרשת הודעת תג עם הערה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "एनोटेटेड टैग संदेश आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Potrebna je poruka označene oznake."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Jelölt címke üzenete szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan tag beranotasi diperlukan."
+            "value": "Mesej tag beranotasi diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "En melding for den annoterte taggen kreves."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "É necessária uma mensagem de tag anotada."
+            "value": "É necessária uma mensagem de etiqueta anotada."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto un messaggio tag annotato."
+            "value": "Este necesar un mesaj de etichetă adnotată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagany jest komunikat tagu z adnotacjami."
+            "value": "Je potrebná správa anotovaného tagu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "An annotated tag message is required."
+            "value": "Ett meddelande för den annoterade taggen krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется аннотированное сообщение тега."
+            "value": "Потрібне повідомлення анотованого тегу."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere al menos un commit para el cherry-pick."
+            "value": "Es necessita almenys un commit per al cherry-pick."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do wyboru wiśniowego wymagane jest co najmniej jedno zatwierdzenie."
+            "value": "Pro cherry-pick je vyžadován alespoň jeden commit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Der kræves mindst én commit til cherry-pick."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Απαιτείται τουλάχιστον ένα commit για cherry-pick."
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Cherry-pick vaatii vähintään yhden commitin."
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "נדרש לפחות קומיט אחד עבור cherry-pick."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "cherry-pick के लिए कम से कम एक कमिट आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Za cherry-pick potreban je barem jedan commit."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "A cherry-pickhez legalább egy commit szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setidaknya satu komitmen diperlukan untuk cherry-pick."
+            "value": "Sekurang-kurangnya satu komit diperlukan untuk cherry-pick."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Minst én commit kreves for cherry-pick."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pelo menos um commit é necessário para a escolha seletiva."
+            "value": "É necessário pelo menos um commit para o cherry-pick."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto almeno un commit per il cherry-pick."
+            "value": "Este necesar cel puțin un commit pentru cherry-pick."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do wyboru wiśniowego wymagane jest co najmniej jedno zatwierdzenie."
+            "value": "Na cherry-pick je potrebný aspoň jeden commit."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "At least one commit is required for cherry-pick."
+            "value": "Minst en commit krävs för cherry-pick."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для выбора вишни требуется хотя бы один коммит."
+            "value": "Для cherry-pick потрібен щонайменше один коміт."
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al comparar las ramas: %@"
+            "value": "La comparació de branques ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Porównanie oddziałów nie powiodło się: %@"
+            "value": "Porovnání větví se nezdařilo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Sammenligning af grene mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Η σύγκριση κλάδων απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al comparar las ramas: %@"
+            "value": "La comparación de ramas falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Haarojen vertailu epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la comparaison des branches : %@"
+            "value": "La comparaison de branches a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "השוואת הענפים נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "ब्रांच तुलना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Usporedba grana nije uspjela: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Az ágak összehasonlítása sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbandingan cabang gagal: %@"
+            "value": "Perbandingan cawangan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Sammenligning av grener mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na comparação de ramificação: %@"
+            "value": "A comparação de ramos falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confronto tra rami non riuscito: %@"
+            "value": "Compararea ramurilor a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Porównanie oddziałów nie powiodło się: %@"
+            "value": "Porovnanie vetiev zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch comparison failed: %@"
+            "value": "Jämförelse av grenar misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сравнение ветвей не удалось: %@"
+            "value": "Порівняння гілок не вдалося: %@"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al publicar la rama: %@"
+            "value": "La publicació de la branca ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Publikacja oddziału nie powiodła się: %@"
+            "value": "Publikování větve se nezdařilo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Publicering af gren mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Η δημοσίευση κλάδου απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al publicar la rama: %@"
+            "value": "La publicación de la rama falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Haaran julkaisu epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la publication de la branche : %@"
+            "value": "La publication de la branche a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "פרסום הענף נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "ब्रांच प्रकाशन विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Objavljivanje grane nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Az ág közzététele sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penerbitan cabang gagal: %@"
+            "value": "Penerbitan cawangan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Publisering av gren mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na publicação da ramificação: %@"
+            "value": "A publicação do ramo falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pubblicazione del ramo non riuscita: %@"
+            "value": "Publicarea ramurii a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Publikacja oddziału nie powiodła się: %@"
+            "value": "Publikovanie vetvy zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch publish failed: %@"
+            "value": "Publicering av gren misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось опубликовать ветку: %@"
+            "value": "Публікація гілки не вдалася: %@"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al cambiar el nombre de la rama: %@"
+            "value": "El canvi de nom de la branca ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiana nazwy oddziału nie powiodła się: %@"
+            "value": "Přejmenování větve se nezdařilo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Omdøbning af gren mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Η μετονομασία κλάδου απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al cambiar el nombre de la rama: %@"
+            "value": "El cambio de nombre de la rama falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Haaran uudelleennimeäminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du renommage de la branche : %@"
+            "value": "Le renommage de la branche a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "שינוי שם הענף נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "ब्रांच का नाम बदलना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Preimenovanje grane nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Az ág átnevezése sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal mengganti nama cabang: %@"
+            "value": "Penamaan semula cawangan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Omdøping av gren mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao renomear branch: %@"
+            "value": "A alteração do nome do ramo falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rinominazione del ramo non riuscita: %@"
+            "value": "Redenumirea ramurii a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiana nazwy oddziału nie powiodła się: %@"
+            "value": "Premenovanie vetvy zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch rename failed: %@"
+            "value": "Namnbyte av gren misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось переименовать ветку: %@"
+            "value": "Перейменування гілки не вдалося: %@"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en la operación cherry-pick: %@"
+            "value": "L'operació de cherry-pick ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operacja wybierania wiśniowego nie powiodła się: %@"
+            "value": "Operace cherry-pick se nezdařila: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Cherry-pick-handlingen mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Η λειτουργία cherry-pick απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en la operación cherry-pick: %@"
+            "value": "La operación de cherry-pick falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Cherry-pick-toiminto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'opération cherry-pick : %@"
+            "value": "L'opération de cherry-pick a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "פעולת ה-cherry-pick נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "cherry-pick संचालन विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Radnja cherry-pick nije uspjela: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "A cherry-pick művelet sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi pengambilan ceri gagal: %@"
+            "value": "Operasi cherry-pick gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Cherry-pick-operasjonen mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A operação de seleção falhou: %@"
+            "value": "A operação de cherry-pick falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazione di selezione non riuscita: %@"
+            "value": "Operațiunea cherry-pick a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operacja wybierania wiśniowego nie powiodła się: %@"
+            "value": "Operácia cherry-pick zlyhala: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cherry-pick operation failed: %@"
+            "value": "Cherry-pick-åtgärden misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Операция выбора вишни не удалась: %@"
+            "value": "Операція cherry-pick не вдалася: %@"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer commit: %@"
+            "value": "El commit ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdzenie nie powiodło się: %@"
+            "value": "Commit se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Commit mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Το commit απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer commit: %@"
+            "value": "El commit falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Commit epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du commit : %@"
+            "value": "Le commit a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "הקומיט נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "कमिट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Commit nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "A commit sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal melakukan komitmen: %@"
+            "value": "Komit gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Commit mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na confirmação: %@"
+            "value": "O commit falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegno fallito: %@"
+            "value": "Commit-ul a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdzenie nie powiodło się: %@"
+            "value": "Commit zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit failed: %@"
+            "value": "Commit misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить фиксацию: %@"
+            "value": "Коміт не вдався: %@"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontró el comando Git. Comprueba que git esté instalado."
+            "value": "No s'ha trobat l'ordre Git. Assegura't que git estigui instal·lat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono polecenia Git. Upewnij się, że git jest zainstalowany."
+            "value": "Příkaz Git nebyl nalezen. Ujistěte se, že je git nainstalován."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git-kommandoet blev ikke fundet. Sørg for, at git er installeret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Η εντολή Git δεν βρέθηκε. Βεβαιωθείτε ότι το git είναι εγκατεστημένο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontró el comando Git. Comprueba que git esté instalado."
+            "value": "No se encontró el comando Git. Asegúrate de que git esté instalado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git-komentoa ei löytynyt. Varmista, että git on asennettu."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commande Git introuvable. Vérifiez que git est bien installé."
+            "value": "Commande Git introuvable. Vérifiez que git est installé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "הפקודה Git לא נמצאה. ודא ש-git מותקן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git कमांड नहीं मिला। सुनिश्चित करें कि git स्थापित है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git naredba nije pronađena. Provjeri je li git instaliran."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "A Git parancs nem található. Győződjön meg róla, hogy a git telepítve van."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perintah Git tidak ditemukan. Harap pastikan git diinstal."
+            "value": "Perintah Git tidak ditemui. Pastikan git dipasang."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git-kommandoen ble ikke funnet. Sørg for at git er installert."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comando Git não encontrado. Por favor, certifique-se de que o git esteja instalado."
+            "value": "Comando Git não encontrado. Certifica-te de que o git está instalado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comando Git non trovato. Assicurati che git sia installato."
+            "value": "Comanda Git nu a fost găsită. Asigură-te că git este instalat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono polecenia Git. Upewnij się, że git jest zainstalowany."
+            "value": "Príkaz Git sa nenašiel. Uistite sa, že je git nainštalovaný."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command not found. Please make sure git is installed."
+            "value": "Git-kommandot hittades inte. Kontrollera att git är installerat."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Команда Git не найдена. Пожалуйста, убедитесь, что git установлен."
+            "value": "Команду Git не знайдено. Переконайтеся, що git встановлено."
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El comando Git agotó el tiempo de espera: %@"
+            "value": "L'ordre Git ha esgotat el temps d'espera: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przekroczono limit czasu polecenia Git: %@"
+            "value": "Časový limit příkazu Git vypršel: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git-kommandoet fik timeout: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Το χρονικό όριο της εντολής Git εξαντλήθηκε: %@"
           }
         },
         "es-419": {
@@ -3636,79 +3636,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git-komennon aikakatkaisu: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Délai d'attente dépassé pour la commande Git : %@"
+            "value": "La commande Git a expiré : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "פקודת Git פקעה בזמן: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git कमांड का समय समाप्त: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git naredba je istekla: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "A Git parancs időtúllépése: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu perintah Git habis: %@"
+            "value": "Perintah Git tamat masa: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git-kommandoen fikk tidsavbrudd: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O comando Git expirou: %@"
+            "value": "O comando Git excedeu o tempo limite: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout del comando Git: %@"
+            "value": "Comanda Git a expirat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przekroczono limit czasu polecenia Git: %@"
+            "value": "Časový limit príkazu Git vypršal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git command timed out: %@"
+            "value": "Git-kommandot tog timeout: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Время ожидания команды Git: %@"
+            "value": "Час очікування команди Git вичерпано: %@"
           }
         }
       }
@@ -3844,19 +3844,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git niedostępny: %@"
+            "value": "Git není k dispozici: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git utilgængelig: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Το Git δεν είναι διαθέσιμο: %@"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git ei ole käytettävissä: %@"
           }
         },
         "fr-CA": {
@@ -3880,25 +3880,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git אינו זמין: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git अनुपलब्ध: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git nedostupan: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "A Git nem érhető el: %@"
           }
         },
         "ms": {
@@ -3910,7 +3910,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git utilgjengelig: %@"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git non disponibile: %@"
+            "value": "Git indisponibil: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git niedostępny: %@"
+            "value": "Git nie je k dispozícii: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git unavailable: %@"
+            "value": "Git otillgängligt: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git недоступен: %@"
+            "value": "Git недоступний: %@"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento forzado: %@"
+            "value": "El restabliment fort ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twardy reset nie powiódł się: %@"
+            "value": "Tvrdý reset se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Hård nulstilling mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Η σκληρή επαναφορά απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento forzado: %@"
+            "value": "El restablecimiento forzado falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Kova nollaus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du reset forcé : %@"
+            "value": "La réinitialisation forcée a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "איפוס קשה נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "हार्ड रीसेट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Tvrdi reset nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "A kemény visszaállítás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset paksa gagal: %@"
+            "value": "Set semula keras gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Hard tilbakestilling mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na reinicialização total: %@"
+            "value": "A reposição forçada falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristino hardware non riuscito: %@"
+            "value": "Resetarea forțată a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twardy reset nie powiódł się: %@"
+            "value": "Tvrdý reset zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hard reset failed: %@"
+            "value": "Hård återställning misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить полный сброс: %@"
+            "value": "Жорстке скидання не вдалося: %@"
           }
         }
       }
@@ -4302,109 +4302,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en la operación de fusión: %@"
+            "value": "L'operació de fusió ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operacja scalania nie powiodła się: %@"
+            "value": "Operace sloučení se nezdařila: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Sammenfletningshandlingen mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Η λειτουργία συγχώνευσης απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en la operación de fusión: %@"
+            "value": "La operación de fusión falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Yhdistämistoiminto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'opération de fusion : %@"
+            "value": "L'opération de fusion a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "פעולת המיזוג נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "मर्ज संचालन विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Radnja spajanja nije uspjela: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Az egyesítés művelet sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi penggabungan gagal: %@"
+            "value": "Operasi gabungan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Sammenslåingsoperasjonen mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A operação de mesclagem falhou: %@"
+            "value": "A operação de fusão falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazione di unione non riuscita: %@"
+            "value": "Operațiunea de îmbinare a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operacja scalania nie powiodła się: %@"
+            "value": "Operácia zlúčenia zlyhala: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge operation failed: %@"
+            "value": "Sammanslagningsåtgärden misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить операцию слияния: %@"
+            "value": "Операція злиття не вдалася: %@"
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento mixto: %@"
+            "value": "El restabliment mixt ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mieszany reset nie powiódł się: %@"
+            "value": "Smíšený reset se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Blandet nulstilling mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Η μεικτή επαναφορά απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento mixto: %@"
+            "value": "El restablecimiento mixto falló: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Sekamuotoinen nollaus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du reset mixte : %@"
+            "value": "La réinitialisation mixte a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "איפוס מעורב נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "मिश्रित रीसेट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Mješoviti reset nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "A vegyes visszaállítás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset campuran gagal: %@"
+            "value": "Set semula bercampur gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Blandet tilbakestilling mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na redefinição mista: %@"
+            "value": "A reposição mista falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset misto non riuscito: %@"
+            "value": "Resetarea mixtă a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mieszany reset nie powiódł się: %@"
+            "value": "Zmiešaný reset zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixed reset failed: %@"
+            "value": "Blandad återställning misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить смешанный сброс: %@"
+            "value": "Змішане скидання не вдалося: %@"
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay ningún cherry-pick en curso."
+            "value": "Ara mateix no hi ha cap cherry-pick en curs."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obecnie nie jest wykonywany żaden wybór wiśniowy."
+            "value": "Momentálně neprobíhá žádný cherry-pick."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Der er i øjeblikket ingen cherry-pick i gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Δεν εκτελείται cherry-pick αυτή τη στιγμή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay ningún cherry-pick en curso."
+            "value": "Actualmente no hay ningún cherry-pick en curso."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Cherry-pick ei ole parhaillaan käynnissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun cherry-pick en cours."
+            "value": "Aucun cherry-pick n'est en cours."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "אין כרגע cherry-pick בתהליך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "अभी कोई cherry-pick प्रगति पर नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Trenutačno nije u tijeku cherry-pick."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Jelenleg nincs folyamatban cherry-pick."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada pengambilan ceri yang sedang berlangsung."
+            "value": "Tiada cherry-pick sedang berjalan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Det pågår ingen cherry-pick nå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma seleção seletiva está em andamento."
+            "value": "Não há nenhum cherry-pick em curso."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Al momento non è in corso alcuna selezione."
+            "value": "Nu este în curs niciun cherry-pick."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obecnie nie jest wykonywany żaden wybór wiśniowy."
+            "value": "Momentálne neprebieha žiadny cherry-pick."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No cherry-pick is currently in progress."
+            "value": "Ingen cherry-pick pågår just nu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбор вишни в настоящее время не ведется."
+            "value": "Зараз не виконується жоден cherry-pick."
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay ninguna fusión en curso."
+            "value": "Ara mateix no hi ha cap fusió en curs."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obecnie nie trwa żadne łączenie."
+            "value": "Momentálně neprobíhá žádné sloučení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Der er i øjeblikket ingen sammenfletning i gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Δεν εκτελείται συγχώνευση αυτή τη στιγμή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay ninguna fusión en curso."
+            "value": "Actualmente no hay ninguna fusión en curso."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Yhdistäminen ei ole parhaillaan käynnissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune fusion en cours."
+            "value": "Aucune fusion n'est en cours."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "אין כרגע מיזוג בתהליך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "अभी कोई मर्ज प्रगति पर नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Trenutačno nije u tijeku spajanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Jelenleg nincs folyamatban egyesítés."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada penggabungan yang sedang berlangsung."
+            "value": "Tiada gabungan sedang berjalan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Det pågår ingen sammenslåing nå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma mesclagem está em andamento no momento."
+            "value": "Não há nenhuma fusão em curso."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna fusione è attualmente in corso."
+            "value": "Nu este în curs nicio îmbinare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obecnie nie trwa żadne łączenie."
+            "value": "Momentálne neprebieha žiadne zlúčenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No merge is currently in progress."
+            "value": "Ingen sammanslagning pågår just nu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В настоящее время слияние не выполняется."
+            "value": "Зараз не виконується жодне злиття."
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer push: %@"
+            "value": "La pujada ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wypychanie nie powiodło się: %@"
+            "value": "Odeslání selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Push mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Η αποστολή απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer push: %@"
+            "value": "La subida ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Pushaus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du push : %@"
+            "value": "Le push a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "הדחיפה נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "पुश विफल रहा: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Slanje nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "A push sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal mendorong: %@"
+            "value": "Tolak gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Push mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha no envio: %@"
+            "value": "O envio falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invio non riuscito: %@"
+            "value": "Trimiterea a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wypychanie nie powiodło się: %@"
+            "value": "Odoslanie zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Push failed: %@"
+            "value": "Push misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось отправить: %@"
+            "value": "Надсилання не вдалося: %@"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer checkout de la rama remota: %@"
+            "value": "L'extracció de la branca remota ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobranie oddziału zdalnego nie powiodło się: %@"
+            "value": "Vyřízení vzdálené větve selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Checkout af fjerngren mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Η εξαγωγή απομακρυσμένου κλάδου απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al hacer checkout de la rama remota: %@"
+            "value": "La extracción de la rama remota ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Etähaaran checkout epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du checkout de la branche distante : %@"
+            "value": "L'extraction de la branche distante a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "המעבר לענף המרוחק נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "रिमोट शाखा चेकआउट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Preuzimanje udaljene grane nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "A távoli ág kivétele sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembayaran cabang jarak jauh gagal: %@"
+            "value": "Checkout cawangan jauh gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Utsjekking av ekstern gren mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na verificação da filial remota: %@"
+            "value": "A extração do ramo remoto falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Checkout del ramo remoto non riuscito: %@"
+            "value": "Checkout-ul ramurii la distanță a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobranie oddziału zdalnego nie powiodło się: %@"
+            "value": "Vyzvednutie vzdialenej vetvy zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch checkout failed: %@"
+            "value": "Utcheckning av fjärrgren misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ошибка проверки удаленного филиала: %@"
+            "value": "Отримання віддаленої гілки не вдалося: %@"
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la rama remota: %@"
+            "value": "L'eliminació de la branca remota ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne usunięcie gałęzi nie powiodło się: %@"
+            "value": "Smazání vzdálené větve selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Sletning af fjerngren mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Η διαγραφή απομακρυσμένου κλάδου απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la rama remota: %@"
+            "value": "La eliminación de la rama remota ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Etähaaran poisto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la suppression de la branche distante : %@"
+            "value": "La suppression de la branche distante a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "מחיקת הענף המרוחק נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "रिमोट शाखा हटाना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Brisanje udaljene grane nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "A távoli ág törlése sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penghapusan cabang jarak jauh gagal: %@"
+            "value": "Pemadaman cawangan jauh gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Sletting av ekstern gren mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na exclusão da ramificação remota: %@"
+            "value": "A eliminação do ramo remoto falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminazione ramo remoto non riuscita: %@"
+            "value": "Ștergerea ramurii la distanță a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne usunięcie gałęzi nie powiodło się: %@"
+            "value": "Zmazanie vzdialenej vetvy zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote branch deletion failed: %@"
+            "value": "Borttagning av fjärrgren misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось удалить удаленную ветку: %@"
+            "value": "Видалення віддаленої гілки не вдалося: %@"
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la etiqueta remota: %@"
+            "value": "L'eliminació de l'etiqueta remota ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne usunięcie tagu nie powiodło się: %@"
+            "value": "Smazání vzdálené značky selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Sletning af fjern-tag mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Η διαγραφή απομακρυσμένης ετικέτας απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la etiqueta remota: %@"
+            "value": "La eliminación de la etiqueta remota ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Etätagin poisto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la suppression de l'étiquette distante : %@"
+            "value": "La suppression de l'étiquette distante a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "מחיקת התג המרוחק נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "रिमोट टैग हटाना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Brisanje udaljene oznake nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "A távoli címke törlése sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penghapusan tag jarak jauh gagal: %@"
+            "value": "Pemadaman tag jauh gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Sletting av ekstern tagg mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na exclusão remota da tag: %@"
+            "value": "A eliminação da etiqueta remota falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminazione tag remota non riuscita: %@"
+            "value": "Ștergerea etichetei la distanță a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne usunięcie tagu nie powiodło się: %@"
+            "value": "Zmazanie vzdialenej značky zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote tag deletion failed: %@"
+            "value": "Borttagning av fjärrtagg misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось удаленно удалить тег: %@"
+            "value": "Видалення віддаленого тегу не вдалося: %@"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resuelve todos los conflictos antes de continuar el cherry-pick."
+            "value": "Resol tots els conflictes abans de continuar el cherry-pick."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż wszystkie konflikty przed kontynuowaniem wybierania wiśni."
+            "value": "Vyřešte všechny konflikty před pokračováním cherry-pick."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Løs alle konflikter, før du fortsætter cherry-pick."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Επιλύστε όλες τις διενέξεις πριν συνεχίσετε το cherry-pick."
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Ratkaise kaikki ristiriidat ennen cherry-pickin jatkamista."
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "פתור את כל הקונפליקטים לפני המשך ה-cherry-pick."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "cherry-pick जारी रखने से पहले सभी विवाद सुलझाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Riješi sve konflikte prije nastavka cherry-picka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Oldja fel az összes ütközést a cherry-pick folytatása előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selesaikan semua konflik sebelum melanjutkan pengambilan keputusan."
+            "value": "Selesaikan semua konflik sebelum meneruskan cherry-pick."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Løs alle konflikter før du fortsetter cherry-picken."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolva todos os conflitos antes de continuar a escolha."
+            "value": "Resolve todos os conflitos antes de continuar o cherry-pick."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risolvi tutti i conflitti prima di continuare la scelta."
+            "value": "Rezolvă toate conflictele înainte de a continua cherry-pick."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż wszystkie konflikty przed kontynuowaniem wybierania wiśni."
+            "value": "Vyriešte všetky konflikty pred pokračovaním cherry-pick."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the cherry-pick."
+            "value": "Lös alla konflikter innan du fortsätter cherry-picken."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прежде чем продолжить выбор, разрешите все конфликты."
+            "value": "Вирішіть усі конфлікти перед продовженням cherry-pick."
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resuelve todos los conflictos antes de continuar la fusión."
+            "value": "Resol tots els conflictes abans de continuar la fusió."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż wszystkie konflikty przed kontynuowaniem scalania."
+            "value": "Vyřešte všechny konflikty před pokračováním sloučení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Løs alle konflikter, før du fortsætter fletningen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Επιλύστε όλες τις διενέξεις πριν συνεχίσετε τη συγχώνευση."
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Ratkaise kaikki ristiriidat ennen yhdistämisen jatkamista."
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "פתור את כל הקונפליקטים לפני המשך המיזוג."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "मर्ज जारी रखने से पहले सभी विवाद सुलझाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Riješi sve konflikte prije nastavka spajanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Oldja fel az összes ütközést az egyesítés folytatása előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selesaikan semua konflik sebelum melanjutkan penggabungan."
+            "value": "Selesaikan semua konflik sebelum meneruskan gabungan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Løs alle konflikter før du fortsetter sammenslåingen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolva todos os conflitos antes de continuar a mesclagem."
+            "value": "Resolve todos os conflitos antes de continuar a fusão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risolvere tutti i conflitti prima di continuare l'unione."
+            "value": "Rezolvă toate conflictele înainte de a continua îmbinarea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż wszystkie konflikty przed kontynuowaniem scalania."
+            "value": "Vyriešte všetky konflikty pred pokračovaním zlúčenia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve all conflicts before continuing the merge."
+            "value": "Lös alla konflikter innan du fortsätter sammanslagningen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прежде чем продолжить слияние, разрешите все конфликты."
+            "value": "Вирішіть усі конфлікти перед продовженням злиття."
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al revertir: %@"
+            "value": "La reversió ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywrócenie nie powiodło się: %@"
+            "value": "Vrácení selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Fortrydelse mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Η αναίρεση απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al revertir: %@"
+            "value": "La reversión ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Peruminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'annulation : %@"
+            "value": "L'annulation a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "הביטול נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "पलटना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Vraćanje nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "A visszaállítás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal mengembalikan: %@"
+            "value": "Membalikkan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Tilbakestilling mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na reversão: %@"
+            "value": "A reversão falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristino non riuscito: %@"
+            "value": "Anularea a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywrócenie nie powiodło się: %@"
+            "value": "Vrátenie zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revert failed: %@"
+            "value": "Ångra misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить возврат: %@"
+            "value": "Скасування не вдалося: %@"
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento suave: %@"
+            "value": "El reinici suau ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miękki reset nie powiódł się: %@"
+            "value": "Měkký reset selhal: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Blød nulstilling mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Η απαλή επαναφορά απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el restablecimiento suave: %@"
+            "value": "El reinicio suave ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Pehmeä palautus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du reset doux : %@"
+            "value": "La réinitialisation douce a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "האיפוס הרך נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "सॉफ़्ट रीसेट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Meki reset nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "A lágy visszaállítás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset lunak gagal: %@"
+            "value": "Set semula lembut gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Myk tilbakestilling mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na reinicialização suave: %@"
+            "value": "A reposição suave falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristino parziale non riuscito: %@"
+            "value": "Resetarea ușoară a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miękki reset nie powiódł się: %@"
+            "value": "Mäkký reset zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soft reset failed: %@"
+            "value": "Mjuk återställning misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось выполнить программный сброс: %@"
+            "value": "М'яке скидання не вдалося: %@"
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al aplastar commits: %@"
+            "value": "L'aplanament ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash nie powiódł się: %@"
+            "value": "Splácnutí selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Fletning mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Η σύμπτυξη απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al aplastar commits: %@"
+            "value": "El aplanado ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Litistäminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du squash : %@"
+            "value": "L'écrasement a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "המחיצה נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "स्क्वैश विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Spuštanje nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Az összegyúrás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Labu gagal: %@"
+            "value": "Himpitan gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Sammenslåing mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esmagamento falhou: %@"
+            "value": "A compressão falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash fallito: %@"
+            "value": "Comprimarea a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash nie powiódł się: %@"
+            "value": "Sploštenie zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Squash failed: %@"
+            "value": "Squash misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сквош не удался: %@"
+            "value": "Сплющення не вдалося: %@"
           }
         }
       }
@@ -7318,109 +7318,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al crear la etiqueta: %@"
+            "value": "La creació de l'etiqueta ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tworzenie tagu nie powiodło się: %@"
+            "value": "Vytvoření značky selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Oprettelse af tag mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Η δημιουργία ετικέτας απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al crear la etiqueta: %@"
+            "value": "La creación de la etiqueta ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Tagin luonti epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la création de l'étiquette : %@"
+            "value": "La création de l'étiquette a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "יצירת התג נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "टैग बनाना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Stvaranje oznake nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "A címke létrehozása sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembuatan tag gagal: %@"
+            "value": "Penciptaan tag gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Oppretting av tagg mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na criação da tag: %@"
+            "value": "A criação da etiqueta falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Creazione del tag non riuscita: %@"
+            "value": "Crearea etichetei a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tworzenie tagu nie powiodło się: %@"
+            "value": "Vytvorenie značky zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag creation failed: %@"
+            "value": "Skapande av tagg misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось создать тег: %@"
+            "value": "Створення тегу не вдалося: %@"
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la etiqueta: %@"
+            "value": "L'eliminació de l'etiqueta ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usunięcie tagu nie powiodło się: %@"
+            "value": "Smazání značky selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Sletning af tag mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Η διαγραφή ετικέτας απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar la etiqueta: %@"
+            "value": "La eliminación de la etiqueta ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Tagin poisto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la suppression de l'étiquette : %@"
+            "value": "La suppression de l'étiquette a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "מחיקת התג נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "टैग हटाना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Brisanje oznake nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "A címke törlése sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penghapusan tag gagal: %@"
+            "value": "Pemadaman tag gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Sletting av tagg mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na exclusão da tag: %@"
+            "value": "A eliminação da etiqueta falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminazione tag non riuscita: %@"
+            "value": "Ștergerea etichetei a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usunięcie tagu nie powiodło się: %@"
+            "value": "Zmazanie značky zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag deletion failed: %@"
+            "value": "Borttagning av tagg misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось удалить тег: %@"
+            "value": "Видалення тегу не вдалося: %@"
           }
         }
       }
@@ -7782,109 +7782,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al enviar la etiqueta: %@"
+            "value": "La pujada de l'etiqueta ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wypchnięcie tagu nie powiodło się: %@"
+            "value": "Odeslání značky selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Push af tag mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Η αποστολή ετικέτας απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al enviar la etiqueta: %@"
+            "value": "La subida de la etiqueta ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Tagin pushaus epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du push de l'étiquette : %@"
+            "value": "Le push de l'étiquette a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "דחיפת התג נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "टैग पुश विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Slanje oznake nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "A címke pusholása sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal mendorong tag: %@"
+            "value": "Tolak tag gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Push av tagg mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha no envio de tags: %@"
+            "value": "O envio da etiqueta falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inserimento tag non riuscito: %@"
+            "value": "Trimiterea etichetei a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wypchnięcie tagu nie powiodło się: %@"
+            "value": "Odoslanie značky zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tag push failed: %@"
+            "value": "Push av tagg misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось отправить тег: %@"
+            "value": "Надсилання тегу не вдалося: %@"
           }
         }
       }
@@ -8014,109 +8014,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El HEAD actual cambió antes de que pudiera iniciarse el restablecimiento."
+            "value": "El HEAD actual va canviar abans que el reinici pogués començar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca HEAD została zmieniona przed rozpoczęciem resetowania."
+            "value": "Aktuální HEAD se změnil, než mohl reset začít."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Den aktuelle HEAD ændrede sig, før nulstillingen kunne starte."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Το τρέχον HEAD άλλαξε πριν προλάβει να ξεκινήσει η επαναφορά."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El HEAD actual cambió antes de que pudiera iniciarse el restablecimiento."
+            "value": "El HEAD actual cambió antes de que el reinicio pudiera empezar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Nykyinen HEAD muuttui ennen kuin palautus ehti alkaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le HEAD actuel a changé avant le début du reset."
+            "value": "Le HEAD actuel a changé avant que la réinitialisation ne puisse commencer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "ה-HEAD הנוכחי השתנה לפני שהאיפוס הספיק להתחיל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "रीसेट शुरू होने से पहले वर्तमान HEAD बदल गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Trenutačni HEAD promijenio se prije nego što je reset mogao započeti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Az aktuális HEAD megváltozott, mielőtt a visszaállítás elkezdődhetett volna."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "HEAD saat ini berubah sebelum pengaturan ulang dapat dimulai."
+            "value": "HEAD semasa berubah sebelum set semula dapat bermula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Gjeldende HEAD endret seg før tilbakestillingen kunne starte."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O HEAD atual foi alterado antes que a redefinição pudesse começar."
+            "value": "O HEAD atual mudou antes de a reposição poder começar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La HEAD corrente è cambiata prima che il ripristino potesse iniziare."
+            "value": "HEAD-ul actual s-a schimbat înainte ca resetarea să poată începe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca HEAD została zmieniona przed rozpoczęciem resetowania."
+            "value": "Aktuálny HEAD sa zmenil, kým reset mohol začať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the reset could start."
+            "value": "Aktuell HEAD ändrades innan återställningen hann börja."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий HEAD изменился до начала сброса."
+            "value": "Поточний HEAD змінився до початку скидання."
           }
         }
       }
@@ -8246,109 +8246,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El HEAD actual cambió antes de que pudiera iniciarse el aplastamiento."
+            "value": "El HEAD actual va canviar abans que l'aplanament pogués començar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca HEAD zmieniła się przed rozpoczęciem squasha."
+            "value": "Aktuální HEAD se změnil, než mohl squash začít."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Den aktuelle HEAD ændrede sig, før fletningen kunne starte."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Το τρέχον HEAD άλλαξε πριν προλάβει να ξεκινήσει η σύμπτυξη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El HEAD actual cambió antes de que pudiera iniciarse el aplastamiento."
+            "value": "El HEAD actual cambió antes de que el aplanado pudiera empezar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Nykyinen HEAD muuttui ennen kuin litistäminen ehti alkaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le HEAD actuel a changé avant le début du squash."
+            "value": "Le HEAD actuel a changé avant que l'écrasement ne puisse commencer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "ה-HEAD הנוכחי השתנה לפני שהמחיצה הספיקה להתחיל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "स्क्वैश शुरू होने से पहले वर्तमान HEAD बदल गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Trenutačni HEAD promijenio se prije nego što je spuštanje moglo započeti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Az aktuális HEAD megváltozott, mielőtt az összegyúrás elkezdődhetett volna."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "HEAD saat ini berubah sebelum squash dapat dimulai."
+            "value": "HEAD semasa berubah sebelum himpitan dapat bermula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Gjeldende HEAD endret seg før sammenslåingen kunne starte."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O HEAD atual mudou antes que o squash pudesse começar."
+            "value": "O HEAD atual mudou antes de a compressão poder começar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La TESTA attuale è cambiata prima che lo squash potesse iniziare."
+            "value": "HEAD-ul actual s-a schimbat înainte ca comprimarea să poată începe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżąca HEAD zmieniła się przed rozpoczęciem squasha."
+            "value": "Aktuálny HEAD sa zmenil, kým sploštenie mohlo začať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current HEAD changed before the squash could start."
+            "value": "Aktuell HEAD ändrades innan squashen hann börja."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий HEAD изменился до начала сквош."
+            "value": "Поточний HEAD змінився до початку сплющення."
           }
         }
       }
@@ -8478,25 +8478,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La rama HEAD remota no se puede eliminar."
+            "value": "La branca HEAD remota no es pot eliminar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można usunąć zdalnej gałęzi HEAD."
+            "value": "Vzdálenou větev HEAD nelze smazat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Den eksterne HEAD-gren kan ikke slettes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Ο απομακρυσμένος κλάδος HEAD δεν μπορεί να διαγραφεί."
           }
         },
         "es-419": {
@@ -8508,7 +8508,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Etä-HEAD-haaraa ei voi poistaa."
           }
         },
         "fr-CA": {
@@ -8520,67 +8520,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "לא ניתן למחוק את ענף ה-HEAD המרוחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "रिमोट HEAD शाखा हटाई नहीं जा सकती।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Udaljena HEAD grana ne može se izbrisati."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "A távoli HEAD ág nem törölhető."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabang HEAD jarak jauh tidak dapat dihapus."
+            "value": "Cawangan HEAD jauh tidak boleh dipadam."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Den eksterne HEAD-grenen kan ikke slettes."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A ramificação HEAD remota não pode ser excluída."
+            "value": "O ramo HEAD remoto não pode ser eliminado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il ramo HEAD remoto non può essere eliminato."
+            "value": "Ramura HEAD la distanță nu poate fi ștearsă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można usunąć zdalnej gałęzi HEAD."
+            "value": "Vzdialenú vetvu HEAD nemožno zmazať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The remote HEAD branch cannot be deleted."
+            "value": "Fjärr-HEAD-grenen kan inte tas bort."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленную ветку HEAD невозможно удалить."
+            "value": "Віддалену гілку HEAD видалити неможливо."
           }
         }
       }
@@ -8710,25 +8710,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El commit seleccionado ya no es el HEAD actual."
+            "value": "El commit seleccionat ja no és el HEAD actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrane zatwierdzenie nie jest już bieżącym HEAD."
+            "value": "Vybraný commit už není aktuální HEAD."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Den valgte commit er ikke længere den aktuelle HEAD."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Το επιλεγμένο commit δεν είναι πλέον το τρέχον HEAD."
           }
         },
         "es-419": {
@@ -8740,7 +8740,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Valittu commit ei ole enää nykyinen HEAD."
           }
         },
         "fr-CA": {
@@ -8752,67 +8752,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "הקומיט הנבחר אינו עוד ה-HEAD הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "चयनित कमिट अब वर्तमान HEAD नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Odabrani commit više nije trenutačni HEAD."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "A kijelölt commit már nem az aktuális HEAD."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit yang dipilih bukan lagi HEAD saat ini."
+            "value": "Komit dipilih bukan lagi HEAD semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Den valgte commiten er ikke lenger gjeldende HEAD."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O commit selecionado não é mais o HEAD atual."
+            "value": "O commit selecionado já não é o HEAD atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il commit selezionato non è più l'HEAD corrente."
+            "value": "Commit-ul selectat nu mai este HEAD-ul actual."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrane zatwierdzenie nie jest już bieżącym HEAD."
+            "value": "Vybraný commit už nie je aktuálny HEAD."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The selected commit is no longer the current HEAD."
+            "value": "Den valda commiten är inte längre aktuell HEAD."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбранный коммит больше не является текущим HEAD."
+            "value": "Вибраний коміт уже не є поточним HEAD."
           }
         }
       }
@@ -8942,109 +8942,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo debe estar limpio antes de restablecer el historial."
+            "value": "L'arbre de treball ha d'estar net abans de reiniciar l'historial."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przed zresetowaniem historii drzewo robocze musi być czyste."
+            "value": "Pracovní strom musí být čistý před resetováním historie."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Arbejdstræet skal være rent, før historikken nulstilles."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Το δέντρο εργασίας πρέπει να είναι καθαρό πριν επαναφέρετε το ιστορικό."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo debe estar limpio antes de restablecer el historial."
+            "value": "El árbol de trabajo debe estar limpio antes de reiniciar el historial."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Työpuun on oltava puhdas ennen historian palauttamista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'arbre de travail doit être propre avant de réinitialiser l'historique."
+            "value": "L'arborescence de travail doit être propre avant de réinitialiser l'historique."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "עץ העבודה חייב להיות נקי לפני איפוס ההיסטוריה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "इतिहास रीसेट करने से पहले वर्कट्री साफ़ होनी चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Radno stablo mora biti čisto prije vraćanja povijesti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "A munkafának tisztának kell lennie az előzmények visszaállítása előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon yang berfungsi harus bersih sebelum mengatur ulang riwayat."
+            "value": "Pokok kerja mesti bersih sebelum set semula sejarah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Arbeidstreet må være rent før historikken tilbakestilles."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A árvore de trabalho deve estar limpa antes de redefinir o histórico."
+            "value": "A árvore de trabalho tem de estar limpa antes de repor o histórico."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'albero di lavoro deve essere pulito prima di reimpostare la cronologia."
+            "value": "Arborele de lucru trebuie să fie curat înainte de a reseta istoricul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przed zresetowaniem historii drzewo robocze musi być czyste."
+            "value": "Pracovný strom musí byť čistý pred obnovením histórie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before resetting history."
+            "value": "Arbetsträdet måste vara rent innan historiken återställs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перед сбросом истории рабочее дерево должно быть чистым."
+            "value": "Робоче дерево має бути чистим перед скиданням історії."
           }
         }
       }
@@ -9174,109 +9174,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo debe estar limpio antes de aplastar los commits."
+            "value": "L'arbre de treball ha d'estar net abans d'aplanar commits."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze musi być czyste przed zatwierdzeniem zgniatania."
+            "value": "Pracovní strom musí být čistý před splácnutím commitů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Arbejdstræet skal være rent, før commits flettes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Το δέντρο εργασίας πρέπει να είναι καθαρό πριν συμπτύξετε commits."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo debe estar limpio antes de aplastar los commits."
+            "value": "El árbol de trabajo debe estar limpio antes de aplanar commits."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Työpuun on oltava puhdas ennen commitien litistämistä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'arbre de travail doit être propre avant de squasher les commits."
+            "value": "L'arborescence de travail doit être propre avant d'écraser des commits."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "עץ העבודה חייב להיות נקי לפני מחיצת קומיטים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "कमिट स्क्वैश करने से पहले वर्कट्री साफ़ होनी चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Radno stablo mora biti čisto prije spuštanja commitova."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "A munkafának tisztának kell lennie a commitok összegyúrása előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon yang berfungsi harus bersih sebelum melakukan squashing."
+            "value": "Pokok kerja mesti bersih sebelum menghimpit komit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Arbeidstreet må være rent før commits slås sammen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A árvore de trabalho deve estar limpa antes de esmagar os commits."
+            "value": "A árvore de trabalho tem de estar limpa antes de comprimir commits."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'albero di lavoro deve essere pulito prima di schiacciare i commit."
+            "value": "Arborele de lucru trebuie să fie curat înainte de a comprima commit-uri."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze musi być czyste przed zatwierdzeniem zgniatania."
+            "value": "Pracovný strom musí byť čistý pred sploštením commitov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before squashing commits."
+            "value": "Arbetsträdet måste vara rent innan commits squas has."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочее дерево должно быть чистым перед коммитом сжатия."
+            "value": "Робоче дерево має бути чистим перед сплющенням комітів."
           }
         }
       }
@@ -9406,25 +9406,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo debe estar limpio antes de deshacer un commit."
+            "value": "L'arbre de treball ha d'estar net abans de desfer un commit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze musi być czyste przed cofnięciem zatwierdzenia."
+            "value": "Pracovní strom musí být čistý před vrácením commitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Arbejdstræet skal være rent, før en commit fortrydes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Το δέντρο εργασίας πρέπει να είναι καθαρό πριν αναιρέσετε ένα commit."
           }
         },
         "es-419": {
@@ -9436,79 +9436,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Työpuun on oltava puhdas ennen commitin kumoamista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'arbre de travail doit être propre avant d'annuler un commit."
+            "value": "L'arborescence de travail doit être propre avant d'annuler un commit."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "עץ העבודה חייב להיות נקי לפני ביטול קומיט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "कमिट पूर्ववत करने से पहले वर्कट्री साफ़ होनी चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Radno stablo mora biti čisto prije poništavanja commita."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "A munkafának tisztának kell lennie a commit visszavonása előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon yang berfungsi harus bersih sebelum membatalkan komit."
+            "value": "Pokok kerja mesti bersih sebelum membatalkan komit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Arbeidstreet må være rent før en commit angres."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A árvore de trabalho deve estar limpa antes de desfazer um commit."
+            "value": "A árvore de trabalho tem de estar limpa antes de anular um commit."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'albero di lavoro deve essere pulito prima di annullare un commit."
+            "value": "Arborele de lucru trebuie să fie curat înainte de a anula un commit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze musi być czyste przed cofnięciem zatwierdzenia."
+            "value": "Pracovný strom musí byť čistý pred vrátením commitu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree must be clean before undoing a commit."
+            "value": "Arbetsträdet måste vara rent innan en commit ångras."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перед отменой коммита рабочее дерево должно быть чистым."
+            "value": "Робоче дерево має бути чистим перед скасуванням коміту."
           }
         }
       }
@@ -9638,25 +9638,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay cambios para confirmar en el espacio de trabajo actual."
+            "value": "No hi ha canvis per cometre a l'espai de treball actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W bieżącym obszarze roboczym nie ma żadnych zmian do zatwierdzenia."
+            "value": "V aktuálním pracovním prostoru nejsou žádné změny k potvrzení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Der er ingen ændringer at committe i det aktuelle arbejdsområde."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Δεν υπάρχουν αλλαγές για commit στον τρέχοντα χώρο εργασίας."
           }
         },
         "es-419": {
@@ -9668,79 +9668,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Nykyisessä työtilassa ei ole commitoitavia muutoksia."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune modification à valider dans l'espace de travail actuel."
+            "value": "Il n'y a aucune modification à valider dans l'espace de travail actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "אין שינויים לקומיט בסביבת העבודה הנוכחית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "वर्तमान वर्कस्पेस में कमिट करने के लिए कोई परिवर्तन नहीं हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Nema promjena za commit u trenutačnom radnom prostoru."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Nincsenek commitolható módosítások az aktuális munkaterületen."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada perubahan yang perlu dilakukan di ruang kerja saat ini."
+            "value": "Tiada perubahan untuk dikomit dalam ruang kerja semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Det er ingen endringer å committe i gjeldende arbeidsområde."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não há alterações a serem confirmadas no espaço de trabalho atual."
+            "value": "Não há alterações para confirmar na área de trabalho atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non ci sono modifiche da confermare nell'area di lavoro corrente."
+            "value": "Nu există modificări de commit în spațiul de lucru actual."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W bieżącym obszarze roboczym nie ma żadnych zmian do zatwierdzenia."
+            "value": "V aktuálnom pracovnom priestore nie sú žiadne zmeny na potvrdenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "There are no changes to commit in the current workspace."
+            "value": "Det finns inga ändringar att committa i den aktuella arbetsytan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В текущей рабочей области нет изменений для фиксации."
+            "value": "У поточному робочому просторі немає змін для коміту."
           }
         }
       }
@@ -9870,25 +9870,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este directorio no es un repositorio Git: %@"
+            "value": "Aquest directori no és un repositori Git: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten katalog nie jest repozytorium Git: %@"
+            "value": "Tento adresář není Git úložiště: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Denne mappe er ikke et Git-lager: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Αυτός ο κατάλογος δεν είναι αποθετήριο Git: %@"
           }
         },
         "es-419": {
@@ -9900,37 +9900,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Tämä kansio ei ole Git-tietovarasto: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce dossier n'est pas un dépôt Git : %@"
+            "value": "Ce répertoire n'est pas un dépôt Git : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "ספרייה זו אינה מאגר Git: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "यह निर्देशिका Git रिपॉज़िटरी नहीं है: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Ovaj direktorij nije Git spremište: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Ez a könyvtár nem Git-tárhely: %@"
           }
         },
         "ms": {
@@ -9942,7 +9942,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Denne katalogen er ikke et Git-lager: %@"
           }
         },
         "pt-PT": {
@@ -9954,25 +9954,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questa directory non è un repository Git: %@"
+            "value": "Acest director nu este un depozit Git: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten katalog nie jest repozytorium Git: %@"
+            "value": "Tento adresár nie je Git úložisko: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This directory is not a Git repository: %@"
+            "value": "Den här katalogen är inte en Git-lagringsplats: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Этот каталог не является репозиторием Git: %@"
+            "value": "Цей каталог не є репозиторієм Git: %@"
           }
         }
       }
@@ -10102,109 +10102,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requieren dos ramas para la comparación."
+            "value": "Calen dues branques per comparar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do porównania potrzebne są dwie gałęzie."
+            "value": "Pro porovnání jsou potřeba dvě větve."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Der kræves to grene for sammenligning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Απαιτούνται δύο κλάδοι για σύγκριση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requieren dos ramas para la comparación."
+            "value": "Se necesitan dos ramas para comparar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Vertailuun tarvitaan kaksi haaraa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deux branches sont requises pour la comparaison."
+            "value": "Deux branches sont nécessaires pour comparer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "נדרשים שני ענפים להשוואה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "तुलना के लिए दो शाखाएँ आवश्यक हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Za usporedbu su potrebne dvije grane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Az összehasonlításhoz két ág szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dua cabang diperlukan untuk perbandingan."
+            "value": "Dua cawangan diperlukan untuk perbandingan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "To grener kreves for sammenligning."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duas ramificações são necessárias para comparação."
+            "value": "São necessários dois ramos para comparar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per il confronto sono necessari due rami."
+            "value": "Sunt necesare două ramuri pentru comparație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do porównania potrzebne są dwie gałęzie."
+            "value": "Na porovnanie sú potrebné dve vetvy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Two branches are required for comparison."
+            "value": "Två grenar krävs för jämförelse."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для сравнения необходимы две ветки."
+            "value": "Для порівняння потрібні дві гілки."
           }
         }
       }
@@ -10334,109 +10334,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al deshacer: %@"
+            "value": "Desfer ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cofnięcie nie powiodło się: %@"
+            "value": "Vrácení selhalo: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Fortrydelse mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Η αναίρεση απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al deshacer: %@"
+            "value": "Deshacer ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Kumoaminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'annulation : %@"
+            "value": "L'annulation a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "הביטול נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "पूर्ववत करना विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Poništavanje nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "A visszavonás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal mengurungkan: %@"
+            "value": "Buat asal gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Angring mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao desfazer: %@"
+            "value": "Anular falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annullamento non riuscito: %@"
+            "value": "Anularea a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cofnięcie nie powiodło się: %@"
+            "value": "Vrátenie zlyhalo: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo failed: %@"
+            "value": "Ångra misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось отменить: %@"
+            "value": "Скасування не вдалося: %@"
           }
         }
       }
@@ -10566,109 +10566,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al actualizar el upstream: %@"
+            "value": "L'actualització de l'upstream ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacja upstream nie powiodła się: %@"
+            "value": "Aktualizace upstream selhala: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Opdatering af upstream mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Η ενημέρωση upstream απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al actualizar el upstream: %@"
+            "value": "La actualización del upstream ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Upstreamin päivitys epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la mise à jour de l'upstream : %@"
+            "value": "La mise à jour de l'upstream a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "עדכון ה-upstream נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "upstream अपडेट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Ažuriranje upstreama nije uspjelo: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Az upstream frissítése sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan hulu gagal: %@"
+            "value": "Kemas kini upstream gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Oppdatering av upstream mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na atualização upstream: %@"
+            "value": "A atualização do upstream falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiornamento upstream non riuscito: %@"
+            "value": "Actualizarea upstream a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacja upstream nie powiodła się: %@"
+            "value": "Aktualizácia upstream zlyhala: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upstream update failed: %@"
+            "value": "Uppdatering av upstream misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось обновить исходную версию: %@"
+            "value": "Оновлення upstream не вдалося: %@"
           }
         }
       }
@@ -10798,25 +10798,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una rama remota debe incluir un nombre remoto."
+            "value": "Una branca remota ha d'incloure un nom remot."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział zdalny musi zawierać nazwę zdalną."
+            "value": "Vzdálená větev musí obsahovat název vzdáleného úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "En fjern gren skal indeholde et fjernnavn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "Ένας απομακρυσμένος κλάδος πρέπει να περιλαμβάνει όνομα απομακρυσμένου."
           }
         },
         "es-419": {
@@ -10828,79 +10828,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "Etähaaran on sisällettävä etänimi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une branche distante doit inclure un nom de dépôt distant."
+            "value": "Une branche distante doit inclure un nom distant."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "ענף מרוחק חייב לכלול שם מרוחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "रिमोट ब्रांच में रिमोट नाम शामिल होना चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "Udaljena grana mora sadržavati naziv udaljenog repozitorija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "A távoli ágnak tartalmaznia kell egy távoli nevet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabang jarak jauh harus menyertakan nama jarak jauh."
+            "value": "Cawangan jauh mesti menyertakan nama jauh."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "En ekstern gren må inneholde et eksternt navn."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma ramificação remota deve incluir um nome remoto."
+            "value": "Um ramo remoto deve incluir um nome remoto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un ramo remoto deve includere un nome remoto."
+            "value": "O ramură la distanță trebuie să includă un nume la distanță."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział zdalny musi zawierać nazwę zdalną."
+            "value": "Vzdialená vetva musí obsahovať názov vzdialeného úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A remote branch must include a remote name."
+            "value": "En fjärrgren måste innehålla ett fjärrnamn."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленная ветка должна включать удаленное имя."
+            "value": "Віддалена гілка має містити назву віддаленого сховища."
           }
         }
       }
@@ -11030,25 +11030,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se requiere un nombre de rama local."
+            "value": "Es necessita un nom de branca local."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest nazwa oddziału lokalnego."
+            "value": "Je vyžadován název místní větve."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Der kræves et lokalt grennavn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Απαιτείται όνομα τοπικού κλάδου."
           }
         },
         "es-419": {
@@ -11060,7 +11060,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Paikallisen haaran nimi vaaditaan."
           }
         },
         "fr-CA": {
@@ -11072,67 +11072,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "נדרש שם ענף מקומי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "स्थानीय ब्रांच नाम आवश्यक है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Potreban je naziv lokalne grane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Helyi ág neve szükséges."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama cabang lokal diperlukan."
+            "value": "Nama cawangan setempat diperlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Et lokalt grennavn kreves."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "É necessário um nome de filial local."
+            "value": "É necessário um nome de ramo local."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesto il nome di una filiale locale."
+            "value": "Este necesar un nume de ramură locală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymagana jest nazwa oddziału lokalnego."
+            "value": "Je potrebný názov miestnej vetvy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A local branch name is required."
+            "value": "Ett lokalt grennamn krävs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется название локального филиала."
+            "value": "Потрібна назва локальної гілки."
           }
         }
       }
@@ -11262,25 +11262,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta de archivo no válida: %@"
+            "value": "Camí de fitxer no vàlid: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niedozwolona ścieżka pliku: %@"
+            "value": "Neplatná cesta k souboru: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Ugyldig filsti: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Μη έγκυρη διαδρομή αρχείου: %@"
           }
         },
         "es-419": {
@@ -11292,7 +11292,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Virheellinen tiedostopolku: %@"
           }
         },
         "fr-CA": {
@@ -11304,67 +11304,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "נתיב קובץ לא חוקי: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "अमान्य फ़ाइल पथ: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Nevažeća putanja datoteke: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Érvénytelen fájlútvonal: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur file ilegal: %@"
+            "value": "Laluan fail tidak sah: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Ugyldig filsti: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caminho de arquivo ilegal: %@"
+            "value": "Caminho de ficheiro inválido: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso file non valido: %@"
+            "value": "Cale de fișier nevalidă: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niedozwolona ścieżka pliku: %@"
+            "value": "Neplatná cesta k súboru: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illegal file path: %@"
+            "value": "Ogiltig filsökväg: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Недопустимый путь к файлу: %@"
+            "value": "Неприпустимий шлях до файлу: %@"
           }
         }
       }

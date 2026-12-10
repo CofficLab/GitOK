@@ -359,25 +359,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicar"
+            "value": "Aplica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj"
+            "value": "Použít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Anvend"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Εφαρμογή"
           }
         },
         "es-419": {
@@ -389,7 +389,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Käytä"
           }
         },
         "fr-CA": {
@@ -401,37 +401,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "החל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "लागू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Primijeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Alkalmaz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terapkan"
+            "value": "Guna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Bruk"
           }
         },
         "pt-PT": {
@@ -443,25 +443,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicare"
+            "value": "Aplică"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj"
+            "value": "Použiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply"
+            "value": "Tillämpa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применить"
+            "value": "Застосувати"
           }
         }
       }
@@ -591,25 +591,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicar y descartar"
+            "value": "Aplica i descarta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj i upuść"
+            "value": "Použít a zahodit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Anvend og kassér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Εφαρμογή και απόρριψη"
           }
         },
         "es-419": {
@@ -621,49 +621,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Käytä ja hylkää"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appliquer et supprimer"
+            "value": "Appliquer et abandonner"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "החל ובטל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "लागू करें और छोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Primijeni i odbaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Alkalmaz és eldob"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terapkan & Jatuhkan"
+            "value": "Guna & Buang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Bruk og forkast"
           }
         },
         "pt-PT": {
@@ -675,25 +675,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applica e rilascia"
+            "value": "Aplică și renunță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj i upuść"
+            "value": "Použiť a zahodiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply & Drop"
+            "value": "Tillämpa och kasta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применить и удалить"
+            "value": "Застосувати й відкинути"
           }
         }
       }
@@ -823,25 +823,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vuelve a aplicar el stash y resuelve los conflictos."
+            "value": "Torna a aplicar l'stash i resol els conflictes."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj skrytkę z powrotem i rozwiąż wszelkie konflikty."
+            "value": "Znovu použijte stash a vyřešte případné konflikty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Anvend stash igen, og løs eventuelle konflikter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Εφαρμόστε ξανά το stash και επιλύστε τυχόν διενέξεις."
           }
         },
         "es-419": {
@@ -853,7 +853,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Ota stash uudelleen käyttöön ja ratkaise ristiriidat."
           }
         },
         "fr-CA": {
@@ -865,67 +865,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "החל מחדש את ה-stash ופתור קונפליקטים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "stash फिर से लागू करें और किसी भी विवाद को हल करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Ponovno primijeni stash i razriješi konflikte."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Alkalmazza újra a stash-t, és oldja fel az ütközéseket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terapkan simpanan kembali dan selesaikan konflik apa pun."
+            "value": "Guna semula stash dan selesaikan sebarang percanggahan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Bruk stash på nytt og løs eventuelle konflikter."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplique o estoque de volta e resolva quaisquer conflitos."
+            "value": "Volta a aplicar o stash e resolve os conflitos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riapplica la scorta e risolvi eventuali conflitti."
+            "value": "Aplică din nou stash-ul și rezolvă conflictele."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosuj skrytkę z powrotem i rozwiąż wszelkie konflikty."
+            "value": "Znova použite stash a vyriešte prípadné konflikty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apply the stash back and resolve any conflicts."
+            "value": "Tillämpa stash igen och lös eventuella konflikter."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примените тайник обратно и разрешите любые конфликты."
+            "value": "Застосуйте stash знову й вирішіть конфлікти."
           }
         }
       }
@@ -1055,79 +1055,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1139,25 +1139,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1287,109 +1287,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descartar"
+            "value": "Deixa anar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upuść"
+            "value": "Pustit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Slip"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Απόθεση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descartar"
+            "value": "Soltar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Pudota"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer"
+            "value": "Déposer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "שחרר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "छोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Ispusti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Eldobás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jatuhkan"
+            "value": "Lepaskan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Slipp"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soltar"
+            "value": "Largar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lascia cadere"
+            "value": "Lasă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upuść"
+            "value": "Pustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop"
+            "value": "Släpp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Падение"
+            "value": "Відпустити"
           }
         }
       }
@@ -1519,25 +1519,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada stash se lista con su mensaje y antigüedad."
+            "value": "Cada stash es llista amb el seu missatge i antiguitat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każda skrytka jest podana wraz z jej przesłaniem i wiekiem."
+            "value": "Každý stash je uveden se svou zprávou a stářím."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Hver stash listes med sin besked og alder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Κάθε stash παρατίθεται με το μήνυμα και την ηλικία του."
           }
         },
         "es-419": {
@@ -1549,7 +1549,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Jokainen stash luetellaan viestinsä ja ikänsä kanssa."
           }
         },
         "fr-CA": {
@@ -1561,67 +1561,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "כל stash מוצג עם ההודעה והגיל שלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "हर stash अपने संदेश और आयु के साथ सूचीबद्ध है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Svaki stash naveden je s porukom i starošću."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Minden stash az üzenetével és korával együtt jelenik meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setiap simpanan terdaftar dengan pesan dan usianya."
+            "value": "Setiap stash disenaraikan dengan mesej dan usianya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Hver stash listes med sin melding og alder."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada estoque é listado com sua mensagem e idade."
+            "value": "Cada stash está listado com a sua mensagem e idade."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ogni scorta è elencata con il suo messaggio e la sua età."
+            "value": "Fiecare stash este listat cu mesajul și vechimea sa."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każda skrytka jest podana wraz z jej przesłaniem i wiekiem."
+            "value": "Každý stash je uvedený so svojou správou a vekom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every stash is listed with its message and age."
+            "value": "Varje stash listas med sitt meddelande och ålder."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каждый тайник указан с указанием его сообщения и возраста."
+            "value": "Кожен stash показано з його повідомленням і віком."
           }
         }
       }
@@ -1751,25 +1751,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -1781,49 +1781,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -1835,25 +1835,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -1983,25 +1983,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista"
+            "value": "Llista"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista"
+            "value": "Seznam"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Liste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Λίστα"
           }
         },
         "es-419": {
@@ -2013,7 +2013,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Luettelo"
           }
         },
         "fr-CA": {
@@ -2025,37 +2025,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "רשימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "सूची"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Popis"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Lista"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar"
+            "value": "Senarai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Liste"
           }
         },
         "pt-PT": {
@@ -2067,19 +2067,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco"
+            "value": "Listă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista"
+            "value": "Zoznam"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "List"
+            "value": "Lista"
           }
         },
         "uk": {
@@ -2215,25 +2215,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar stash"
+            "value": "Gestiona el stash"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj skrytką"
+            "value": "Spravovat stash"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Administrer stash"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Διαχείριση stash"
           }
         },
         "es-419": {
@@ -2245,7 +2245,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Hallinnoi stashia"
           }
         },
         "fr-CA": {
@@ -2257,67 +2257,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "נהל stash"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "stash प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Upravljaj stashom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Stash kezelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola Simpanan"
+            "value": "Urus Stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Administrer stash"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciar estoque"
+            "value": "Gerir o stash"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci la scorta"
+            "value": "Gestionează stash-ul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj skrytką"
+            "value": "Spravovať stash"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage Stash"
+            "value": "Hantera stash"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление тайником"
+            "value": "Керування stash"
           }
         }
       }
@@ -2447,109 +2447,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cambios para guardar en stash"
+            "value": "No hi ha canvis per al stash"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych zmian w skrytce"
+            "value": "Žádné změny k uložení do stashe"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Ingen ændringer at stashe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Δεν υπάρχουν αλλαγές για stash"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cambios para guardar en stash"
+            "value": "No hay cambios para el stash"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Ei muutoksia stashattavaksi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune modification à mettre en stash"
+            "value": "Aucune modification à stasher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "אין שינויים ל-stash"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "stash करने के लिए कोई परिवर्तन नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Nema promjena za stash"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Nincs stash-elhető módosítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada perubahan pada simpanan"
+            "value": "Tiada perubahan untuk stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Ingen endringer å stashe"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem alterações no estoque"
+            "value": "Sem alterações para o stash"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna modifica alla scorta"
+            "value": "Nicio modificare pentru stash"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych zmian w skrytce"
+            "value": "Žiadne zmeny na stash"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No changes to stash"
+            "value": "Inga ändringar att stasha"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никаких изменений в тайнике"
+            "value": "Немає змін для stash"
           }
         }
       }
@@ -2679,25 +2679,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay stashes"
+            "value": "Encara no hi ha stashes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze skrytek"
+            "value": "Zatím žádné stashe"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Ingen stashes endnu"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Δεν υπάρχουν ακόμη stashes"
           }
         },
         "es-419": {
@@ -2709,79 +2709,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Ei vielä stasheja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun stash pour l'instant"
+            "value": "Pas encore de stash"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "אין עדיין stashes"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "अभी तक कोई stash नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Još nema stasheva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Még nincsenek stashek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada simpanan"
+            "value": "Belum ada stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Ingen stasher ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há esconderijos"
+            "value": "Ainda não há stashes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna scorta ancora"
+            "value": "Încă nu există stash-uri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze skrytek"
+            "value": "Zatiaľ žiadne stashe"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No stashes yet"
+            "value": "Inga stashar ännu"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тайников пока нет"
+            "value": "Ще немає stash"
           }
         }
       }
@@ -2911,109 +2911,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aparta tu trabajo en curso y retómalo después."
+            "value": "Deixa la feina en curs en pausa i reprèn-la després."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaparkuj swoją pracę w toku i odbierz ją później."
+            "value": "Odložte rozdělanou práci a vraťte se k ní později."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Parkér dit igangværende arbejde, og tag det op senere."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Αφήστε την εργασία σας σε εκκρεμότητα και συνεχίστε την αργότερα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aparta tu trabajo en curso y retómalo después."
+            "value": "Deja tu trabajo en curso aparcado y retómalo más tarde."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Parkkeeraa keskeneräinen työsi ja jatka myöhemmin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mettez votre travail en cours de côté, reprenez-le plus tard."
+            "value": "Mettez votre travail en cours de côté et reprenez-le plus tard."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "החנה את העבודה בתהליך וחזור אליה מאוחר יותר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "अपना अधूरा काम रोक रखें, बाद में फिर शुरू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Ostavi rad u tijeku i nastavi kasnije."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Parkolja le a folyamatban lévő munkát, és folytassa később."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parkirkan pekerjaan Anda yang sedang berlangsung, ambil nanti."
+            "value": "Parkirkan kerja sedang berjalan, sambung semula kemudian."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Parker pågående arbeid, og ta det opp senere."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estacione seu trabalho em andamento e retome-o mais tarde."
+            "value": "Estaciona o teu trabalho em curso e retoma-o mais tarde."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parcheggia il tuo lavoro in corso, ritiralo più tardi."
+            "value": "Parchează munca în curs și reia-o mai târziu."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaparkuj swoją pracę w toku i odbierz ją później."
+            "value": "Odložte rozrobenú prácu a vráťte sa k nej neskôr."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Park your work in progress, pick it up later."
+            "value": "Parkera ditt pågående arbete och återuppta det senare."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оставьте свою работу в процессе, чтобы забрать ее позже."
+            "value": "Відкладіть незавершену роботу й поверніться до неї пізніше."
           }
         }
       }
@@ -3143,13 +3143,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Extreu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Vyjmout"
           }
         },
         "da": {
@@ -3161,13 +3161,13 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Εξαγωγή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Extraer"
           }
         },
         "fi": {
@@ -3179,31 +3179,31 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Dépiler"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "שלוף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "पॉप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Izbaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Kivesz"
           }
         },
         "ms": {
@@ -3221,19 +3221,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Retirar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Extrage"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pop"
+            "value": "Vytiahnuť"
           }
         },
         "sv": {
@@ -3245,7 +3245,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поп"
+            "value": "Витягнути"
           }
         }
       }
@@ -3375,25 +3375,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vuelve a aplicar un stash a tu árbol y descártalo al terminar."
+            "value": "Torna a aplicar una pila al teu arbre i elimina-la quan hagis acabat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponownie zastosuj skrytkę do swojego drzewa i upuść ją, gdy skończysz."
+            "value": "Znovu aplikujte stash na svůj strom a po dokončení jej zahoďte."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Anvend en stash på dit træ igen, og slip den, når du er færdig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Εφαρμόστε ξανά ένα stash στο δέντρο σας και απορρίψτε το όταν τελειώσετε."
           }
         },
         "es-419": {
@@ -3405,79 +3405,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Käytä stash uudelleen puuhusi ja hylkää se, kun olet valmis."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réappliquez un stash sur votre arbre et supprimez-le une fois terminé."
+            "value": "Réappliquez un stash à votre arbre, puis abandonnez-le une fois terminé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "החל מחדש stash על העץ שלך, והשלך אותו כשתסיים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "अपने ट्री पर स्टैश फिर से लागू करें, और पूरा होने पर उसे हटा दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Ponovno primijeni stash na svoje stablo i odbaci ga kad završiš."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Alkalmazzon újra egy stash-t a fájára, és dobja el, ha kész."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terapkan kembali simpanan ke pohon Anda, dan jatuhkan setelah selesai."
+            "value": "Guna semula stash pada pokok anda, dan buang apabila selesai."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Bruk en stash på treet ditt på nytt, og forkast den når du er ferdig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplique novamente um estoque em sua árvore e solte-o quando terminar."
+            "value": "Volta a aplicar um stash à tua árvore e descarta-o quando terminares."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riapplica una scorta al tuo albero e rilasciala una volta terminato."
+            "value": "Aplică din nou un stash pe arborele tău și aruncă-l când termini."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponownie zastosuj skrytkę do swojego drzewa i upuść ją, gdy skończysz."
+            "value": "Znova aplikujte stash na svoj strom a po dokončení ho zahoďte."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-apply a stash to your tree, and drop it when done."
+            "value": "Tillämpa en stash på ditt träd igen och släpp den när du är klar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторно примените тайник к дереву и бросьте его, когда закончите."
+            "value": "Повторно застосуйте stash до свого дерева й відкиньте його після завершення."
           }
         }
       }
@@ -3607,25 +3607,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar"
+            "value": "Restaura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Gendan"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Επαναφορά"
           }
         },
         "es-419": {
@@ -3637,7 +3637,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Palauta"
           }
         },
         "fr-CA": {
@@ -3649,25 +3649,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "שחזר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "पुनर्स्थापित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Vrati"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Visszaállítás"
           }
         },
         "ms": {
@@ -3679,7 +3679,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Gjenopprett"
           }
         },
         "pt-PT": {
@@ -3691,25 +3691,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristina"
+            "value": "Restaurează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Återställ"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Восстановить"
+            "value": "Відновити"
           }
         }
       }
@@ -3839,25 +3839,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -3869,7 +3869,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -3881,25 +3881,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -3911,37 +3911,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -4071,37 +4071,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aparta el trabajo seguido y no seguido con un clic."
+            "value": "Deixa de banda la feina seguida i no seguida amb un clic."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkładaj prześledzone i nieśledzone prace jednym kliknięciem."
+            "value": "Odložte sledovanou i nesledovanou práci jediným kliknutím."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Læg sporet og usporet arbejde til side med ét klik."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Αφήστε στην άκρη την παρακολουθούμενη και μη εργασία με ένα κλικ."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aparta el trabajo seguido y no seguido con un clic."
+            "value": "Deja a un lado el trabajo rastreado y no rastreado con un clic."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Siirrä seurattu ja seuraamaton työ sivuun yhdellä napsautuksella."
           }
         },
         "fr-CA": {
@@ -4113,67 +4113,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "הנח בצד עבודה מנוטרת ולא מנוטרת בלחיצה אחת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "एक क्लिक में ट्रैक किए गए और बिना ट्रैक वाले काम को अलग रखें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Ostavi praćeni i nepraćeni rad sa strane jednim klikom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Tegye félre a követett és nem követett munkát egy kattintással."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sisihkan pekerjaan yang terlacak dan tidak terlacak dengan satu klik."
+            "value": "Ketepikan kerja dijejaki dan tidak dijejaki dengan satu klik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Sett spor og usporet arbeid til side med ett klikk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Separe trabalhos monitorados e não monitorados com um clique."
+            "value": "Põe de lado o trabalho rastreado e não rastreado com um clique."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metti da parte il lavoro tracciato e non tracciato con un clic."
+            "value": "Pune deoparte munca urmărită și neurmărită cu un clic."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkładaj prześledzone i nieśledzone prace jednym kliknięciem."
+            "value": "Odložte sledovanú aj nesledovanú prácu jediným kliknutím."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set aside tracked and untracked work with one click."
+            "value": "Lägg spårat och ospårat arbete åt sidan med ett klick."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откладывайте отслеживаемую и неотслеживаемую работу одним щелчком мыши."
+            "value": "Відкладіть відстежувану й невідстежувану роботу одним клацанням."
           }
         }
       }
@@ -4303,13 +4303,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash"
+            "value": "Pila"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrytka"
+            "value": "Stash"
           }
         },
         "da": {
@@ -4351,7 +4351,7 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash"
+            "value": "स्टैश"
           }
         },
         "hr": {
@@ -4369,7 +4369,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Simpanan"
+            "value": "Stash"
           }
         },
         "nb": {
@@ -4381,19 +4381,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esconderijo"
+            "value": "Stash"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scorta"
+            "value": "Stash"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrytka"
+            "value": "Stash"
           }
         },
         "sv": {
@@ -4405,7 +4405,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тайник"
+            "value": "Stash"
           }
         }
       }
@@ -4535,109 +4535,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar cambios en stash"
+            "value": "Deixa els canvis en pila"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany w skrytce"
+            "value": "Odložit změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stash ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stash αλλαγών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar cambios en stash"
+            "value": "Dejar cambios en stash"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stashaa muutokset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mettre les modifications en stash"
+            "value": "Mettre les modifications de côté"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stash שינויים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "परिवर्तन स्टैश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stashaj promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Módosítások stash-elése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan Simpanan"
+            "value": "Stash Perubahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stash endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudanças no estoque"
+            "value": "Guardar alterações em stash"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifiche alle scorte"
+            "value": "Pune modificările în stash"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany w skrytce"
+            "value": "Odložiť zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash Changes"
+            "value": "Stasha ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения в тайнике"
+            "value": "Відкласти зміни"
           }
         }
       }
@@ -4767,25 +4767,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de stashes"
+            "value": "Llista de piles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista skrytek"
+            "value": "Seznam stashů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Stash-liste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Λίστα stash"
           }
         },
         "es-419": {
@@ -4797,79 +4797,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Stash-luettelo"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste des stashes"
+            "value": "Liste des stashs"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "רשימת stash"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "स्टैश सूची"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Popis stasheva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Stash-lista"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar Simpanan"
+            "value": "Senarai Stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Stash-liste"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de estoque"
+            "value": "Lista de stashes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco delle scorte"
+            "value": "Lista de stash-uri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista skrytek"
+            "value": "Zoznam stashov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash List"
+            "value": "Stash-lista"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список тайников"
+            "value": "Список stash"
           }
         }
       }
@@ -4999,25 +4999,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensaje del stash (opcional)"
+            "value": "Missatge de la pila (opcional)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukryj wiadomość (opcjonalnie)"
+            "value": "Zpráva stashe (volitelné)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Stash-besked (valgfrit)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Μήνυμα stash (προαιρετικό)"
           }
         },
         "es-419": {
@@ -5029,7 +5029,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Stash-viesti (valinnainen)"
           }
         },
         "fr-CA": {
@@ -5041,67 +5041,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "הודעת stash (אופציונלי)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "स्टैश संदेश (वैकल्पिक)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Poruka stasheva (neobavezno)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Stash-üzenet (nem kötelező)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan simpanan (opsional)"
+            "value": "Mesej stash (pilihan)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Stash-melding (valgfritt)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensagem oculta (opcional)"
+            "value": "Mensagem do stash (opcional)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messaggio nascosto (facoltativo)"
+            "value": "Mesajul stash-ului (opțional)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukryj wiadomość (opcjonalnie)"
+            "value": "Správa stashe (voliteľné)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash message (optional)"
+            "value": "Stash-meddelande (valfritt)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тайное сообщение (необязательно)"
+            "value": "Повідомлення stash (необов'язково)"
           }
         }
       }
@@ -5231,25 +5231,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash guardado"
+            "value": "Pila desada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stach uratowany"
+            "value": "Stash uložen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash gemt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Το stash αποθηκεύτηκε"
           }
         },
         "es-419": {
@@ -5261,7 +5261,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash tallennettu"
           }
         },
         "fr-CA": {
@@ -5273,67 +5273,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "ה-stash נשמר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "स्टैश सहेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash spremljen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash mentve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Simpanan disimpan"
+            "value": "Stash disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash lagret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estoque salvo"
+            "value": "Stash guardado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La scorta è stata salvata"
+            "value": "Stash salvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stach uratowany"
+            "value": "Stash uložený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stash saved"
+            "value": "Stash sparad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тайник сохранен."
+            "value": "Stash збережено"
           }
         }
       }
@@ -5463,37 +5463,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia de rama o tarea libremente."
+            "value": "Canvia de branca o de tasca lliurement."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swobodnie przełączaj gałęzie lub zadania."
+            "value": "Přepínejte volně mezi větvemi nebo úkoly."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Skift frit mellem grene eller opgaver."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Αλλάζετε ελεύθερα κλάδους ή εργασίες."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia de rama o tarea libremente."
+            "value": "Cambia de rama o de tarea libremente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Vaihda vapaasti haaroja tai tehtäviä."
           }
         },
         "fr-CA": {
@@ -5505,67 +5505,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "החלף ענפים או משימות בחופשיות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "शाखाएँ या कार्य स्वतंत्र रूप से बदलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Slobodno prebacuj grane ili zadatke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Szabadon váltson ágat vagy feladatot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beralih cabang atau tugas dengan bebas."
+            "value": "Tukar cawangan atau tugasan dengan bebas."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Bytt grener eller oppgaver fritt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Troque de ramo ou tarefa livremente."
+            "value": "Muda livremente de ramo ou de tarefa."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia ramo o attività liberamente."
+            "value": "Schimbă liber ramuri sau sarcini."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swobodnie przełączaj gałęzie lub zadania."
+            "value": "Voľne prepínajte vetvy alebo úlohy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch branches or tasks freely."
+            "value": "Byt grenar eller uppgifter fritt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Свободно переключайте ветки или задачи."
+            "value": "Вільно перемикайте гілки чи завдання."
           }
         }
       }
@@ -5695,37 +5695,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trabaja en otro lugar"
+            "value": "Treballa en un altre lloc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pracuj gdzie indziej"
+            "value": "Pracujte jinde"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Arbejd andetsteds"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Εργαστείτε αλλού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trabaja en otro lugar"
+            "value": "Trabaja en otro sitio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Työskentele muualla"
           }
         },
         "fr-CA": {
@@ -5737,25 +5737,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "עבוד במקום אחר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "कहीं और काम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Radi negdje drugdje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Dolgozzon máshol"
           }
         },
         "ms": {
@@ -5767,37 +5767,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Arbeid andre steder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trabalhe em outro lugar"
+            "value": "Trabalha noutro sítio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lavora altrove"
+            "value": "Lucrează în altă parte"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pracuj gdzie indziej"
+            "value": "Pracujte inde"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work elsewhere"
+            "value": "Arbeta någon annanstans"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Работайте в другом месте"
+            "value": "Працюйте деінде"
           }
         }
       }
@@ -5927,25 +5927,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios en curso se guardan y el árbol se restaura."
+            "value": "Els canvis en curs es desen i l'arbre es restaura."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany robocze zostaną zapisane, a drzewo zostanie przywrócone."
+            "value": "Rozpracované změny se uloží a strom se obnoví."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Igangværende ændringer gemmes, og træet gendannes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Οι ενεργές αλλαγές αποθηκεύονται και το δέντρο επαναφέρεται."
           }
         },
         "es-419": {
@@ -5957,79 +5957,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Keskeneräiset muutokset tallennetaan ja puu palautetaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les modifications en cours sont enregistrées et l'arbre est restauré."
+            "value": "Les modifications en cours sont enregistrées et l'arborescence est restaurée."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "שינויים בעבודה נשמרים והעץ משוחזר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "चालू परिवर्तन सहेजे जाते हैं और ट्री बहाल होता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Radne promjene spremaju se i stablo se vraća."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "A folyamatban lévő módosítások mentésre kerülnek, és a fa visszaáll."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan yang dilakukan disimpan dan pohon dipulihkan."
+            "value": "Perubahan sedang berjalan disimpan dan pokok dipulihkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Pågående endringer lagres, og treet gjenopprettes."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As alterações de trabalho são salvas e a árvore é restaurada."
+            "value": "As alterações em curso são guardadas e a árvore é restaurada."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche di lavoro vengono salvate e l'albero viene ripristinato."
+            "value": "Modificările în curs sunt salvate și arborele este restaurat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany robocze zostaną zapisane, a drzewo zostanie przywrócone."
+            "value": "Rozpracované zmeny sa uložia a strom sa obnoví."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working changes are saved and the tree is restored."
+            "value": "Pågående ändringar sparas och trädet återställs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочие изменения сохраняются и дерево восстанавливается."
+            "value": "Поточні зміни зберігаються, а дерево відновлюється."
           }
         }
       }
@@ -6159,109 +6159,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para guardar en stash"
+            "value": "clic per posar a la pila"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby schować"
+            "value": "klikněte pro stash"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "klik for at stashe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "κλικ για stash"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para guardar en stash"
+            "value": "clic para guardar en stash"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "napsauta stashaa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "cliquer pour mettre en stash"
+            "value": "cliquez pour stasher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "לחץ ל-stash"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "स्टैश के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "klikni za stash"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "kattintson a stash-eléshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "klik untuk menyimpannya"
+            "value": "klik untuk stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "klikk for å stashe"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique para esconder"
+            "value": "clicar para guardar em stash"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic per riporre"
+            "value": "clic pentru stash"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby schować"
+            "value": "kliknite na stash"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to stash"
+            "value": "klicka för att stasha"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нажмите, чтобы спрятать"
+            "value": "клацніть, щоб сховати в stash"
           }
         }
       }
@@ -6398,7 +6398,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrytka@{%lld}"
+            "value": "stash@{%lld}"
           }
         },
         "da": {
@@ -6458,7 +6458,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "simpanan@{%lld}"
+            "value": "stash@{%lld}"
           }
         },
         "nb": {
@@ -6470,19 +6470,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "esconderijo@{%lld}"
+            "value": "stash@{%lld}"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "scorta@{%lld}"
+            "value": "stash@{%lld}"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrytka@{%lld}"
+            "value": "stash@{%lld}"
           }
         },
         "sv": {
@@ -6494,7 +6494,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "тайник@{%lld}"
+            "value": "stash@{%lld}"
           }
         }
       }
@@ -6630,7 +6630,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrytki"
+            "value": "stashe"
           }
         },
         "da": {
@@ -6642,7 +6642,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stash"
           }
         },
         "es-419": {
@@ -6654,7 +6654,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stashit"
           }
         },
         "fr-CA": {
@@ -6666,67 +6666,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stash-ים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "स्टैश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stashevi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stashek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "simpanan"
+            "value": "stash"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stasher"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "esconderijos"
+            "value": "stashes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "scorte"
+            "value": "stash-uri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrytki"
+            "value": "stashe"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "stashes"
+            "value": "stashar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "тайники"
+            "value": "stash"
           }
         }
       }
@@ -6856,109 +6856,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar los stashes de git desde la barra de estado"
+            "value": "Gestiona els stashes de git des de la barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj skrytkami git z paska stanu"
+            "value": "Spravujte gitem uložené stashe z řádku stavu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Administrer git-stashes fra statuslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Διαχειριστείτε τα stashes του git από τη γραμμή κατάστασης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar los stashes de git desde la barra de estado"
+            "value": "Gestiona los stashes de git desde la barra de estado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Hallinnoi git-stasheja tilariviltä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gérer les stashes git depuis la barre d'état"
+            "value": "Gérez les stashes git depuis la barre d'état"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "נהל stashes של git משורת המצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "स्टेटस बार से git stash प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Upravljaj git stashevima iz statusne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Git-stashek kezelése az állapotsorból"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola git simpanan dari bilah status"
+            "value": "Urus stash git dari bar status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Administrer git-stasher fra statuslinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciar git stashes na barra de status"
+            "value": "Gere os stashes git a partir da barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci le scorte git dalla barra di stato"
+            "value": "Gestionează stash-urile git din bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj skrytkami git z paska stanu"
+            "value": "Spravujte gitu uložené stashe zo stavového riadka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage git stashes from the status bar"
+            "value": "Hantera git-stashar från statusraden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляйте тайниками git из строки состояния"
+            "value": "Керуйте git-stash із рядка стану"
           }
         }
       }

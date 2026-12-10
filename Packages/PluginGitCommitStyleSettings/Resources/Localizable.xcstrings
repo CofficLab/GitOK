@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige Conventional Commits o un estilo personalizado."
+            "value": "Tria Conventional Commits o un estil personalitzat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz konwencjonalne zatwierdzenia lub styl niestandardowy."
+            "value": "Zvolte Conventional Commits nebo vlastní styl."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Vælg Conventional Commits eller en brugerdefineret stil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Επιλέξτε Conventional Commits ή προσαρμοσμένο στυλ."
           }
         },
         "es-419": {
@@ -388,79 +388,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Valitse Conventional Commits tai mukautettu tyyli."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez les Conventional Commits ou un style personnalisé."
+            "value": "Choisissez Conventional Commits ou un style personnalisé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "בחר Conventional Commits או סגנון מותאם אישית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Conventional Commits या कस्टम शैली चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Odaberi Conventional Commits ili prilagođeni stil."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Válassza a Conventional Commits vagy egy egyéni stílust."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih Komitmen Konvensional atau gaya khusus."
+            "value": "Pilih Conventional Commits atau gaya tersuai."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Velg Conventional Commits eller en egendefinert stil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha Commits Convencionais ou um estilo personalizado."
+            "value": "Escolhe Conventional Commits ou um estilo personalizado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli Commit convenzionali o uno stile personalizzato."
+            "value": "Alege Conventional Commits sau un stil personalizat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz konwencjonalne zatwierdzenia lub styl niestandardowy."
+            "value": "Zvoľte Conventional Commits alebo vlastný štýl."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose Conventional Commits or a custom style."
+            "value": "Välj Conventional Commits eller en anpassad stil."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите обычные фиксации или собственный стиль."
+            "value": "Виберіть Conventional Commits або власний стиль."
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige el estilo global predeterminado de mensajes de commit"
+            "value": "Tria l'estil global predeterminat dels missatges de commit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz globalny domyślny styl komunikatu zatwierdzenia"
+            "value": "Zvolte globální výchozí styl zpráv commitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Vælg den globale standardstil for commit-beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Επιλέξτε το καθολικό προεπιλεγμένο στυλ μηνυμάτων commit"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Valitse commit-viestien globaali oletustyyli"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "בחר את סגנון הודעות הקומיט הגלובלי המוגדר כברירת מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "कमिट संदेशों की वैश्विक डिफ़ॉल्ट शैली चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Odaberi globalni zadani stil poruka commita"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Válassza a commitüzenetek globális alapértelmezett stílusát"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih gaya pesan penerapan default global"
+            "value": "Pilih gaya mesej komit lalai global"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Velg den globale standardstilen for commit-meldinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha o estilo de mensagem de commit padrão global"
+            "value": "Escolhe o estilo global predefinido das mensagens de commit"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli lo stile del messaggio di commit predefinito globale"
+            "value": "Alege stilul global implicit al mesajelor de commit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz globalny domyślny styl komunikatu zatwierdzenia"
+            "value": "Zvoľte globálny predvolený štýl správ commitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the global default commit message style"
+            "value": "Välj den globala standardstilen för commit-meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите глобальный стиль сообщения о фиксации по умолчанию."
+            "value": "Виберіть глобальний типовий стиль повідомлень комітів"
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elegir otro estilo cambia cómo se muestran los mensajes de commit:"
+            "value": "Triar un estil diferent canvia com es mostren els missatges de commit:"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybranie innego stylu zmienia sposób wyświetlania komunikatów zatwierdzeń:"
+            "value": "Volba jiného stylu mění zobrazení zpráv commitů:"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Valg af en anden stil ændrer, hvordan commit-beskeder vises:"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Η επιλογή διαφορετικού στυλ αλλάζει τον τρόπο εμφάνισης των μηνυμάτων commit:"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elegir otro estilo cambia cómo se muestran los mensajes de commit:"
+            "value": "Elegir un estilo diferente cambia cómo se muestran los mensajes de commit:"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Toisen tyylin valitseminen muuttaa commit-viestien näyttötapaa:"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisir un autre style modifie l'affichage des messages de commit :"
+            "value": "Choisir un style différent modifie l'affichage des messages de commit :"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "בחירת סגנון אחר משנה את אופן הצגת הודעות הקומיט:"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "भिन्न शैली चुनने से कमिट संदेशों का प्रदर्शन बदल जाता है:"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Odabir drugog stila mijenja prikaz poruka commita:"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "A másik stílus kiválasztása megváltoztatja a commitüzenetek megjelenítését:"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memilih gaya yang berbeda akan mengubah cara pesan penerapan ditampilkan:"
+            "value": "Memilih gaya berbeza mengubah cara mesej komit dipaparkan:"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Valg av en annen stil endrer hvordan commit-meldinger vises:"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolher um estilo diferente altera a forma como as mensagens de commit são exibidas:"
+            "value": "Escolher um estilo diferente altera a forma como as mensagens de commit são apresentadas:"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La scelta di uno stile diverso modifica il modo in cui vengono visualizzati i messaggi di commit:"
+            "value": "Alegerea unui stil diferit schimbă modul în care sunt afișate mesajele de commit:"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybranie innego stylu zmienia sposób wyświetlania komunikatów zatwierdzeń:"
+            "value": "Voľba iného štýlu mení zobrazenie správ commitov:"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choosing a different style changes how commit messages are displayed:"
+            "value": "Att välja en annan stil ändrar hur commit-meddelanden visas:"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбор другого стиля меняет способ отображения сообщений о фиксации:"
+            "value": "Вибір іншого стилю змінює спосіб показу повідомлень комітів:"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz commits limpios"
+            "value": "Fes commit net"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaangażuj się czysto"
+            "value": "Čistě commitněte"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Commit rent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Καθαρό commit"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz commits limpios"
+            "value": "Hacer commit limpio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Commitea puhtaasti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Validez proprement"
+            "value": "Commitez proprement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "בצע קומיט נקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "साफ़ तरीके से कमिट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Commitaj čisto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Tiszta commit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berkomitmen dengan bersih"
+            "value": "Komit dengan bersih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Commit rent"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprometa-se de forma limpa"
+            "value": "Faz commit limpo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegnati in modo pulito"
+            "value": "Fă commit curat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaangażuj się czysto"
+            "value": "Commitnite čisto"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit cleanly"
+            "value": "Commitea rent"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Совершайте чисто"
+            "value": "Зробіть чистий коміт"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de commit"
+            "value": "Estil de commits"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź styl"
+            "value": "Styl commitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Commit-stil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Στυλ commit"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de commit"
+            "value": "Estilo de commits"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Commit-tyyli"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "סגנון קומיט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "कमिट शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Stil commita"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Commit-stílus"
           }
         },
         "ms": {
@@ -1358,37 +1358,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Commit-stil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de confirmação"
+            "value": "Estilo de commit"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile di impegno"
+            "value": "Stilul commit-urilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź styl"
+            "value": "Štýl commitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit Style"
+            "value": "Commit-stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фиксировать стиль"
+            "value": "Стиль комітів"
           }
         }
       }
@@ -1518,67 +1518,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Convencional"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwencjonalne"
+            "value": "Konvenční"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Konventionel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Συμβατικό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Convencional"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Perinteinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Conventionnel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "קונבנציונלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "पारंपरिक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Konvencionalni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Hagyományos"
           }
         },
         "ms": {
@@ -1590,7 +1590,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Konvensjonell"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convenzionale"
+            "value": "Convențional"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwencjonalne"
+            "value": "Konvenčný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conventional"
+            "value": "Konventionell"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обычный"
+            "value": "Умовний"
           }
         }
       }
@@ -1750,79 +1750,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de visualización predeterminado de mensajes de commit para nuevos proyectos"
+            "value": "Estil de visualització predeterminat dels missatges de commit per als projectes nous"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny styl wyświetlania komunikatu zatwierdzenia dla nowych projektów"
+            "value": "Výchozí styl zobrazení zpráv commitů pro nové projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Standardvisningsstil for commit-beskeder til nye projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Προεπιλεγμένο στυλ εμφάνισης μηνυμάτων commit για νέα έργα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de visualización predeterminado de mensajes de commit para nuevos proyectos"
+            "value": "Estilo de visualización predeterminado de mensajes de commit para proyectos nuevos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Uusien projektien oletusarvoinen commit-viestien näyttötyyli"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "סגנון תצוגת הודעות קומיט ברירת מחדל לפרויקטים חדשים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "नए प्रोजेक्ट के लिए डिफ़ॉल्ट कमिट संदेश प्रदर्शन शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Zadani stil prikaza poruka commita za nove projekte"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Új projektek alapértelmezett commitüzenet-megjelenítési stílusa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gaya tampilan pesan komit default untuk proyek baru"
+            "value": "Gaya paparan mesej komit lalai untuk projek baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Standardvisningsstil for commit-meldinger for nye prosjekter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de exibição de mensagem de commit padrão para novos projetos"
+            "value": "Estilo de apresentação predefinido das mensagens de commit para novos projetos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile di visualizzazione del messaggio di commit predefinito per i nuovi progetti"
+            "value": "Stilul implicit de afișare a mesajelor de commit pentru proiecte noi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny styl wyświetlania komunikatu zatwierdzenia dla nowych projektów"
+            "value": "Predvolený štýl zobrazenia správ commitov pre nové projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default commit message display style for new projects"
+            "value": "Standardvisningsstil för commit-meddelanden för nya projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стиль отображения сообщений о фиксации по умолчанию для новых проектов"
+            "value": "Типовий стиль показу повідомлень комітів для нових проєктів"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define plantillas de asunto y cuerpo para el formulario de commit."
+            "value": "Defineix plantilles d'assumpte i cos per al formulari de commit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdefiniuj szablony tematu i treści formularza zatwierdzenia."
+            "value": "Definujte šablony předmětu a těla pro formulář commitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Definer skabeloner for emne og brødtekst til commit-formularen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Ορίστε πρότυπα θέματος και σώματος για τη φόρμα commit."
           }
         },
         "es-419": {
@@ -2244,79 +2244,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Määritä commit-lomakkeen otsikko- ja runkomallit."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Définissez des modèles d'objet et de corps pour le formulaire de commit."
+            "value": "Définissez des modèles de sujet et de corps pour le formulaire de commit."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "הגדר תבניות נושא וגוף לטופס הקומיט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "कमिट फ़ॉर्म के लिए विषय और मुख्य भाग टेम्पलेट परिभाषित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Definiraj predloške teme i tijela za obrazac commita."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Határozzon meg tárgy- és törzssablonokat a commit-űrlaphoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tentukan templat subjek dan isi untuk formulir penerapan."
+            "value": "Takrifkan templat subjek dan badan untuk borang komit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Definer maler for emne og brødtekst for commit-skjemaet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Defina modelos de assunto e corpo para o formulário de commit."
+            "value": "Define modelos de assunto e corpo para o formulário de commit."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Definire i modelli di oggetto e corpo per il modulo di commit."
+            "value": "Definește șabloane de subiect și corp pentru formularul de commit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdefiniuj szablony tematu i treści formularza zatwierdzenia."
+            "value": "Definujte šablóny predmetu a tela pre formulár commitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Define subject and body templates for the commit form."
+            "value": "Definiera mallar för ämne och brödtext för commit-formuläret."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Определите шаблоны темы и тела для формы фиксации."
+            "value": "Визначте шаблони теми й тіла для форми коміту."
           }
         }
       }
@@ -2446,67 +2446,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo con emojis"
+            "value": "Estil d'emoji"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl Emoji"
+            "value": "Styl emoji"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Emoji-stil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Στυλ emoji"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo con emojis"
+            "value": "Estilo de emoji"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Emoji-tyyli"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style avec émojis"
+            "value": "Style d'emoji"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "סגנון אמוג'י"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "इमोजी शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Stil emojija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Emoji-stílus"
           }
         },
         "ms": {
@@ -2518,37 +2518,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Emoji-stil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo Emoji"
+            "value": "Estilo de emoji"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile emoji"
+            "value": "Stil emoji"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl Emoji"
+            "value": "Štýl emoji"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emoji Style"
+            "value": "Emoji-stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стиль Эмодзи"
+            "value": "Стиль емодзі"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo global predeterminado"
+            "value": "Estil global predeterminat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny styl domyślny"
+            "value": "Globální výchozí styl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Global standardstil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Καθολικό προεπιλεγμένο στυλ"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Globaali oletustyyli"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "סגנון ברירת מחדל גלובלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "वैश्विक डिफ़ॉल्ट शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Globalni zadani stil"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Globális alapértelmezett stílus"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gaya Default Global"
+            "value": "Gaya Lalai Global"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Global standardstil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo padrão global"
+            "value": "Estilo global predefinido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile predefinito globale"
+            "value": "Stil global implicit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny styl domyślny"
+            "value": "Globálny predvolený štýl"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Default Style"
+            "value": "Global standardstil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Глобальный стиль по умолчанию"
+            "value": "Глобальний типовий стиль"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "orientación"
+            "value": "orientació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "wskazówki"
+            "value": "vedení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "vejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "καθοδήγηση"
           }
         },
         "es-419": {
@@ -2940,49 +2940,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "ohjaus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "guide"
+            "value": "conseils"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "הדרכה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "मार्गदर्शन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "smjernice"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "útmutatás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "bimbingan"
+            "value": "panduan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "veiledning"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "guida"
+            "value": "îndrumare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "wskazówki"
+            "value": "vedenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "guidance"
+            "value": "vägledning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "руководство"
+            "value": "настанови"
           }
         }
       }
@@ -3142,13 +3142,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guías"
+            "value": "Guies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przewodniki"
+            "value": "Průvodci"
           }
         },
         "da": {
@@ -3160,7 +3160,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Οδηγοί"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Oppaat"
           }
         },
         "fr-CA": {
@@ -3184,25 +3184,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "מדריכים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "गाइड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Vodiči"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Útmutatók"
           }
         },
         "ms": {
@@ -3214,7 +3214,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Veiledninger"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guide"
+            "value": "Ghiduri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przewodniki"
+            "value": "Sprievodcovia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guides"
+            "value": "Guider"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Путеводители"
+            "value": "Посібники"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -3404,49 +3404,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -3606,67 +3606,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guía en vivo"
+            "value": "Orientació en directe"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki na żywo"
+            "value": "Živé pokyny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Live-vejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Ζωντανή καθοδήγηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guía en vivo"
+            "value": "Orientación en directo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Reaaliaikainen opastus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guide en direct"
+            "value": "Guidage en direct"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "הדרכה חיה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "लाइव मार्गदर्शन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Uživo vodstvo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Élő útmutatás"
           }
         },
         "ms": {
@@ -3678,37 +3678,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Live-veiledning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Orientação ao vivo"
+            "value": "Orientação em direto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guida dal vivo"
+            "value": "Ghidare live"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki na żywo"
+            "value": "Živé pokyny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Guidance"
+            "value": "Live-vägledning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Живое руководство"
+            "value": "Живі підказки"
           }
         }
       }
@@ -3838,37 +3838,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plantillas de mensaje"
+            "value": "Plantilles de missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony wiadomości"
+            "value": "Šablony zpráv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Beskedskabeloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Πρότυπα μηνυμάτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plantillas de mensaje"
+            "value": "Plantillas de mensajes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Viestimallit"
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "תבניות הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "संदेश टेम्पलेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Predlošci poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Üzenetsablonok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templat Pesan"
+            "value": "Templat Mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Meldingsmaler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelos de mensagens"
+            "value": "Modelos de mensagem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelli di messaggio"
+            "value": "Șabloane de mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony wiadomości"
+            "value": "Šablóny správ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Templates"
+            "value": "Meddelandemallar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны сообщений"
+            "value": "Шаблони повідомлень"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los mensajes siguen el estilo sin fricción."
+            "value": "Els missatges segueixen l'estil sense fricció."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości podążają za stylem bez tarć."
+            "value": "Zprávy se řídí stylem bez tření."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Beskeder følger stilen uden friktion."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Τα μηνύματα ακολουθούν το στυλ χωρίς τριβές."
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Viestit noudattavat tyyliä kitkatta."
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "הודעות עוקבות אחר הסגנון בלי חיכוך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "संदेश बिना किसी बाधा के शैली का पालन करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Poruke slijede stil bez trenja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Az üzenetek súrlódás nélkül követik a stílust."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan mengikuti gaya tanpa gesekan."
+            "value": "Mesej mengikut gaya tanpa geseran."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Meldinger følger stilen uten friksjon."
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I messaggi seguono lo stile senza attriti."
+            "value": "Mesajele urmează stilul fără fricțiune."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości podążają za stylem bez tarć."
+            "value": "Správy sa riadia štýlom bez trenia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages follow the style without friction."
+            "value": "Meddelanden följer stilen utan friktion."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сообщения следуют стилю без каких-либо трений."
+            "value": "Повідомлення відповідають стилю без тертя."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige un estilo"
+            "value": "Tria un estil"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz styl"
+            "value": "Vyberte styl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Vælg en stil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Επιλέξτε στυλ"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Valitse tyyli"
           }
         },
         "fr-CA": {
@@ -4344,25 +4344,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "בחר סגנון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "शैली चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Odaberi stil"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Válasszon stílust"
           }
         },
         "ms": {
@@ -4374,37 +4374,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Velg en stil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha um estilo"
+            "value": "Escolhe um estilo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli uno stile"
+            "value": "Alege un stil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz styl"
+            "value": "Vyberte štýl"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick a style"
+            "value": "Välj en stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите стиль"
+            "value": "Виберіть стиль"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Texto plano en minúsculas"
+            "value": "Text pla en minúscules"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły tekst, małe litery"
+            "value": "Prostý text malými písmeny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Klartekst med små bogstaver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Απλό κείμενο πεζά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Texto plano en minúsculas"
+            "value": "Texto sin formato en minúsculas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Pelkkä teksti pienillä kirjaimilla"
           }
         },
         "fr-CA": {
@@ -4576,25 +4576,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "טקסט רגיל באותיות קטנות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "सादा टेक्स्ट लोअरकेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Običan tekst malim slovima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Egyszerű szöveg kisbetűvel"
           }
         },
         "ms": {
@@ -4606,7 +4606,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Ren tekst med små bokstaver"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testo normale minuscolo"
+            "value": "Text simplu cu minuscule"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły tekst, małe litery"
+            "value": "Prostý text malými písmenami"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Lowercase"
+            "value": "Ren text med små bokstäver"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обычный текст в нижнем регистре"
+            "value": "Звичайний текст малими літерами"
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de texto plano"
+            "value": "Estil de text pla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły styl tekstu"
+            "value": "Styl prostého textu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Klartekststil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Στυλ απλού κειμένου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de texto plano"
+            "value": "Estilo de texto sin formato"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Pelkän tekstin tyyli"
           }
         },
         "fr-CA": {
@@ -4808,25 +4808,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "סגנון טקסט רגיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "सादा टेक्स्ट शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Stil običnog teksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Egyszerű szöveg stílusa"
           }
         },
         "ms": {
@@ -4838,7 +4838,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Ren tekst-stil"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile testo normale"
+            "value": "Stil text simplu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły styl tekstu"
+            "value": "Štýl prostého textu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text Style"
+            "value": "Ren text-stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Простой текстовый стиль"
+            "value": "Стиль звичайного тексту"
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Establece la convención del repositorio."
+            "value": "Defineix la convenció per al repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw konwencję repozytorium."
+            "value": "Nastavte konvenci pro úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Angiv konventionen for lageret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Ορίστε τη σύμβαση για το αποθετήριο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Establece la convención del repositorio."
+            "value": "Define la convención para el repositorio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Aseta tietovaraston käytäntö."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Définissez la convention du dépôt."
+            "value": "Définissez la convention pour le dépôt."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "הגדר את המוסכמה עבור המאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "रिपॉज़िटरी के लिए परिपाटी सेट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Postavi konvenciju za spremište."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Állítsa be a tárhely konvencióját."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tetapkan konvensi untuk repositori."
+            "value": "Tetapkan konvensyen untuk repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Angi konvensjonen for lageret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Defina a convenção para o repositório."
+            "value": "Define a convenção para o repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imposta la convenzione per il repository."
+            "value": "Setează convenția pentru depozit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw konwencję repozytorium."
+            "value": "Nastavte konvenciu pre úložisko."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set the convention for the repository."
+            "value": "Ange konventionen för lagringsplatsen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Установите соглашение для репозитория."
+            "value": "Задайте конвенцію для репозиторію."
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dar forma al formulario"
+            "value": "Dona forma al formulari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uformuj formę"
+            "value": "Upravte tvar"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Form formen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Διαμορφώστε τη φόρμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dar forma al formulario"
+            "value": "Da forma al formulario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Muotoile muoto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Façonner le formulaire"
+            "value": "Façonnez la forme"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "עצב את הצורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "आकार दें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Oblikuj formu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Formálja az alakot"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bentuk formulirnya"
+            "value": "Bentuk borang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Form formen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dê forma ao formulário"
+            "value": "Dá forma ao formulário"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dai forma alla forma"
+            "value": "Dă formă formularului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uformuj formę"
+            "value": "Upravte tvar"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shape the form"
+            "value": "Forma formen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Придайте форму форме"
+            "value": "Надайте форму"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejemplos de estilo"
+            "value": "Exemples d'estil"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przykłady stylu"
+            "value": "Příklady stylů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Stileksempler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Παραδείγματα στυλ"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Tyyliesimerkit"
           }
         },
         "fr-CA": {
@@ -5504,25 +5504,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "דוגמאות סגנון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "शैली उदाहरण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Primjeri stilova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Stíluspéldák"
           }
         },
         "ms": {
@@ -5534,7 +5534,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Stileksempler"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esempi di stile"
+            "value": "Exemple de stil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przykłady stylu"
+            "value": "Príklady štýlov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Examples"
+            "value": "Stilexempel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примеры стилей"
+            "value": "Приклади стилю"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "estilo por repositorio"
+            "value": "estil per repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "styl na repo"
+            "value": "styl pro úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "stil pr. lager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "στυλ ανά αποθετήριο"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "tyyli tietovarastokohtaisesti"
           }
         },
         "fr-CA": {
@@ -5736,37 +5736,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "סגנון לכל מאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "प्रति रिपॉज़िटरी शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "stil po spremištu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "stílus tárhelyenként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "gaya per repo"
+            "value": "gaya setiap repo"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "stil per lager"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "stile per repository"
+            "value": "stil per depozit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "styl na repo"
+            "value": "štýl pre úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "style per repo"
+            "value": "stil per lagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "стиль для каждого репозитория"
+            "value": "стиль для кожного репозиторію"
           }
         }
       }
@@ -5926,79 +5926,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilos predefinidos"
+            "value": "Predefinits d'estil"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstępne ustawienia stylu"
+            "value": "Předvolby stylu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Stilforudindstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Προεπιλογές στυλ"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilos predefinidos"
+            "value": "Preajustes de estilo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Tyyliasennukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styles prédéfinis"
+            "value": "Préréglages de style"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "הגדרות סגנון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "शैली प्रीसेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Pretpostavke stila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Stílusbeállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset Gaya"
+            "value": "Pratetap Gaya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Stilforhåndsinnstillinger"
           }
         },
         "pt-PT": {
@@ -6010,25 +6010,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset di stile"
+            "value": "Preseturi de stil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstępne ustawienia stylu"
+            "value": "Predvoľby štýlu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style Presets"
+            "value": "Stilförinställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пресеты стилей"
+            "value": "Стильові пресети"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plantillas"
+            "value": "Plantilles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony"
+            "value": "Šablony"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Skabeloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Πρότυπα"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Mallit"
           }
         },
         "fr-CA": {
@@ -6200,25 +6200,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "תבניות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "टेम्पलेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Predlošci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Sablonok"
           }
         },
         "ms": {
@@ -6230,7 +6230,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Maler"
           }
         },
         "pt-PT": {
@@ -6242,25 +6242,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelli"
+            "value": "Șabloane"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony"
+            "value": "Šablóny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates"
+            "value": "Mallar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны"
+            "value": "Шаблони"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las plantillas guían el asunto, el cuerpo y los trailers."
+            "value": "Les plantilles guien l'assumpte, el cos i els trailers."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony wyznaczają temat, treść i zwiastuny."
+            "value": "Šablony vedou předmět, tělo a trailingy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Skabeloner styrer emne, brødtekst og trailers."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Τα πρότυπα καθοδηγούν θέμα, σώμα και trailers."
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Mallit ohjaavat aihetta, runkoa ja trailereita."
           }
         },
         "fr-CA": {
@@ -6432,37 +6432,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "תבניות מנחות את הנושא, הגוף וה-trailers."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "टेम्पलेट विषय, मुख्य भाग और ट्रेलर का मार्गदर्शन करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Predlošci vode temu, tijelo i trailereve."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "A sablonok vezérlik a tárgyat, a törzset és a trailereket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templat memandu subjek, isi, dan cuplikan."
+            "value": "Templat membimbing subjek, badan dan trailer."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Maler veileder emne, brødtekst og trailers."
           }
         },
         "pt-PT": {
@@ -6474,25 +6474,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I modelli guidano il soggetto, il corpo e i trailer."
+            "value": "Șabloanele ghidează subiectul, corpul și trailerele."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablony wyznaczają temat, treść i zwiastuny."
+            "value": "Šablóny vedú predmet, telo a trailery."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Templates guide subject, body, and trailers."
+            "value": "Mallar vägleder ämne, brödtext och trailers."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны определяют тему, текст и трейлеры."
+            "value": "Шаблони спрямовують тему, тіло й трейлери."
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El formulario orienta los mensajes hacia el estilo elegido."
+            "value": "El formulari orienta els missatges cap a l'estil triat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formularz kieruje wiadomości w stronę wybranego stylu."
+            "value": "Formulář směřuje zprávy ke zvolenému stylu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Formularen skubber beskeder mod den valgte stil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Η φόρμα κατευθύνει τα μηνύματα προς το επιλεγμένο στυλ."
           }
         },
         "es-419": {
@@ -6652,7 +6652,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Lomake ohjaa viestit valittuun tyyliin."
           }
         },
         "fr-CA": {
@@ -6664,67 +6664,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "הטופס מכוון את ההודעות לסגנון הנבחר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "फ़ॉर्म संदेशों को चुनी गई शैली की ओर ले जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Obrazac usmjerava poruke prema odabranom stilu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Az űrlap a kiválasztott stílus felé tereli az üzeneteket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formulir tersebut mendorong pesan ke arah gaya yang dipilih."
+            "value": "Borang mengarahkan mesej ke gaya yang dipilih."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Skjemaet leder meldingene mot den valgte stilen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O formulário direciona as mensagens para o estilo escolhido."
+            "value": "O formulário orienta as mensagens para o estilo escolhido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il modulo spinge i messaggi verso lo stile scelto."
+            "value": "Formularul orientează mesajele către stilul ales."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formularz kieruje wiadomości w stronę wybranego stylu."
+            "value": "Formulár smeruje správy k zvolenému štýlu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The form nudges messages toward the chosen style."
+            "value": "Formuläret styr meddelandena mot den valda stilen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Форма подталкивает сообщения к выбранному стилю."
+            "value": "Форма спрямовує повідомлення до вибраного стилю."
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El estilo de commit de tu repositorio, aplicado con coherencia."
+            "value": "L'estil de commits del teu repositori, aplicat de manera coherent."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl zatwierdzania Twojego repozytorium, egzekwowany konsekwentnie."
+            "value": "Styl commitů vašeho úložiště, důsledně vynucovaný."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Dit lagers commit-stil, håndhævet konsekvent."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Το στυλ commit του αποθετηρίου σας, εφαρμοσμένο με συνέπεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El estilo de commit de tu repositorio, aplicado con coherencia."
+            "value": "El estilo de commits de tu repositorio, aplicado de forma coherente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Tietovarastosi commit-tyyli, johdonmukaisesti valvottu."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le style de commit de votre dépôt, appliqué de manière cohérente."
+            "value": "Le style de commit de votre dépôt, appliqué avec constance."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "סגנון הקומיטים של המאגר שלך, נאכף בעקביות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "आपकी रिपॉज़िटरी की कमिट शैली, लगातार लागू।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Stil commitova tvojeg spremišta, dosljedno primijenjen."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "A tárhelye commitstílusa, következetesen érvényesítve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gaya penerapan repositori Anda, diterapkan secara konsisten."
+            "value": "Gaya komit repositori anda, dikuatkuasakan secara konsisten."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Commit-stilen til lageret ditt, håndhevet konsekvent."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O estilo de commit do seu repositório, aplicado de forma consistente."
+            "value": "O estilo de commits do teu repositório, aplicado de forma consistente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lo stile di commit del tuo repository, applicato in modo coerente."
+            "value": "Stilul de commit al depozitului tău, aplicat consecvent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl zatwierdzania Twojego repozytorium, egzekwowany konsekwentnie."
+            "value": "Štýl commitov vášho úložiska, dôsledne presadzovaný."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your repository's commit style, enforced consistently."
+            "value": "Din lagringsplats commit-stil, konsekvent tillämpad."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стиль фиксации вашего репозитория, применяемый последовательно."
+            "value": "Стиль комітів вашого репозиторію, що послідовно застосовується."
           }
         }
       }

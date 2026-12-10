@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precarga instantáneas del árbol de trabajo de los proyectos guardados"
+            "value": "Precarrega instantànies de l'arbre de treball per als projectes desats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstępnie ładuje działające migawki drzewa dla zapisanych projektów"
+            "value": "Přednačítá snímky pracovního stromu pro uložené projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Forudindlæser arbejdstræ-øjebliksbilleder for gemte projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Προφορτώνει στιγμιότυπα δέντρου εργασίας για αποθηκευμένα έργα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precarga instantáneas del árbol de trabajo de los proyectos guardados"
+            "value": "Precarga instantáneas del árbol de trabajo para los proyectos guardados"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Esilataa tallennettujen projektien työpuun tilannekuvat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Précharge les instantanés de l'arbre de travail des projets enregistrés"
+            "value": "Précharge des instantanés de l'arborescence de travail pour les projets enregistrés"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "טוען מראש תמונות מצב של עץ העבודה עבור פרויקטים שמורים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "सहेजे गए प्रोजेक्ट के लिए वर्कट्री स्नैपशॉट पहले से लोड करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Unaprijed učitava snimke radnog stabla za spremljene projekte"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Előtölti a mentett projektek munkafa-pillanatképeit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pramuat snapshot pohon yang berfungsi untuk proyek yang disimpan"
+            "value": "Pramuat petikan pokok kerja untuk projek yang disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Forhåndslaster arbeidstre-øyeblikksbilder for lagrede prosjekter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pré-carrega instantâneos da árvore de trabalho para projetos salvos"
+            "value": "Pré-carrega instantâneos da árvore de trabalho para projetos guardados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precarica le istantanee dell'albero di lavoro per i progetti salvati"
+            "value": "Preîncarcă instantanee ale arborelui de lucru pentru proiectele salvate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstępnie ładuje działające migawki drzewa dla zapisanych projektów"
+            "value": "Prednačíta snímky pracovného stromu pre uložené projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preloads working tree snapshots for saved projects"
+            "value": "Förladdar arbets träd-ögonblicksbilder för sparade projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предварительно загружает снимки рабочего дерева для сохраненных проектов."
+            "value": "Попередньо завантажує знімки робочого дерева для збережених проєктів"
           }
         }
       }

@@ -132,19 +132,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktywa"
+            "value": "Prostředky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Aktiver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Πόροι"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Resurssit"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "נכסים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "एसेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Resursi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Eszközök"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Ressurser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ativos"
+            "value": "Recursos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beni"
+            "value": "Resurse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktywa"
+            "value": "Prostriedky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assets"
+            "value": "Resurser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Активы"
+            "value": "Ресурси"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fondo"
+            "value": "Fons"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tło"
+            "value": "Pozadí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Baggrund"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Φόντο"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Tausta"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "רקע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "पृष्ठभूमि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Pozadina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Háttér"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Latar Belakang"
+            "value": "Latar belakang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Bakgrunn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plano de fundo"
+            "value": "Fundo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfondo"
+            "value": "Fundal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tło"
+            "value": "Pozadie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background"
+            "value": "Bakgrund"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фон"
+            "value": "Тло"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor de banners"
+            "value": "Editor de bàners"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor banerów"
+            "value": "Editor bannerů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Bannerredigering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Επεξεργαστής πανό"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Bannerieditori"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "עורך באנרים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "बैनर संपादक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Uređivač natpisa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Szalaghirdetés-szerkesztő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Spanduk"
+            "value": "Editor Sepanduk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Bannerredigering"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Redattore di striscioni"
+            "value": "Editor de bannere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor banerów"
+            "value": "Editor bannerov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Editor"
+            "value": "Bannerredigerare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор баннеров"
+            "value": "Редактор банерів"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generación de banners"
+            "value": "Generació de bàners"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowanie banerów"
+            "value": "Generování bannerů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Bannergenerering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Δημιουργία πανό"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Bannerin luonti"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "יצירת באנרים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "बैनर जनरेशन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Generiranje natpisa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Szalaghirdetés-készítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembuatan Spanduk"
+            "value": "Penjanaan Sepanduk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Bannergenerering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geração de Banners"
+            "value": "Geração de banners"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generazione di striscioni"
+            "value": "Generare de bannere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowanie banerów"
+            "value": "Generovanie bannerov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner Generation"
+            "value": "Bannergenerering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создание баннера"
+            "value": "Генерація банерів"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner creado"
+            "value": "Bàner creat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utworzono baner"
+            "value": "Banner vytvořen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Banner oprettet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Το πανό δημιουργήθηκε"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Banneri luotu"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "הבאנר נוצר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "बैनर बनाया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Natpis stvoren"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Szalaghirdetés létrehozva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk dibuat"
+            "value": "Sepanduk dicipta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Banner opprettet"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner creato"
+            "value": "Banner creat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utworzono baner"
+            "value": "Banner vytvorený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner created"
+            "value": "Banner skapad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннер создан"
+            "value": "Банер створено"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner eliminado"
+            "value": "Bàner eliminat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner usunięty"
+            "value": "Banner smazán"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Banner slettet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Το πανό διαγράφηκε"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Banneri poistettu"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "הבאנר נמחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "बैनर हटाया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Natpis izbrisan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Szalaghirdetés törölve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk dihapus"
+            "value": "Sepanduk dipadam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Banner slettet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner excluído"
+            "value": "Banner eliminado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner eliminato"
+            "value": "Banner șters"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner usunięty"
+            "value": "Banner vymazaný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner deleted"
+            "value": "Banner borttagen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннер удален."
+            "value": "Банер видалено"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imagen de banner importada"
+            "value": "Imatge de bàner importada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaimportowano obraz banera"
+            "value": "Obrázek banneru importován"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Bannerbillede importeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Η εικόνα πανό εισήχθη"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Bannerikuva tuotu"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "תמונת הבאנר יובאה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "बैनर छवि आयात की गई"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Slika natpisa uvezena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Szalaghirdetés-kép importálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar spanduk diimpor"
+            "value": "Imej sepanduk diimport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Bannerbilde importert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imagem do banner importada"
+            "value": "Imagem de banner importada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Immagine banner importata"
+            "value": "Imaginea bannerului importată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaimportowano obraz banera"
+            "value": "Obrázok banneru importovaný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner image imported"
+            "value": "Bannerbild importerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изображение баннера импортировано."
+            "value": "Зображення банера імпортовано"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner guardado"
+            "value": "Bàner desat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner zapisany"
+            "value": "Banner uložen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Banner gemt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Το πανό αποθηκεύτηκε"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Banneri tallennettu"
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "הבאנר נשמר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "बैनर सहेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Natpis spremljen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Szalaghirdetés mentve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk disimpan"
+            "value": "Sepanduk disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Banner lagret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner salvo"
+            "value": "Banner guardado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Striscione salvato"
+            "value": "Banner salvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner zapisany"
+            "value": "Banner uložený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner saved"
+            "value": "Banner sparad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннер сохранен."
+            "value": "Банер збережено"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Bàners"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banery"
+            "value": "Bannery"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Bannere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Πανό"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Bannerit"
           }
         },
         "fr-CA": {
@@ -2024,55 +2024,55 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "באנרים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "बैनर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Natpisi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Szalaghirdetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk"
+            "value": "Sepanduk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners"
+            "value": "Bannere"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bandeiras"
+            "value": "Banners"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner"
+            "value": "Bannere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banery"
+            "value": "Bannery"
           }
         },
         "sv": {
@@ -2084,7 +2084,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннеры"
+            "value": "Банери"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arte de banner precioso, generado y exportado en un solo paso."
+            "value": "Art de bàner preciós, generat i exportat en un sol pas."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piękna grafika banerowa, wygenerowana i eksportowana w jednym kroku."
+            "value": "Krásné bannerové umění vygenerované a exportované v jednom kroku."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Smuk bannerkunst, genereret og eksporteret i ét trin."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Όμορφη καλλιτεχνία πανό, που δημιουργείται και εξάγεται σε ένα βήμα."
           }
         },
         "es-419": {
@@ -2244,79 +2244,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Kaunis banneritaide, luotu ja viety yhdellä kertaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "De superbes bannières générées et exportées en une seule étape."
+            "value": "De magnifiques bannières, générées et exportées en une seule étape."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "אמנות באנר יפה, שנוצרת ומיוצאת בשלב אחד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "सुंदर बैनर कला, एक ही चरण में उत्पन्न और निर्यात।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Prekrasna umjetnost natpisa, generirana i izvezena u jednom koraku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Gyönyörű szalaghirdetés-művészet, egy lépésben létrehozva és exportálva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seni spanduk yang indah, dibuat dan diekspor dalam satu langkah."
+            "value": "Seni sepanduk cantik, dijana dan dieksport dalam satu langkah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Vakker bannerkunst, generert og eksportert i ett trinn."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linda arte de banner, gerada e exportada em uma única etapa."
+            "value": "Arte de banner bonita, gerada e exportada num único passo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bellissimo banner art, generato ed esportato in un solo passaggio."
+            "value": "Artă de banner frumoasă, generată și exportată într-un singur pas."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piękna grafika banerowa, wygenerowana i eksportowana w jednym kroku."
+            "value": "Krásne bannerové umenie vygenerované a exportované v jednom kroku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beautiful banner art, generated and exported in one step."
+            "value": "Vacker bannerkonst, genererad och exporterad i ett steg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Красивый баннер, созданный и экспортированный за один шаг."
+            "value": "Гарне банерне мистецтво, згенероване й експортоване за один крок."
           }
         }
       }
@@ -2446,79 +2446,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "De marca"
+            "value": "Amb marca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Markowe"
+            "value": "S brandem"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Med branding"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Με επωνυμία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "De marca"
+            "value": "Con marca"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Brändätty"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avec image de marque"
+            "value": "Personnalisé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "עם מיתוג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "ब्रांडेड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "S brendom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Márkázott"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bermerek"
+            "value": "Berjenama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Med merkevare"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Marchiato"
+            "value": "Cu branding"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Markowe"
+            "value": "S brandom"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branded"
+            "value": "Med varumärke"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фирменный"
+            "value": "З брендуванням"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige el texto, el estilo y el tema del banner."
+            "value": "Tria text, estil i tema per al bàner."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz tekst, styl i motyw banera."
+            "value": "Zvolte text, styl a motiv pro banner."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Vælg tekst, stil og tema til banneret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Επιλέξτε κείμενο, στυλ και θέμα για το πανό."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige el texto, el estilo y el tema del banner."
+            "value": "Elige texto, estilo y tema para el banner."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Valitse bannerille teksti, tyyli ja teema."
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "בחר טקסט, סגנון וערכת נושא עבור הבאנר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "बैनर के लिए टेक्स्ट, शैली और थीम चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Odaberi tekst, stil i temu za natpis."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Válasszon szöveget, stílust és témát a szalaghirdetéshez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih teks, gaya, dan tema untuk spanduk."
+            "value": "Pilih teks, gaya dan tema untuk sepanduk."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Velg tekst, stil og tema for banneret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha o texto, o estilo e o tema do banner."
+            "value": "Escolhe texto, estilo e tema para o banner."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli testo, stile e tema per il banner."
+            "value": "Alege text, stil și temă pentru banner."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz tekst, styl i motyw banera."
+            "value": "Zvoľte text, štýl a motív pre banner."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose text, style, and theme for the banner."
+            "value": "Välj text, stil och tema för bannern."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите текст, стиль и тему баннера."
+            "value": "Виберіть текст, стиль і тему для банера."
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clásico"
+            "value": "Clàssic"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klasyczny"
+            "value": "Klasický"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klassisk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Κλασικό"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klassinen"
           }
         },
         "fr-CA": {
@@ -2952,25 +2952,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "קלאסי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "क्लासिक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klasični"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klasszikus"
           }
         },
         "ms": {
@@ -2982,7 +2982,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klassisk"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classico"
+            "value": "Clasic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klasyczny"
+            "value": "Klasický"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Classic"
+            "value": "Klassisk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Классический"
+            "value": "Класичний"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los colores siguen automáticamente el tema activo."
+            "value": "Els colors segueixen el tema actiu automàticament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolory automatycznie podążają za aktywnym motywem."
+            "value": "Barvy se automaticky řídí aktivním motivem."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Farver følger automatisk det aktive tema."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Τα χρώματα ακολουθούν αυτόματα το ενεργό θέμα."
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Värit noudattavat automaattisesti aktiivista teemaa."
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "הצבעים עוקבים אוטומטית אחר ערכת הנושא הפעילה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "रंग स्वचालित रूप से सक्रिय थीम का अनुसरण करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Boje automatski slijede aktivnu temu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "A színek automatikusan követik az aktív témát."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Warna mengikuti tema aktif secara otomatis."
+            "value": "Warna mengikut tema aktif secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Farger følger det aktive temaet automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As cores seguem o tema ativo automaticamente."
+            "value": "As cores seguem automaticamente o tema ativo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I colori seguono automaticamente il tema attivo."
+            "value": "Culorile urmează automat tema activă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolory automatycznie podążają za aktywnym motywem."
+            "value": "Farby sa automaticky riadia aktívnou témou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colors follow the active theme automatically."
+            "value": "Färger följer det aktiva temat automatiskt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цвета автоматически соответствуют активной теме."
+            "value": "Кольори автоматично відповідають активній темі."
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea banners de marca con el lenguaje visual de GitOK."
+            "value": "Redacta bàners de marca a partir del llenguatge visual de GitOK."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz markowe banery z wizualnego języka GitOK."
+            "value": "Sestavte značkové bannery z vizuálního jazyka GitOK."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Skriv brandede bannere ud fra GitOKs visuelle sprog."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Συνθέστε επώνυμα πανό από τη γλώσσα σχεδίασης του GitOK."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea banners de marca con el lenguaje visual de GitOK."
+            "value": "Redacta banners de marca a partir del lenguaje visual de GitOK."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Laadi brändättyjä bannereita GitOKin visuaalisesta kielestä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composez des bannières de marque avec le langage visuel de GitOK."
+            "value": "Rédigez des bannières de marque à partir du langage visuel de GitOK."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "צור באנרים ממותגים מהשפה החזותית של GitOK."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "GitOK की दृश्य भाषा से ब्रांडेड बैनर बनाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Sastavi brendirane natpise iz vizualnog jezika GitOK-a."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Készítsen márkázott szalaghirdetéseket a GitOK vizuális nyelvéből."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat spanduk bermerek dari bahasa visual GitOK."
+            "value": "Gubah sepanduk berjenama daripada bahasa visual GitOK."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Lag merkede bannere fra GitOKs visuelle språk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Componha banners de marca a partir da linguagem visual do GitOK."
+            "value": "Cria banners de marca a partir da linguagem visual do GitOK."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Componi banner brandizzati utilizzando il linguaggio visivo di GitOK."
+            "value": "Compune bannere de brand din limbajul vizual GitOK."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz markowe banery z wizualnego języka GitOK."
+            "value": "Zostavte značkové bannery z vizuálneho jazyka GitOK."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compose branded banners from GitOK's visual language."
+            "value": "Skapa varumärkesbannrar från GitOKs visuella språk."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создавайте фирменные баннеры с помощью визуального языка GitOK."
+            "value": "Створюйте брендовані банери з візуальної мови GitOK."
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar"
+            "value": "Configura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj"
+            "value": "Nastavit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Konfigurer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Διαμόρφωση"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Määritä"
           }
         },
         "fr-CA": {
@@ -3648,25 +3648,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "הגדר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "कॉन्फ़िगर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Konfiguriraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Beállítás"
           }
         },
         "ms": {
@@ -3678,7 +3678,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Konfigurer"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura"
+            "value": "Configurează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj"
+            "value": "Nastaviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure"
+            "value": "Konfigurera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настроить"
+            "value": "Налаштувати"
           }
         }
       }
@@ -3838,79 +3838,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea un banner para empezar."
+            "value": "Crea un bàner per començar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, utwórz baner."
+            "value": "Vytvořte banner a začněte."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Opret et banner for at komme i gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Δημιουργήστε ένα πανό για να ξεκινήσετε."
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Luo banneri aloittaaksesi."
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "צור באנר כדי להתחיל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "शुरू करने के लिए एक बैनर बनाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Stvori natpis za početak."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Hozzon létre egy szalaghirdetést a kezdéshez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat spanduk untuk memulai."
+            "value": "Cipta sepanduk untuk bermula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Opprett et banner for å komme i gang."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crie um banner para começar."
+            "value": "Cria um banner para começar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea un banner per iniziare."
+            "value": "Creează un banner pentru a începe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, utwórz baner."
+            "value": "Vytvorte banner a začnite."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a banner to get started."
+            "value": "Skapa en banner för att komma igång."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создайте баннер, чтобы начать."
+            "value": "Створіть банер, щоб почати."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Elimina"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dispositivo"
+            "value": "Dispositiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Urządzenie"
+            "value": "Zařízení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Enhed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Συσκευή"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Laite"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "מכשיר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "डिवाइस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Uređaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Eszköz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perangkat"
+            "value": "Peranti"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Enhet"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dispositivo"
+            "value": "Dispozitiv"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Urządzenie"
+            "value": "Zariadenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device"
+            "value": "Enhet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Устройство"
+            "value": "Пристрій"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar"
+            "value": "Exporta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj"
+            "value": "Exportovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Eksportér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Εξαγωγή"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Vie"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "ייצא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "निर्यात करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Izvezi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Exportálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor"
+            "value": "Eksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Eksporter"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione"
+            "value": "Exportă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj"
+            "value": "Exportovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Exportera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт"
+            "value": "Експорт"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar PNG"
+            "value": "Exporta PNG"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj PNG"
+            "value": "Exportovat PNG"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Eksportér PNG"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Εξαγωγή PNG"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Vie PNG"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "ייצא PNG"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "PNG निर्यात करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Izvezi PNG"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "PNG exportálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor PNG"
+            "value": "Eksport PNG"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Eksporter PNG"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta PNG"
+            "value": "Exportă PNG"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj PNG"
+            "value": "Exportovať PNG"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export PNG"
+            "value": "Exportera PNG"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт PNG"
+            "value": "Експорт PNG"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones, una por línea"
+            "value": "Funcions, una per línia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funkcje, po jednej na linię"
+            "value": "Funkce, jedna na řádek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Funktioner, én pr. linje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Χαρακτηριστικά, ένα ανά γραμμή"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Ominaisuudet, yksi per rivi"
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "תכונות, אחת בכל שורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "सुविधाएँ, प्रति पंक्ति एक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Značajke, jedna po retku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Funkciók, soronként egy"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fitur, satu per baris"
+            "value": "Ciri, satu per baris"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Funksjoner, én per linje"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recursos, um por linha"
+            "value": "Funcionalidades, uma por linha"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caratteristiche, una per riga"
+            "value": "Caracteristici, una pe linie"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funkcje, po jednej na linię"
+            "value": "Funkcie, jedna na riadok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Features, one per line"
+            "value": "Funktioner, en per rad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Функции, по одному на строку"
+            "value": "Функції, по одній на рядок"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -5492,49 +5492,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importar imagen"
+            "value": "Importa una imatge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importuj obraz"
+            "value": "Importovat obrázek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Importér billede"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Εισαγωγή εικόνας"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Tuo kuva"
           }
         },
         "fr-CA": {
@@ -5736,37 +5736,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "ייבא תמונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "इमेज आयात करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Uvezi sliku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Kép importálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impor Gambar"
+            "value": "Import Imej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Importer bilde"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importa immagine"
+            "value": "Importă imagine"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importuj obraz"
+            "value": "Importovať obrázok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Image"
+            "value": "Importera bild"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Импортировать изображение"
+            "value": "Імпортувати зображення"
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de Mac App Store exportadas"
+            "value": "Captures de pantalla del Mac App Store exportades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyeksportowano zrzuty ekranu z Mac App Store"
+            "value": "Snímky obrazovky Mac App Store exportovány"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Store-skærmbilleder eksporteret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Τα στιγμιότυπα του Mac App Store εξήχθησαν"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de Mac App Store exportadas"
+            "value": "Capturas de pantalla del Mac App Store exportadas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Storen kuvakaappaukset viety"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Captures d'écran Mac App Store exportées"
+            "value": "Captures d'écran du Mac App Store exportées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "צילומי מסך של Mac App Store יוצאו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Store स्क्रीनशॉट निर्यात किए गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Snimke zaslona Mac App Storea izvezene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Store képernyőképek exportálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tangkapan layar Mac App Store diekspor"
+            "value": "Tangkapan skrin Mac App Store dieksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Store-skjermbilder eksportert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de tela da Mac App Store exportadas"
+            "value": "Capturas de ecrã do Mac App Store exportadas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Screenshot del Mac App Store esportati"
+            "value": "Capturi de ecran Mac App Store exportate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyeksportowano zrzuty ekranu z Mac App Store"
+            "value": "Snímky obrazovky Mac App Store exportované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac App Store screenshots exported"
+            "value": "Mac App Store-skärmbilder exporterade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скриншоты из Mac App Store экспортированы."
+            "value": "Знімки екрана Mac App Store експортовано"
           }
         }
       }
@@ -6164,7 +6164,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sklep Maca"
+            "value": "Mac Store"
           }
         },
         "da": {
@@ -6224,7 +6224,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toko Mac"
+            "value": "Mac Store"
           }
         },
         "nb": {
@@ -6236,19 +6236,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loja Mac"
+            "value": "Mac Store"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Negozio Mac"
+            "value": "Mac Store"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sklep Maca"
+            "value": "Mac Store"
           }
         },
         "sv": {
@@ -6260,7 +6260,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Магазин Mac"
+            "value": "Mac Store"
           }
         }
       }
@@ -6390,13 +6390,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalista"
+            "value": "Minimal"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalne"
+            "value": "Minimální"
           }
         },
         "da": {
@@ -6408,49 +6408,49 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "Ελάχιστο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalista"
+            "value": "Mínimo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "Minimaalinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimaliste"
+            "value": "Minimal"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "מינימלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "न्यूनतम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "Minimalno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "Minimális"
           }
         },
         "ms": {
@@ -6474,13 +6474,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimo"
+            "value": "Minimal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalne"
+            "value": "Minimálny"
           }
         },
         "sv": {
@@ -6492,7 +6492,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Минимальный"
+            "value": "Мінімальний"
           }
         }
       }
@@ -6622,37 +6622,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo banner"
+            "value": "Bàner nou"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy sztandar"
+            "value": "Nový banner"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Nyt banner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Νέο πανό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo banner"
+            "value": "Banner nuevo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Uusi banneri"
           }
         },
         "fr-CA": {
@@ -6664,37 +6664,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "באנר חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "नया बैनर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Novi natpis"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Új szalaghirdetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk Baru"
+            "value": "Sepanduk Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Nytt banner"
           }
         },
         "pt-PT": {
@@ -6706,25 +6706,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova bandiera"
+            "value": "Banner nou"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy sztandar"
+            "value": "Nový banner"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Banner"
+            "value": "Ny banner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый баннер"
+            "value": "Новий банер"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin banners"
+            "value": "Sense bàners"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak banerów"
+            "value": "Žádné bannery"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Ingen bannere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Χωρίς πανό"
           }
         },
         "es-419": {
@@ -6884,7 +6884,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Ei bannereita"
           }
         },
         "fr-CA": {
@@ -6896,37 +6896,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "אין באנרים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "कोई बैनर नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Nema natpisa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Nincsenek szalaghirdetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Spanduk"
+            "value": "Tiada Sepanduk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Ingen bannere"
           }
         },
         "pt-PT": {
@@ -6938,25 +6938,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun banner"
+            "value": "Niciun banner"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak banerów"
+            "value": "Žiadne bannery"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Banners"
+            "value": "Inga bannrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет баннеров"
+            "value": "Немає банерів"
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin proyecto"
+            "value": "Sense projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žádný projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Intet projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Χωρίς έργο"
           }
         },
         "es-419": {
@@ -7116,7 +7116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Ei projektia"
           }
         },
         "fr-CA": {
@@ -7128,67 +7128,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "אין פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "कोई प्रोजेक्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Nema projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Nincs projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Proyek"
+            "value": "Tiada Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Ingen prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum projeto"
+            "value": "Sem projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto"
+            "value": "Niciun proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žiadny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Project"
+            "value": "Inget projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет проекта"
+            "value": "Немає проєкту"
           }
         }
       }
@@ -7318,25 +7318,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportación con un clic"
+            "value": "Exportació amb un clic"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport jednym kliknięciem"
+            "value": "Export jedním kliknutím"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Eksport med ét klik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Εξαγωγή με ένα κλικ"
           }
         },
         "es-419": {
@@ -7348,7 +7348,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Vienti yhdellä napsautuksella"
           }
         },
         "fr-CA": {
@@ -7360,37 +7360,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "ייצוא בלחיצה אחת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "एक-क्लिक निर्यात"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Izvoz jednim klikom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Egykattintásos export"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor Sekali Klik"
+            "value": "Eksport Satu Klik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Eksport med ett klikk"
           }
         },
         "pt-PT": {
@@ -7402,25 +7402,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione con un clic"
+            "value": "Exportare cu un clic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport jednym kliknięciem"
+            "value": "Export jedným kliknutím"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "One-Click Export"
+            "value": "Export med ett klick"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт в один клик"
+            "value": "Експорт одним кліком"
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacidad"
+            "value": "Opacitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprzezroczystość"
+            "value": "Neprůhlednost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Uigennemsigtighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Αδιαφάνεια"
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Peittävyys"
           }
         },
         "fr-CA": {
@@ -7592,37 +7592,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "אטימות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "अपारदर्शिता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Neprozirnost"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Átlátszatlanság"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opasitas"
+            "value": "Kelegapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Ugjennomsiktighet"
           }
         },
         "pt-PT": {
@@ -7634,25 +7634,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacità"
+            "value": "Opacitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprzezroczystość"
+            "value": "Nepriehľadnosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opacity"
+            "value": "Opacitet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Непрозрачность"
+            "value": "Непрозорість"
           }
         }
       }
@@ -7782,25 +7782,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre un proyecto para crear banners."
+            "value": "Obre un projecte per crear bàners."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz projekt, aby utworzyć banery."
+            "value": "Otevřete projekt pro vytváření bannerů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Åbn et projekt for at oprette bannere."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Ανοίξτε ένα έργο για να δημιουργήσετε πανό."
           }
         },
         "es-419": {
@@ -7812,7 +7812,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Avaa projekti luodaksesi bannereita."
           }
         },
         "fr-CA": {
@@ -7824,67 +7824,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "פתח פרויקט כדי ליצור באנרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "बैनर बनाने के लिए प्रोजेक्ट खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Otvori projekt za stvaranje natpisa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Nyisson meg egy projektet szalaghirdetések létrehozásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka proyek untuk membuat spanduk."
+            "value": "Buka projek untuk mencipta sepanduk."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Åpne et prosjekt for å lage bannere."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra um projeto para criar banners."
+            "value": "Abre um projeto para criar banners."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri un progetto per creare banner."
+            "value": "Deschide un proiect pentru a crea bannere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz projekt, aby utworzyć banery."
+            "value": "Otvorte projekt na vytváranie bannerov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a project to create banners."
+            "value": "Öppna ett projekt för att skapa bannrar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте проект по созданию баннеров."
+            "value": "Відкрийте проєкт, щоб створити банери."
           }
         }
       }
@@ -8014,79 +8014,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Representar"
+            "value": "Renderitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderuj"
+            "value": "Vykreslit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Gengiv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Απόδοση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Representar"
+            "value": "Renderizar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Hahmonta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rendre"
+            "value": "Afficher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "הצג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "रेंडर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Iscrtaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Renderelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Jana"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Gjengi"
           }
         },
         "pt-PT": {
@@ -8098,25 +8098,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Redă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderuj"
+            "value": "Vykresliť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render"
+            "value": "Rendera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рендеринг"
+            "value": "Відрендерити"
           }
         }
       }
@@ -8246,109 +8246,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderiza el banner a un archivo para uso social o de marketing."
+            "value": "Renderitza el bàner a un fitxer per a ús social o de màrqueting."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderuje baner do pliku do użytku społecznościowego lub marketingowego."
+            "value": "Vykreslí banner do souboru pro sociální nebo marketingové účely."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Gengiver banneret til en fil til social eller markedsføringsbrug."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Αποδίδει το πανό σε αρχείο για κοινωνική ή μάρκετινγκ χρήση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderiza el banner a un archivo para uso social o de marketing."
+            "value": "Renderiza el banner en un archivo para uso social o de marketing."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Hahmontaa bannerin tiedostoksi sosiaaliseen tai markkinointikäyttöön."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rend la bannière dans un fichier pour les réseaux sociaux ou le marketing."
+            "value": "Affiche la bannière dans un fichier pour un usage social ou marketing."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "מציג את הבאנר לקובץ לשימוש חברתי או שיווקי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "बैनर को सोशल या मार्केटिंग उपयोग के लिए फ़ाइल में रेंडर करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Iscrtava natpis u datoteku za društvenu ili marketinšku upotrebu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "A szalaghirdetést fájlba rendereli közösségi vagy marketingcélra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merender spanduk ke file untuk penggunaan sosial atau pemasaran."
+            "value": "Menjana sepanduk ke fail untuk kegunaan sosial atau pemasaran."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Gjengir banneret til en fil for sosial eller markedsføringsbruk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderiza o banner em um arquivo para uso social ou de marketing."
+            "value": "Renderiza o banner num ficheiro para uso social ou de marketing."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasforma il banner in un file per uso sociale o di marketing."
+            "value": "Redă bannerul într-un fișier pentru uz social sau de marketing."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderuje baner do pliku do użytku społecznościowego lub marketingowego."
+            "value": "Vykreslí banner do súboru pre sociálne alebo marketingové účely."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renders the banner to a file for social or marketing use."
+            "value": "Renderar bannern till en fil för socialt eller marknadsföringsbruk."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Преобразует баннер в файл для использования в социальных сетях или маркетинге."
+            "value": "Відрендерить банер у файл для соціального чи маркетингового використання."
           }
         }
       }
@@ -8478,25 +8478,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -8508,7 +8508,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -8520,25 +8520,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -8550,37 +8550,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -8710,25 +8710,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banners PNG estándar exportados"
+            "value": "Bàners PNG estàndard exportats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportowane standardowe banery PNG"
+            "value": "Standardní PNG bannery exportovány"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Standard-PNG-bannere eksporteret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Τα τυπικά πανό PNG εξήχθησαν"
           }
         },
         "es-419": {
@@ -8740,7 +8740,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Vakio-PNG-bannerit viety"
           }
         },
         "fr-CA": {
@@ -8752,37 +8752,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "באנרי PNG תקניים יוצאו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "मानक PNG बैनर निर्यात किए गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Standardni PNG natpisi izvezeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Szabványos PNG-szalaghirdetések exportálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk PNG standar diekspor"
+            "value": "Sepanduk PNG standard dieksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Standard-PNG-bannere eksportert"
           }
         },
         "pt-PT": {
@@ -8794,25 +8794,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banner PNG standard esportati"
+            "value": "Bannere PNG standard exportate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportowane standardowe banery PNG"
+            "value": "Štandardné PNG bannery exportované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard PNG banners exported"
+            "value": "Standard-PNG-bannrar exporterade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стандартные баннеры PNG экспортированы."
+            "value": "Стандартні PNG-банери експортовано"
           }
         }
       }
@@ -8942,25 +8942,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtítulo"
+            "value": "Subtítol"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podtytuł"
+            "value": "Podtitul"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Undertitel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Υπότιτλος"
           }
         },
         "es-419": {
@@ -8972,7 +8972,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Alaotsikko"
           }
         },
         "fr-CA": {
@@ -8984,67 +8984,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "כותרת משנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "उपशीर्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Podnaslov"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Alcím"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subjudul"
+            "value": "Sari kata"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Undertittel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legenda"
+            "value": "Subtítulo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sottotitolo"
+            "value": "Subtitlu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podtytuł"
+            "value": "Podtitul"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subtitle"
+            "value": "Underrubrik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Субтитры"
+            "value": "Підзаголовок"
           }
         }
       }
@@ -9180,19 +9180,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablon"
+            "value": "Šablona"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Skabelon"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Πρότυπο"
           }
         },
         "es-419": {
@@ -9204,7 +9204,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Malli"
           }
         },
         "fr-CA": {
@@ -9216,25 +9216,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "תבנית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "टेम्पलेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Predložak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Sablon"
           }
         },
         "ms": {
@@ -9246,7 +9246,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Mal"
           }
         },
         "pt-PT": {
@@ -9258,19 +9258,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello"
+            "value": "Șablon"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szablon"
+            "value": "Šablóna"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Template"
+            "value": "Mall"
           }
         },
         "uk": {
@@ -9406,25 +9406,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El banner se dibuja con los elementos visuales configurados."
+            "value": "El bàner es dibuixa amb els elements visuals configurats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner jest rysowany ze skonfigurowaną wizualizacją."
+            "value": "Banner se vykresluje s nakonfigurovanými vizuály."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Banneret tegnes med de konfigurerede visuelle elementer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Το πανό σχεδιάζεται με τα διαμορφωμένα οπτικά στοιχεία."
           }
         },
         "es-419": {
@@ -9436,7 +9436,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Banneri piirretään määritetyillä visuaalisilla elementeillä."
           }
         },
         "fr-CA": {
@@ -9448,67 +9448,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "הבאנר מצויר עם האלמנטים החזותיים המוגדרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "बैनर कॉन्फ़िगर किए गए विज़ुअल के साथ बनाया जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Natpis se crta s konfiguriranim vizualima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "A szalaghirdetés a beállított vizuális elemekkel rajzolódik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spanduk digambar dengan visual yang dikonfigurasi."
+            "value": "Sepanduk dilukis dengan visual yang dikonfigurasikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Banneret tegnes med de konfigurerte visuelle elementene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O banner é desenhado com os visuais configurados."
+            "value": "O banner é desenhado com os elementos visuais configurados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il banner viene disegnato con gli elementi visivi configurati."
+            "value": "Bannerul este desenat cu elementele vizuale configurate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baner jest rysowany ze skonfigurowaną wizualizacją."
+            "value": "Banner sa vykresľuje s nakonfigurovanými vizuálmi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The banner is drawn with the configured visuals."
+            "value": "Bannern ritas med de konfigurerade visuella elementen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баннер рисуется с настроенной графикой."
+            "value": "Банер малюється з налаштованими візуальними елементами."
           }
         }
       }
@@ -9638,109 +9638,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La imagen se guarda en el destino que elijas."
+            "value": "La imatge s'escriu a la destinació que triïs."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz zostanie zapisany w wybranym przez Ciebie miejscu docelowym."
+            "value": "Obrázek se zapíše do zvoleného cíle."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Billedet skrives til den destination, du vælger."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Η εικόνα γράφεται στον προορισμό που επιλέγετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La imagen se guarda en el destino que elijas."
+            "value": "La imagen se escribe en el destino que elijas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Kuva kirjoitetaan valitsemaasi kohteeseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'image est écrite à l'emplacement que vous choisissez."
+            "value": "L'image est écrite à la destination choisie."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "התמונה נכתבת ליעד שתבחר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "छवि आपके चुने गए गंतव्य पर लिखी जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Slika se upisuje na odredište koje odabereš."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "A kép az Ön által választott célhelyre íródik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar ditulis ke tujuan yang Anda pilih."
+            "value": "Imej ditulis ke destinasi yang anda pilih."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Bildet skrives til destinasjonen du velger."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A imagem é gravada no destino que você escolher."
+            "value": "A imagem é escrita no destino que escolheres."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'immagine viene scritta nella destinazione scelta."
+            "value": "Imaginea este scrisă la destinația pe care o alegi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz zostanie zapisany w wybranym przez Ciebie miejscu docelowym."
+            "value": "Obrázok sa zapíše do zvoleného cieľa."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The image is written to the destination you choose."
+            "value": "Bilden skrivs till den destination du väljer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изображение записывается в выбранное вами место назначения."
+            "value": "Зображення записується в обране вами місце."
           }
         }
       }
@@ -9870,37 +9870,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatible con el tema"
+            "value": "Adaptat al tema"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomość motywu"
+            "value": "Respektuje motiv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Tilpasser sig temaet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Προσαρμόζεται στο θέμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatible con el tema"
+            "value": "Adaptado al tema"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Teematietoinen"
           }
         },
         "fr-CA": {
@@ -9912,67 +9912,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "מודע לערכת הנושא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "थीम-जागरूक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Prilagođeno temi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Témaérzékeny"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sadar Tema"
+            "value": "Peka Tema"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Tematilpasset"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consciente do tema"
+            "value": "Adaptado ao tema"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consapevole del tema"
+            "value": "Conștient de temă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomość motywu"
+            "value": "Rešpektuje motív"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Theme Aware"
+            "value": "Temamedveten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тема осведомлена"
+            "value": "Залежно від теми"
           }
         }
       }
@@ -10102,25 +10102,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Título"
+            "value": "Títol"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Název"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Τίτλος"
           }
         },
         "es-419": {
@@ -10132,7 +10132,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Otsikko"
           }
         },
         "fr-CA": {
@@ -10144,37 +10144,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "शीर्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Naslov"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Cím"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Judul"
+            "value": "Tajuk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Tittel"
           }
         },
         "pt-PT": {
@@ -10186,25 +10186,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titolo"
+            "value": "Titlu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Názov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Название"
+            "value": "Заголовок"
           }
         }
       }
@@ -10334,109 +10334,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo renderizar el banner de %@."
+            "value": "No es pot renderitzar el bàner per a %@."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można wyrenderować banera dla %@."
+            "value": "Nelze vykreslit banner pro %@."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Kan ikke gengive banner for %@."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Δεν είναι δυνατή η απόδοση πανό για %@."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo renderizar el banner de %@."
+            "value": "No se puede renderizar el banner para %@."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Bannerin hahmontaminen kohteelle %@ ei onnistu."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de rendre la bannière de %@."
+            "value": "Impossible d'afficher la bannière pour %@."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "לא ניתן להציג באנר עבור %@."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "%@ के लिए बैनर रेंडर नहीं हो सका।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Nije moguće iscrtati natpis za %@."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "A(z) %@ szalaghirdetése nem renderelhető."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat merender spanduk untuk %@."
+            "value": "Tidak dapat menjana sepanduk untuk %@."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Kan ikke gjengi banner for %@."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível renderizar o banner para %@."
+            "value": "Não é possível renderizar o banner para %@."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile visualizzare il banner per %@."
+            "value": "Nu se poate reda bannerul pentru %@."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można wyrenderować banera dla %@."
+            "value": "Banner pre %@ sa nedá vykresliť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to render banner for %@."
+            "value": "Det går inte att rendera banner för %@."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Невозможно отобразить баннер для %@."
+            "value": "Не вдається відрендерити банер для %@."
           }
         }
       }
@@ -10566,109 +10566,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para exportar"
+            "value": "clic per exportar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby wyeksportować"
+            "value": "klikněte pro export"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "klik for at eksportere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "κλικ για εξαγωγή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para exportar"
+            "value": "clic para exportar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "napsauta viedäksesi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "cliquer pour exporter"
+            "value": "cliquez pour exporter"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "לחץ לייצוא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "निर्यात के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "klikni za izvoz"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "kattintson az exporthoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "klik untuk mengekspor"
+            "value": "klik untuk eksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "klikk for å eksportere"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique para exportar"
+            "value": "clicar para exportar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic per esportare"
+            "value": "clic pentru a exporta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby wyeksportować"
+            "value": "kliknite na export"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to export"
+            "value": "klicka för att exportera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нажмите, чтобы экспортировать"
+            "value": "клацніть, щоб експортувати"
           }
         }
       }
@@ -10798,109 +10798,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de iPhone App Store exportadas"
+            "value": "Captures de pantalla de l'App Store de l'iPhone exportades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyeksportowano zrzuty ekranu z iPhone App Store"
+            "value": "Snímky obrazovky App Store pro iPhone exportovány"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhone App Store-skærmbilleder eksporteret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "Τα στιγμιότυπα οθόνης του App Store για iPhone εξήχθησαν"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de iPhone App Store exportadas"
+            "value": "Capturas de pantalla del App Store del iPhone exportadas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhonen App Store -kuvakaappaukset viety"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Captures d'écran iPhone App Store exportées"
+            "value": "Captures d'écran de l'App Store iPhone exportées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "צילומי מסך של App Store ל-iPhone יוצאו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhone App Store स्क्रीनशॉट निर्यात किए गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "Snimke zaslona iPhone App Storea izvezene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhone App Store képernyőképek exportálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tangkapan layar iPhone App Store diekspor"
+            "value": "Tangkapan skrin App Store iPhone dieksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhone App Store-skjermbilder eksportert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturas de tela da iPhone App Store exportadas"
+            "value": "Capturas de ecrã da App Store do iPhone exportadas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Screenshot dell'App Store dell'iPhone esportati"
+            "value": "Capturi de ecran App Store iPhone exportate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyeksportowano zrzuty ekranu z iPhone App Store"
+            "value": "Snímky obrazovky App Store pre iPhone exportované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone App Store screenshots exported"
+            "value": "iPhone App Store-skärmbilder exporterade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скриншоты iPhone App Store экспортированы."
+            "value": "Знімки екрана App Store для iPhone експортовано"
           }
         }
       }
@@ -11030,13 +11030,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Store"
+            "value": "Botiga de l'iPhone"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sklep z iPhonem"
+            "value": "iPhone Store"
           }
         },
         "da": {
@@ -11048,13 +11048,13 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Store"
+            "value": "Κατάστημα iPhone"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Store"
+            "value": "Tienda del iPhone"
           }
         },
         "fi": {
@@ -11066,13 +11066,13 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Store"
+            "value": "Store iPhone"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Store"
+            "value": "חנות iPhone"
           }
         },
         "hi": {
@@ -11096,7 +11096,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toko iPhone"
+            "value": "Kedai iPhone"
           }
         },
         "nb": {
@@ -11114,13 +11114,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Negozio dell'iPhone"
+            "value": "Magazin iPhone"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sklep z iPhonem"
+            "value": "iPhone Store"
           }
         },
         "sv": {
@@ -11262,25 +11262,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolución"
+            "value": "resolució"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "rozdzielczość"
+            "value": "řešení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "løsning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "επίλυση"
           }
         },
         "es-419": {
@@ -11292,7 +11292,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "ratkaisu"
           }
         },
         "fr-CA": {
@@ -11304,37 +11304,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "פתרון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "समाधान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "rješenje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "feloldás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolusi"
+            "value": "penyelesaian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "løsning"
           }
         },
         "pt-PT": {
@@ -11346,25 +11346,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "risoluzione"
+            "value": "rezolvare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "rozdzielczość"
+            "value": "riešenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolution"
+            "value": "lösning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "резолюция"
+            "value": "вирішення"
           }
         }
       }
@@ -11727,109 +11727,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crear y editar banners del proyecto"
+            "value": "Crea i edita bàners de projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz i edytuj banery projektów"
+            "value": "Vytvářejte a upravujte bannery projektů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Opret og rediger projektbannere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Δημιουργήστε και επεξεργαστείτε πανό έργων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crear y editar banners del proyecto"
+            "value": "Crea y edita banners de proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Luo ja muokkaa projektibannereita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Créer et modifier les bannières du projet"
+            "value": "Créez et modifiez des bannières de projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "צור וערוך באנרים לפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "प्रोजेक्ट बैनर बनाएँ और संपादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Stvaraj i uređuj natpise projekata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Projektbannerek létrehozása és szerkesztése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membuat dan mengedit spanduk proyek"
+            "value": "Cipta dan edit sepanduk projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Opprett og rediger prosjektbannere"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crie e edite banners de projetos"
+            "value": "Cria e edita banners de projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea e modifica banner di progetto"
+            "value": "Creează și editează bannere de proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz i edytuj banery projektów"
+            "value": "Vytvárajte a upravujte bannery projektov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and edit project banners"
+            "value": "Skapa och redigera projektbannrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создание и редактирование баннеров проектов"
+            "value": "Створюйте й редагуйте банери проєктів"
           }
         }
       }

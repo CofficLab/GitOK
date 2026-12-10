@@ -126,97 +126,97 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmando..."
+            "value": "S'està fent commit..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Popełnianie..."
+            "value": "Commituje se..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Committer..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Γίνεται commit..."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmando..."
+            "value": "Haciendo commit..."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Commitataan..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Validation…"
+            "value": "Commit en cours..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "מבצע קומיט..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "कमिट किया जा रहा है..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Commitanje..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Commitolás..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Melakukan..."
+            "value": "Mengkomit..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Committing..."
+            "value": "Committer..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprometendo-se..."
+            "value": "A fazer commit..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegnarsi..."
+            "value": "Se face commit..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Popełnianie..."
+            "value": "Commitovanie..."
           }
         },
         "sv": {
@@ -228,7 +228,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Совершение..."
+            "value": "Виконується коміт..."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizando..."
+            "value": "Sincronitzant..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizowanie..."
+            "value": "Synchronizace..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Synkroniserer..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Συγχρονισμός..."
           }
         },
         "es-419": {
@@ -388,79 +388,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Synkronoidaan..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronisation…"
+            "value": "Synchronisation..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "מסנכרן..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "सिंक हो रहा है..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Sinkronizacija..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Szinkronizálás..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyinkronkan..."
+            "value": "Menyegerak..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Synkroniserer..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizando..."
+            "value": "A sincronizar..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizzazione..."
+            "value": "Se sincronizează..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizowanie..."
+            "value": "Synchronizuje sa..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizing..."
+            "value": "Synkroniserar..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Синхронизация..."
+            "value": "Синхронізація..."
           }
         }
       }

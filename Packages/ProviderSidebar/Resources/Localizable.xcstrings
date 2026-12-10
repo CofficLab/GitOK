@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin elementos"
+            "value": "Sense elements"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak przedmiotów"
+            "value": "Žádné položky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Ingen elementer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Χωρίς στοιχεία"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Ei kohteita"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "אין פריטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "कोई आइटम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Nema stavki"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Nincsenek elemek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada Item"
+            "value": "Tiada Item"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Ingen elementer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum item"
+            "value": "Sem itens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun articolo"
+            "value": "Niciun element"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak przedmiotów"
+            "value": "Žiadne položky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Items"
+            "value": "Inga objekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет товаров"
+            "value": "Немає елементів"
           }
         }
       }

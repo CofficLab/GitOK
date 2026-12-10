@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "README del proyecto"
+            "value": "README del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projekt README"
+            "value": "README projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "Projektets README"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "README έργου"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "Projektin README"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "README של הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "प्रोजेक्ट README"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "README projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "Projekt README"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek README"
+            "value": "README Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "Prosjektets README"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "LEIA-ME do projeto"
+            "value": "README do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto README"
+            "value": "README-ul proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projekt README"
+            "value": "README projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project README"
+            "value": "Projektets README"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект README"
+            "value": "README проєкту"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando el proyecto actual contiene un README en Markdown, su contenido formateado aparece al final del resumen del árbol de trabajo limpio."
+            "value": "Quan el projecte actual conté un README en Markdown, el seu contingut format apareix a la part inferior del resum de l'arbre de treball net."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdy bieżący projekt zawiera plik README Markdown, jego sformatowana zawartość pojawia się na dole przeglądu czystego drzewa roboczego."
+            "value": "Když aktuální projekt obsahuje Markdown README, jeho formátovaný obsah se zobrazí dole v přehledu čistého pracovního stromu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Når det aktuelle projekt indeholder en Markdown-README, vises dets formaterede indhold nederst i oversigten over det rene arbejdstræ."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Όταν το τρέχον έργο περιέχει README σε Markdown, το μορφοποιημένο περιεχόμενό του εμφανίζεται στο κάτω μέρος της επισκόπησης του καθαρού δέντρου εργασίας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando el proyecto actual contiene un README en Markdown, su contenido formateado aparece al final del resumen del árbol de trabajo limpio."
+            "value": "Cuando el proyecto actual contiene un README en Markdown, su contenido formateado aparece en la parte inferior del resumen del árbol de trabajo limpio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Kun nykyinen projekti sisältää Markdown-README:n, sen muotoiltu sisältö näkyy puhtaan työpuun yleiskatsauksen alaosassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lorsque le projet actuel contient un README Markdown, son contenu formaté apparaît en bas de la vue d'ensemble de l'arbre de travail propre."
+            "value": "Lorsque le projet actuel contient un README Markdown, son contenu formaté apparaît en bas de l'aperçu de l'arborescence de travail propre."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "כשהפרויקט הנוכחי מכיל README בפורמט Markdown, התוכן המעוצב שלו מופיע בתחתית סקירת עץ העבודה הנקי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "जब वर्तमान प्रोजेक्ट में Markdown README होता है, उसकी स्वरूपित सामग्री साफ़ वर्कट्री अवलोकन के निचले भाग में दिखती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Kad trenutačni projekt sadrži Markdown README, njegov formatirani sadržaj prikazuje se na dnu pregleda čistog radnog stabla."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Ha az aktuális projekt Markdown README-t tartalmaz, formázott tartalma a tiszta munkafa-áttekintés alján jelenik meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketika proyek saat ini berisi Markdown README, konten yang diformat akan muncul di bagian bawah ikhtisar pohon kerja bersih."
+            "value": "Apabila projek semasa mengandungi README Markdown, kandungan berformatnya muncul di bahagian bawah gambaran pokok kerja bersih."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "Når gjeldende prosjekt inneholder en Markdown-README, vises det formaterte innholdet nederst i oversikten over det rene arbeidstreet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando o projeto atual contém um README Markdown, seu conteúdo formatado aparece na parte inferior da visão geral da árvore de trabalho limpa."
+            "value": "Quando o projeto atual contém um README em Markdown, o seu conteúdo formatado aparece na parte inferior da visão geral da árvore de trabalho limpa."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando il progetto corrente contiene un file README Markdown, il suo contenuto formattato viene visualizzato nella parte inferiore della panoramica dell'albero di lavoro pulito."
+            "value": "Când proiectul actual conține un README în format Markdown, conținutul său formatat apare în partea de jos a prezentării generale a arborelui de lucru curat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdy bieżący projekt zawiera plik README Markdown, jego sformatowana zawartość pojawia się na dole przeglądu czystego drzewa roboczego."
+            "value": "Keď aktuálny projekt obsahuje Markdown README, jeho formátovaný obsah sa zobrazí v dolnej časti prehľadu čistého pracovného stromu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the current project contains a Markdown README, its formatted content appears at the bottom of the clean worktree overview."
+            "value": "När det aktuella projektet innehåller en Markdown-README visas dess formaterade innehåll längst ner i översikten över det rena arbetsträdet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если текущий проект содержит файл README Markdown, его отформатированное содержимое отображается внизу обзора чистого рабочего дерева."
+            "value": "Коли поточний проєкт містить README у форматі Markdown, його відформатований вміст з'являється внизу огляду чистого робочого дерева."
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Representar el README del proyecto actual en el resumen del árbol de trabajo"
+            "value": "Renderitza el README del projecte actual a la visió general de l'arbre de treball"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyrenderuj plik README bieżącego projektu w przeglądzie drzewa roboczego"
+            "value": "Vykreslit README aktuálního projektu v přehledu pracovního stromu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Gengiv det aktuelle projekts README i arbejdstræ-oversigten"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Απόδοση του README του τρέχοντος έργου στην επισκόπηση δέντρου εργασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Representar el README del proyecto actual en el resumen del árbol de trabajo"
+            "value": "Renderiza el README del proyecto actual en el resumen del árbol de trabajo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Hahmonna nykyisen projektin README työpuun yleiskatsauksessa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le README du projet actuel dans la vue d'ensemble de l'arbre de travail"
+            "value": "Afficher le README du projet actuel dans l'aperçu de l'arborescence de travail"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "הצג את ה-README של הפרויקט הנוכחי בסקירת עץ העבודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "वर्कट्री अवलोकन में वर्तमान प्रोजेक्ट का README रेंडर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Iscrtaj README trenutačnog projekta u pregledu radnog stabla"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Az aktuális projekt README-jének renderelése a munkafa-áttekintésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render README proyek saat ini di ikhtisar pohon kerja"
+            "value": "Jana README projek semasa dalam gambaran keseluruhan pokok kerja"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Gjengi README-en til gjeldende prosjekt i arbeidstreoversikten"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Renderize o README do projeto atual na visão geral da árvore de trabalho"
+            "value": "Renderiza o README do projeto atual na visão geral da árvore de trabalho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza il README del progetto corrente nella panoramica dell'albero di lavoro"
+            "value": "Redă README-ul proiectului actual în prezentarea generală a arborelui de lucru"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyrenderuj plik README bieżącego projektu w przeglądzie drzewa roboczego"
+            "value": "Vykresliť README aktuálneho projektu v prehľade pracovného stromu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Render the current project's README in the worktree overview"
+            "value": "Rendera det aktuella projektets README i arbetsträdsöversikten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отображение README текущего проекта в обзоре рабочего дерева."
+            "value": "Відрендерити README поточного проєкту в огляді робочого дерева"
           }
         }
       }

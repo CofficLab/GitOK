@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una marca verde cuando el árbol de trabajo coincide con HEAD."
+            "value": "Una marca verda quan l'arbre de treball coincideix amb HEAD."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zielony znak, gdy drzewo robocze pasuje do HEAD."
+            "value": "Zelená značka, když pracovní strom odpovídá HEAD."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Et grønt mærke, når arbejdstræet matcher HEAD."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Ένα πράσινο σημάδι όταν το δέντρο εργασίας ταιριάζει με το HEAD."
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Vihreä merkki, kun työpuu vastaa HEADia."
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "סימן ירוק כשעץ העבודה תואם ל-HEAD."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "हरा चिह्न जब वर्किंग ट्री HEAD से मेल खाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Zelena oznaka kad radno stablo odgovara HEAD-u."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Zöld jel, amikor a munkafa megegyezik a HEAD-del."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanda hijau ketika pohon kerja cocok dengan HEAD."
+            "value": "Tanda hijau apabila pepohon kerja sepadan dengan HEAD."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "Et grønt merke når arbeidstreet samsvarer med HEAD."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma marca verde quando a árvore de trabalho corresponde a HEAD."
+            "value": "Uma marca verde quando a árvore de trabalho corresponde ao HEAD."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un segno verde quando l'albero di lavoro corrisponde a HEAD."
+            "value": "Un semn verde când arborele de lucru corespunde cu HEAD."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zielony znak, gdy drzewo robocze pasuje do HEAD."
+            "value": "Zelená značka, keď pracovný strom zodpovedá HEAD."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A green mark when the working tree matches HEAD."
+            "value": "En grön markering när arbetsträdet matchar HEAD."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зеленая отметка, когда рабочее дерево соответствует HEAD."
+            "value": "Зелена позначка, коли робоче дерево збігається з HEAD."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adelante / Atrás"
+            "value": "Endavant / Enrere"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z przodu/z tyłu"
+            "value": "Napřed / Pozadu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Foran / Bagud"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Μπροστά / Πίσω"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Edellä / Jäljessä"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "מקדימה / מאחור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "आगे / पीछे"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Naprijed / Nazad"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Elöl / Hátul"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Depan / Belakang"
+            "value": "Di hadapan / Di belakang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Foran / Bak"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "À frente / atrás"
+            "value": "À frente / Atrás"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Davanti/dietro"
+            "value": "Înainte / În urmă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z przodu/z tyłu"
+            "value": "Napred / Pozadu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead / Behind"
+            "value": "Före / Efter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Впереди/позади"
+            "value": "Попереду / Позаду"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adelante/Atrás"
+            "value": "Endavant/Enrere"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przed/z tyłu"
+            "value": "Napřed/Pozadu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Foran/Bagud"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Μπροστά/Πίσω"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Edellä/Jäljessä"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "מקדימה/מאחור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "आगे/पीछे"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Naprijed/Nazad"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Elöl/Hátul"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Depan / Belakang"
+            "value": "Di hadapan/Di belakang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Foran/Bak"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "À frente/atrás"
+            "value": "À frente/Atrás"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avanti/Dietro"
+            "value": "Înainte/În urmă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przed/z tyłu"
+            "value": "Napred/Pozadu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ahead/Behind"
+            "value": "Före/Efter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Впереди/Позади"
+            "value": "Попереду/Позаду"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpio"
+            "value": "Net"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty"
+            "value": "Čisté"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Rent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Καθαρό"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Puhdas"
           }
         },
         "fr-CA": {
@@ -864,25 +864,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "נקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "साफ़"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Čisto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Tiszta"
           }
         },
         "ms": {
@@ -894,37 +894,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Ren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpar"
+            "value": "Limpo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulito"
+            "value": "Curat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty"
+            "value": "Čisté"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean"
+            "value": "Ren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чистый"
+            "value": "Чисто"
           }
         }
       }
@@ -1054,79 +1054,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicador de limpieza"
+            "value": "Indicador net"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty wskaźnik"
+            "value": "Indikátor čistoty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Ren-indikator"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Δείκτης καθαρού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicador de limpieza"
+            "value": "Indicador limpio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Puhtauden ilmaisin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicateur de propreté"
+            "value": "Indicateur propre"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "מחוון נקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "साफ़ संकेतक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Pokazatelj čistoće"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Tiszta jelző"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indikator Bersih"
+            "value": "Penunjuk Bersih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Ren-indikator"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicatore pulito"
+            "value": "Indicator curat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty wskaźnik"
+            "value": "Indikátor čistoty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean Indicator"
+            "value": "Ren-indikator"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индикатор очистки"
+            "value": "Індикатор чистоти"
           }
         }
       }
@@ -1286,79 +1286,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Con cambios"
+            "value": "Amb canvis"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brudne"
+            "value": "Neuloženo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Uren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Αλλαγμένο"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Muokattu"
           }
         },
         "fr-CA": {
@@ -1560,25 +1560,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "שונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "अस्वच्छ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Promijenjeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Módosított"
           }
         },
         "ms": {
@@ -1590,37 +1590,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Endret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sujo"
+            "value": "Alterado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sporco"
+            "value": "Murdar"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brudne"
+            "value": "Zmenené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty"
+            "value": "Ändrad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Грязный"
+            "value": "Змінено"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicador de cambios"
+            "value": "Indicador de canvis"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brudny wskaźnik"
+            "value": "Indikátor neuloženého"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Uren-indikator"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Δείκτης αλλαγών"
           }
         },
         "es-419": {
@@ -1780,79 +1780,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Muutosilmaisin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicateur de modifications"
+            "value": "Indicateur de modification"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "מחוון שינויים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "अस्वच्छ संकेतक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Pokazatelj promjena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Módosítás-jelző"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indikator Kotor"
+            "value": "Penunjuk Kotor"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Endret-indikator"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicador Sujo"
+            "value": "Indicador de alterações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicatore sporco"
+            "value": "Indicator murdar"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brudny wskaźnik"
+            "value": "Indikátor zmien"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirty Indicator"
+            "value": "Ändrad-indikator"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индикатор загрязнения"
+            "value": "Індикатор змін"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los eventos de archivos mantienen el indicador sincronizado."
+            "value": "Els esdeveniments de fitxer mantenen l'indicador sincronitzat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdarzenia plików zapewniają synchronizację wskaźnika."
+            "value": "Události souborů udržují indikátor v synchronizaci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Filhændelser holder indikatoren synkroniseret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Τα συμβάντα αρχείων διατηρούν τον δείκτη συγχρονισμένο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los eventos de archivos mantienen el indicador sincronizado."
+            "value": "Los eventos de archivo mantienen el indicador sincronizado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Tiedostotapahtumat pitävät ilmaisimen synkronoituna."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les événements de fichiers maintiennent l'indicateur synchronisé."
+            "value": "Les événements de fichier gardent l'indicateur synchronisé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "אירועי קבצים שומרים על סנכרון המחוון."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "फ़ाइल इवेंट संकेतक को समन्वित रखते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Događaji datoteka drže pokazatelj usklađenim."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "A fájlesemények szinkronban tartják a jelzőt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peristiwa file menjaga indikator tetap sinkron."
+            "value": "Peristiwa fail memastikan penunjuk kekal selaras."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Filhendelser holder indikatoren synkronisert."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os eventos do arquivo mantêm o indicador sincronizado."
+            "value": "Os eventos de ficheiro mantêm o indicador sincronizado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gli eventi sui file mantengono sincronizzato l'indicatore."
+            "value": "Evenimentele de fișier mențin indicatorul sincronizat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdarzenia plików zapewniają synchronizację wskaźnika."
+            "value": "Udalosti súborov udržiavajú indikátor synchronizovaný."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "File events keep the indicator in sync."
+            "value": "Filhändelser håller indikatorn synkroniserad."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "События файла поддерживают синхронизацию индикатора."
+            "value": "Події файлів тримають індикатор синхронізованим."
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2244,49 +2244,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los indicadores se redibujan con el estado actual."
+            "value": "Els indicadors es redibuixen amb l'estat actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
+            "value": "Indikátory se překreslí s aktuálním stavem."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Indikatorer tegnes igen med den aktuelle tilstand."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Οι δείκτες επανασχεδιάζονται με την τρέχουσα κατάσταση."
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Ilmaisimet piirretään uudelleen nykyisellä tilalla."
           }
         },
         "fr-CA": {
@@ -2488,37 +2488,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "המחוונים מצוירים מחדש עם המצב הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "संकेतक वर्तमान स्थिति के साथ फिर से बनते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Pokazatelji se ponovno crtaju s trenutačnim stanjem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "A jelzők az aktuális állapottal rajzolódnak újra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indikator digambar ulang dengan kondisi saat ini."
+            "value": "Penunjuk dilukis semula dengan keadaan semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Indikatorer tegnes på nytt med gjeldende tilstand."
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gli indicatori vengono ridisegnati con lo stato corrente."
+            "value": "Indicatorii sunt redesenați cu starea actuală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
+            "value": "Indikátory sa prekreslia s aktuálnym stavom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicators redraw with the current state."
+            "value": "Indikatorer ritas om med det aktuella tillståndet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индикаторы перерисовываются в соответствии с текущим состоянием."
+            "value": "Індикатори перемальовуються з поточним станом."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin commit"
+            "value": "Sense commit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bez zatwierdzenia"
+            "value": "Žádný commit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Ingen commit"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Χωρίς commit"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Ei committia"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "אין קומיט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "कोई कमिट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Nema commita"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Nincs commit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Komitmen"
+            "value": "Tiada Komit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Ingen commit"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem compromisso"
+            "value": "Sem commit"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun impegno"
+            "value": "Niciun commit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bez zatwierdzenia"
+            "value": "Žiadny commit"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commit"
+            "value": "Ingen commit"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет фиксации"
+            "value": "Немає коміту"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leer el árbol"
+            "value": "Llegeix l'arbre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj drzewo"
+            "value": "Číst strom"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Læs træet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Ανάγνωση δέντρου"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Lue puu"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "קרא את העץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "ट्री पढ़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Čitaj stablo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Fa beolvasása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baca pohonnya"
+            "value": "Baca pokok"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Les treet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leia a árvore"
+            "value": "Ler a árvore"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggi l'albero"
+            "value": "Citește arborele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj drzewo"
+            "value": "Čítať strom"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the tree"
+            "value": "Läs trädet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прочитай дерево"
+            "value": "Прочитати дерево"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit seleccionado"
+            "value": "Commit seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrane zatwierdzenie"
+            "value": "Vybraný commit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Valgt commit"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Επιλεγμένο commit"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Valittu commit"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "קומיט נבחר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "चयनित कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Odabrani commit"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Kijelölt commit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit yang Dipilih"
+            "value": "Komit Dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Valgt commit"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmação selecionada"
+            "value": "Commit selecionado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegno selezionato"
+            "value": "Commit selectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrane zatwierdzenie"
+            "value": "Vybraný commit"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected Commit"
+            "value": "Vald commit"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбранная фиксация"
+            "value": "Вибраний коміт"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantente al día"
+            "value": "Mantén-te al dia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bądź na bieżąco"
+            "value": "Zůstat aktuální"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Hold dig opdateret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Μείνετε ενημερωμένοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantente al día"
+            "value": "Mantenerte al día"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Pysy ajan tasalla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restez à jour"
+            "value": "Rester à jour"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "הישאר מעודכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "अद्यतित रहें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Ostani ažuran"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Maradjon naprakész"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tetap terkini"
+            "value": "Kekal terkini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Hold deg oppdatert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenha-se atualizado"
+            "value": "Manter atualizado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimani aggiornato"
+            "value": "Rămâi la curent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bądź na bieżąco"
+            "value": "Zostať aktuálny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stay current"
+            "value": "Håll dig uppdaterad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Будьте в курсе"
+            "value": "Будьте в курсі"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El servicio de estado compara el árbol y el índice."
+            "value": "El servei d'estat compara l'arbre i l'índex."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa statusu porównuje drzewo i indeks."
+            "value": "Služba stavu porovnává strom a index."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Statustjenesten sammenligner træ og indeks."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Η υπηρεσία κατάστασης συγκρίνει δέντρο και ευρετήριο."
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Tilapalvelu vertaa puuta ja indeksiä."
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "שירות המצב משווה בין העץ לאינדקס."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "स्थिति सेवा ट्री और इंडेक्स की तुलना करती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Usluga statusa uspoređuje stablo i indeks."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Az állapotszolgáltatás összehasonlítja a fát és az indexet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Layanan status membandingkan pohon dan indeks."
+            "value": "Perkhidmatan status membandingkan pokok dan indeks."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Statustjenesten sammenligner tre og indeks."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O serviço de status compara árvore e índice."
+            "value": "O serviço de estado compara a árvore e o índice."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il servizio di stato confronta albero e indice."
+            "value": "Serviciul de stare compară arborele și indexul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa statusu porównuje drzewo i indeks."
+            "value": "Služba stavu porovnáva strom a index."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The status service compares tree and index."
+            "value": "Statustjänsten jämför träd och index."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Служба статуса сравнивает дерево и индекс."
+            "value": "Служба стану порівнює дерево та індекс."
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+            "value": "Els canvis no confirmats il·luminen la barra d'estat a l'instant."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+            "value": "Nepotvrzené změny okamžitě rozsvítí stavový řádek."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Uncommittede ændringer lyser straks op i statuslinjen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Οι μη καταχωρισμένες αλλαγές φωτίζουν αμέσως τη γραμμή κατάστασης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+            "value": "Los cambios sin confirmar iluminan la barra de estado al instante."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Vahvistamattomat muutokset syttyvät tilariviin heti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les modifications non validées s'affichent instantanément dans la barre d'état."
+            "value": "Les modifications non validées allument instantanément la barre d'état."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "שינויים לא מקומיטים מאירים את שורת המצב מיד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "अनकमिटेड परिवर्तन स्टेटस बार को तुरंत रोशन करते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Nepotvrđene promjene odmah osvijetle statusnu traku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "A nem commitolt módosítások azonnal felgyújtják az állapotsort."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan yang tidak dikomit langsung menerangi bilah status."
+            "value": "Perubahan belum dikomit menyalakan bar status serta-merta."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Ucommittede endringer lyser opp statuslinjen umiddelbart."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterações não confirmadas iluminam a barra de status instantaneamente."
+            "value": "As alterações por confirmar iluminam a barra de estado de imediato."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche non confermate illuminano immediatamente la barra di stato."
+            "value": "Modificările neconfirmate aprind instant bara de stare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+            "value": "Nepotvrdené zmeny okamžite rozsvietia stavový riadok."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uncommitted changes light up the status bar instantly."
+            "value": "Ej genomförda ändringar lyser upp statusraden omedelbart."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Незафиксированные изменения мгновенно подсвечивают строку состояния."
+            "value": "Незафіксовані зміни миттєво підсвічують смугу стану."
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+            "value": "Els recomptes de no pujats i no estirats seuen al costat de la branca."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+            "value": "Počty neodeslaných a nestáhnutých jsou vedle větve."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Antall ikke-push'ede og ikke-trukne står ved siden af grenen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Τα πλήθη μη απεσταλμένων και μη ληφθέντων βρίσκονται δίπλα στον κλάδο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+            "value": "Los recuentos de no subidos y no traídos se sitúan junto a la rama."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Pushaamattomien ja noutamattomien määrät ovat haaran vieressä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les nombres non poussés et non récupérés s'affichent à côté de la branche."
+            "value": "Les nombres non poussés et non tirés se trouvent à côté de la branche."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "ספירות לא-נדחפים ולא-נמשכים יושבות לצד הענף."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "अनपुश्ड और अनपुल्ड गिनतियाँ शाखा के बगल में होती हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Brojevi neposlanih i nepovučenih stoje uz granu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "A nem pusholtak és nem húzottak száma az ág mellett található."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hitungan yang tidak didorong dan tidak ditarik berada di sebelah cabang."
+            "value": "Kiraan belum ditolak dan belum ditarik berada di sebelah cawangan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Antall ikke-pushede og ikke-trukne står ved siden av grenen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As contagens não empurradas e não puxadas ficam próximas ao galho."
+            "value": "As contagens não enviadas e não puxadas ficam ao lado do ramo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I conteggi non spinti e non tirati siedono accanto al ramo."
+            "value": "Numerele neîmpinse și netrase stau lângă ramură."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+            "value": "Počty neodoslaných a nestiahnutých sú vedľa vetvy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpushed and unpulled counts sit next to the branch."
+            "value": "Antal opushade och ej hämtade står bredvid grenen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ненажатые и невытянутые графы располагаются рядом с веткой."
+            "value": "Кількості ненадісланих і не підтягнутих стоять поряд із гілкою."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar la barra"
+            "value": "Actualitza la barra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizuj pasek"
+            "value": "Aktualizovat panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Opdater linjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Ενημέρωση γραμμής"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Päivitä palkki"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "עדכן את הסרגל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "बार अपडेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Ažuriraj traku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Sáv frissítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbarui bilah"
+            "value": "Kemas kini bar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Oppdater linjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atualize a barra"
+            "value": "Atualizar a barra"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna la barra"
+            "value": "Actualizează bara"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizuj pasek"
+            "value": "Aktualizovať panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update the bar"
+            "value": "Uppdatera raden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить панель"
+            "value": "Оновити смугу"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La salud de tus commits, siempre visible abajo."
+            "value": "La salut dels teus commits, sempre visible a baix."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoje zdrowie, zawsze widoczne na dole."
+            "value": "Zdraví vašich commitů, vždy viditelné dole."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Dit commit-helbred, altid synligt nederst."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Η υγεία των commit σας, πάντα ορατή στο κάτω μέρος."
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Commitiesi terveys, aina näkyvissä alhaalla."
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "בריאות הקומיטים שלך, תמיד לעין בתחתית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "आपकी कमिट सेहत, हमेशा नीचे दिखाई देती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Zdravlje tvojih commitova, uvijek vidljivo dolje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Commitjai egészsége, mindig látható alul."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesehatan komit Anda, selalu terlihat di bagian bawah."
+            "value": "Kesihatan komit anda, sentiasa kelihatan di bawah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Commit-helsen din, alltid synlig nederst."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seu commit de saúde, sempre visível na parte inferior."
+            "value": "A saúde dos teus commits, sempre visível em baixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La tua salute di impegno, sempre visibile in basso."
+            "value": "Sănătatea commit-urilor tale, mereu vizibilă jos."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoje zdrowie, zawsze widoczne na dole."
+            "value": "Zdravie vašich commitov, vždy viditeľné dole."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your commit health, always visible at the bottom."
+            "value": "Din commit-hälsa, alltid synlig längst ner."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Состояние вашего коммита всегда видно внизу."
+            "value": "Стан ваших комітів, завжди видно внизу."
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "vistazo"
+            "value": "cop d'ull"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "spojrzenie"
+            "value": "pohled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "øjekast"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "ματιά"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "silmäys"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "מבט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "झलक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "pogled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "pillantás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "sekilas"
+            "value": "sekali pandang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "blikk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "olhar"
+            "value": "relance"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "sguardo"
+            "value": "privire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "spojrzenie"
+            "value": "pohľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "glance"
+            "value": "ögonkast"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "взгляд"
+            "value": "погляд"
           }
         }
       }
@@ -4998,13 +4998,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "estado"
+            "value": "estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "stan"
+            "value": "stav"
           }
         },
         "da": {
@@ -5016,7 +5016,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "status"
+            "value": "κατάσταση"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "status"
+            "value": "tila"
           }
         },
         "fr-CA": {
@@ -5040,13 +5040,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "status"
+            "value": "סטטוס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "status"
+            "value": "स्थिति"
           }
         },
         "hr": {
@@ -5058,7 +5058,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "status"
+            "value": "állapot"
           }
         },
         "ms": {
@@ -5082,13 +5082,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "stato"
+            "value": "stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "stan"
+            "value": "stav"
           }
         },
         "sv": {
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar el ID del commit seleccionado en la barra de estado"
+            "value": "Mostra l'ID del commit seleccionat a la barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+            "value": "Zobrazit ID vybraného commitu ve stavovém řádku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Vis den valgte commit-id i statuslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Εμφάνιση του αναγνωριστικού του επιλεγμένου commit στη γραμμή κατάστασης"
           }
         },
         "es-419": {
@@ -5260,79 +5260,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Näytä valitun commitin tunniste tilarivillä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher l'ID du commit sélectionné dans la barre d'état"
+            "value": "Afficher l'identifiant du commit sélectionné dans la barre d'état"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "הצג את מזהה הקומיט הנבחר בשורת המצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "स्टेटस बार में चयनित कमिट आईडी दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Prikaži ID odabranog commita u statusnoj traci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "A kijelölt commit azonosítójának megjelenítése az állapotsorban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan id komit yang dipilih di bilah status"
+            "value": "Tunjuk ID komit dipilih dalam bar status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Vis den valgte commit-ID-en i statuslinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar o ID do commit selecionado na barra de status"
+            "value": "Mostrar o ID do commit selecionado na barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra l'ID di commit selezionato nella barra di stato"
+            "value": "Afișează ID-ul commit-ului selectat în bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+            "value": "Zobraziť ID vybraného commitu v stavovom riadku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the selected commit id in the status bar"
+            "value": "Visa den valda commitens id i statusraden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать выбранный идентификатор фиксации в строке состояния"
+            "value": "Показати ідентифікатор вибраного коміту в смузі стану"
           }
         }
       }

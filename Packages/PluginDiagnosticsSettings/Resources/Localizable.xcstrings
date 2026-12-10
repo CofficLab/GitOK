@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explora los registros de ejecución de GitOK con filtros."
+            "value": "Navega pels registres d'execució de GitOK amb filtres."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj dzienniki wykonawcze GitOK za pomocą filtrów."
+            "value": "Procházejte runtime protokoly GitOK s filtry."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Gennemse GitOKs runtime-logfiler med filtre."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Περιηγηθείτε στα αρχεία καταγραφής χρόνου εκτέλεσης του GitOK με φίλτρα."
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Selaa GitOKin suorituslokeja suodattimilla."
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "עיין ביומני הריצה של GitOK עם מסננים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "फ़िल्टर के साथ GitOK के रनटाइम लॉग ब्राउज़ करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Pregledaj GitOK-ove zapisnike izvršavanja s filtrima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Böngéssze a GitOK futásidejű naplóit szűrőkkel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Telusuri log runtime GitOK dengan filter."
+            "value": "Layari log masa jalan GitOK dengan penapis."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Bla gjennom GitOKs kjøretidslogger med filtre."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pelos logs de tempo de execução do GitOK com filtros."
+            "value": "Explora os registos de execução do GitOK com filtros."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia i log di runtime di GitOK con i filtri."
+            "value": "Răsfoiește jurnalele de execuție ale GitOK cu filtre."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj dzienniki wykonawcze GitOK za pomocą filtrów."
+            "value": "Prechádzajte runtime protokoly GitOK s filtrami."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse GitOK's runtime logs with filters."
+            "value": "Bläddra i GitOKs körtidsloggar med filter."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите журналы выполнения GitOK с помощью фильтров."
+            "value": "Перегляньте журнали виконання GitOK із фільтрами."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiado al portapapeles"
+            "value": "Copiat al porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiowano do schowka"
+            "value": "Zkopírováno do schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopieret til udklipsholder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Αντιγράφηκε στο πρόχειρο"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopioitu leikepöydälle"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "הועתק ללוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "क्लिपबोर्ड पर कॉपी किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopirano u međuspremnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Vágólapra másolva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disalin ke papan klip"
+            "value": "Disalin ke papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopiert til utklippstavlen"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiato negli appunti"
+            "value": "Copiat în clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiowano do schowka"
+            "value": "Skopírované do schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopierat till urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скопировано в буфер обмена"
+            "value": "Скопійовано в буфер обміну"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar la información de la app, git y el sistema al portapapeles"
+            "value": "Copia la informació de l'app, de git i del sistema al porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj informacje o aplikacji, gicie i systemie do schowka"
+            "value": "Zkopírujte informace o aplikaci, gitu a systému do schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Kopier app-, git- og systeminfo til udklipsholderen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Αντιγράψτε πληροφορίες εφαρμογής, git και συστήματος στο πρόχειρο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar la información de la app, git y el sistema al portapapeles"
+            "value": "Copia la información de la app, de git y del sistema al portapapeles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Kopioi sovelluksen, gitin ja järjestelmän tiedot leikepöydälle"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copier les informations de l'app, de git et du système dans le presse-papiers"
+            "value": "Copiez les infos de l'app, de git et du système dans le presse-papiers"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "העתק מידע על האפליקציה, git והמערכת ללוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "ऐप, git और सिस्टम जानकारी क्लिपबोर्ड पर कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Kopiraj informacije o aplikaciji, gitu i sustavu u međuspremnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Másolja az alkalmazás-, git- és rendszerinformációkat a vágólapra"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salin info aplikasi, git, dan sistem ke clipboard"
+            "value": "Salin maklumat apl, git dan sistem ke papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Kopier app-, git- og systeminfo til utklippstavlen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie as informações do aplicativo, git e sistema para a área de transferência"
+            "value": "Copia as informações da app, do git e do sistema para a área de transferência"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia le informazioni su app, git e sistema negli appunti"
+            "value": "Copiază informațiile despre aplicație, git și sistem în clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj informacje o aplikacji, gicie i systemie do schowka"
+            "value": "Skopírujte informácie o aplikácii, gite a systéme do schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy app, git and system info to the clipboard"
+            "value": "Kopiera app-, git- och systeminfo till urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скопируйте информацию о приложении, git и системе в буфер обмена."
+            "value": "Скопіюйте відомості про застосунок, git і систему в буфер обміну"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar la información de diagnóstico"
+            "value": "Copia la informació de diagnòstic"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj informacje diagnostyczne"
+            "value": "Kopírovat diagnostické informace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Kopier diagnostisk information"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Αντιγραφή διαγνωστικών πληροφοριών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar la información de diagnóstico"
+            "value": "Copiar información de diagnóstico"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Kopioi diagnostiikkatiedot"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "העתק מידע אבחון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "निदान जानकारी कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Kopiraj dijagnostičke informacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Diagnosztikai információk másolása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salin informasi diagnostik"
+            "value": "Salin maklumat diagnostik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Kopier diagnostisk informasjon"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia le informazioni diagnostiche"
+            "value": "Copiază informațiile de diagnostic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj informacje diagnostyczne"
+            "value": "Kopírovať diagnostické informácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy diagnostic information"
+            "value": "Kopiera diagnostikinformation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копирование диагностической информации"
+            "value": "Копіювати діагностичну інформацію"
           }
         }
       }
@@ -1054,79 +1054,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de diagnóstico"
+            "value": "Informació de diagnòstic"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje diagnostyczne"
+            "value": "Diagnostické informace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Diagnostisk information"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Διαγνωστικές πληροφορίες"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Diagnostiikkatiedot"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "מידע אבחון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "निदान जानकारी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Dijagnostičke informacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Diagnosztikai információk"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informasi diagnostik"
+            "value": "Maklumat diagnostik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Diagnostisk informasjon"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni diagnostiche"
+            "value": "Informații de diagnostic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje diagnostyczne"
+            "value": "Diagnostické informácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic information"
+            "value": "Diagnostikinformation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностическая информация"
+            "value": "Діагностична інформація"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnóstico"
+            "value": "Diagnòstics"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostyka"
+            "value": "Diagnostika"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Diagnostik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Διαγνωστικά"
           }
         },
         "es-419": {
@@ -1548,37 +1548,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Diagnostiikka"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic"
+            "value": "Diagnostics"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "אבחון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "निदान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Dijagnostika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Diagnosztika"
           }
         },
         "ms": {
@@ -1590,7 +1590,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Diagnostikk"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostica"
+            "value": "Diagnosticare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostyka"
+            "value": "Diagnostika"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics"
+            "value": "Diagnostik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностика"
+            "value": "Діагностика"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector de diagnóstico"
+            "value": "Inspector de diagnòstics"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspektor Diagnosta"
+            "value": "Inspektor diagnostiky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Diagnostik-inspektør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Επιθεωρητής διαγνωστικών"
           }
         },
         "es-419": {
@@ -1780,79 +1780,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Diagnostiikkatarkastaja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecteur de diagnostic"
+            "value": "Inspecteur de diagnostics"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "בודק אבחון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "निदान निरीक्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Inspektor dijagnostike"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Diagnosztikai ellenőr"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspektur Diagnostik"
+            "value": "Pemeriksa Diagnostik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Diagnostikk-inspektør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspetor de Diagnóstico"
+            "value": "Inspetor de diagnóstico"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ispettore di diagnostica"
+            "value": "Inspector de diagnostic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspektor Diagnosta"
+            "value": "Inšpektor diagnostiky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostics Inspector"
+            "value": "Diagnostikinspektör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Инспектор диагностики"
+            "value": "Інспектор діагностики"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporta detalles que permiten reproducir los problemas."
+            "value": "Exporta detalls que fan reproduïbles els problemes."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj szczegóły, które umożliwiają powtarzalność problemów."
+            "value": "Exportujte podrobnosti, díky kterým lze problémy reprodukovat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Eksportér detaljer, der gør problemer reproducerbare."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Εξάγετε λεπτομέρειες που κάνουν τα ζητήματα αναπαραγώγιμα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporta detalles que permiten reproducir los problemas."
+            "value": "Exporta detalles que hacen reproducibles los problemas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Vie tiedot, jotka tekevät ongelmista toistettavia."
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "ייצא פרטים שהופכים בעיות לשחזוריות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "वे विवरण निर्यात करें जो समस्याओं को पुनरुत्पादनीय बनाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Izvezi pojedinosti koje čine probleme ponovljivima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Exportáljon olyan részleteket, amelyek reprodukálhatóvá teszik a hibákat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor detail yang membuat masalah dapat direproduksi."
+            "value": "Eksport butiran yang menjadikan isu boleh dihasilkan semula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Eksporter detaljer som gjør problemer reproduserbare."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporte detalhes que tornam os problemas reproduzíveis."
+            "value": "Exporta detalhes que tornam os problemas reproduzíveis."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta i dettagli che rendono i problemi riproducibili."
+            "value": "Exportă detalii care fac problemele reproductibile."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj szczegóły, które umożliwiają powtarzalność problemów."
+            "value": "Exportujte podrobnosti, vďaka ktorým sú problémy reprodukovateľné."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export details that make issues reproducible."
+            "value": "Exportera information som gör problem reproducerbara."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспортируйте детали, которые делают проблемы воспроизводимыми."
+            "value": "Експортуйте подробиці, які роблять проблеми відтворюваними."
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2244,49 +2244,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspeccionar"
+            "value": "Inspecciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź"
+            "value": "Prozkoumat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Inspicér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Επιθεώρηση"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Tarkastele"
           }
         },
         "fr-CA": {
@@ -2488,25 +2488,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "בדוק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "निरीक्षण करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Pregledaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Vizsgálat"
           }
         },
         "ms": {
@@ -2518,7 +2518,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Inspiser"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ispezionare"
+            "value": "Inspectează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź"
+            "value": "Preskúmať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect"
+            "value": "Inspektera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Осмотреть"
+            "value": "Оглянути"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecciona el estado de proveedores, plugins y servicios."
+            "value": "Inspecciona l'estat de proveïdors, connectors i serveis."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź dostawców, wtyczki i stan usług."
+            "value": "Prozkoumejte stav poskytovatelů, pluginů a služeb."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Inspicér tilstanden for udbydere, plugins og tjenester."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Επιθεωρήστε την κατάσταση παρόχων, πρόσθετων και υπηρεσιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecciona el estado de proveedores, plugins y servicios."
+            "value": "Inspecciona el estado de proveedores, complementos y servicios."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Tarkastele tarjoajien, lisäosien ja palveluiden tilaa."
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "בדוק את מצב הספקים, התוספים והשירותים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "प्रदाताओं, प्लगइन और सेवाओं की स्थिति का निरीक्षण करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Pregledaj stanje pružatelja, dodataka i usluga."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Vizsgálja meg a szolgáltatók, bővítmények és szolgáltatások állapotát."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa status penyedia, plugin, dan layanan."
+            "value": "Periksa keadaan penyedia, pemalam dan perkhidmatan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Inspiser tilstanden til leverandører, plugins og tjenester."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecione provedores, plug-ins e estado de serviços."
+            "value": "Inspeciona o estado de fornecedores, plugins e serviços."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ispeziona provider, plug-in e stato dei servizi."
+            "value": "Inspectează starea furnizorilor, pluginurilor și serviciilor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź dostawców, wtyczki i stan usług."
+            "value": "Preskúmajte stav poskytovateľov, doplnkov a služieb."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect providers, plugins, and services state."
+            "value": "Inspektera tillståndet för leverantörer, plugin och tjänster."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте состояние поставщиков, плагинов и сервисов."
+            "value": "Огляньте стан постачальників, плагінів і служб."
           }
         }
       }
@@ -2922,13 +2922,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Inspektør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Επιθεωρητής"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Tarkastaja"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "בודק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "निरीक्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Inspektor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Ellenőr"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspektur"
+            "value": "Pemeriksa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Inspektør"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ispettore"
+            "value": "Inspector"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspektor"
+            "value": "Inšpektor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspector"
+            "value": "Inspektör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "инспектор"
+            "value": "Інспектор"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Último inicio"
+            "value": "Última execució"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie uruchomienie"
+            "value": "Poslední spuštění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Seneste start"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Τελευταία εκκίνηση"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Viimeisin käynnistys"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "הפעלה אחרונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "अंतिम लॉन्च"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Posljednje pokretanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Utolsó indítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peluncuran terakhir"
+            "value": "Pelancaran terakhir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Siste start"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Último lançamento"
+            "value": "Último arranque"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ultimo lancio"
+            "value": "Ultima lansare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie uruchomienie"
+            "value": "Posledné spustenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last launch"
+            "value": "Senaste start"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Последний запуск"
+            "value": "Останній запуск"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visor de registros"
+            "value": "Visor de registres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądarka dziennika"
+            "value": "Prohlížeč protokolů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Logfremviser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Προβολέας καταγραφών"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Lokien katselin"
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "מציג יומנים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "लॉग व्यूअर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Preglednik zapisa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Naplómegjelenítő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penampil Log"
+            "value": "Pelihat Log"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Loggviser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizador de registros"
+            "value": "Visualizador de registos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizzatore registro"
+            "value": "Vizualizator de jurnale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądarka dziennika"
+            "value": "Prehliadač protokolov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log Viewer"
+            "value": "Loggvisare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотр журнала"
+            "value": "Переглядач журналів"
           }
         }
       }
@@ -3606,13 +3606,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registros"
+            "value": "Registres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienniki"
+            "value": "Protokoly"
           }
         },
         "da": {
@@ -3624,7 +3624,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Καταγραφές"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Lokit"
           }
         },
         "fr-CA": {
@@ -3648,25 +3648,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "יומנים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "लॉग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Zapisi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Naplók"
           }
         },
         "ms": {
@@ -3678,37 +3678,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Logger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registros"
+            "value": "Registos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registri"
+            "value": "Jurnale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienniki"
+            "value": "Protokoly"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs"
+            "value": "Loggar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Журналы"
+            "value": "Журнали"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los registros y servicios se exploran con filtros."
+            "value": "Els registres i serveis s'exploren amb filtres."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienniki i usługi są badane za pomocą filtrów."
+            "value": "Protokoly a služby se prozkoumávají pomocí filtrů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Logs og tjenester udforskes med filtre."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Οι καταγραφές και οι υπηρεσίες εξερευνώνται με φίλτρα."
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Lokeja ja palveluita tutkitaan suodattimilla."
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "יומנים ושירותים נחקרים עם מסננים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "लॉग और सेवाएँ फ़िल्टर के साथ खोजी जाती हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Zapisi i usluge istražuju se filtrima."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "A naplók és szolgáltatások szűrőkkel kutathatók."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log dan layanan dieksplorasi dengan filter."
+            "value": "Log dan perkhidmatan diterokai dengan penapis."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Logger og tjenester utforskes med filtre."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs e serviços são explorados com filtros."
+            "value": "Os registos e serviços são explorados com filtros."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log e servizi vengono esplorati con filtri."
+            "value": "Jurnalele și serviciile sunt explorate cu filtre."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienniki i usługi są badane za pomocą filtrów."
+            "value": "Protokoly a služby sa skúmajú pomocou filtrov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs and services are explored with filters."
+            "value": "Loggar och tjänster utforskas med filter."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Журналы и сервисы исследуются с помощью фильтров."
+            "value": "Журнали й служби досліджуються з фільтрами."
           }
         }
       }
@@ -4076,7 +4076,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normalne"
+            "value": "Normální"
           }
         },
         "da": {
@@ -4088,7 +4088,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "Κανονικό"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "Normaali"
           }
         },
         "fr-CA": {
@@ -4112,25 +4112,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "רגיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "सामान्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "Normalno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normal"
+            "value": "Normál"
           }
         },
         "ms": {
@@ -4148,19 +4148,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normais"
+            "value": "Normal"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normale"
+            "value": "Normal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Normalne"
+            "value": "Normálny"
           }
         },
         "sv": {
@@ -4172,7 +4172,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нормальный"
+            "value": "Нормальний"
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Soporte de aplicaciones"
+            "value": "Obre Suport d'aplicacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz wsparcie aplikacji"
+            "value": "Otevřít Application Support"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Åbn Application Support"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Άνοιγμα Application Support"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Soporte de aplicaciones"
+            "value": "Abrir Application Support"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Avaa Application Support"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "פתח Application Support"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Application Support खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Otvori Application Support"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Application Support megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Dukungan Aplikasi"
+            "value": "Buka Application Support"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Åpne Application Support"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suporte a aplicativos abertos"
+            "value": "Abrir Application Support"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri Supporto applicazione"
+            "value": "Deschide Application Support"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz wsparcie aplikacji"
+            "value": "Otvoriť Application Support"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Application Support"
+            "value": "Öppna Application Support"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытая поддержка приложений"
+            "value": "Відкрити Application Support"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir diagnóstico"
+            "value": "Obre els diagnòstics"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarta diagnostyka"
+            "value": "Otevřít diagnostiku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Åbn diagnostik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Άνοιγμα διαγνωστικών"
           }
         },
         "es-419": {
@@ -4564,37 +4564,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Avaa diagnostiikka"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir le diagnostic"
+            "value": "Ouvrir les diagnostics"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "פתח אבחון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "निदान खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Otvori dijagnostiku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Diagnosztika megnyitása"
           }
         },
         "ms": {
@@ -4606,37 +4606,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Åpne diagnostikk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnóstico aberto"
+            "value": "Abrir diagnóstico"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la diagnostica"
+            "value": "Deschide diagnosticarea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarta diagnostyka"
+            "value": "Otvoriť diagnostiku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open diagnostics"
+            "value": "Öppna diagnostik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытая диагностика"
+            "value": "Відкрити діагностику"
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se exportan los detalles relevantes para el soporte."
+            "value": "Els detalls rellevants s'exporten per a l'assistència."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odpowiednie szczegóły są eksportowane w celu wsparcia."
+            "value": "Relevantní podrobnosti se exportují pro podporu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Relevante detaljer eksporteres til support."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Οι σχετικές λεπτομέρειες εξάγονται για υποστήριξη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se exportan los detalles relevantes para el soporte."
+            "value": "Los detalles relevantes se exportan para el soporte."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Olennaiset tiedot viedään tukea varten."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les détails pertinents sont exportés pour le support."
+            "value": "Les détails pertinents sont exportés pour l'assistance."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "פרטים רלוונטיים מיוצאים עבור התמיכה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "सहायता के लिए प्रासंगिक विवरण निर्यात किए जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Relevantni detalji izvoze se za podršku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "A releváns részletek támogatás céljából exportálásra kerülnek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detail yang relevan diekspor untuk dukungan."
+            "value": "Butiran berkaitan dieksport untuk sokongan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Relevante detaljer eksporteres for støtte."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detalhes relevantes são exportados para suporte."
+            "value": "Os detalhes relevantes são exportados para suporte."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I dettagli rilevanti vengono esportati per il supporto."
+            "value": "Detaliile relevante sunt exportate pentru asistență."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odpowiednie szczegóły są eksportowane w celu wsparcia."
+            "value": "Relevantné podrobnosti sa exportujú pre podporu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relevant details are exported for support."
+            "value": "Relevanta detaljer exporteras för support."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Соответствующие сведения экспортируются для поддержки."
+            "value": "Відповідні деталі експортуються для підтримки."
           }
         }
       }
@@ -5004,19 +5004,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raport"
+            "value": "Hlášení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Rapport"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Αναφορά"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Raportti"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "דוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "रिपोर्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Izvješće"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Jelentés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Laporkan"
+            "value": "Laporan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Rapport"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rapporto"
+            "value": "Raport"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raport"
+            "value": "Hlásenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Report"
+            "value": "Rapport"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отчет"
+            "value": "Звіт"
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproducción"
+            "value": "Reprodueix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Reprodukovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Gengiv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Αναπαραγωγή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproducción"
+            "value": "Reproducir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Toista"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproduction"
+            "value": "Reproduire"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "שחזר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "पुनरुत्पादन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Reproduciraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Újra"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Hasilkan semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Reproduser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reprodução"
+            "value": "Reproduzir"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riproduzione"
+            "value": "Reproduce"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Reprodukovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro"
+            "value": "Reproducera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Репро"
+            "value": "Відтворити"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guía de reproducción"
+            "value": "Guia de reproducció"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki dotyczące reprodukcji"
+            "value": "Pokyny k reprodukci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Gengivelsesvejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Οδηγίες αναπαραγωγής"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Toisto-ohjeet"
           }
         },
         "fr-CA": {
@@ -5504,67 +5504,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "הנחיות שחזור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "पुनरुत्पादन मार्गदर्शन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Smjernice za reprodukciju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Újraelőállítási útmutató"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Repro"
+            "value": "Panduan Hasil Semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Reproduksjonsveiledning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Orientação de reprodução"
+            "value": "Guia de reprodução"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guida alla riproduzione"
+            "value": "Ghid de reproducere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki dotyczące reprodukcji"
+            "value": "Pokyny na reprodukciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repro Guidance"
+            "value": "Reproduceringsguide"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство по воспроизведению"
+            "value": "Настанови щодо відтворення"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar el directorio de datos de GitOK en Finder"
+            "value": "Mostra el directori de dades de GitOK al Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkryj katalog danych GitOK w Finderze"
+            "value": "Zobrazit datový adresář GitOK ve Finderu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Vis GitOK's datamappe i Finder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Εμφάνιση του καταλόγου δεδομένων GitOK στο Finder"
           }
         },
         "es-419": {
@@ -5724,79 +5724,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Näytä GitOKin datakansio Finderissa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le dossier de données GitOK dans le Finder"
+            "value": "Afficher le répertoire de données de GitOK dans le Finder"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "הצג את ספריית הנתונים של GitOK ב-Finder"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Finder में GitOK डेटा निर्देशिका दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Prikaži direktorij podataka GitOK-a u Finderu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "A GitOK adatkönyvtárának megjelenítése a Finderben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka direktori data GitOK di Finder"
+            "value": "Tunjukkan direktori data GitOK dalam Finder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Vis GitOKs datakatalog i Finder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revele o diretório de dados GitOK no Finder"
+            "value": "Mostrar o diretório de dados do GitOK no Finder"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rivela la directory dei dati GitOK nel Finder"
+            "value": "Arată directorul de date GitOK în Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkryj katalog danych GitOK w Finderze"
+            "value": "Zobraziť dátový adresár GitOK vo Finderi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal the GitOK data directory in Finder"
+            "value": "Visa GitOK:s datakatalog i Finder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте каталог данных GitOK в Finder."
+            "value": "Показати каталог даних GitOK у Finder"
           }
         }
       }
@@ -5926,13 +5926,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado"
+            "value": "Estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan"
+            "value": "Stav"
           }
         },
         "da": {
@@ -5944,7 +5944,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Κατάσταση"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Tila"
           }
         },
         "fr-CA": {
@@ -5968,13 +5968,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "מצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "स्थिति"
           }
         },
         "hr": {
@@ -5986,7 +5986,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status"
+            "value": "Állapot"
           }
         },
         "ms": {
@@ -6010,13 +6010,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato"
+            "value": "Stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan"
+            "value": "Stav"
           }
         },
         "sv": {
@@ -6028,7 +6028,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус"
+            "value": "Стан"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La vista de diagnóstico carga el estado actual."
+            "value": "La vista de diagnòstics carrega l'estat actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok diagnostyczny ładuje bieżący stan."
+            "value": "Zobrazení diagnostiky načítá aktuální stav."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Diagnostikvisningen indlæser aktuel tilstand."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Η προβολή διαγνωστικών φορτώνει την τρέχουσα κατάσταση."
           }
         },
         "es-419": {
@@ -6188,79 +6188,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Diagnostiikkanäkymä lataa nykyisen tilan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La vue de diagnostic charge l'état actuel."
+            "value": "La vue des diagnostics charge l'état actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "תצוגת האבחון טוענת את המצב הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "निदान दृश्य वर्तमान स्थिति लोड करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Prikaz dijagnostike učitava trenutačno stanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "A diagnosztika nézet betölti az aktuális állapotot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilan diagnostik memuat status saat ini."
+            "value": "Paparan diagnostik memuatkan keadaan semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Diagnostikkvisningen laster gjeldende tilstand."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A visualização de diagnóstico carrega o estado atual."
+            "value": "A vista de diagnóstico carrega o estado atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La vista diagnostica carica lo stato corrente."
+            "value": "Vizualizarea de diagnosticare încarcă starea actuală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok diagnostyczny ładuje bieżący stan."
+            "value": "Zobrazenie diagnostiky načítava aktuálny stav."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The diagnostics view loads current state."
+            "value": "Diagnostikvyn laddar aktuellt tillstånd."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Представление диагностики загружает текущее состояние."
+            "value": "Подання діагностики завантажує поточний стан."
           }
         }
       }
@@ -6390,37 +6390,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando algo no vaya bien, empieza aquí."
+            "value": "Quan alguna cosa no rutlli, comença aquí."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli coś jest nie tak, zacznij tutaj."
+            "value": "Když něco nesedí, začněte zde."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Start her, når noget virker forkert."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Όταν κάτι δεν πάει καλά, ξεκινήστε εδώ."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando algo no vaya bien, empieza aquí."
+            "value": "Cuando algo no cuadre, empieza aquí."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Kun jokin tuntuu vialta, aloita tästä."
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "כשמשהו מרגיש לא בסדר, התחל כאן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "जब कुछ गड़बड़ लगे, यहाँ से शुरू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Kad nešto ne štima, počni ovdje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Ha valami nem stimmel, kezdje itt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketika ada yang tidak beres, mulailah dari sini."
+            "value": "Apabila ada yang tidak kena, mulakan di sini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "Når noe virker feil, start her."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando algo parecer errado, comece aqui."
+            "value": "Quando algo não bate certo, começa aqui."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando qualcosa non va, inizia da qui."
+            "value": "Când ceva nu e în regulă, începe aici."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli coś jest nie tak, zacznij tutaj."
+            "value": "Keď niečo nesedí, začnite tu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "When something feels off, start here."
+            "value": "När något känns fel, börja här."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если что-то не так, начните здесь."
+            "value": "Коли щось не так, почніть тут."
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "lugar para diagnosticar"
+            "value": "lloc per diagnosticar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "miejsce na diagnozę"
+            "value": "místo pro diagnostiku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "sted at diagnosticere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "μέρος για διάγνωση"
           }
         },
         "es-419": {
@@ -6652,37 +6652,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "paikka diagnosoida"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "lieu de diagnostic"
+            "value": "endroit pour diagnostiquer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "מקום לאבחן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "निदान का स्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "mjesto za dijagnozu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "hely a diagnosztizáláshoz"
           }
         },
         "ms": {
@@ -6694,37 +6694,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "sted for å diagnostisere"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "lugar para diagnosticar"
+            "value": "local para diagnosticar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "posto per diagnosticare"
+            "value": "loc pentru diagnosticare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "miejsce na diagnozę"
+            "value": "miesto na diagnostiku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "place to diagnose"
+            "value": "plats att diagnostisera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "место для диагностики"
+            "value": "місце для діагностики"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibilidad"
+            "value": "visibilitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "widoczność"
+            "value": "viditelnost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "synlighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "ορατότητα"
           }
         },
         "es-419": {
@@ -6884,7 +6884,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "näkyvyys"
           }
         },
         "fr-CA": {
@@ -6896,37 +6896,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "נראות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "दृश्यता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "vidljivost"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "láthatóság"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibilitas"
+            "value": "keterlihatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "synlighet"
           }
         },
         "pt-PT": {
@@ -6938,25 +6938,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibilità"
+            "value": "vizibilitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "widoczność"
+            "value": "viditeľnosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "visibility"
+            "value": "synlighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "видимость"
+            "value": "видимість"
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información y registros de diagnóstico de la app"
+            "value": "Informació de diagnòstic i registres de l'app"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje i dzienniki diagnostyczne aplikacji"
+            "value": "Diagnostické informace a protokoly aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Appdiagnostik og logfiler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Πληροφορίες διάγνωσης και αρχεία καταγραφής εφαρμογής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información y registros de diagnóstico de la app"
+            "value": "Información de diagnóstico y registros de la app"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Sovelluksen diagnostiikkatiedot ja lokit"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations et journaux de diagnostic de l'app"
+            "value": "Informations de diagnostic et journaux de l'app"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "מידע אבחון ויומנים של האפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "ऐप निदान जानकारी और लॉग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Dijagnostički podaci i zapisnici aplikacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Alkalmazás-diagnosztika és naplók"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informasi dan log diagnostik aplikasi"
+            "value": "Maklumat diagnostik dan log apl"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Appdiagnostikk og logger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações e registros de diagnóstico de aplicativos"
+            "value": "Informações de diagnóstico e registos da app"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni e log di diagnostica dell'app"
+            "value": "Informații de diagnosticare și jurnale ale aplicației"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje i dzienniki diagnostyczne aplikacji"
+            "value": "Diagnostické informácie a protokoly aplikácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "App diagnostic information and logs"
+            "value": "Appdiagnostik och loggar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностическая информация и журналы приложений"
+            "value": "Діагностична інформація та журнали застосунку"
           }
         }
       }

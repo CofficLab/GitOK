@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un atajo mantiene tus manos en el teclado."
+            "value": "Una drecera et manté les mans al teclat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrót pozwala trzymać ręce na klawiszach."
+            "value": "Zkratka udrží vaše ruce na klávesách."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "En genvej holder dine hænder på tasterne."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "Μια συντόμευση κρατά τα χέρια σας στα πλήκτρα."
           }
         },
         "es-419": {
@@ -156,79 +156,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "Pikakuvake pitää kätesi näppäimillä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un raccourci vous garde les mains sur le clavier."
+            "value": "Un raccourci garde vos mains sur le clavier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "קיצור דרך משאיר את הידיים על המקלדת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "शॉर्टकट आपके हाथों को कीज़ पर रखता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "Prečac drži vaše ruke na tipkama."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "A gyorsparancs a billentyűzeten tartja a kezét."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pintasan membuat Anda tetap memegang tombol."
+            "value": "Pintasan memastikan tangan anda kekal pada papan kekunci."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "En snarvei holder hendene dine på tastaturet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um atalho mantém suas mãos nas teclas."
+            "value": "Um atalho mantém as mãos no teclado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una scorciatoia mantiene le mani sui tasti."
+            "value": "O comandă rapidă îți ține mâinile pe tastatură."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrót pozwala trzymać ręce na klawiszach."
+            "value": "Prečítka udrží vaše ruky na klávesoch."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A shortcut keeps your hands on the keys."
+            "value": "En genväg håller händerna på tangentbordet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ярлык держит ваши руки на клавишах."
+            "value": "Ярлик тримає ваші руки на клавішах."
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animar"
+            "value": "Anima"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animuj"
+            "value": "Animovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Κινούμενα σχέδια"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animoi"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "הנפש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "एनिमेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animiraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menghidupkan"
+            "value": "Animasikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animer"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animare"
+            "value": "Animează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animuj"
+            "value": "Animovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animate"
+            "value": "Animera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оживить"
+            "value": "Анімувати"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz clic en el botón de la barra de herramientas o pulsa el atajo."
+            "value": "Fes clic al botó de la barra d'eines o prem la drecera."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk na pasku narzędzi lub naciśnij skrót."
+            "value": "Klikněte na tlačítko panelu nástrojů nebo stiskněte zkratku."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Klik på værktøjslinjeknappen, eller tryk på genvejen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Κάντε κλικ στο κουμπί της γραμμής εργαλείων ή πατήστε τη συντόμευση."
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Napsauta työkalupalkin painiketta tai paina pikakuvaketta."
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "לחץ על כפתור סרגל הכלים או לחץ על קיצור הדרך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "टूलबार बटन पर क्लिक करें या शॉर्टकट दबाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Klikni gumb alatne trake ili pritisni prečac."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Kattintson az eszköztár gombjára, vagy nyomja meg a gyorsparancsot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik tombol toolbar atau tekan pintasan."
+            "value": "Klik butang bar alat atau tekan pintasan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Klikk på verktøylinjeknappen, eller trykk på snarveien."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique no botão da barra de ferramentas ou pressione o atalho."
+            "value": "Clica no botão da barra de ferramentas ou prime o atalho."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic sul pulsante della barra degli strumenti o premere la scorciatoia."
+            "value": "Fă clic pe butonul din bara de instrumente sau apasă comanda rapidă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk na pasku narzędzi lub naciśnij skrót."
+            "value": "Kliknite na tlačidlo panela nástrojov alebo stlačte prečítku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the toolbar button or press the shortcut."
+            "value": "Klicka på verktygsfältsknappen eller tryck på genvägen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите кнопку на панели инструментов или нажмите ярлык."
+            "value": "Натисніть кнопку панелі інструментів або ярлик."
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrae o expande la barra lateral en una sola acción."
+            "value": "Replega o desplega la barra lateral amb una sola acció."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń lub rozwiń pasek boczny w jednej akcji."
+            "value": "Sbalte nebo rozbalte postranní panel jedním krokem."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Skjul eller vis sidebjælken med én handling."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Συμπτύξτε ή αναπτύξτε την πλαϊνή στήλη με μία ενέργεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrae o expande la barra lateral en una sola acción."
+            "value": "Contrae o expande la barra lateral con una sola acción."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Kutista tai laajenna sivupalkki yhdellä toiminnolla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réduisez ou développez la barre latérale en une seule action."
+            "value": "Repliez ou déployez la barre latérale en une seule action."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "כווץ או הרחב את סרגל הצד בפעולה אחת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "एक ही क्रिया में साइडबार को संकुचित या विस्तृत करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Sažmi ili proširi bočnu traku jednom radnjom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Csukja össze vagy nyissa ki az oldalsávot egy művelettel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perkecil atau perluas sidebar dalam satu tindakan."
+            "value": "Runtuhkan atau kembangkan bar sisi dalam satu tindakan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Skjul eller utvid sidepanelet med én handling."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recolha ou expanda a barra lateral em uma ação."
+            "value": "Recolhe ou expande a barra lateral numa só ação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprimi o espandi la barra laterale in un'unica azione."
+            "value": "Restrânge sau extinde bara laterală printr-o singură acțiune."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń lub rozwiń pasek boczny w jednej akcji."
+            "value": "Zbaľte alebo rozbaľte bočný panel jednou akciou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse or expand the sidebar in one action."
+            "value": "Fäll ihop eller expandera sidofältet med en enda åtgärd."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сверните или разверните боковую панель одним действием."
+            "value": "Згорніть або розгорніть бічну панель однією дією."
           }
         }
       }
@@ -1054,79 +1054,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Libera espacio horizontal para el contenido y los diffs."
+            "value": "Allibera espai horitzontal per al contingut i els diffs."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwolnij poziomą przestrzeń na zawartość i różnice."
+            "value": "Uvolněte horizontální prostor pro obsah a diffy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Frigør vandret plads til indhold og diffs."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Ελευθερώστε οριζόντιο χώρο για περιεχόμενο και diff."
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Vapauta vaakasuoraa tilaa sisällölle ja diffeille."
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "פנה מקום אופקי לתוכן ול-diffs."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "सामग्री और diff के लिए क्षैतिज स्थान खाली करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Oslobodi vodoravni prostor za sadržaj i diffove."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Szabadítson fel vízszintes helyet a tartalomnak és a diffeknek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kosongkan ruang horizontal untuk konten dan perbedaan."
+            "value": "Kosongkan ruang mendatar untuk kandungan dan diff."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Frigjør horisontal plass til innhold og diffs."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Libere espaço horizontal para conteúdo e diferenças."
+            "value": "Liberta espaço horizontal para o conteúdo e os diffs."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Libera spazio orizzontale per contenuti e differenze."
+            "value": "Eliberează spațiu orizontal pentru conținut și diff-uri."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwolnij poziomą przestrzeń na zawartość i różnice."
+            "value": "Uvoľnite horizontálny priestor pre obsah a diffy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Free up horizontal space for content and diffs."
+            "value": "Frigör horisontellt utrymme för innehåll och diffs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Освободите горизонтальное пространство для контента и различий."
+            "value": "Звільніть горизонтальний простір для вмісту й diff."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -1548,49 +1548,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instantáneo"
+            "value": "Instantani"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Natychmiastowe"
+            "value": "Okamžitě"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Øjeblikkeligt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Άμεσο"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Välitön"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "מיידי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "तत्काल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Trenutačno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Azonnali"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instan"
+            "value": "Serta-merta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Umiddelbart"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Istantaneo"
+            "value": "Instantaneu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Natychmiastowe"
+            "value": "Okamžité"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant"
+            "value": "Omedelbart"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мгновенный"
+            "value": "Миттєво"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatible con teclado"
+            "value": "Còmode amb el teclat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przyjazny dla klawiatury"
+            "value": "Přátelský ke klávesnici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Tastaturvenlig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Φιλικό στο πληκτρολόγιο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatible con teclado"
+            "value": "Cómodo con el teclado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Näppäimistöystävällinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pensé pour le clavier"
+            "value": "Adapté au clavier"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "ידידותי למקלדת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "कीबोर्ड अनुकूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Naklonjen tipkovnici"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Klaviatúra-barát"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ramah Papan Ketik"
+            "value": "Mesra Papan Kekunci"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Tastaturvennlig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compatível com teclado"
+            "value": "Amigável ao teclado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Facile da usare con la tastiera"
+            "value": "Prietenos cu tastatura"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przyjazny dla klawiatury"
+            "value": "Priateľský ku klávesnici"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keyboard Friendly"
+            "value": "Tangentbordsvänlig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удобство клавиатуры"
+            "value": "Зручний для клавіатури"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Más espacio para el código, cuando lo necesites."
+            "value": "Més espai per al codi, sempre que el necessitis."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Więcej miejsca na kod, kiedy tylko go potrzebujesz."
+            "value": "Více prostoru pro kód, kdykoli to potřebujete."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Mere plads til kode, når du har brug for det."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Περισσότερος χώρος για κώδικα, όποτε το χρειάζεστε."
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Lisää tilaa koodille aina tarvittaessa."
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "יותר מקום לקוד, בכל עת שתצטרך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "कोड के लिए और जगह, जब भी आवश्यक हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Više prostora za kod kad god ti treba."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Több hely a kódnak, amikor csak szüksége van rá."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lebih banyak ruang untuk kode, kapan pun Anda membutuhkannya."
+            "value": "Lebih banyak ruang untuk kod, bila-bila masa anda perlukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Mer plass til kode, når du trenger det."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mais espaço para código, sempre que você precisar."
+            "value": "Mais espaço para o código, sempre que precisares."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Più spazio per il codice, ogni volta che ne hai bisogno."
+            "value": "Mai mult spațiu pentru cod, oricând ai nevoie."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Więcej miejsca na kod, kiedy tylko go potrzebujesz."
+            "value": "Viac priestoru pre kód, kedykoľvek potrebujete."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "More room for code, whenever you need it."
+            "value": "Mer plats för kod, när du än behöver det."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Больше места для кода, когда вам это нужно."
+            "value": "Більше місця для коду, коли вам це потрібно."
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistir"
+            "value": "Persisteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Bevar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Διατήρηση"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Säilytä"
           }
         },
         "fr-CA": {
@@ -2488,37 +2488,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "बनाए रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Zadrži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Megőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bertahan"
+            "value": "Kekalkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behold"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistere"
+            "value": "Păstrează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "упорствовать"
+            "value": "Зберегти"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atajo"
+            "value": "Drecera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrót"
+            "value": "Zkratka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Genvej"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Συντόμευση"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Pikakuvake"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "קיצור דרך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "शॉर्टकट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Prečac"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Gyorsparancs"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalan pintas"
+            "value": "Pintasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Snarvei"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scorciatoia"
+            "value": "Scurtătură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skrót"
+            "value": "Skratka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shortcut"
+            "value": "Genväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ярлык"
+            "value": "Скорочення"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar / Ocultar"
+            "value": "Mostra o oculta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż/Ukryj"
+            "value": "Zobrazit nebo skrýt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Vis eller skjul"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Εμφάνιση ή απόκρυψη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar / Ocultar"
+            "value": "Mostrar u ocultar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Näytä tai piilota"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher / Masquer"
+            "value": "Afficher ou masquer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "הצג או הסתר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "दिखाएँ या छिपाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Prikaži ili sakrij"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Megjelenítés vagy elrejtés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan / Sembunyikan"
+            "value": "Tunjuk / Sembunyi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Vis eller skjul"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar/Ocultar"
+            "value": "Mostrar ou ocultar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra/Nascondi"
+            "value": "Arată sau ascunde"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż/Ukryj"
+            "value": "Zobraziť alebo skryť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show / Hide"
+            "value": "Visa eller dölj"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать/Скрыть"
+            "value": "Показати або сховати"
           }
         }
       }
@@ -3142,79 +3142,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra lateral se contrae o expande suavemente."
+            "value": "La barra lateral es plega o desplega suaument."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek boczny zwija się lub rozwija płynnie."
+            "value": "Postranní panel se plynule sbalí nebo rozbalí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Sidepanelet klappes sammen eller udvides jævnt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Η πλαϊνή γραμμή συμπτύσσεται ή αναπτύσσεται ομαλά."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra lateral se contrae o expande suavemente."
+            "value": "La barra lateral se pliega o despliega suavemente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Sivupalkki kutistuu tai laajenee sulavasti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barre latérale se réduit ou se développe en douceur."
+            "value": "La barre latérale se replie ou se déploie en douceur."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "סרגל הצד מצטמצם או מתרחב בצורה חלקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "साइडबार सहजता से सिकुड़ता या फैलता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Bočna traka glatko se skuplja ili širi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Az oldalsáv zökkenőmentesen összecsukódik vagy kinyílik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar diciutkan atau diperluas dengan lancar."
+            "value": "Bar sisi mengecil atau mengembang dengan lancar."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Sidepanelet slås sammen eller utvides jevnt."
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La barra laterale si comprime o si espande senza problemi."
+            "value": "Bara laterală se pliază sau se extinde lin."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek boczny zwija się lub rozwija płynnie."
+            "value": "Postranný panel sa plynule zbalí alebo rozbalí."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The sidebar collapses or expands smoothly."
+            "value": "Sidofältet fälls ihop eller expanderar mjukt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Боковая панель плавно сворачивается или расширяется."
+            "value": "Бічна панель плавно згортається або розгортається."
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar"
+            "value": "Alterna"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz"
+            "value": "Přepnout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Skift"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Εναλλαγή"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Vaihda"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "החלף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "टॉगल करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Prebaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Váltás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beralih"
+            "value": "Togol"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Veksle"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attiva/disattiva"
+            "value": "Comută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz"
+            "value": "Prepnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle"
+            "value": "Växla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключить"
+            "value": "Перемкнути"
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar barra lateral"
+            "value": "Mostra o oculta la barra lateral"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz pasek boczny"
+            "value": "Přepnout postranní panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Skift sidepanel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Εναλλαγή πλαϊνής γραμμής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar barra lateral"
+            "value": "Mostrar u ocultar la barra lateral"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Näytä tai piilota sivupalkki"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basculer la barre latérale"
+            "value": "Afficher ou masquer la barre latérale"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "החלף סרגל צד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "साइडबार टॉगल करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Prebaci bočnu traku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Oldalsáv váltása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alihkan Bilah Sisi"
+            "value": "Togol Bar Sisi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Veksle sidepanel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar barra lateral"
+            "value": "Mostrar ou ocultar a barra lateral"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attiva/disattiva la barra laterale"
+            "value": "Comută bara laterală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz pasek boczny"
+            "value": "Prepnúť postranný panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Sidebar"
+            "value": "Växla sidofält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключить боковую панель"
+            "value": "Перемкнути бічну панель"
           }
         }
       }
@@ -3844,19 +3844,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyzwalacz"
+            "value": "Spouštěč"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Udløser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Εναύσμα"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Liipaisin"
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "מפעיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "ट्रिगर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Okidač"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Kiváltó"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemicu"
+            "value": "Pencetus"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Utløser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gatilho"
+            "value": "Acionador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Innesco"
+            "value": "Declanșator"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyzwalacz"
+            "value": "Spúšťač"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trigger"
+            "value": "Utlösare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Триггер"
+            "value": "Тригер"
           }
         }
       }
@@ -4070,67 +4070,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enfoque en el espacio de trabajo"
+            "value": "Enfocament de l'espai de treball"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fokus obszaru roboczego"
+            "value": "Zaměření pracovního prostoru"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Fokus på arbejdsområdet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Εστίαση χώρου εργασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enfoque en el espacio de trabajo"
+            "value": "Enfoque del espacio de trabajo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Työtilan kohdistus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Concentration sur l'espace de travail"
+            "value": "Focus de l'espace de travail"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "מיקוד סביבת העבודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "वर्कस्पेस फ़ोकस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Fokus radnog prostora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Munkaterület-fókusz"
           }
         },
         "ms": {
@@ -4142,37 +4142,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Fokus på arbeidsområdet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Foco no espaço de trabalho"
+            "value": "Foco da área de trabalho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Focus sull'area di lavoro"
+            "value": "Focus pe spațiul de lucru"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fokus obszaru roboczego"
+            "value": "Zameranie pracovného priestoru"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace Focus"
+            "value": "Arbetsytefokus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фокус рабочего пространства"
+            "value": "Фокус робочого простору"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu preferencia se recuerda para la próxima vez."
+            "value": "La teva preferència es recorda per a la propera vegada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoje preferencje zostaną zapamiętane na następny raz."
+            "value": "Vaše předvolba se pamatuje pro příště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Din indstilling huskes til næste gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Η προτίμησή σας θυμάται για την επόμενη φορά."
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Asetuksesi muistetaan seuraavaa kertaa varten."
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "ההעדפה שלך נשמרת לפעם הבאה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "आपकी प्राथमिकता अगली बार के लिए याद रखी जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Tvoja se postavka pamti za sljedeći put."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "A beállítását megjegyzi a következő alkalomra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preferensi Anda diingat untuk waktu berikutnya."
+            "value": "Keutamaan anda diingati untuk kali seterusnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Innstillingen din huskes til neste gang."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sua preferência será lembrada na próxima vez."
+            "value": "A tua preferência fica memorizada para a próxima vez."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La tua preferenza verrà ricordata per la prossima volta."
+            "value": "Preferința ta este reținută pentru data viitoare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twoje preferencje zostaną zapamiętane na następny raz."
+            "value": "Vaša predvoľba sa zapamätá na budúce."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your preference is remembered for next time."
+            "value": "Din inställning kommer ihåg till nästa gång."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ваши предпочтения будут запомнены на следующий раз."
+            "value": "Ваш вибір запам'ятовується наступного разу."
           }
         }
       }
@@ -4540,19 +4540,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij"
+            "value": "klikněte"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "klik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "κλικ"
           }
         },
         "es-419": {
@@ -4564,37 +4564,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "napsauta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "clic"
+            "value": "cliquez"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "לחץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "klikni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "kattintson"
           }
         },
         "ms": {
@@ -4606,37 +4606,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "klikk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique"
+            "value": "clica"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic"
+            "value": "clic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij"
+            "value": "kliknite"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click"
+            "value": "klicka"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "щелкнуть"
+            "value": "клацніть"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "atajo"
+            "value": "drecera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrót"
+            "value": "zkratka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "genvej"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "συντόμευση"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "pikanäppäin"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "קיצור דרך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "शॉर्टकट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "prečac"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "gyorsparancs"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "jalan pintas"
+            "value": "pintasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "hurtigtast"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "scorciatoia"
+            "value": "scurtătură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "skrót"
+            "value": "skratka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "shortcut"
+            "value": "genväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ярлык"
+            "value": "ярлик"
           }
         }
       }
@@ -4998,37 +4998,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Botón de la barra de herramientas que alterna la visibilidad de la barra lateral izquierda"
+            "value": "Botó de la barra d'eines que mostra o oculta la barra lateral esquerra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przycisk paska narzędzi przełączający widoczność lewego paska bocznego"
+            "value": "Tlačítko panelu nástrojů, které přepíná viditelnost levého postranního panelu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Værktøjslinjeknap, der skifter synligheden af venstre sidepanel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Κουμπί γραμμής εργαλείων που εναλλάσσει την ορατότητα της αριστερής πλαϊνής γραμμής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Botón de la barra de herramientas que alterna la visibilidad de la barra lateral izquierda"
+            "value": "Botón de la barra de herramientas que muestra u oculta la barra lateral izquierda"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Työkalupalkin painike, joka vaihtaa vasemman sivupalkin näkyvyyttä"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "כפתור סרגל כלים שמחליף את נראות סרגל הצד השמאלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "टूलबार बटन जो बाएँ साइडबार की दृश्यता टॉगल करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Gumb alatne trake koji prebacuje vidljivost lijeve bočne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Eszköztár gomb, amely a bal oldalsáv láthatóságát váltja"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tombol toolbar yang mengubah visibilitas sidebar kiri"
+            "value": "Butang bar alat yang menogol keterlihatan bar sisi kiri"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Verktøylinjeknapp som veksler synligheten til venstre sidepanel"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulsante della barra degli strumenti che attiva/disattiva la visibilità della barra laterale sinistra"
+            "value": "Buton al barei de instrumente care comută vizibilitatea barei laterale stângi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przycisk paska narzędzi przełączający widoczność lewego paska bocznego"
+            "value": "Tlačidlo panela nástrojov, ktoré prepína viditeľnosť ľavého postranného panela"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar button that toggles the left sidebar visibility"
+            "value": "Verktygsfältsknapp som växlar synligheten för vänstra sidofältet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Кнопка панели инструментов, которая переключает видимость левой боковой панели."
+            "value": "Кнопка панелі інструментів, що перемикає видимість лівої бічної панелі"
           }
         }
       }

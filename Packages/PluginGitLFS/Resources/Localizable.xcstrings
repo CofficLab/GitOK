@@ -132,19 +132,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępne"
+            "value": "Dostupné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Διαθέσιμο"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Saatavilla"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "उपलब्ध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Elérhető"
           }
         },
         "ms": {
@@ -198,7 +198,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tilgjengelig"
           }
         },
         "pt-PT": {
@@ -210,19 +210,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibile"
+            "value": "Disponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępne"
+            "value": "Dostupné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tillgänglig"
           }
         },
         "uk": {
@@ -364,19 +364,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępne, %@"
+            "value": "Dostupné, %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Tilgængelig, %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Διαθέσιμο, %@"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Saatavilla, %@"
           }
         },
         "fr-CA": {
@@ -400,25 +400,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "זמין, %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "उपलब्ध, %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Dostupno, %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Elérhető, %@"
           }
         },
         "ms": {
@@ -430,7 +430,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Tilgjengelig, %@"
           }
         },
         "pt-PT": {
@@ -442,19 +442,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibile, %@"
+            "value": "Disponibil, %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępne, %@"
+            "value": "Dostupné, %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, %@"
+            "value": "Tillgänglig, %@"
           }
         },
         "uk": {
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punteros de commit"
+            "value": "Punters de commit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź wskaźniki"
+            "value": "Ukazatele commitů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Commit-pegepinde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Δείκτες commit"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Commit-osoittimet"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "מצביעי קומיט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "कमिट पॉइंटर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Pokazivači commita"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Commit-mutatók"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komit petunjuk"
+            "value": "Penunjuk Komit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Commit-pekepinner"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puntatori di commit"
+            "value": "Indicatori de commit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdź wskaźniki"
+            "value": "Ukazovatele commitov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commit pointers"
+            "value": "Commit-pekare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Указатели фиксации"
+            "value": "Вказівники комітів"
           }
         }
       }
@@ -822,79 +822,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declara qué tipos de archivo gestiona LFS."
+            "value": "Declara quins tipus de fitxer gestiona LFS."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadeklaruj, które typy plików są zarządzane przez LFS."
+            "value": "Určete, které typy souborů spravuje LFS."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Angiv, hvilke filtyper der administreres af LFS."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Δηλώστε ποιοι τύποι αρχείων διαχειρίζονται από το LFS."
           }
         },
         "es-419": {
@@ -1084,79 +1084,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Määritä, mitkä tiedostotyypit LFS hallitsee."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Déclarez les types de fichiers gérés par LFS."
+            "value": "Déclarez quels types de fichiers sont gérés par LFS."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "הצהר אילו סוגי קבצים מנוהלים על ידי LFS."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "घोषित करें कि कौन-से फ़ाइल प्रकार LFS द्वारा प्रबंधित हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Navesti koje vrste datoteka upravlja LFS."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Adja meg, mely fájltípusokat kezeli az LFS."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deklarasikan jenis file mana yang dikelola oleh LFS."
+            "value": "Nyatakan jenis fail yang diurus oleh LFS."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Angi hvilke filtyper som administreres av LFS."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare quais tipos de arquivos são gerenciados pelo LFS."
+            "value": "Declara que tipos de ficheiro são geridos pelo LFS."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dichiara quali tipi di file sono gestiti da LFS."
+            "value": "Declară ce tipuri de fișiere sunt gestionate de LFS."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadeklaruj, które typy plików są zarządzane przez LFS."
+            "value": "Uveďte, ktoré typy súborov spravuje LFS."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Declare which file types are managed by LFS."
+            "value": "Ange vilka filtyper som hanteras av LFS."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Укажите, какие типы файлов управляются LFS."
+            "value": "Укажіть, які типи файлів керуються LFS."
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clonaciones rápidas"
+            "value": "Clonacions ràpides"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie klony"
+            "value": "Rychlé klony"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Hurtige kloner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Γρήγορα clones"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Nopeat kloonaukset"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "שכפולים מהירים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "तेज़ क्लोन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Brze klonove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Gyors klónok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klon Cepat"
+            "value": "Klon Pantas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Raske kloner"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clones rápidos"
+            "value": "Clonagens rápidas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cloni veloci"
+            "value": "Clone rapide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie klony"
+            "value": "Rýchle klony"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast Clones"
+            "value": "Snabba kloner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрые клоны"
+            "value": "Швидкі клони"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtener contenido"
+            "value": "Obtén el contingut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz zawartość"
+            "value": "Načíst obsah"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Hent indhold"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Λήψη περιεχομένου"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Nouda sisältö"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "אחזר תוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "सामग्री प्राप्त करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Dohvati sadržaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Tartalom lekérése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ambil konten"
+            "value": "Ambil kandungan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Hent innhold"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar conteúdo"
+            "value": "Obter conteúdo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recupera contenuto"
+            "value": "Obține conținutul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz zawartość"
+            "value": "Načítať obsah"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fetch content"
+            "value": "Hämta innehåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Получить контент"
+            "value": "Отримати вміст"
           }
         }
       }
@@ -1750,37 +1750,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los patrones de archivo se marcan para LFS."
+            "value": "Els patrons de fitxer s'han marcat per a LFS."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wzory plików są oznaczone dla LFS."
+            "value": "Vzory souborů jsou označeny pro LFS."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Filmønstre er markeret til LFS."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Τα μοτίβα αρχείων έχουν σημειωθεί για το LFS."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los patrones de archivo se marcan para LFS."
+            "value": "Los patrones de archivo están marcados para LFS."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Tiedostokaavat on merkitty LFS:lle."
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "תבניות קבצים מסומנות עבור LFS."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "फ़ाइल पैटर्न LFS के लिए चिह्नित हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Uzorci datoteka označeni su za LFS."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "A fájlminták meg vannak jelölve az LFS-hez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pola file ditandai untuk LFS."
+            "value": "Corak fail ditanda untuk LFS."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Filmønstre er merket for LFS."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os padrões de arquivo são marcados para LFS."
+            "value": "Os padrões de ficheiro estão marcados para LFS."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I modelli di file sono contrassegnati per LFS."
+            "value": "Tiparele de fișiere sunt marcate pentru LFS."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wzory plików są oznaczone dla LFS."
+            "value": "Vzory súborov sú označené pre LFS."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "File patterns are marked for LFS."
+            "value": "Filmönster är markerade för LFS."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны файлов отмечены для LFS."
+            "value": "Шаблони файлів позначено для LFS."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se encontraron %ld archivos grandes para rastrear con Git LFS"
+            "value": "S'han trobat %ld fitxers grans per rastrejar amb Git LFS"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znaleziono %ld dużych plików do śledzenia za pomocą Git LFS"
+            "value": "Nalezeno %ld velkých souborů ke sledování pomocí Git LFS"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Fandt %ld store fil(er) at spore med Git LFS"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Βρέθηκαν %ld μεγάλα αρχεία για παρακολούθηση με το Git LFS"
           }
         },
         "es-419": {
@@ -2012,79 +2012,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Löytyi %ld suurta tiedostoa Git LFS -seurantaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld fichiers volumineux à suivre avec Git LFS trouvés"
+            "value": "%ld fichier(s) volumineux à suivre avec Git LFS"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "נמצאו %ld קבצים גדולים למעקב עם Git LFS"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Git LFS से ट्रैक करने के लिए %ld बड़ी फ़ाइल(ें) मिलीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Pronađeno %ld velikih datoteka za praćenje pomoću Git LFS"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "%ld nagy fájl található a Git LFS-hez követésre"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ditemukan %ld file besar untuk dilacak dengan Git LFS"
+            "value": "Ditemui %ld fail besar untuk dijejak dengan Git LFS"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Fant %ld store fil(er) som skal spores med Git LFS"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Foram encontrados %ld arquivo(s) grande(s) para rastrear com Git LFS"
+            "value": "Encontrados %ld ficheiros grandes para rastrear com Git LFS"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trovati %ld file di grandi dimensioni da monitorare con Git LFS"
+            "value": "S-au găsit %ld fișiere mari de urmărit cu Git LFS"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znaleziono %ld dużych plików do śledzenia za pomocą Git LFS"
+            "value": "Našlo sa %ld veľkých súborov na sledovanie pomocou Git LFS"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %ld large file(s) to track with Git LFS"
+            "value": "Hittade %ld stora fil(er) att spåra med Git LFS"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Найдено больших файлов (%ld) для отслеживания с помощью Git LFS."
+            "value": "Знайдено %ld великих файлів для відстеження за допомогою Git LFS"
           }
         }
       }
@@ -2298,7 +2298,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottieni LFS"
+            "value": "Git LFS"
           }
         },
         "sk": {
@@ -2316,7 +2316,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git ОФС"
+            "value": "Git LFS"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git guarda un puntero pequeño en lugar del contenido."
+            "value": "Git desa un petit punter en lloc del contingut."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git przechowuje mały wskaźnik zamiast ładunku."
+            "value": "Git ukládá malý ukazatel místo obsahu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git gemmer en lille pegepind i stedet for indholdet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Το Git αποθηκεύει έναν μικρό δείκτη αντί για το περιεχόμενο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git guarda un puntero pequeño en lugar del contenido."
+            "value": "Git guarda un pequeño puntero en lugar del contenido."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git tallentaa pienen osoittimen hyötykuorman sijaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stocke un petit pointeur au lieu du contenu."
+            "value": "Git stocke un petit pointeur au lieu de la charge utile."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git שומר מצביע קטן במקום את התוכן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git पेलोड के बजाय एक छोटा पॉइंटर संग्रहीत करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git pohranjuje mali pokazivač umjesto sadržaja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "A Git egy kis mutatót tárol a tartalom helyett."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git menyimpan pointer kecil, bukan payload."
+            "value": "Git menyimpan penunjuk kecil dan bukannya muatan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git lagrer en liten peker i stedet for nyttelasten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Git armazena um pequeno ponteiro em vez da carga útil."
+            "value": "O Git armazena um pequeno ponteiro em vez do conteúdo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git memorizza un piccolo puntatore al posto del payload."
+            "value": "Git stochează un indicator mic în loc de conținut."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git przechowuje mały wskaźnik zamiast ładunku."
+            "value": "Git ukladá malý ukazovateľ namiesto obsahu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git stores a small pointer instead of the payload."
+            "value": "Git lagrar en liten pekare i stället för nyttolasten."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git хранит небольшой указатель вместо полезных данных."
+            "value": "Git зберігає невеликий вказівник замість вмісту."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2708,49 +2708,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instalar"
+            "value": "Instal·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zainstaluj"
+            "value": "Nainstalovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Installer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Εγκατάσταση"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Asenna"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "התקן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "स्थापित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Instaliraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Telepítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instal"
+            "value": "Pasang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Installer"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installa"
+            "value": "Instalează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zainstaluj"
+            "value": "Nainštalovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Install"
+            "value": "Installera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Установить"
+            "value": "Встановити"
           }
         }
       }
@@ -3244,7 +3244,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ОРС"
+            "value": "LFS"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Respaldo LFS"
+            "value": "Suport LFS"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie LFS"
+            "value": "Podpora LFS"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS-baggrund"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "Υποστήριξη LFS"
           }
         },
         "es-419": {
@@ -3404,79 +3404,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS-taustatuki"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stockage LFS"
+            "value": "Prise en charge LFS"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "גיבוי LFS"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS बैकिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS pozadina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS-háttér"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dukungan LFS"
+            "value": "Sokongan LFS"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS-bakgrunn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apoio LFS"
+            "value": "Suporte LFS"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supporto LFS"
+            "value": "Suport LFS"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie LFS"
+            "value": "Podpora LFS"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS Backing"
+            "value": "LFS-stöd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поддержка LFS"
+            "value": "Підтримка LFS"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS descarga el archivo real cuando haces checkout."
+            "value": "LFS baixa el fitxer real quan en fas checkout."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS pobiera prawdziwy plik, kiedy go sprawdzasz."
+            "value": "LFS stáhne skutečný soubor při checkoutu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS downloader den rigtige fil, når du checker den ud."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "Το LFS κατεβάζει το πραγματικό αρχείο όταν το κάνετε checkout."
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS lataa varsinaisen tiedoston, kun teet checkoutin."
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS מוריד את הקובץ האמיתי בעת checkout."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "checkout करते समय LFS असली फ़ाइल डाउनलोड करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS preuzima pravu datoteku prilikom checkouts."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "Az LFS a valódi fájlt tölti le a checkout során."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS mengunduh file asli saat Anda memeriksanya."
+            "value": "LFS memuat turun fail sebenar apabila anda membuat checkout."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS laster ned den virkelige filen når du sjekker den ut."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O LFS baixa o arquivo real quando você faz o check-out."
+            "value": "O LFS transfere o ficheiro real quando fazes checkout."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS scarica il file reale quando lo estrai."
+            "value": "LFS descarcă fișierul real când faci checkout."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS pobiera prawdziwy plik, kiedy go sprawdzasz."
+            "value": "LFS stiahne skutočný súbor pri checkout."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS downloads the real file when you check it out."
+            "value": "LFS laddar ner den riktiga filen när du checkar ut den."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS загружает настоящий файл, когда вы его проверяете."
+            "value": "LFS завантажує справжній файл під час checkout."
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado de LFS normal"
+            "value": "Estat de LFS normal"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan LFS w normie"
+            "value": "Stav LFS v pořádku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS-status normal"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "Κατάσταση LFS κανονική"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS-tila normaali"
           }
         },
         "fr-CA": {
@@ -3880,25 +3880,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "מצב LFS תקין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS स्थिति सामान्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "Status LFS normalan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS-állapot normál"
           }
         },
         "ms": {
@@ -3910,7 +3910,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS-status normal"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato LFS normale"
+            "value": "Starea LFS normală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan LFS w normie"
+            "value": "Stav LFS normálny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LFS status normal"
+            "value": "LFS-status normal"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус LFS в норме"
+            "value": "Стан LFS нормальний"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenido binario grande se guarda fuera del repositorio."
+            "value": "El contingut binari gran s'emmagatzema fora del repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duża zawartość binarna jest przechowywana poza repozytorium."
+            "value": "Velký binární obsah je uložen mimo úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Stort binært indhold gemmes uden for lageret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Το μεγάλο δυαδικό περιεχόμενο αποθηκεύεται εκτός του αποθετηρίου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenido binario grande se guarda fuera del repositorio."
+            "value": "El contenido binario grande se almacena fuera del repositorio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Suuri binaarinen sisältö tallennetaan tietovaraston ulkopuolelle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le contenu binaire volumineux est stocké en dehors du dépôt."
+            "value": "Le contenu binaire volumineux est stocké hors du dépôt."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "תוכן בינארי גדול מאוחסן מחוץ למאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "बड़ी बाइनरी सामग्री रिपॉज़िटरी के बाहर संग्रहीत होती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Veliki binarni sadržaj pohranjuje se izvan spremišta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "A nagy bináris tartalom a tárhelyen kívül tárolódik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konten biner berukuran besar disimpan di luar repositori."
+            "value": "Kandungan binari besar disimpan di luar repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Stort binært innhold lagres utenfor lageret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grande conteúdo binário é armazenado fora do repositório."
+            "value": "O conteúdo binário grande é armazenado fora do repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il contenuto binario di grandi dimensioni viene archiviato all'esterno del repository."
+            "value": "Conținutul binar mare este stocat în afara depozitului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duża zawartość binarna jest przechowywana poza repozytorium."
+            "value": "Veľký binárny obsah sa ukladá mimo úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large binary content is stored outside the repository."
+            "value": "Stort binärt innehåll lagras utanför lagringsplatsen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Большой двоичный контент хранится вне репозитория."
+            "value": "Великий бінарний вміст зберігається поза сховищем."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recomendaciones de archivos grandes"
+            "value": "Recomanacions de fitxers grans"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zalecenia dotyczące dużych plików"
+            "value": "Doporučení pro velké soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Anbefalinger for store filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Συστάσεις για μεγάλα αρχεία"
           }
         },
         "es-419": {
@@ -4332,79 +4332,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Suurten tiedostojen suositukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recommandations pour les gros fichiers"
+            "value": "Recommandations de fichiers volumineux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "המלצות לקבצים גדולים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "बड़ी फ़ाइल अनुशंसाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Preporuke za velike datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Nagyfájl-javaslatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rekomendasi file besar"
+            "value": "Cadangan fail besar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Anbefalinger for store filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recomendações de arquivos grandes"
+            "value": "Recomendações de ficheiros grandes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consigli per file di grandi dimensioni"
+            "value": "Recomandări pentru fișiere mari"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zalecenia dotyczące dużych plików"
+            "value": "Odporúčania pre veľké súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large file recommendations"
+            "value": "Rekommendationer för stora filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рекомендации по большим файлам"
+            "value": "Рекомендації щодо великих файлів"
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos grandes, almacenados con inteligencia y clonados rápido."
+            "value": "Fitxers grans, emmagatzemats intel·ligentment, clonats ràpidament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duże pliki, mądrze przechowywane i szybko klonowane."
+            "value": "Velké soubory, chytře uložené, rychle klonované."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Store filer, smart lagret, hurtigt klonet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Μεγάλα αρχεία, έξυπνη αποθήκευση, γρήγορη κλωνοποίηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos grandes, almacenados con inteligencia y clonados rápido."
+            "value": "Archivos grandes, almacenados con inteligencia, clonados rápido."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Suuret tiedostot, älykkäästi tallennettu, nopeasti kloonattu."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "De gros fichiers, stockés intelligemment et clonés rapidement."
+            "value": "Fichiers volumineux, stockés intelligemment, clonés rapidement."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "קבצים גדולים, נשמרים בחוכמה, משוכפלים במהירות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "बड़ी फ़ाइलें, स्मार्ट रूप से संग्रहीत, तेज़ी से क्लोन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Velike datoteke, pametno pohranjene, brzo klonirane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Nagy fájlok, okosan tárolva, gyorsan klónozva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File besar, disimpan dengan cerdas, dikloning dengan cepat."
+            "value": "Fail besar, disimpan bijak, diklon pantas."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Store filer, smart lagret, raskt klonet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arquivos grandes, armazenados de forma inteligente e clonados rapidamente."
+            "value": "Ficheiros grandes, armazenados de forma inteligente, clonados rapidamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File di grandi dimensioni, archiviati in modo intelligente, clonati velocemente."
+            "value": "Fișiere mari, stocate inteligent, clonate rapid."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duże pliki, mądrze przechowywane i szybko klonowane."
+            "value": "Veľké súbory, šikovne uložené, rýchlo klonované."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Large files, stored smart, cloned fast."
+            "value": "Stora filer, smart lagrade, snabbt klonade."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Большие файлы, бережное хранение и быстрое клонирование."
+            "value": "Великі файли, розумно збережені, швидко клоновані."
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron archivos mayores de 50 MB"
+            "value": "No s'han trobat fitxers de més de 50 MB"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono plików większych niż 50 MB"
+            "value": "Nebyly nalezeny soubory větší než 50 MB"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Ingen filer større end 50 MB fundet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Δεν βρέθηκαν αρχεία μεγαλύτερα από 50 MB"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron archivos mayores de 50 MB"
+            "value": "No se encontraron archivos de más de 50 MB"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Yli 50 MB:n tiedostoja ei löytynyt"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "לא נמצאו קבצים גדולים מ-50 MB"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "50 MB से बड़ी कोई फ़ाइल नहीं मिली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Nisu pronađene datoteke veće od 50 MB"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Nem találhatók 50 MB-nál nagyobb fájlok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ditemukan file yang lebih besar dari 50 MB"
+            "value": "Tiada fail lebih besar daripada 50 MB ditemui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Ingen filer større enn 50 MB funnet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum arquivo maior que 50 MB encontrado"
+            "value": "Não foram encontrados ficheiros com mais de 50 MB"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun file più grande di 50 MB trovato"
+            "value": "Nu s-au găsit fișiere mai mari de 50 MB"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono plików większych niż 50 MB"
+            "value": "Nenašli sa súbory väčšie ako 50 MB"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No files larger than 50 MB found"
+            "value": "Inga filer större än 50 MB hittades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файлов размером более 50 МБ не обнаружено."
+            "value": "Не знайдено файлів, більших за 50 МБ"
           }
         }
       }
@@ -4998,79 +4998,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basado en punteros"
+            "value": "Basat en punter"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oparte na wskaźnikach"
+            "value": "Založeno na ukazateli"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Pegermarkørbaseret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Βασισμένο σε δείκτη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basado en punteros"
+            "value": "Basado en puntero"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Osoittimeen perustuva"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basé sur des pointeurs"
+            "value": "Basé sur pointeur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "מבוסס מצביע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "पॉइंटर-आधारित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Temeljen na pokazivaču"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Mutatóalapú"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berbasis pointer"
+            "value": "Berasaskan penunjuk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Pekerbasert"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basato su puntatore"
+            "value": "Bazat pe indicator"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oparte na wskaźnikach"
+            "value": "Založené na ukazovateli"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointer-based"
+            "value": "Pekarbaserad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "На основе указателя"
+            "value": "На основі вказівника"
           }
         }
       }
@@ -5230,37 +5230,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los repositorios se mantienen ligeros: el contenido se obtiene a demanda."
+            "value": "Els repositoris es mantenen lleugers — el contingut es descarrega a demanda."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repozytoria pozostają lekkie — zawartość jest pobierana na żądanie."
+            "value": "Úložiště zůstávají lehká — obsah se stahuje na vyžádání."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Lagre forbliver lette — indhold hentes efter behov."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Τα αποθετήρια μένουν ελαφριά — το περιεχόμενο αντλείται κατ' απαίτηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los repositorios se mantienen ligeros: el contenido se obtiene a demanda."
+            "value": "Los repositorios se mantienen ligeros — el contenido se descarga bajo demanda."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Tietovarastot pysyvät kevyinä — sisältö haetaan tarpeen mukaan."
           }
         },
         "fr-CA": {
@@ -5272,67 +5272,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "מאגרים נשארים קלים — התוכן נמשך לפי דרישה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "रिपॉज़िटरी हल्की रहती हैं — सामग्री माँग पर खींची जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Spremišta ostaju lagana — sadržaj se povlači na zahtjev."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "A tárhelyek könnyűek maradnak — a tartalom igény szerint töltődik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori tetap ringan — konten ditarik sesuai permintaan."
+            "value": "Repositori kekal ringan — kandungan ditarik atas permintaan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Lagre forblir lette — innhold hentes ved behov."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os repositórios permanecem leves – o conteúdo é extraído sob demanda."
+            "value": "Os repositórios mantêm-se leves — o conteúdo é obtido a pedido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I repository restano leggeri: i contenuti vengono estratti su richiesta."
+            "value": "Depozitele rămân ușoare — conținutul este preluat la cerere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repozytoria pozostają lekkie — zawartość jest pobierana na żądanie."
+            "value": "Úložiská zostávajú ľahké — obsah sa sťahuje na požiadanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositories stay light — content is pulled on demand."
+            "value": "Lagringsplatser förblir lätta — innehållet hämtas vid behov."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Репозитории остаются легкими — контент извлекается по требованию."
+            "value": "Репозиторії залишаються легкими — вміст отримується за потреби."
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rastrear"
+            "value": "Segueix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź"
+            "value": "Sledovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Spor"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Παρακολούθηση"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Seuraa"
           }
         },
         "fr-CA": {
@@ -5504,37 +5504,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "עקוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "ट्रैक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Prati"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Követés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lacak"
+            "value": "Jejak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Spor"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traccia"
+            "value": "Urmărește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Śledź"
+            "value": "Sledovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track"
+            "value": "Spåra"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Трек"
+            "value": "Відстежувати"
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rastrear patrones"
+            "value": "Patrons de seguiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wzory torów"
+            "value": "Vzory sledování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Sporingsmønstre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Μοτίβα παρακολούθησης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rastrear patrones"
+            "value": "Patrones de seguimiento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Seurantakaavat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suivre les motifs"
+            "value": "Motifs de suivi"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "תבניות מעקב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "ट्रैक पैटर्न"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Obrasci praćenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Követési minták"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pola Lacak"
+            "value": "Corak Jejak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Sporingsmønstre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Padrões de rastreamento"
+            "value": "Padrões de rastreio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traccia modelli"
+            "value": "Modele de urmărire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wzory torów"
+            "value": "Vzory sledovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Track Patterns"
+            "value": "Spårningsmönster"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Шаблоны треков"
+            "value": "Шаблони відстеження"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "comando"
+            "value": "ordre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "polecenie"
+            "value": "příkaz"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "kommando"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "εντολή"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "komento"
           }
         },
         "fr-CA": {
@@ -5968,25 +5968,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "פקודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "कमांड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "naredba"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "parancs"
           }
         },
         "ms": {
@@ -5998,7 +5998,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "kommando"
           }
         },
         "pt-PT": {
@@ -6010,19 +6010,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "comando"
+            "value": "comandă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "polecenie"
+            "value": "príkaz"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "command"
+            "value": "kommando"
           }
         },
         "uk": {
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "tamaño del archivo"
+            "value": "mida del fitxer"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "rozmiar pliku"
+            "value": "velikost souboru"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "filstørrelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "μέγεθος αρχείου"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "tiedostokoko"
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "גודל קובץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "फ़ाइल आकार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "veličina datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "fájlméret"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ukuran file"
+            "value": "saiz fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "filstørrelse"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "tamanho do arquivo"
+            "value": "tamanho do ficheiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "dimensione del file"
+            "value": "dimensiunea fișierului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "rozmiar pliku"
+            "value": "veľkosť súboru"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "file size"
+            "value": "filstorlek"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "размер файла"
+            "value": "розмір файлу"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs no detectado"
+            "value": "git-lfs no detectat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs nie został wykryty"
+            "value": "git-lfs nenalezen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs ikke fundet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "το git-lfs δεν εντοπίστηκε"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs ei havaittu"
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs לא זוהה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs नहीं मिला"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs nije otkriven"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "a git-lfs nem található"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs tidak terdeteksi"
+            "value": "git-lfs tidak dikesan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs ikke funnet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs não detectado"
+            "value": "git-lfs não detetado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs non rilevato"
+            "value": "git-lfs nedetectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs nie został wykryty"
+            "value": "git-lfs sa nenašiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs not detected"
+            "value": "git-lfs hittades inte"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "git-lfs не обнаружен"
+            "value": "git-lfs не виявлено"
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado de Git LFS y recomendaciones de archivos grandes"
+            "value": "Estat de Git LFS i recomanacions de fitxers grans"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Git LFS i rekomendacje dotyczące dużych plików"
+            "value": "Stav Git LFS a doporučení pro velké soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS-status og anbefalinger for store filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Κατάσταση Git LFS και συστάσεις για μεγάλα αρχεία"
           }
         },
         "es-419": {
@@ -6652,79 +6652,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS -tila ja suurten tiedostojen suositukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "État de Git LFS et recommandations pour les gros fichiers"
+            "value": "État de Git LFS et recommandations de fichiers volumineux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "מצב Git LFS והמלצות לקבצים גדולים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS स्थिति और बड़ी फ़ाइल अनुशंसाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Status Git LFS i preporuke za velike datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS-állapot és nagyfájl-javaslatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Git LFS dan rekomendasi file besar"
+            "value": "Status Git LFS dan cadangan fail besar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS-status og anbefalinger for store filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status do Git LFS e recomendações de arquivos grandes"
+            "value": "Estado do Git LFS e recomendações de ficheiros grandes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato di Git LFS e consigli sui file di grandi dimensioni"
+            "value": "Starea Git LFS și recomandări pentru fișiere mari"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Git LFS i rekomendacje dotyczące dużych plików"
+            "value": "Stav Git LFS a odporúčania pre veľké súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS status and large file recommendations"
+            "value": "Git LFS-status och rekommendationer för stora filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус Git LFS и рекомендации по большим файлам"
+            "value": "Стан Git LFS і рекомендації щодо великих файлів"
           }
         }
       }
@@ -6794,109 +6794,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponible, pero no inicializado en este repositorio"
+            "value": "Disponible, no inicialitzat en aquest repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Dostupné, ale v tomto úložišti neinicializováno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Tilgængelig, ikke initialiseret i dette lager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Διαθέσιμο, μη αρχικοποιημένο σε αυτό το αποθετήριο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponible, pero no inicializado en este repositorio"
+            "value": "Disponible, no inicializado en este repositorio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Saatavilla, mutta ei alustettu tässä tietovarastossa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponible, mais non initialisé dans ce dépôt"
+            "value": "Disponible, non initialisé dans ce dépôt"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "זמין, לא מאותחל במאגר זה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "उपलब्ध, इस रिपॉज़िटरी में आरंभित नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Dostupno, nije inicijalizirano u ovom spremištu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Elérhető, de ebben a tárhelyen nincs inicializálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Tersedia, tidak dimulakan dalam repositori ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Tilgjengelig, ikke initialisert i dette lageret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Disponível, não inicializado neste repositório"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Disponibil, neinițializat în acest depozit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Dostupné, ale v tomto úložisku neinicializované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Tillgänglig, inte initierad i denna lagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available, not initialized in this repository"
+            "value": "Доступно, але не ініціалізовано в цьому сховищі"
           }
         },
         "ar": {
@@ -7026,25 +7026,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS inicializado en este repositorio"
+            "value": "Git LFS inicialitzat en aquest repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS inicializováno v tomto úložišti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS initialiseret i dette lager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Το Git LFS αρχικοποιήθηκε σε αυτό το αποθετήριο"
           }
         },
         "es-419": {
@@ -7056,7 +7056,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS alustettu tässä tietovarastossa"
           }
         },
         "fr-CA": {
@@ -7068,67 +7068,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS אותחל במאגר זה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "इस रिपॉज़िटरी में Git LFS प्रारंभ किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS inicijaliziran u ovom spremištu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "A Git LFS inicializálva ebben a tárhelyen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS dimulakan dalam repositori ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS initialisert i dette lageret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS inicializado neste repositório"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS inițializat în acest depozit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS inicializované v tomto úložisku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS initierat i denna lagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git LFS initialized in this repository"
+            "value": "Git LFS ініціалізовано в цьому сховищі"
           }
         },
         "ar": {
@@ -7258,25 +7258,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inicializar"
+            "value": "Inicialitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicializovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initialiser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Αρχικοποίηση"
           }
         },
         "es-419": {
@@ -7288,7 +7288,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Alusta"
           }
         },
         "fr-CA": {
@@ -7300,67 +7300,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "אתחל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "प्रारंभ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicijaliziraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicializálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Mulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initialiser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicializar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inițializează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Inicializovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Initiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Initialize"
+            "value": "Ініціалізувати"
           }
         },
         "ar": {

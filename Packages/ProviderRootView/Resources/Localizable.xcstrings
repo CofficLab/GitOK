@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contraer panel derecho"
+            "value": "Replega el panell dret"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń prawy panel"
+            "value": "Sbalit pravý panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Skjul højre panel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Σύμπτυξη δεξιού πίνακα"
           }
         },
         "es-419": {
@@ -156,49 +156,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Kutista oikea paneeli"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réduire le panneau droit"
+            "value": "Replier le panneau droit"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "כווץ את החלונית הימנית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "दायाँ पैनल संकुचित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Sažmi desni panel"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Jobb panel összecsukása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ciutkan Panel Kanan"
+            "value": "Runtuhkan Panel Kanan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Skjul høyre panel"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprimi il pannello destro"
+            "value": "Restrânge panoul din dreapta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń prawy panel"
+            "value": "Zbaliť pravý panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse Right Panel"
+            "value": "Fäll ihop höger panel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Свернуть правую панель"
+            "value": "Згорнути праву панель"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Área de contenido"
+            "value": "Àrea de contingut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar treści"
+            "value": "Oblast obsahu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Indholdsområde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Περιοχή περιεχομένου"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Sisältöalue"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "אזור תוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "सामग्री क्षेत्र"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Područje sadržaja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Tartalomterület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daerah Konten"
+            "value": "Kawasan Kandungan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Innholdsområde"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Area contenuti"
+            "value": "Zona de conținut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar treści"
+            "value": "Oblasť obsahu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Content Area"
+            "value": "Innehållsområde"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Область контента"
+            "value": "Область вмісту"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximizar panel derecho"
+            "value": "Maximitza el panell dret"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maksymalizuj prawy panel"
+            "value": "Maximalizovat pravý panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Maksimér højre panel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Μεγιστοποίηση δεξιού πίνακα"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Suurenna oikea paneeli"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "הגדל את החלונית הימנית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "दायाँ पैनल अधिकतम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Maksimiziraj desni panel"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Jobb panel maximalizálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maksimalkan Panel Kanan"
+            "value": "Maksimumkan Panel Kanan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Maksimer høyre panel"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrandisci il pannello destro"
+            "value": "Maximizează panoul din dreapta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maksymalizuj prawy panel"
+            "value": "Maximalizovať pravý panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximize Right Panel"
+            "value": "Maximera höger panel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Развернуть правую панель"
+            "value": "Розгорнути праву панель"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimizar panel derecho"
+            "value": "Minimitza el panell dret"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalizuj prawy panel"
+            "value": "Minimalizovat pravý panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Minimér højre panel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Ελαχιστοποίηση δεξιού πίνακα"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Pienennä oikea paneeli"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "מזער את החלונית הימנית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "दायाँ पैनल न्यूनतम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Minimiziraj desni panel"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Jobb panel minimalizálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalkan Panel Kanan"
+            "value": "Minimumkan Panel Kanan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Minimer høyre panel"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riduci a icona il pannello destro"
+            "value": "Minimizează panoul din dreapta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimalizuj prawy panel"
+            "value": "Minimalizovať pravý panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimize Right Panel"
+            "value": "Minimera höger panel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Свернуть правую панель"
+            "value": "Згорнути праву панель"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panel derecho"
+            "value": "Panell dret"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prawy panel"
+            "value": "Pravý panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Højre panel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Δεξιό πάνελ"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Oikea paneeli"
           }
         },
         "fr-CA": {
@@ -1096,25 +1096,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "פאנל ימני"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "दायाँ पैनल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Desna ploča"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Jobb panel"
           }
         },
         "ms": {
@@ -1126,7 +1126,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Høyre panel"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pannello destro"
+            "value": "Panoul din dreapta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prawy panel"
+            "value": "Pravý panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Right Panel"
+            "value": "Högerpanel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Правая панель"
+            "value": "Панель праворуч"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista raíz"
+            "value": "Vista arrel"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok korzenia"
+            "value": "Kořenové zobrazení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rodvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Προβολή ρίζας"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Juurinäkymä"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "תצוגת שורש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "मूल दृश्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Korijenski prikaz"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Gyökérnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilan Akar"
+            "value": "Paparan Akar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rotvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualização raiz"
+            "value": "Vista raiz"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista radice"
+            "value": "Vizualizare rădăcină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok korzenia"
+            "value": "Koreňové zobrazenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rotvy"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Корневой вид"
+            "value": "Кореневе подання"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona un elemento de la barra lateral para empezar"
+            "value": "Selecciona un element de la barra lateral per començar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, wybierz element na pasku bocznym"
+            "value": "Vyberte položku na postranním panelu a začněte"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Vælg et element i sidepanelet for at komme i gang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Επιλέξτε ένα στοιχείο από την πλαϊνή γραμμή για να ξεκινήσετε"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Valitse kohde sivupalkista aloittaaksesi"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "בחר פריט מסרגל הצד כדי להתחיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "आरंभ करने के लिए साइडबार से एक आइटम चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Odaberi stavku na bočnoj traci za početak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Válasszon egy elemet az oldalsávból a kezdéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih item dari sidebar untuk memulai"
+            "value": "Pilih item dari bar sisi untuk bermula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Velg et element fra sidepanelet for å komme i gang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um item da barra lateral para começar"
+            "value": "Seleciona um item da barra lateral para começar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un elemento dalla barra laterale per iniziare"
+            "value": "Selectează un element din bara laterală pentru a începe"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, wybierz element na pasku bocznym"
+            "value": "Vyberte položku na postrannom paneli a začnite"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the sidebar to get started"
+            "value": "Välj ett objekt i sidofältet för att börja"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите элемент на боковой панели, чтобы начать"
+            "value": "Виберіть елемент на бічній панелі, щоб почати"
           }
         }
       }
@@ -1756,19 +1756,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek boczny"
+            "value": "Postranní panel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Sidepanel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Πλαϊνή γραμμή"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Sivupalkki"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "סרגל צד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "साइडबार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Bočna traka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Oldalsáv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah samping"
+            "value": "Bar Sisi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Sidepanel"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra laterale"
+            "value": "Bara laterală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek boczny"
+            "value": "Postranný panel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sidebar"
+            "value": "Sidofält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Боковая панель"
+            "value": "Бічна панель"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de estado"
+            "value": "Barra d'estat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek stanu"
+            "value": "Stavový řádek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Statuslinje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Γραμμή κατάστασης"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Tilarivi"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "שורת מצב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "स्टेटस बार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Statusna traka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Állapotsor"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah Status"
+            "value": "Bar Status"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Statuslinje"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de status"
+            "value": "Barra de estado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra di stato"
+            "value": "Bara de stare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek stanu"
+            "value": "Stavový riadok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Bar"
+            "value": "Statusrad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Строка состояния"
+            "value": "Смуга стану"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de herramientas"
+            "value": "Barra d'eines"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Værktøjslinje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Γραμμή εργαλείων"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Työkalupalkki"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "סרגל כלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "टूलबार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Alatna traka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Eszköztár"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah Alat"
+            "value": "Bar Alat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktøylinje"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra degli strumenti"
+            "value": "Bara de instrumente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktygsfält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель инструментов"
+            "value": "Панель інструментів"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver diff a pantalla completa"
+            "value": "Mostra el diff a pantalla completa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl różnicę na pełnym ekranie"
+            "value": "Zobrazit diff na celou obrazovku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Vis diff på fuld skærm"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Προβολή diff σε πλήρη οθόνη"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Näytä diffi koko näytöllä"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "הצג diff במסך מלא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "diff पूर्ण स्क्रीन में देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Prikaži diff preko cijelog zaslona"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Diff megtekintése teljes képernyőn"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat Perbedaan Layar Penuh"
+            "value": "Lihat Diff Skrin Penuh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Vis diff i fullskjerm"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver diferenças em tela cheia"
+            "value": "Ver diff em ecrã inteiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza le differenze a schermo intero"
+            "value": "Vezi diff-ul pe tot ecranul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl różnicę na pełnym ekranie"
+            "value": "Zobraziť diff na celú obrazovku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View Diff Full Screen"
+            "value": "Visa diff i helskärm"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотр различий в полноэкранном режиме"
+            "value": "Показати diff на весь екран"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bienvenido a Lumi"
+            "value": "Benvingut a Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Witamy w Lumi"
+            "value": "Vítejte v Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Velkommen til Lumi"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Καλώς ήρθατε στο Lumi"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bienvenido a Lumi"
+            "value": "Te damos la bienvenida a Lumi"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Tervetuloa Lumiin"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "ברוך הבא ל-Lumi"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Lumi में आपका स्वागत है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Dobro došao u Lumi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Üdvözli a Lumi"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selamat datang di Lumi"
+            "value": "Selamat Datang ke Lumi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Velkommen til Lumi"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bem-vindo à Lumi"
+            "value": "Bem-vindo ao Lumi"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Benvenuti a Lumi"
+            "value": "Bun venit în Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Witamy w Lumi"
+            "value": "Vitajte v Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Välkommen till Lumi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добро пожаловать в Люми"
+            "value": "Ласкаво просимо до Lumi"
           }
         }
       }

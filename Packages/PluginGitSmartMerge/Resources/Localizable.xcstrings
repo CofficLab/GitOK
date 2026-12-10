@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizar"
+            "value": "Analitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizuj"
+            "value": "Analyzovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Analyser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Ανάλυση"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Analysoi"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "נתח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "विश्लेषण करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Analiziraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Elemzés"
           }
         },
         "ms": {
@@ -198,7 +198,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Analyser"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizzare"
+            "value": "Analizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizuj"
+            "value": "Analyzovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze"
+            "value": "Analysera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Анализировать"
+            "value": "Проаналізувати"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consciente de las ramas"
+            "value": "Conscient de la branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział świadomy"
+            "value": "Zohledňuje větev"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Grenbevidst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Με επίγνωση κλάδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consciente de las ramas"
+            "value": "Consciente de la rama"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Haaratietoinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conscient des branches"
+            "value": "Sensible à la branche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "מודע לענף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "ब्रांच-जागरूक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Svjestan grane"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Ágtudatos"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sadar Cabang"
+            "value": "Peka Cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Grenbevisst"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Filial ciente"
+            "value": "Consciente do ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consapevole della filiale"
+            "value": "Conștient de ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział świadomy"
+            "value": "Zohľadňuje vetvu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch Aware"
+            "value": "Grenmedveten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Информация о филиалах"
+            "value": "З урахуванням гілки"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detección de conflictos"
+            "value": "Detecció de conflictes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wykrywanie konfliktów"
+            "value": "Detekce konfliktů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Konfliktdetektion"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Ανίχνευση διενέξεων"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Ristiriitojen tunnistus"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "זיהוי קונפליקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "विवाद पहचान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Otkrivanje konflikata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Ütközésfelismerés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deteksi Konflik"
+            "value": "Pengesanan Percanggahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Konfliktdeteksjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detecção de conflitos"
+            "value": "Deteção de conflitos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rilevamento dei conflitti"
+            "value": "Detectarea conflictelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wykrywanie konfliktów"
+            "value": "Detekcia konfliktov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict Detection"
+            "value": "Konfliktdetektering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обнаружение конфликтов"
+            "value": "Виявлення конфліктів"
           }
         }
       }
@@ -822,79 +822,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Con detección de conflictos"
+            "value": "Conscient de conflictes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomy konfliktu"
+            "value": "Uvědomující si konflikty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Konfliktbevidst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Με επίγνωση διενέξεων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Con detección de conflictos"
+            "value": "Consciente de conflictos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Ristiriidat huomioiva"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sensible aux conflits"
+            "value": "Conscient des conflits"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "מודע לקונפליקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "विवाद-सजग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Svjestan konflikata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Ütközés-tudatos"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sadar akan konflik"
+            "value": "Peka percanggahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Konfliktbevisst"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consapevole del conflitto"
+            "value": "Conștient de conflicte"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Świadomy konfliktu"
+            "value": "Uvedomujúci si konflikty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflict-aware"
+            "value": "Konfliktmedveten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Осведомленность о конфликтах"
+            "value": "Усвідомлює конфлікти"
           }
         }
       }
@@ -1054,37 +1054,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los conflictos se listan para su resolución; el árbol se verifica."
+            "value": "Els conflictes es llisten per resoldre'ls; l'arbre es verifica."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konflikty są wymienione w celu rozwiązania; drzewo jest zweryfikowane."
+            "value": "Konflikty jsou uvedeny k řešení; strom je ověřen."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Konflikter listes til løsning; træet verificeres."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Οι διενέξεις παρατίθενται για επίλυση· το δέντρο επαληθεύεται."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los conflictos se listan para su resolución; el árbol se verifica."
+            "value": "Los conflictos se listan para resolverlos; el árbol se verifica."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Ristiriidat luetellaan ratkaistaviksi; puu varmistetaan."
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "הקונפליקטים מוצגים לפתרון; העץ מאומת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "विवाद समाधान के लिए सूचीबद्ध हैं; ट्री सत्यापित है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Konflikti su navedeni za rješavanje; stablo je provjereno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Az ütközések feloldásra vannak felsorolva; a fa ellenőrizve van."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konflik dicantumkan untuk diselesaikan; pohon itu diverifikasi."
+            "value": "Percanggahan disenaraikan untuk penyelesaian; pokok disahkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Konflikter listes for løsning; treet verifiseres."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os conflitos são listados para resolução; a árvore é verificada."
+            "value": "Os conflitos estão listados para resolução; a árvore é verificada."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I conflitti sono elencati per la risoluzione; l'albero è verificato."
+            "value": "Conflictele sunt listate pentru rezolvare; arborele este verificat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konflikty są wymienione w celu rozwiązania; drzewo jest zweryfikowane."
+            "value": "Konflikty sú uvedené na riešenie; strom je overený."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conflicts are listed for resolution; the tree is verified."
+            "value": "Konflikter listas för lösning; trädet verifieras."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конфликты перечислены для разрешения; дерево проверено."
+            "value": "Конфлікти перелічено для вирішення; дерево перевірено."
           }
         }
       }
@@ -1286,79 +1286,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git realiza la fusión con la estrategia que elijas."
+            "value": "Git fa la fusió amb l'estratègia que triïs."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git wykonuje scalanie zgodnie z wybraną strategią."
+            "value": "Git provede sloučení zvolenou strategií."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git udfører sammenfletningen med din valgte strategi."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Το Git εκτελεί τη συγχώνευση με τη στρατηγική που επιλέξατε."
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git suorittaa yhdistämisen valitsemallasi strategialla."
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git מבצע את המיזוג באסטרטגיה שבחרת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git आपकी चुनी हुई रणनीति के साथ मर्ज करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git izvodi spajanje odabranom strategijom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "A Git a választott stratégiával végzi az egyesítést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git melakukan penggabungan dengan strategi pilihan Anda."
+            "value": "Git melakukan gabungan dengan strategi pilihan anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git utfører sammenslåingen med strategien du valgte."
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git esegue l'unione con la strategia scelta."
+            "value": "Git efectuează îmbinarea cu strategia aleasă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git wykonuje scalanie zgodnie z wybraną strategią."
+            "value": "Git vykoná zlúčenie zvolenou stratégiou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git performs the merge with your chosen strategy."
+            "value": "Git utför sammanslagningen med den strategi du valt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git выполнит слияние с выбранной вами стратегией."
+            "value": "Git виконує злиття обраною стратегією."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -1780,49 +1780,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando ramas…"
+            "value": "S'estan carregant les branques…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładuję gałęzie…"
+            "value": "Načítání větví…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Indlæser grene…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Φόρτωση κλάδων…"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Ladataan haaroja…"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "טוען ענפים…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "शाखाएँ लोड हो रही हैं…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Učitavanje grana…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Ágak betöltése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat cabang…"
+            "value": "Memuatkan cawangan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Laster grener…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando filiais…"
+            "value": "A carregar ramos…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento rami..."
+            "value": "Se încarcă ramurile…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładuję gałęzie…"
+            "value": "Načítavajú sa vetvy…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading branches…"
+            "value": "Läser in grenar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка веток…"
+            "value": "Завантаження гілок…"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusionar"
+            "value": "Fusiona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połącz"
+            "value": "Sloučit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Flet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Συγχώνευση"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Yhdistä"
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "מזג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "मर्ज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Spoji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Egyesítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gabungkan"
+            "value": "Gabung"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Slå sammen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclar"
+            "value": "Fundir"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unisci"
+            "value": "Îmbină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połącz"
+            "value": "Zlúčiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge"
+            "value": "Slå samman"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объединить"
+            "value": "Злити"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusionar ramas"
+            "value": "Fusiona branques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połącz oddziały"
+            "value": "Sloučit větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Flet grene"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Συγχώνευση κλάδων"
           }
         },
         "es-419": {
@@ -2476,79 +2476,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Yhdistä haarat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusionner les branches"
+            "value": "Fusionner des branches"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "מזג ענפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "शाखाएँ मर्ज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Spoji grane"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Ágak egyesítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gabungkan cabang"
+            "value": "Gabung cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Slå sammen grener"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclar filiais"
+            "value": "Fundir ramos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unisci rami"
+            "value": "Îmbină ramurile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połącz oddziały"
+            "value": "Zlúčiť vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches"
+            "value": "Slå samman grenar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объединить ветки"
+            "value": "Злити гілки"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusionar ramas desde la barra de herramientas"
+            "value": "Fusiona branques des de la barra d'eines"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scal gałęzie z paska narzędzi"
+            "value": "Sloučit větve z panelu nástrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Flet grene fra værktøjslinjen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Συγχώνευση κλάδων από τη γραμμή εργαλείων"
           }
         },
         "es-419": {
@@ -2708,79 +2708,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Yhdistä haarat työkalupalkista"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusionner les branches depuis la barre d'outils"
+            "value": "Fusionner des branches depuis la barre d'outils"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "מזג ענפים מסרגל הכלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "टूलबार से शाखाएँ मर्ज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Spoji grane s alatne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Ágak egyesítése az eszköztárról"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gabungkan cabang dari toolbar"
+            "value": "Gabung cawangan dari bar alat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Slå sammen grener fra verktøylinjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclar ramificações da barra de ferramentas"
+            "value": "Fundir ramos a partir da barra de ferramentas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unisci i rami dalla barra degli strumenti"
+            "value": "Îmbină ramurile din bara de instrumente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scal gałęzie z paska narzędzi"
+            "value": "Zlúčiť vetvy z panela nástrojov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge branches from the toolbar"
+            "value": "Slå samman grenar från verktygsfältet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объединить ветки с панели инструментов"
+            "value": "Злити гілки з панелі інструментів"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusión pausada con %ld archivos en conflicto"
+            "value": "Fusió pausada amb %ld fitxers en conflicte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scalanie wstrzymane z %ld plikami będącymi w konflikcie"
+            "value": "Sloučení pozastaveno s %ld konfliktními soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Sammenfletning sat på pause med %ld konfliktfil(er)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Η συγχώνευση ανεστάλη με %ld αρχεία σε διένεξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusión pausada con %ld archivos en conflicto"
+            "value": "Fusión en pausa con %ld archivos en conflicto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Yhdistäminen keskeytetty, %ld ristiriitaista tiedostoa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusion en pause avec %ld fichiers en conflit"
+            "value": "Fusion en pause avec %ld fichier(s) en conflit"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "המיזוג הושהה עם %ld קבצים עם קונפליקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "%ld विवादित फ़ाइलों के साथ मर्ज रोका गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Spajanje pauzirano s %ld konfliktnih datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Az egyesítés szünetel, %ld ütköző fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penggabungan dijeda dengan %ld file konflik"
+            "value": "Gabungan dijeda dengan %ld fail bercanggah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Sammenslåing satt på pause med %ld konfliktfiler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclagem pausada com %ld arquivo(s) em conflito"
+            "value": "Fusão em pausa com %ld ficheiros em conflito"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unione sospesa con %ld file in conflitto"
+            "value": "Îmbinare suspendată cu %ld fișiere în conflict"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scalanie wstrzymane z %ld plikami będącymi w konflikcie"
+            "value": "Zlúčenie pozastavené s %ld konfliktnými súbormi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merge paused with %ld conflict file(s)"
+            "value": "Sammanslagning pausad med %ld konfliktfiler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объединение приостановлено с конфликтующими файлами (%ld)"
+            "value": "Злиття призупинено з %ld конфліктними файлами"
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ fusionado en %@"
+            "value": "S'ha fusionat %@ a %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połączono %@ z %@"
+            "value": "%@ sloučeno do %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ flettet ind i %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "Το %@ συγχωνεύτηκε στο %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ fusionado en %@"
+            "value": "Se fusionó %@ en %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ yhdistetty kohteeseen %@"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ מוזג אל %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ को %@ में मर्ज किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ spojen u %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ egyesítve ebbe: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menggabungkan %@ menjadi %@"
+            "value": "%@ digabung ke %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ slått sammen i %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclado %@ em %@"
+            "value": "%@ fundido em %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unito %@ in %@"
+            "value": "%@ îmbinat în %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Połączono %@ z %@"
+            "value": "%@ zlúčené do %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merged %@ into %@"
+            "value": "%@ sammanslagen i %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объединил %@ с %@"
+            "value": "%@ злито в %@"
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las fusiones se pueden abandonar limpiamente si algo va mal."
+            "value": "Les fusions es poden abandonar netament si alguna cosa no quadra."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scalanie można porzucić, jeśli coś wydaje się nie tak."
+            "value": "Sloučení lze čistě opustit, pokud něco nesedí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Sammenfletninger kan forlades rent, hvis noget virker forkert."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Οι συγχωνεύσεις μπορούν να εγκαταλειφθούν καθαρά αν κάτι δεν πάει καλά."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las fusiones se pueden abandonar limpiamente si algo va mal."
+            "value": "Las fusiones se pueden abandonar limpiamente si algo no cuadra."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Yhdistämiset voi perua siististi, jos jokin tuntuu väärältä."
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "ניתן לנטוש מיזוגים בצורה נקייה אם משהו נראה לא נכון."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "अगर कुछ गलत लगे तो मर्ज को साफ़ तरीके से छोड़ा जा सकता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Spajanja se mogu čisto napustiti ako nešto djeluje pogrešno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Az egyesítések tisztán elhagyhatók, ha valami hibásnak tűnik."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penggabungan dapat ditinggalkan begitu saja jika ada yang tidak beres."
+            "value": "Gabungan boleh ditinggalkan dengan bersih jika ada yang tidak kena."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Sammenslåinger kan forlates rent hvis noe virker galt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As mesclagens podem ser abandonadas de forma limpa se algo parecer errado."
+            "value": "As fusões podem ser abandonadas de forma limpa se algo estiver errado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le unioni possono essere abbandonate in modo netto se qualcosa sembra sbagliato."
+            "value": "Îmbinările pot fi abandonate curat dacă ceva pare nelalocul lui."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scalanie można porzucić, jeśli coś wydaje się nie tak."
+            "value": "Zlúčenia možno čisto opustiť, ak je niečo nesprávne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges can be abandoned cleanly if something feels wrong."
+            "value": "Sammanslagningar kan överges rent om något verkar fel."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если что-то кажется неправильным, от слияний можно отказаться."
+            "value": "Злиття можна чисто скасувати, якщо щось не так."
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fusiones que entienden tus ramas."
+            "value": "Fusions que entenen les teves branques."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fuzje, które rozumieją Twoje gałęzie."
+            "value": "Sloučení, která rozumí vašim větvím."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Sammenfletninger, der forstår dine grene."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Συγχωνεύσεις που κατανοούν τους κλάδους σας."
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Yhdistämiset, jotka ymmärtävät haarasi."
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "מיזוגים שמבינים את הענפים שלך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "मर्ज जो आपकी शाखाओं को समझते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Spajanja koja razumiju tvoje grane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Egyesítések, amelyek értik az ágait."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gabungkan yang memahami cabang Anda."
+            "value": "Gabungan yang memahami cawangan anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Sammenslåinger som forstår grenene dine."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesclagem que entende suas ramificações."
+            "value": "Fusões que compreendem os teus ramos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unioni che comprendono i tuoi rami."
+            "value": "Îmbinări care îți înțeleg ramurile."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fuzje, które rozumieją Twoje gałęzie."
+            "value": "Zlúčenia, ktoré rozumejú vašim vetvám."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merges that understand your branches."
+            "value": "Sammanslagningar som förstår dina grenar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Слияния, которые понимают ваши ветки."
+            "value": "Злиття, які розуміють ваші гілки."
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los conflictos potenciales se señalan antes de confirmar la fusión."
+            "value": "Els possibles conflictes es marquen abans que confirmis la fusió."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potencjalne konflikty są oznaczane przed zatwierdzeniem połączenia."
+            "value": "Možné konflikty jsou označeny, než potvrdíte sloučení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Mulige konflikter markeres, før du bekræfter fletningen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Πιθανές διενέξεις επισημαίνονται πριν επιβεβαιώσετε τη συγχώνευση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los conflictos potenciales se señalan antes de confirmar la fusión."
+            "value": "Los posibles conflictos se señalan antes de confirmar la fusión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Mahdolliset ristiriidat merkitään ennen yhdistämisen vahvistamista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les conflits potentiels sont signalés avant de lancer la fusion."
+            "value": "Les conflits potentiels sont signalés avant de confirmer la fusion."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "קונפליקטים אפשריים מסומנים לפני שתאשר את המיזוג."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "संभावित विवाद मर्ज की पुष्टि करने से पहले चिह्नित किए जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Mogući konflikti označavaju se prije nego potvrdiš spajanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "A lehetséges ütközések jelölésre kerülnek, mielőtt megerősíti az egyesítést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potensi konflik ditandai sebelum Anda berkomitmen pada penggabungan."
+            "value": "Konflik berpotensi ditanda sebelum anda mengesahkan gabungan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Mulige konflikter flagges før du bekrefter sammenslåingen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os possíveis conflitos são sinalizados antes de você se comprometer com a mesclagem."
+            "value": "Os potenciais conflitos são assinalados antes de confirmares a fusão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I potenziali conflitti vengono contrassegnati prima di impegnarsi nell'unione."
+            "value": "Posibilele conflicte sunt marcate înainte să confirmi îmbinarea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potencjalne konflikty są oznaczane przed zatwierdzeniem połączenia."
+            "value": "Možné konflikty sú označené pred potvrdením zlúčenia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential conflicts are flagged before you commit to the merge."
+            "value": "Potentiella konflikter flaggas innan du bekräftar sammanslagningen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Потенциальные конфликты отмечаются до того, как вы примете решение о слиянии."
+            "value": "Потенційні конфлікти позначаються до підтвердження злиття."
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolver y verificar"
+            "value": "Resol i verifica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż i zweryfikuj"
+            "value": "Vyřešit a ověřit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Løs og bekræft"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Επίλυση και επαλήθευση"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Ratkaise ja vahvista"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "פתור ואמת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "सुलझाएँ और सत्यापित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Riješi i provjeri"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Feloldás és ellenőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selesaikan & verifikasi"
+            "value": "Selesaikan & sahkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Løs og bekreft"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risolvi e verifica"
+            "value": "Rezolvă și verifică"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż i zweryfikuj"
+            "value": "Vyriešiť a overiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve & verify"
+            "value": "Lös och verifiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Решить и проверить"
+            "value": "Вирішити й перевірити"
           }
         }
       }
@@ -4308,19 +4308,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odwracalne"
+            "value": "Vratné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Kan fortrydes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Αντιστρέψιμο"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Palautettavissa"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "הפיך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "प्रतिवर्ती"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Povratno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Visszafordítható"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversibel"
+            "value": "Boleh diterbalikkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Reversibelt"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversibile"
+            "value": "Reversibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odwracalne"
+            "value": "Vratné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reversible"
+            "value": "Återställningsbart"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Двусторонний"
+            "value": "Оборотний"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seguro"
+            "value": "Segur"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezpieczny"
+            "value": "Bezpečné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Sikkert"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Ασφαλές"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Turvallinen"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "בטוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "सुरक्षित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Sigurno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Biztonságos"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aman"
+            "value": "Selamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Trygt"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sicuro"
+            "value": "Sigur"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezpieczny"
+            "value": "Bezpečné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Safe"
+            "value": "Säkert"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сейф"
+            "value": "Безпечно"
           }
         }
       }
@@ -4766,67 +4766,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona el origen"
+            "value": "Selecciona l'origen"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło"
+            "value": "Vybrat zdroj"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Vælg kilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Επιλογή πηγής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona el origen"
+            "value": "Seleccionar origen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Valitse lähde"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez la source"
+            "value": "Sélectionner la source"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "בחר מקור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "स्रोत चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Odaberi izvor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Forrás kijelölése"
           }
         },
         "ms": {
@@ -4838,37 +4838,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Velg kilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione a fonte"
+            "value": "Selecionar origem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona la fonte"
+            "value": "Selectează sursa"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło"
+            "value": "Vybrať zdroj"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select source"
+            "value": "Välj källa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите источник"
+            "value": "Вибрати джерело"
           }
         }
       }
@@ -4998,67 +4998,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona el destino"
+            "value": "Selecciona la destinació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz cel"
+            "value": "Vybrat cíl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Vælg mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Επιλογή προορισμού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona el destino"
+            "value": "Seleccionar destino"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Valitse kohde"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez la cible"
+            "value": "Sélectionner la cible"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "בחר יעד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "लक्ष्य चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Odaberi cilj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Cél kijelölése"
           }
         },
         "ms": {
@@ -5070,37 +5070,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Velg mål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione o alvo"
+            "value": "Selecionar destino"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona destinazione"
+            "value": "Selectează ținta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz cel"
+            "value": "Vybrať cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select target"
+            "value": "Välj mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите цель"
+            "value": "Вибрати ціль"
           }
         }
       }
@@ -5236,19 +5236,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło"
+            "value": "Zdroj"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Kilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Πηγή"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Lähde"
           }
         },
         "fr-CA": {
@@ -5272,25 +5272,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "מקור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "स्रोत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Izvor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Forrás"
           }
         },
         "ms": {
@@ -5302,37 +5302,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Kilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonte"
+            "value": "Origem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonte"
+            "value": "Sursă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło"
+            "value": "Zdroj"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Source"
+            "value": "Källa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Источник"
+            "value": "Джерело"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Intercambiar ramas"
+            "value": "Intercanvia les branques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamień gałęzie"
+            "value": "Prohodit větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Ombyt grene"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Εναλλαγή κλάδων"
           }
         },
         "es-419": {
@@ -5492,79 +5492,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Vaihda haarat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inverser les branches"
+            "value": "Échanger les branches"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "החלף ענפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "शाखाएँ बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Zamijeni grane"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Ágak felcserélése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tukar cabang"
+            "value": "Tukar cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Bytt grener"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trocar filiais"
+            "value": "Trocar ramos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scambia rami"
+            "value": "Schimbă ramurile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamień gałęzie"
+            "value": "Prehodiť vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swap branches"
+            "value": "Byt plats på grenar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поменять местами ветки"
+            "value": "Поміняти гілки"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destino"
+            "value": "Destinació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel"
+            "value": "Cíl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Προορισμός"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Kohde"
           }
         },
         "fr-CA": {
@@ -5736,25 +5736,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "יעד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "लक्ष्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Cilj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Cél"
           }
         },
         "ms": {
@@ -5766,37 +5766,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Mål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alvo"
+            "value": "Destino"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obiettivo"
+            "value": "Țintă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel"
+            "value": "Cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target"
+            "value": "Mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цель"
+            "value": "Ціль"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se calcula la divergencia entre ramas."
+            "value": "Es calcula la divergència entre branques."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obliczana jest rozbieżność między gałęziami."
+            "value": "Počítá se odchylka mezi větvemi."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Afvigelsen mellem grene beregnes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Υπολογίζεται η απόκλιση μεταξύ κλάδων."
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Haarojen välinen ero lasketaan."
           }
         },
         "fr-CA": {
@@ -5968,37 +5968,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "הפער בין הענפים מחושב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "शाखाओं के बीच अंतर की गणना की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Izračunava se razilaženje između grana."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Kiszámítódik az ágak közötti eltérés."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbedaan antar cabang dihitung."
+            "value": "Percanggahan antara cawangan dikira."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Avviket mellom grener beregnes."
           }
         },
         "pt-PT": {
@@ -6010,25 +6010,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Viene calcolata la divergenza tra i rami."
+            "value": "Divergența dintre ramuri este calculată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obliczana jest rozbieżność między gałęziami."
+            "value": "Vypočíta sa odchýlka medzi vetvami."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The divergence between branches is computed."
+            "value": "Divergensen mellan grenar beräknas."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Расхождение между ветвями вычисляется."
+            "value": "Обчислюється розбіжність між гілками."
           }
         }
       }
@@ -6158,109 +6158,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entiende dónde y por qué divergieron tus ramas."
+            "value": "Entén on es van divergir les teves branques i per què."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozumie, gdzie rozeszły się twoje gałęzie i dlaczego."
+            "value": "Rozumí tomu, kde se vaše větve rozešly a proč."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Forstår, hvor dine grene forgrenede sig, og hvorfor."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Κατανοεί πού αποκλίθηκαν οι κλάδοι σας και γιατί."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entiende dónde y por qué divergieron tus ramas."
+            "value": "Entiende dónde divergieron tus ramas y por qué."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Ymmärtää, missä haarasi erosivat ja miksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprend où et pourquoi vos branches ont divergé."
+            "value": "Comprend où vos branches ont divergé et pourquoi."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "מבין היכן הענפים שלך התפצלו ולמה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "समझता है कि आपकी शाखाएँ कहाँ और क्यों अलग हुईं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Razumije gdje su se tvoje grane razišle i zašto."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Megérti, hol váltak el az ágai, és miért."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memahami di mana cabang Anda berbeda dan mengapa."
+            "value": "Memahami di mana cawangan anda berpecah dan mengapa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Forstår hvor grenene dine forgrenet seg, og hvorfor."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compreende onde suas filiais divergiram e por quê."
+            "value": "Compreende onde os teus ramos divergiram e porquê."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capisce dove i tuoi rami si sono divergenti e perché."
+            "value": "Înțelege unde s-au separat ramurile tale și de ce."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozumie, gdzie rozeszły się twoje gałęzie i dlaczego."
+            "value": "Rozumie, kde sa vaše vetvy rozišli a prečo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Understands where your branches diverged and why."
+            "value": "Förstår var dina grenar förgrenades och varför."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Понимает, где ваши ветки разошлись и почему."
+            "value": "Розуміє, де розійшлися ваші гілки й чому."
           }
         }
       }
@@ -6390,109 +6390,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para fusionar"
+            "value": "clic per fusionar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby połączyć"
+            "value": "klikněte pro sloučení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "klik for at flette"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "κλικ για συγχώνευση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "haz clic para fusionar"
+            "value": "clic para fusionar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "napsauta yhdistääksesi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "cliquer pour fusionner"
+            "value": "cliquez pour fusionner"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "לחץ למיזוג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "मर्ज के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "klikni za spajanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "kattintson az egyesítéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "klik untuk menggabungkan"
+            "value": "klik untuk gabung"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "klikk for å slå sammen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "clique para mesclar"
+            "value": "clicar para fundir"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "fare clic per unire"
+            "value": "clic pentru a îmbina"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "kliknij, aby połączyć"
+            "value": "kliknite na zlúčenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "click to merge"
+            "value": "klicka för att slå samman"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нажмите, чтобы объединить"
+            "value": "клацніть, щоб злити"
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "riesgo de conflicto"
+            "value": "risc de conflicte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "ryzyko konfliktu"
+            "value": "riziko konfliktu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "konfliktrisiko"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "κίνδυνος διένεξης"
           }
         },
         "es-419": {
@@ -6652,7 +6652,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "ristiriitayrisk"
           }
         },
         "fr-CA": {
@@ -6664,25 +6664,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "סיכון קונפליקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "विवाद जोखिम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "rizik konflikta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "ütközésveszély"
           }
         },
         "ms": {
@@ -6694,7 +6694,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "konfliktnisiko"
           }
         },
         "pt-PT": {
@@ -6706,25 +6706,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "rischio di conflitto"
+            "value": "risc de conflict"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ryzyko konfliktu"
+            "value": "riziko konfliktu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "conflict risk"
+            "value": "konfliktrisk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "конфликтный риск"
+            "value": "ризик конфлікту"
           }
         }
       }
@@ -6854,67 +6854,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "dans"
+            "value": "a"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "w"
+            "value": "do"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "til"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "σε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "dans"
+            "value": "en"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "kohteeseen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "vers"
+            "value": "dans"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "אל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "u"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "ba"
           }
         },
         "ms": {
@@ -6926,7 +6926,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "til"
           }
         },
         "pt-PT": {
@@ -6938,25 +6938,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "in"
+            "value": "în"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "w"
+            "value": "do"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "into"
+            "value": "i"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "в"
+            "value": "у"
           }
         }
       }

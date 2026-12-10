@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espacio de trabajo"
+            "value": "Espai de treball"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar roboczy"
+            "value": "Pracovní prostor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Arbejdsområde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Χώρος εργασίας"
           }
         },
         "es-419": {
@@ -157,7 +157,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Työtila"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "סביבת עבודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "वर्कस्पेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Radni prostor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Munkaterület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruang kerja"
+            "value": "Ruang Kerja"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Arbeidsområde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espaço de trabalho"
+            "value": "Área de trabalho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spazio di lavoro"
+            "value": "Spațiu de lucru"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar roboczy"
+            "value": "Pracovný priestor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Workspace"
+            "value": "Arbetsyta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочая область"
+            "value": "Робочий простір"
           }
         }
       }

@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir repositorio remoto"
+            "value": "Afegeix un repositori remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium"
+            "value": "Přidat vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Tilføj fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Προσθήκη απομακρυσμένου αποθετηρίου"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Lisää etätietovarasto"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "הוסף מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "रिमोट रिपॉज़िटरी जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Dodaj udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Távoli tárhely hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Repositori Jarak Jauh"
+            "value": "Tambah Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Legg til eksternt lager"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi archivio remoto"
+            "value": "Adaugă depozit la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium"
+            "value": "Pridať vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Remote Repository"
+            "value": "Lägg till fjärrlagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить удаленный репозиторий"
+            "value": "Додати віддалене сховище"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir una nueva URL de repositorio remoto"
+            "value": "Afegeix l'URL d'un nou repositori remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nowy adres URL zdalnego repozytorium"
+            "value": "Přidat URL nového vzdáleného úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Tilføj URL til et nyt fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Προσθήκη URL νέου απομακρυσμένου αποθετηρίου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir una nueva URL de repositorio remoto"
+            "value": "Añadir la URL de un nuevo repositorio remoto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Lisää uuden etätietovaraston URL"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajouter une nouvelle URL de dépôt distant"
+            "value": "Ajouter l'URL d'un nouveau dépôt distant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "הוסף כתובת URL של מאגר מרוחק חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "नई रिमोट रिपॉज़िटरी URL जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Dodaj URL novog udaljenog spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Új távoli tárhely URL-jének hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan URL repositori jarak jauh baru"
+            "value": "Tambah URL repositori jauh baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Legg til URL for et nytt eksternt lager"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione um novo URL de repositório remoto"
+            "value": "Adicionar o URL de um novo repositório remoto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi un nuovo URL del repository remoto"
+            "value": "Adaugă URL-ul unui depozit la distanță nou"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nowy adres URL zdalnego repozytorium"
+            "value": "Pridať URL nového vzdialeného úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a new remote repository URL"
+            "value": "Lägg till URL för en ny fjärrlagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавьте новый URL-адрес удаленного репозитория"
+            "value": "Додати URL нового віддаленого сховища"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade un repositorio remoto para habilitar las operaciones de push y pull"
+            "value": "Afegeix un repositori remot per habilitar operacions de push i pull"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium, aby umożliwić operacje wypychania i ściągania"
+            "value": "Přidejte vzdálené úložiště, abyste povolili operace push a pull"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Tilføj et fjernlager for at aktivere push- og pull-handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Προσθέστε ένα απομακρυσμένο αποθετήριο για να ενεργοποιήσετε λειτουργίες push και pull"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade un repositorio remoto para habilitar las operaciones de push y pull"
+            "value": "Añade un repositorio remoto para habilitar operaciones de push y pull"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Lisää etätietovarasto ottaaksesi push- ja pull-toiminnot käyttöön"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "הוסף מאגר מרוחק כדי לאפשר פעולות push ו-pull"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "push और pull संचालन सक्षम करने के लिए रिमोट रिपॉज़िटरी जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Dodaj udaljeno spremište za omogućavanje push i pull radnji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Adjon hozzá egy távoli tárhelyet a push és pull műveletek engedélyezéséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan repositori jarak jauh untuk mengaktifkan operasi dorong dan tarik"
+            "value": "Tambah repositori jauh untuk mendayakan operasi push dan pull"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Legg til et eksternt lager for å aktivere push- og pull-operasjoner"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione um repositório remoto para permitir operações push e pull"
+            "value": "Adiciona um repositório remoto para ativar operações de push e pull"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi un repository remoto per abilitare le operazioni push e pull"
+            "value": "Adaugă un depozit la distanță pentru a activa operațiunile push și pull"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj zdalne repozytorium, aby umożliwić operacje wypychania i ściągania"
+            "value": "Pridajte vzdialené úložisko na povolenie operácií push a pull"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add a remote repository to enable push and pull operations"
+            "value": "Lägg till en fjärrlagringsplats för att aktivera push- och pull-åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавьте удаленный репозиторий, чтобы включить операции push и pull."
+            "value": "Додайте віддалене сховище, щоб увімкнути операції push і pull"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios surten efecto sin reiniciar GitOK."
+            "value": "Els canvis tenen efecte sense reiniciar GitOK."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany zaczynają obowiązywać bez ponownego uruchamiania GitOK."
+            "value": "Změny se projeví bez restartu GitOK."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Ændringer træder i kraft uden at genstarte GitOK."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Οι αλλαγές τίθενται σε ισχύ χωρίς επανεκκίνηση του GitOK."
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Muutokset tulevat voimaan ilman GitOKin uudelleenkäynnistystä."
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "השינויים נכנסים לתוקף ללא הפעלה מחדש של GitOK."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "GitOK को पुनः आरंभ किए बिना परिवर्तन प्रभावी होते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Promjene vrijede bez ponovnog pokretanja GitOK-a."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "A módosítások a GitOK újraindítása nélkül életbe lépnek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan akan berlaku tanpa memulai ulang GitOK."
+            "value": "Perubahan berkuat kuasa tanpa memulakan semula GitOK."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Endringer trer i kraft uten å starte GitOK på nytt."
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche diventano effettive senza riavviare GitOK."
+            "value": "Modificările intră în vigoare fără a reporni GitOK."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany zaczynają obowiązywać bez ponownego uruchamiania GitOK."
+            "value": "Zmeny sa prejavia bez reštartu GitOK."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes take effect without restarting GitOK."
+            "value": "Ändringar träder i kraft utan att starta om GitOK."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения вступают в силу без перезапуска GitOK."
+            "value": "Зміни набувають чинності без перезапуску GitOK."
           }
         }
       }
@@ -1518,79 +1518,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernekompetencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Funciones principales"
+            "value": "Capacidades principales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnalités clés"
+            "value": "Capacités essentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjerneegenskaper"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyecto actual"
+            "value": "Projecte actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny projekt"
+            "value": "Aktuální projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Aktuelt projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Τρέχον έργο"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Nykyinen projekti"
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "פרויקט נוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "वर्तमान प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Trenutačni projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Jelenlegi projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek Saat Ini"
+            "value": "Projek Semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Gjeldende prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projeto Atual"
+            "value": "Projeto atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto attuale"
+            "value": "Proiectul actual"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny projekt"
+            "value": "Aktuálny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Aktuellt projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий проект"
+            "value": "Поточний проєкт"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Personaliza el comportamiento del repositorio abierto actualmente."
+            "value": "Personalitza el comportament del repositori obert ara."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj zachowanie aktualnie otwartego repozytorium."
+            "value": "Přizpůsobte chování aktuálně otevřeného úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Tilpas adfærden for det aktuelt åbne lager."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Προσαρμόστε τη συμπεριφορά για το τρέχον ανοιχτό αποθετήριο."
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Mukauta parhaillaan avoinna olevan tietovaraston toimintaa."
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "התאם את ההתנהגות של המאגר הפתוח כעת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "वर्तमान में खुली रिपॉज़िटरी का व्यवहार अनुकूलित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Prilagodi ponašanje za trenutačno otvoreno spremište."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "A jelenleg megnyitott tárhely viselkedésének testreszabása."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesuaikan perilaku untuk repositori yang sedang terbuka."
+            "value": "Sesuaikan tingkah laku repositori yang sedang dibuka."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Tilpass oppførselen for det gjeldende åpne lageret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Personalize o comportamento do repositório atualmente aberto."
+            "value": "Personaliza o comportamento do repositório atualmente aberto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Personalizza il comportamento per il repository attualmente aperto."
+            "value": "Personalizează comportamentul depozitului deschis acum."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj zachowanie aktualnie otwartego repozytorium."
+            "value": "Prispôsobte správanie aktuálne otvoreného úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Customize behavior for the currently open repository."
+            "value": "Anpassa beteendet för den lagringsplats som är öppen nu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте поведение открытого в данный момент репозитория."
+            "value": "Налаштуйте поведінку поточного відкритого сховища."
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar valores"
+            "value": "Edita els valors"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj wartości"
+            "value": "Upravit hodnoty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Rediger værdier"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Επεξεργασία τιμών"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Muokkaa arvoja"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "ערוך ערכים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "मान संपादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Uredi vrijednosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Értékek szerkesztése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunting nilai"
+            "value": "Edit nilai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Rediger verdier"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica valori"
+            "value": "Editează valorile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj wartości"
+            "value": "Upraviť hodnoty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit values"
+            "value": "Redigera värden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактировать значения"
+            "value": "Редагувати значення"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios se aplican al archivo de configuración local del repositorio."
+            "value": "Les edicions s'apliquen al fitxer de configuració local del repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany dotyczą lokalnego pliku konfiguracyjnego repozytorium."
+            "value": "Úpravy se aplikují na místní konfigurační soubor úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Redigeringer anvendes på lagerets lokale konfigurationsfil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Οι αλλαγές εφαρμόζονται στο τοπικό αρχείο ρυθμίσεων του αποθετηρίου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios se aplican al archivo de configuración local del repositorio."
+            "value": "Las ediciones se aplican al archivo de configuración local del repositorio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Muokkaukset kohdistuvat tietovaraston paikalliseen asetustiedostoon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les modifications s'appliquent au fichier de config local du dépôt."
+            "value": "Les modifications s'appliquent au fichier de configuration local du dépôt."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "העריכות חלות על קובץ התצורה המקומי של המאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "संपादन रिपॉज़िटरी की स्थानीय कॉन्फ़िग फ़ाइल पर लागू होते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Uređivanja se primjenjuju na lokalnu konfiguracijsku datoteku spremišta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "A szerkesztések a tárhely helyi konfigurációs fájljára vonatkoznak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengeditan berlaku untuk file konfigurasi lokal repositori."
+            "value": "Suntingan digunakan pada fail konfigurasi setempat repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Redigeringer brukes på lagerets lokale konfigurasjonsfil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As edições se aplicam ao arquivo de configuração local do repositório."
+            "value": "As edições aplicam-se ao ficheiro de configuração local do repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche si applicano al file di configurazione locale del repository."
+            "value": "Modificările se aplică fișierului de configurare local al depozitului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany dotyczą lokalnego pliku konfiguracyjnego repozytorium."
+            "value": "Úpravy sa aplikujú na miestny konfiguračný súbor úložiska."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edits apply to the repository's local config file."
+            "value": "Redigeringar tillämpas på lagringsplatsens lokala konfigurationsfil."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения применяются к локальному файлу конфигурации репозитория."
+            "value": "Зміни застосовуються до локального файлу конфігурації сховища."
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al añadir el repositorio remoto: %@"
+            "value": "No s'ha pogut afegir el repositori remot: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się dodać zdalnego repozytorium: %@"
+            "value": "Nepodařilo se přidat vzdálené úložiště: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Kunne ikke tilføje fjernlager: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Αποτυχία προσθήκης απομακρυσμένου αποθετηρίου: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al añadir el repositorio remoto: %@"
+            "value": "No se pudo añadir el repositorio remoto: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Etätietovaraston lisääminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'ajout du dépôt distant : %@"
+            "value": "Impossible d'ajouter le dépôt distant : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "הוספת המאגר המרוחק נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "रिमोट रिपॉज़िटरी जोड़ने में विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Nije uspjelo dodavanje udaljenog spremišta: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Nem sikerült hozzáadni a távoli tárhelyet: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal menambahkan repositori jarak jauh: %@"
+            "value": "Gagal menambah repositori jauh: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Kunne ikke legge til eksternt lager: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao adicionar repositório remoto: %@"
+            "value": "Falha ao adicionar o repositório remoto: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aggiungere il repository remoto: %@"
+            "value": "Adăugarea depozitului la distanță a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się dodać zdalnego repozytorium: %@"
+            "value": "Nepodarilo sa pridať vzdialené úložisko: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to add remote repository: %@"
+            "value": "Det gick inte att lägga till fjärrlagringsplatsen: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось добавить удаленный репозиторий: %@."
+            "value": "Не вдалося додати віддалене сховище: %@"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar el repositorio remoto: %@"
+            "value": "No s'ha pogut eliminar el repositori remot: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się usunąć zdalnego repozytorium: %@"
+            "value": "Nepodařilo se smazat vzdálené úložiště: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Kunne ikke slette fjernlager: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Αποτυχία διαγραφής απομακρυσμένου αποθετηρίου: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al eliminar el repositorio remoto: %@"
+            "value": "No se pudo eliminar el repositorio remoto: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Etätietovaraston poisto epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la suppression du dépôt distant : %@"
+            "value": "Impossible de supprimer le dépôt distant : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "מחיקת המאגר המרוחק נכשלה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "रिमोट रिपॉज़िटरी हटाने में विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Nije uspjelo brisanje udaljenog spremišta: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Nem sikerült törölni a távoli tárhelyet: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal menghapus repositori jarak jauh: %@"
+            "value": "Gagal memadam repositori jauh: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Kunne ikke slette eksternt lager: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao excluir repositório remoto: %@"
+            "value": "Falha ao eliminar o repositório remoto: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile eliminare il repository remoto: %@"
+            "value": "Ștergerea depozitului la distanță a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się usunąć zdalnego repozytorium: %@"
+            "value": "Nepodarilo sa zmazať vzdialené úložisko: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to delete remote repository: %@"
+            "value": "Det gick inte att radera fjärrlagringsplatsen: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось удалить удаленный репозиторий: %@."
+            "value": "Не вдалося видалити віддалене сховище: %@"
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajusta con precisión cómo trata GitOK cada repositorio."
+            "value": "Ajusta com GitOK tracta cada repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj sposób, w jaki GitOK traktuje każde repozytorium."
+            "value": "Dolaďte, jak GitOK zachází s každým úložištěm."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Finjustér, hvordan GitOK håndterer hvert lager."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Ρυθμίστε με ακρίβεια πώς το GitOK χειρίζεται κάθε αποθετήριο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajusta con precisión cómo trata GitOK cada repositorio."
+            "value": "Ajusta cómo GitOK trata cada repositorio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Hienosäädä, miten GitOK kohtelee kutakin tietovarastoa."
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "כוונן כיצד GitOK מתייחס לכל מאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "समायोजित करें कि GitOK प्रत्येक रिपॉज़िटरी को कैसे संभालता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Fino podesi kako GitOK postupa sa svakim spremištem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Finomhangolja, hogyan kezeli a GitOK az egyes tárhelyeket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sempurnakan cara GitOK memperlakukan setiap repositori."
+            "value": "Haluskan cara GitOK mengendalikan setiap repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Finjuster hvordan GitOK behandler hvert lager."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajuste como o GitOK trata cada repositório."
+            "value": "Ajusta a forma como o GitOK trata cada repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottimizza il modo in cui GitOK tratta ciascun repository."
+            "value": "Reglează fin modul în care GitOK tratează fiecare depozit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj sposób, w jaki GitOK traktuje każde repozytorium."
+            "value": "Dolaďte, ako GitOK zaobchádza s každým úložiskom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fine-tune how GitOK treats each repository."
+            "value": "Finjustera hur GitOK hanterar varje lagringsplats."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте то, как GitOK обрабатывает каждый репозиторий."
+            "value": "Налаштуйте, як GitOK поводиться з кожним сховищем."
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -3404,49 +3404,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fonctionnement"
+            "value": "Comment ça marche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako radi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicación instantánea"
+            "value": "Aplicació instantània"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Natychmiastowe zastosowanie"
+            "value": "Okamžité použití"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Øjeblikkelig anvendelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Άμεση εφαρμογή"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Välitön käyttöönotto"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "החלה מיידית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "तत्काल लागू"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Trenutačna primjena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Azonnali alkalmazás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lamaran Instan"
+            "value": "Aplikasi Serta-merta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Umiddelbar bruk"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicazione istantanea"
+            "value": "Aplicare instantanee"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Natychmiastowe zastosowanie"
+            "value": "Okamžité použitie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instant Apply"
+            "value": "Omedelbar tillämpning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мгновенная подача заявки"
+            "value": "Миттєве застосування"
           }
         }
       }
@@ -3838,79 +3838,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Config de Git local"
+            "value": "Configuració local de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lokalna konfiguracja Gita"
+            "value": "Místní konfigurace Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Lokal Git-konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Τοπική ρύθμιση Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Config de Git local"
+            "value": "Configuración local de Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Paikallinen Git-asetus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Config Git locale"
+            "value": "Configuration Git locale"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "תצורת Git מקומית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "स्थानीय Git कॉन्फ़िग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Lokalna Git konfiguracija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Helyi Git-konfiguráció"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasi Git Lokal"
+            "value": "Konfigurasi Git Setempat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Lokal Git-konfigurasjon"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurazione Git locale"
+            "value": "Configurație Git locală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lokalna konfiguracja Gita"
+            "value": "Miestna konfigurácia Gitu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Git Config"
+            "value": "Lokal Git-konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Локальная конфигурация Git"
+            "value": "Локальна конфігурація Git"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta local"
+            "value": "Camí local"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka lokalna"
+            "value": "Místní cesta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Lokal sti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Τοπική διαδρομή"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Paikallinen polku"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "נתיב מקומי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "स्थानीय पथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Lokalna putanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Helyi útvonal"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur Lokal"
+            "value": "Laluan Setempat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Lokal sti"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso locale"
+            "value": "Cale locală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka lokalna"
+            "value": "Miestna cesta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local Path"
+            "value": "Lokal sökväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Локальный путь"
+            "value": "Локальний шлях"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración local"
+            "value": "Configuració local"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja lokalna"
+            "value": "Místní konfigurace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Lokal konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Τοπική ρύθμιση"
           }
         },
         "es-419": {
@@ -4332,49 +4332,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Paikallinen asetus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Config locale"
+            "value": "Configuration locale"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "תצורה מקומית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "स्थानीय कॉन्फ़िग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Lokalna konfiguracija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Helyi konfiguráció"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasi lokal"
+            "value": "Konfigurasi setempat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Lokal konfigurasjon"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurazione locale"
+            "value": "Configurație locală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja lokalna"
+            "value": "Miestna konfigurácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Local config"
+            "value": "Lokal konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Локальная конфигурация"
+            "value": "Локальна конфігурація"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay repositorio remoto configurado"
+            "value": "No hi ha cap repositori remot configurat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano zdalnego repozytorium"
+            "value": "Není nakonfigurováno žádné vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Intet fjernlager konfigureret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Δεν έχει διαμορφωθεί απομακρυσμένο αποθετήριο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay repositorio remoto configurado"
+            "value": "No hay ningún repositorio remoto configurado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Etätietovarastoa ei ole määritetty"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "לא הוגדר מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "कोई रिमोट रिपॉज़िटरी कॉन्फ़िगर नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Nije konfigurirano udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Nincs beállítva távoli tárhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Repositori Jarak Jauh yang Dikonfigurasi"
+            "value": "Tiada Repositori Jauh Dikonfigurasikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Ingen eksternt lager konfigurert"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun repository remoto configurato"
+            "value": "Niciun depozit la distanță configurat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie skonfigurowano zdalnego repozytorium"
+            "value": "Nie je nakonfigurované žiadne vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Remote Repository Configured"
+            "value": "Ingen fjärrlagringsplats konfigurerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный репозиторий не настроен"
+            "value": "Віддалене сховище не налаштовано"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ajustes"
+            "value": "Obre la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz ustawienia"
+            "value": "Otevřít nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Åbn indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Άνοιγμα ρυθμίσεων"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Avaa asetukset"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "פתח הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "सेटिंग्स खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Otvori postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Beállítások megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka pengaturan"
+            "value": "Buka tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Åpne innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir configurações"
+            "value": "Abrir definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri le impostazioni"
+            "value": "Deschide setările"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz ustawienia"
+            "value": "Otvoriť nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open settings"
+            "value": "Öppna inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть настройки"
+            "value": "Відкрити налаштування"
           }
         }
       }
@@ -4998,37 +4998,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opciones por repositorio"
+            "value": "Opcions per repo"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcje na repo"
+            "value": "Možnosti podle repa"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Indstillinger pr. repo"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Επιλογές ανά αποθετήριο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opciones por repositorio"
+            "value": "Opciones por repo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Repo-kohtaiset asetukset"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "אפשרויות לפי repo"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "प्रति-repo विकल्प"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Mogućnosti po repozitoriju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Repo-nkénti beállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opsi Per-Repo"
+            "value": "Pilihan Setiap Repo"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Alternativer per repo"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opções por repositório"
+            "value": "Opções por repo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opzioni per repository"
+            "value": "Opțiuni pe repo"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcje na repo"
+            "value": "Možnosti podľa repozitára"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-Repo Options"
+            "value": "Alternativ per repo"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Опции для каждого репо"
+            "value": "Параметри для кожного репо"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Por proyecto"
+            "value": "Per projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na projekt"
+            "value": "Podle projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Pr. projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Ανά έργο"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Projektikohtainen"
           }
         },
         "fr-CA": {
@@ -5272,37 +5272,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "לפי פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "प्रति-प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Po projektu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Projektenként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per proyek"
+            "value": "Setiap projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Per prosjekt"
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per progetto"
+            "value": "Pe proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na projekt"
+            "value": "Podľa projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per-project"
+            "value": "Per projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для каждого проекта"
+            "value": "За проєктом"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistir"
+            "value": "Persisteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Bevar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Διατήρηση"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Säilytä"
           }
         },
         "fr-CA": {
@@ -5504,37 +5504,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "बनाए रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Zadrži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Megőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bertahan"
+            "value": "Kekalkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behold"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistere"
+            "value": "Păstrează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utrzymuj się"
+            "value": "Zachovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persist"
+            "value": "Behåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "упорствовать"
+            "value": "Зберегти"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistente"
+            "value": "Persistent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trwałe"
+            "value": "Trvalý"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Vedvarende"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Επίμονο"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Pysyvä"
           }
         },
         "fr-CA": {
@@ -5736,37 +5736,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "מתמשך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "स्थायी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Trajan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Tartós"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gigih"
+            "value": "Kekal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Vedvarende"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistente"
+            "value": "Persistent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trwałe"
+            "value": "Trvalý"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Persistent"
+            "value": "Bestående"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стойкий"
+            "value": "Постійний"
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona primero un proyecto"
+            "value": "Selecciona primer un projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najpierw wybierz projekt"
+            "value": "Nejprve vyberte projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Vælg et projekt først"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Επιλέξτε πρώτα ένα έργο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona primero un proyecto"
+            "value": "Selecciona un proyecto primero"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Valitse ensin projekti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez d'abord un projet"
+            "value": "Veuillez d'abord sélectionner un projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "יש לבחור פרויקט תחילה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "कृपया पहले एक प्रोजेक्ट चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Najprije odaberi projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Először válasszon projektet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Silakan Pilih Proyek Terlebih Dahulu"
+            "value": "Sila Pilih Projek Dahulu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Velg et prosjekt først"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um projeto primeiro"
+            "value": "Seleciona primeiro um projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona prima un progetto"
+            "value": "Selectează mai întâi un proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najpierw wybierz projekt"
+            "value": "Najprv vyberte projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please Select a Project First"
+            "value": "Välj ett projekt först"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пожалуйста, сначала выберите проект"
+            "value": "Спершу виберіть проєкт"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre del proyecto"
+            "value": "Nom del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa projektu"
+            "value": "Název projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Projektnavn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Όνομα έργου"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Projektin nimi"
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "שם הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "प्रोजेक्ट नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Naziv projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Projekt neve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama Proyek"
+            "value": "Nama Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Prosjektnavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome do Projeto"
+            "value": "Nome do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome del progetto"
+            "value": "Numele proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa projektu"
+            "value": "Názov projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Name"
+            "value": "Projektnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Название проекта"
+            "value": "Назва проєкту"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositorio remoto"
+            "value": "Repositori remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytorium"
+            "value": "Vzdálené úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Fjernlager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Απομακρυσμένο αποθετήριο"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Etätietovarasto"
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "מאגר מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "रिमोट रिपॉज़िटरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Udaljeno spremište"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Távoli tárhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori Jarak Jauh"
+            "value": "Repositori Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Eksternt lager"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositório Remoto"
+            "value": "Repositório remoto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivio remoto"
+            "value": "Depozit la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne repozytorium"
+            "value": "Vzdialené úložisko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote Repository"
+            "value": "Fjärrlagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный репозиторий"
+            "value": "Віддалене сховище"
           }
         }
       }
@@ -6622,37 +6622,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre remoto (p. ej. origin)"
+            "value": "Nom del remot (p. ex. origin)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalna nazwa (np. pochodzenie)"
+            "value": "Název vzdáleného (např. origin)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjernnavn (f.eks. origin)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Όνομα απομακρυσμένου (π.χ. origin)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre remoto (p. ej. origin)"
+            "value": "Nombre del remoto (p. ej. origin)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Etänimi (esim. origin)"
           }
         },
         "fr-CA": {
@@ -6664,67 +6664,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "שם המרוחק (למשל origin)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "रिमोट नाम (जैसे origin)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Naziv udaljenog (npr. origin)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Távoli neve (pl. origin)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama jarak jauh (misalnya asal)"
+            "value": "Nama jauh (cth. origin)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjernnavn (f.eks. origin)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome remoto (por exemplo, origem)"
+            "value": "Nome do remoto (p. ex. origin)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome remoto (ad esempio origine)"
+            "value": "Numele depozitului la distanță (de ex. origin)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalna nazwa (np. pochodzenie)"
+            "value": "Názov vzdialeného (napr. origin)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote name (e.g. origin)"
+            "value": "Fjärrnamn (t.ex. origin)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленное имя (например, источник)"
+            "value": "Назва віддаленого (напр. origin)"
           }
         }
       }
@@ -6854,37 +6854,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración del repositorio"
+            "value": "Configuració del repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia repozytorium"
+            "value": "Nastavení úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Lagerindstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Ρυθμίσεις αποθετηρίου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración del repositorio"
+            "value": "Ajustes del repositorio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Tietovaraston asetukset"
           }
         },
         "fr-CA": {
@@ -6896,67 +6896,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "הגדרות המאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "रिपॉज़िटरी सेटिंग्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Postavke spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Tárhelybeállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan Repositori"
+            "value": "Tetapan Repositori"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Lagerinnstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações do repositório"
+            "value": "Definições do repositório"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni dell'archivio"
+            "value": "Setările depozitului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia repozytorium"
+            "value": "Nastavenia úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Settings"
+            "value": "Inställningar för lagringsplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки репозитория"
+            "value": "Налаштування репозиторію"
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL del repositorio"
+            "value": "URL del repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres URL repozytorium"
+            "value": "URL úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lager-URL"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "URL αποθετηρίου"
           }
         },
         "es-419": {
@@ -7116,7 +7116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Tietovaraston URL"
           }
         },
         "fr-CA": {
@@ -7128,37 +7128,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "כתובת URL של המאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "रिपॉज़िटरी URL"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "URL spremišta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Tárhely URL"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL repositori"
+            "value": "URL Repositori"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lager-URL"
           }
         },
         "pt-PT": {
@@ -7170,25 +7170,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL dell'archivio"
+            "value": "URL-ul depozitului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres URL repozytorium"
+            "value": "URL úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository URL"
+            "value": "Lagringsplats-URL"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "URL-адрес репозитория"
+            "value": "URL репозиторію"
           }
         }
       }
@@ -7318,109 +7318,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La configuración del repositorio se limita al proyecto activo."
+            "value": "La configuració del repositori s'aplica al projecte actiu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia repozytorium dotyczą aktywnego projektu."
+            "value": "Nastavení úložiště se vztahuje na aktivní projekt."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Lagerindstillinger gælder for det aktive projekt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Οι ρυθμίσεις αποθετηρίου αφορούν το ενεργό έργο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La configuración del repositorio se limita al proyecto activo."
+            "value": "Los ajustes del repositorio se aplican al proyecto activo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Tietovaraston asetukset koskevat aktiivista projektia."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les réglages du dépôt sont limités au projet actif."
+            "value": "Les réglages du dépôt s'appliquent au projet actif."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "הגדרות המאגר חלות על הפרויקט הפעיל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "रिपॉज़िटरी सेटिंग्स सक्रिय प्रोजेक्ट तक सीमित हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Postavke spremišta odnose se na aktivni projekt."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "A tárhelybeállítások az aktív projektre vonatkoznak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan repositori dibatasi pada proyek yang aktif."
+            "value": "Tetapan repositori terhad kepada projek aktif."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Lagerinnstillinger gjelder det aktive prosjektet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As configurações do repositório têm como escopo o projeto ativo."
+            "value": "As definições do repositório aplicam-se ao projeto ativo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le impostazioni del repository hanno come ambito il progetto attivo."
+            "value": "Setările depozitului se aplică proiectului activ."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia repozytorium dotyczą aktywnego projektu."
+            "value": "Nastavenia úložiska sa vzťahujú na aktívny projekt."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository settings are scoped to the active project."
+            "value": "Inställningar för lagringsplats gäller det aktiva projektet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки репозитория привязаны к активному проекту."
+            "value": "Налаштування репозиторію стосуються активного проєкту."
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajusta las opciones específicas del repositorio."
+            "value": "Ajusta les opcions específiques del repositori."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj opcje specyficzne dla repozytorium."
+            "value": "Nalaďte možnosti specifické pro úložiště."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Tilpas lagerspecifikke indstillinger."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Ρυθμίστε επιλογές ειδικές για το αποθετήριο."
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Säädä tietovarastokohtaisia asetuksia."
           }
         },
         "fr-CA": {
@@ -7592,67 +7592,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "התאם אפשרויות ספציפיות למאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "रिपॉज़िटरी-विशिष्ट विकल्प समायोजित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Prilagodi opcije specifične za spremište."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Hangoldja a tárhelyspecificikus beállításokat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesuaikan opsi khusus repositori."
+            "value": "Laras pilihan khusus repositori."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Tilpass lagerspesifikke alternativer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajuste as opções específicas do repositório."
+            "value": "Ajusta as opções específicas do repositório."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottimizza le opzioni specifiche del repository."
+            "value": "Ajustează opțiunile specifice depozitului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostosuj opcje specyficzne dla repozytorium."
+            "value": "Prispôsobte možnosti špecifické pre úložisko."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tune repository-specific options."
+            "value": "Justera lagringsplatsspecifika alternativ."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте параметры, специфичные для репозитория."
+            "value": "Налаштуйте параметри, специфічні для репозиторію."
           }
         }
       }
@@ -7782,109 +7782,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los valores se escriben en la config local de Git."
+            "value": "Els valors s'escriuen a la configuració local de Git."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wartości są zapisywane w lokalnej konfiguracji Git."
+            "value": "Hodnoty se zapisují do místní konfigurace Gitu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Værdier skrives til den lokale Git-konfiguration."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Οι τιμές γράφονται στη τοπική διαμόρφωση του Git."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los valores se escriben en la config local de Git."
+            "value": "Los valores se escriben en la configuración local de Git."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Arvot kirjoitetaan paikallisiin Git-asetuksiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les valeurs sont écrites dans la config Git locale."
+            "value": "Les valeurs sont écrites dans la configuration Git locale."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "הערכים נכתבים לתצורת ה-Git המקומית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "मान स्थानीय Git कॉन्फ़िग में लिखे जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Vrijednosti se upisuju u lokalnu Git konfiguraciju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Az értékek a helyi Git-konfigurációba íródnak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nilai ditulis ke konfigurasi Git lokal."
+            "value": "Nilai ditulis ke konfigurasi Git tempatan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Verdier skrives til den lokale Git-konfigurasjonen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os valores são gravados na configuração local do Git."
+            "value": "Os valores são escritos na configuração local do Git."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I valori vengono scritti nella configurazione Git locale."
+            "value": "Valorile sunt scrise în configurația Git locală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wartości są zapisywane w lokalnej konfiguracji Git."
+            "value": "Hodnoty sa zapisujú do miestnej konfigurácie Gitu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Values are written to the local Git config."
+            "value": "Värden skrivs till den lokala Git-konfigurationen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Значения записываются в локальную конфигурацию Git."
+            "value": "Значення записуються в локальну конфігурацію Git."
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ámbito de configuración"
+            "value": "abast de la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "zakres konfiguracji"
+            "value": "rozsah konfigurace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "konfigurationsomfang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "εμβέλεια ρυθμίσεων"
           }
         },
         "es-419": {
@@ -8044,79 +8044,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "asetusten laajuus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "portée de la config"
+            "value": "portée de la configuration"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "היקף תצורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "कॉन्फ़िग दायरा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "opseg konfiguracije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "konfigurációs hatókör"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ruang lingkup konfigurasi"
+            "value": "skop konfig"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "konfigurasjonsomfang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "escopo de configuração"
+            "value": "âmbito da configuração"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ambito di configurazione"
+            "value": "domeniul configurației"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "zakres konfiguracji"
+            "value": "rozsah konfigurácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "config scope"
+            "value": "konfigurationsomfattning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "область конфигурации"
+            "value": "обсяг конфігурації"
           }
         }
       }
@@ -8246,25 +8246,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "un repositorio a la vez"
+            "value": "un repositori alhora"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo na raz"
+            "value": "jedno úložiště najednou"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "ét lager ad gangen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "ένα αποθετήριο τη φορά"
           }
         },
         "es-419": {
@@ -8276,7 +8276,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "yksi tietovarasto kerrallaan"
           }
         },
         "fr-CA": {
@@ -8288,67 +8288,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "מאגר אחד בכל פעם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "एक बार में एक रिपॉज़िटरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "jedno spremište odjednom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "egyszerre egy tárhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo sekaligus"
+            "value": "satu repo pada satu masa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "ett lager om gangen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "repositório de cada vez"
+            "value": "um repositório de cada vez"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "repository alla volta"
+            "value": "un depozit o dată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo na raz"
+            "value": "jedno úložisko naraz"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "repo at a time"
+            "value": "en lagringsplats i taget"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "репо за раз"
+            "value": "один репозиторій за раз"
           }
         }
       }
@@ -8478,25 +8478,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecciona el repositorio actual y gestiona los remotos"
+            "value": "Inspecciona el repositori actual i gestiona els remots"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź bieżące repozytorium i zarządzaj pilotami"
+            "value": "Prozkoumejte aktuální úložiště a spravujte remotes"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Inspicér det aktuelle lager, og administrér fjerner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Επιθεωρήστε το τρέχον αποθετήριο και διαχειριστείτε τα απομακρυσμένα"
           }
         },
         "es-419": {
@@ -8508,79 +8508,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Tarkastele nykyistä tietovarastoa ja hallinnoi etäkohteita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspectez le dépôt actuel et gérez les distants"
+            "value": "Inspectez le dépôt actuel et gérez les dépôts distants"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "בדוק את המאגר הנוכחי ונהל מרוחקים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "वर्तमान रिपॉज़िटरी का निरीक्षण करें और रिमोट प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Pregledaj trenutačno spremište i upravljaj remoteovima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Vizsgálja meg az aktuális tárhelyet, és kezelje a távoli tárakat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa repositori saat ini dan kelola remote"
+            "value": "Periksa repositori semasa dan urus jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Inspiser det gjeldende lageret, og administrer eksterne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspecione o repositório atual e gerencie controles remotos"
+            "value": "Inspeciona o repositório atual e gere os remotos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ispeziona il repository corrente e gestisci i remoti"
+            "value": "Inspectează depozitul actual și gestionează depozitele la distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź bieżące repozytorium i zarządzaj pilotami"
+            "value": "Preskúmajte aktuálne úložisko a spravujte remote"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inspect the current repository and manage remotes"
+            "value": "Inspektera den aktuella lagringsplatsen och hantera fjärrar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверяйте текущий репозиторий и управляйте удаленными устройствами."
+            "value": "Огляньте поточне сховище й керуйте remote"
           }
         }
       }
