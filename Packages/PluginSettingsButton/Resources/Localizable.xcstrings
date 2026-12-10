@@ -1,2734 +1,5110 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "A gear button sits in the toolbar of the workspace." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A gear button sits in the toolbar of the workspace."
+  "sourceLanguage": "en",
+  "strings": {
+    "A gear button sits in the toolbar of the workspace.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齿轮按钮驻留在工作区工具栏。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齿轮按钮驻留在工作区工具栏。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪按鈕駐留在工作區工具欄。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪按鈕駐留在工作區工具欄。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪按鈕駐留在工作區工具欄。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪按鈕駐留在工作區工具欄。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪按鈕駐留在工作區工具欄。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪按鈕駐留在工作區工具欄。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ワークスペースのツールバーに歯車ボタンがあります。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワークスペースのツールバーに歯車ボタンがあります。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업 공간의 도구 막대에 톱니바퀴 버튼이 있습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 공간의 도구 막대에 톱니바퀴 버튼이 있습니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un botón de engranaje está en la barra de herramientas del espacio de trabajo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un botón de engranaje está en la barra de herramientas del espacio de trabajo."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un bouton d'engrenage se trouve dans la barre d'outils de l'espace de travail."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un bouton d'engrenage se trouve dans la barre d'outils de l'espace de travail."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein Zahnrad-Button befindet sich in der Symbolleiste des Arbeitsbereichs."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Zahnrad-Button befindet sich in der Symbolleiste des Arbeitsbereichs."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un pulsante a forma di ingranaggio si trova nella barra degli strumenti dell'area di lavoro."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un pulsante a forma di ingranaggio si trova nella barra degli strumenti dell'area di lavoro."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Um botão de engrenagem fica na barra de ferramentas da área de trabalho."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um botão de engrenagem fica na barra de ferramentas da área de trabalho."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кнопка шестеренки находится на панели инструментов рабочей области."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка шестеренки находится на панели инструментов рабочей области."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يوجد زر الترس في شريط الأدوات بمساحة العمل."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوجد زر الترس في شريط الأدوات بمساحة العمل."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çalışma alanının araç çubuğunda bir vites düğmesi bulunur."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çalışma alanının araç çubuğunda bir vites düğmesi bulunur."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In de werkbalk van de werkruimte bevindt zich een tandwielknop."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In de werkbalk van de werkruimte bevindt zich een tandwielknop."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przycisk koła zębatego znajduje się na pasku narzędzi obszaru roboczego."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk koła zębatego znajduje się na pasku narzędzi obszaru roboczego."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nút bánh răng nằm trên thanh công cụ của không gian làm việc."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút bánh răng nằm trên thanh công cụ của không gian làm việc."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปุ่มรูปเฟืองอยู่ในแถบเครื่องมือของพื้นที่ทำงาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปุ่มรูปเฟืองอยู่ในแถบเครื่องมือของพื้นที่ทำงาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tombol roda gigi berada di toolbar ruang kerja."
-          }
-        }
-      }
-    },
-    "All plugin settings are organized on the left." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All plugin settings are organized on the left."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol roda gigi berada di toolbar ruang kerja."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有插件设置组织在左侧。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un botón de engranaje está en la barra de herramientas del espacio de trabajo."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有插件設置組織在左側。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk koła zębatego znajduje się na pasku narzędzi obszaru roboczego."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有插件設置組織在左側。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有插件設置組織在左側。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "すべてのプラグイン設定は左側に整理されています。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un botón de engranaje está en la barra de herramientas del espacio de trabajo."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "모든 플러그인 설정은 왼쪽에 정리되어 있습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los ajustes de plugins se organizan a la izquierda."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un bouton d'engrenage se trouve dans la barre d'outils de l'espace de travail."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tous les réglages de plugins sont organisés à gauche."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alle Plugin-Einstellungen sind links organisiert."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tutte le impostazioni del plugin sono organizzate a sinistra."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todas as configurações do plugin estão organizadas à esquerda."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Все настройки плагина организованы слева."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol roda gigi berada di toolbar ruang kerja."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يتم تنظيم كافة إعدادات البرنامج المساعد على اليسار."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tüm eklenti ayarları solda düzenlenmiştir."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um botão de engrenagem fica na barra de ferramentas da área de trabalho."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alle plug-ininstellingen zijn aan de linkerkant georganiseerd."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un pulsante a forma di ingranaggio si trova nella barra degli strumenti dell'area di lavoro."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wszystkie ustawienia wtyczek są uporządkowane po lewej stronie."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk koła zębatego znajduje się na pasku narzędzi obszaru roboczego."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tất cả các cài đặt plugin được sắp xếp ở bên trái."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gear button sits in the toolbar of the workspace."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การตั้งค่าปลั๊กอินทั้งหมดจัดไว้ทางด้านซ้าย"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Semua pengaturan plugin diatur di sebelah kiri."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка шестеренки находится на панели инструментов рабочей области."
           }
         }
       }
     },
-    "Always there" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Always there"
+    "All plugin settings are organized on the left.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "始终在线"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有插件设置组织在左侧。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "始終在線"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有插件設置組織在左側。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "始終在線"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有插件設置組織在左側。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "始終在線"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有插件設置組織在左側。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "常にそこに"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのプラグイン設定は左側に整理されています。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "항상 있음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 플러그인 설정은 왼쪽에 정리되어 있습니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siempre ahí"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes de plugins se organizan a la izquierda."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toujours là"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les réglages de plugins sont organisés à gauche."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Immer da"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Plugin-Einstellungen sind links organisiert."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sempre lì"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutte le impostazioni del plugin sono organizzate a sinistra."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sempre lá"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as configurações do plugin estão organizadas à esquerda."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Всегда там"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все настройки плагина организованы слева."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "دائما هناك"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم تنظيم كافة إعدادات البرنامج المساعد على اليسار."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Her zaman orada"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm eklenti ayarları solda düzenlenmiştir."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Altijd aanwezig"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle plug-ininstellingen zijn aan de linkerkant georganiseerd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zawsze tam"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystkie ustawienia wtyczek są uporządkowane po lewej stronie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Luôn ở đó"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tất cả các cài đặt plugin được sắp xếp ở bên trái."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อยู่ที่นั่นเสมอ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การตั้งค่าปลั๊กอินทั้งหมดจัดไว้ทางด้านซ้าย"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selalu ada"
-          }
-        }
-      }
-    },
-    "Browse sections" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Browse sections"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua pengaturan plugin diatur di sebelah kiri."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "浏览分区"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes de plugins se organizan a la izquierda."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瀏覽分區"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystkie ustawienia wtyczek są uporządkowane po lewej stronie."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瀏覽分區"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瀏覽分區"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "セクションを閲覧"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes de plugins se organizan a la izquierda."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "섹션 둘러보기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Explorar secciones"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les réglages de plugins sont organisés à gauche."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Parcourir les sections"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bereiche durchsuchen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sfoglia le sezioni"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navegar pelas seções"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просмотр разделов"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua pengaturan plugin diatur di sebelah kiri."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تصفح الأقسام"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bölümlere göz atın"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as configurações do plugin estão organizadas à esquerda."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Blader door secties"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutte le impostazioni del plugin sono organizzate a sinistra."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przeglądaj sekcje"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystkie ustawienia wtyczek są uporządkowane po lewej stronie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Duyệt các phần"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All plugin settings are organized on the left."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เรียกดูส่วนต่างๆ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Telusuri bagian"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все настройки плагина организованы слева."
           }
         }
       }
     },
-    "Click the gear" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Click the gear"
+    "Always there": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "点击齿轮"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "始终在线"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊齒輪"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "始終在線"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊齒輪"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "始終在線"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊齒輪"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "始終在線"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歯車をクリック"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "常にそこに"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "톱니바퀴 클릭"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "항상 있음"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Haz clic en el engranaje"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siempre ahí"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cliquez sur l'engrenage"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toujours là"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klicke auf das Zahnrad"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immer da"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fare clic sull'ingranaggio"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre lì"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clique na engrenagem"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre lá"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нажмите на шестеренку"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всегда там"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انقر فوق الترس"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دائما هناك"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dişliyi tıklayın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her zaman orada"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klik op het tandwiel"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altijd aanwezig"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kliknij koło zębate"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zawsze tam"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bấm vào bánh răng"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luôn ở đó"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คลิกที่เกียร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อยู่ที่นั่นเสมอ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klik roda gigi"
-          }
-        }
-      }
-    },
-    "Core Capabilities" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Core Capabilities"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selalu ada"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siempre ahí"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zawsze tam"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主な機能"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siempre ahí"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "핵심 기능"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Funciones principales"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toujours là"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnalités clés"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kernfunktionen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacità fondamentali"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacidades principais"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Основные возможности"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selalu ada"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "القدرات الأساسية"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temel Yetenekler"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre lá"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kerncapaciteiten"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre lì"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podstawowe możliwości"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zawsze tam"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Năng lực cốt lõi"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always there"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความสามารถหลัก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kemampuan Inti"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всегда там"
           }
         }
       }
     },
-    "Discoverability" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Discoverability"
+    "Browse sections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可发现性"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览分区"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可發現性"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瀏覽分區"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可發現性"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瀏覽分區"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可發現性"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瀏覽分區"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "見つけやすさ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セクションを閲覧"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "발견 가능성"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "섹션 둘러보기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Facilidad de descubrimiento"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar secciones"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Découvrabilité"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcourir les sections"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auffindbarkeit"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereiche durchsuchen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rilevabilità"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sfoglia le sezioni"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descoberta"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar pelas seções"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обнаруживаемость"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр разделов"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قابلية الاكتشاف"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصفح الأقسام"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keşfedilebilirlik"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bölümlere göz atın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vindbaarheid"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blader door secties"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Odkrywalność"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeglądaj sekcje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khả năng khám phá"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duyệt các phần"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การค้นพบได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เรียกดูส่วนต่างๆ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kemampuan untuk ditemukan"
-          }
-        }
-      }
-    },
-    "Every preference is reachable without hunting." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Every preference is reachable without hunting."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telusuri bagian"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每个偏好都无需翻找即可到达。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar secciones"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每個偏好都無需翻找即可到達。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeglądaj sekcje"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每個偏好都無需翻找即可到達。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每個偏好都無需翻找即可到達。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "すべての設定に探し回らずにたどり着けます。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar secciones"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "모든 환경설정에 헤매지 않고 접근할 수 있습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todas las preferencias son accesibles sin buscar."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcourir les sections"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chaque préférence est accessible sans chercher."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jede Einstellung ist ohne Suchen erreichbar."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ogni preferenza è raggiungibile senza caccia."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cada preferência é acessível sem caça."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Любое предпочтение достижимо без охоты."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telusuri bagian"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يمكن الوصول إلى كل تفضيل دون الصيد."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Her tercihe avlanmadan ulaşılabilir."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar pelas seções"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elke voorkeur is bereikbaar zonder te jagen."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sfoglia le sezioni"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Każda preferencja jest osiągalna bez polowania."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeglądaj sekcje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mọi sở thích đều có thể truy cập được mà không cần săn lùng."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse sections"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทุกความต้องการสามารถเข้าถึงได้โดยไม่ต้องล่า"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Setiap preferensi dapat dijangkau tanpa berburu."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр разделов"
           }
         }
       }
     },
-    "Every setting, one gear away." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Every setting, one gear away."
+    "Click the gear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有设置，一个齿轮之遥。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点击齿轮"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有設置，一個齒輪之遙。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊齒輪"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有設置，一個齒輪之遙。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊齒輪"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有設置，一個齒輪之遙。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊齒輪"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "すべての設定が歯車 1 つで。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歯車をクリック"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "모든 설정이 톱니바퀴 하나로."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "톱니바퀴 클릭"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los ajustes, a un engranaje de distancia."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en el engranaje"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chaque réglage, à un engrenage près."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur l'engrenage"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jede Einstellung, ein Zahnrad entfernt."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf das Zahnrad"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ogni impostazione, una marcia di distanza."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fare clic sull'ingranaggio"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cada configuração, a uma marcha de distância."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique na engrenagem"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Любая настройка, одна передача."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите на шестеренку"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "في كل مكان، على بعد ترس واحد."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقر فوق الترس"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Her ayar, bir vites ötede."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dişliyi tıklayın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elke instelling, één versnelling verwijderd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik op het tandwiel"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Każde ustawienie, jeden bieg dalej."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknij koło zębate"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mỗi cài đặt, một thiết bị đi."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bấm vào bánh răng"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทุกการตั้งค่า ห่างออกไปหนึ่งเกียร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คลิกที่เกียร์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Setiap pengaturan, berjarak satu gigi."
-          }
-        }
-      }
-    },
-    "How It Works" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How It Works"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik roda gigi"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en el engranaje"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknij koło zębate"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "仕組み"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en el engranaje"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작동 방식"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cómo funciona"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur l'engrenage"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnement"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So funktioniert es"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come funziona"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como funciona"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Как это работает"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik roda gigi"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كيف يعمل"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nasıl Çalışır?"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique na engrenagem"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoe het werkt"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fare clic sull'ingranaggio"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak to działa"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknij koło zębate"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nó hoạt động như thế nào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the gear"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มันทำงานอย่างไร"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cara Kerjanya"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите на шестеренку"
           }
         }
       }
     },
-    "Open Settings" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Settings"
+    "Core Capabilities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开设置"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟設定"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟設定"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟設定"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定を開く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主な機能"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 열기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핵심 기능"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir ajustes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir les réglages"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnalités clés"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungen öffnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernfunktionen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri Impostazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra Configurações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть настройки"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "افتح الإعدادات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القدرات الأساسية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarları Aç"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temel Yetenekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instellingen openen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerncapaciteiten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz Ustawienia"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở cài đặt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Năng lực cốt lõi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดการตั้งค่า"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความสามารถหลัก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Pengaturan"
-          }
-        }
-      }
-    },
-    "Open settings" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open settings"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开设置"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開設置"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開設置"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開設置"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定を開く"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 열기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir ajustes"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnalités clés"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir les réglages"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungen öffnen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri le impostazioni"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir configurações"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть настройки"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "افتح الإعدادات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarları aç"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instellingen openen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz ustawienia"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở cài đặt"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดการตั้งค่า"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka pengaturan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         }
       }
     },
-    "Opens the settings window with all plugin sections." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opens the settings window with all plugin sections."
+    "Discoverability": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开包含所有插件分区的设置窗口。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可发现性"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開包含所有插件分區的設置窗口。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可發現性"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開包含所有插件分區的設置窗口。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可發現性"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打開包含所有插件分區的設置窗口。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可發現性"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "すべてのプラグインセクションを備えた設定ウィンドウを開きます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見つけやすさ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "모든 플러그인 섹션이 있는 설정 창을 엽니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "발견 가능성"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre la ventana de ajustes con todas las secciones de plugins."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facilidad de descubrimiento"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvre la fenêtre des réglages avec toutes les sections de plugins."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvrabilité"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öffnet das Einstellungsfenster mit allen Plugin-Bereichen."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auffindbarkeit"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apre la finestra delle impostazioni con tutte le sezioni del plugin."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rilevabilità"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre a janela de configurações com todas as seções do plugin."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descoberta"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открывает окно настроек со всеми разделами плагина."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обнаруживаемость"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يفتح نافذة الإعدادات مع جميع أقسام البرنامج المساعد."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قابلية الاكتشاف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tüm eklenti bölümlerinin bulunduğu ayarlar penceresini açar."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keşfedilebilirlik"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opent het instellingenvenster met alle plug-insecties."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vindbaarheid"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwiera okno ustawień ze wszystkimi sekcjami wtyczek."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odkrywalność"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở cửa sổ cài đặt với tất cả các phần plugin."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khả năng khám phá"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดหน้าต่างการตั้งค่าพร้อมส่วนปลั๊กอินทั้งหมด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การค้นพบได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Membuka jendela pengaturan dengan semua bagian plugin."
-          }
-        }
-      }
-    },
-    "Settings" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Settings"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan untuk ditemukan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设置"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facilidad de descubrimiento"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odkrywalność"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facilidad de descubrimiento"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajustes"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvrabilité"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réglages"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impostazioni"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Configurações"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Настройки"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan untuk ditemukan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الإعدادات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarlar"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descoberta"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instellingen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rilevabilità"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ustawienia"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odkrywalność"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cài đặt"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discoverability"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การตั้งค่า"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pengaturan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обнаруживаемость"
           }
         }
       }
     },
-    "Settings Hub" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Settings Hub"
+    "Every preference is reachable without hunting.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设置中心"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每个偏好都无需翻找即可到达。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置中心"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每個偏好都無需翻找即可到達。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置中心"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每個偏好都無需翻找即可到達。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置中心"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每個偏好都無需翻找即可到達。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定ハブ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべての設定に探し回らずにたどり着けます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 허브"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 환경설정에 헤매지 않고 접근할 수 있습니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Centro de ajustes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las preferencias son accesibles sin buscar."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Centre de réglages"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque préférence est accessible sans chercher."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungszentrum"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Einstellung ist ohne Suchen erreichbar."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hub Impostazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ogni preferenza è raggiungibile senza caccia."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Centro de configurações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada preferência é acessível sem caça."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Центр настроек"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Любое предпочтение достижимо без охоты."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مركز الإعدادات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكن الوصول إلى كل تفضيل دون الصيد."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarlar Merkezi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her tercihe avlanmadan ulaşılabilir."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instellingen-hub"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elke voorkeur is bereikbaar zonder te jagen."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Centrum ustawień"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każda preferencja jest osiągalna bez polowania."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trung tâm cài đặt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mọi sở thích đều có thể truy cập được mà không cần săn lùng."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ศูนย์กลางการตั้งค่า"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทุกความต้องการสามารถเข้าถึงได้โดยไม่ต้องล่า"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pusat Pengaturan"
-          }
-        }
-      }
-    },
-    "The settings window appears." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The settings window appears."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setiap preferensi dapat dijangkau tanpa berburu."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设置窗口出现。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las preferencias son accesibles sin buscar."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置窗口出現。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każda preferencja jest osiągalna bez polowania."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置窗口出現。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設置窗口出現。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定ウィンドウが表示されます。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las preferencias son accesibles sin buscar."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 창이 나타납니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aparece la ventana de ajustes."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque préférence est accessible sans chercher."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La fenêtre des réglages apparaît."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das Einstellungsfenster erscheint."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Viene visualizzata la finestra delle impostazioni."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A janela de configurações é exibida."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Появится окно настроек."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setiap preferensi dapat dijangkau tanpa berburu."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تظهر نافذة الإعدادات."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarlar penceresi görünür."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada preferência é acessível sem caça."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het instellingenvenster verschijnt."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ogni preferenza è raggiungibile senza caccia."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pojawi się okno ustawień."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każda preferencja jest osiągalna bez polowania."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cửa sổ cài đặt xuất hiện."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every preference is reachable without hunting."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หน้าต่างการตั้งค่าจะปรากฏขึ้น"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jendela pengaturan muncul."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Любое предпочтение достижимо без охоты."
           }
         }
       }
     },
-    "The toolbar button activates." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The toolbar button activates."
+    "Every setting, one gear away.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具栏按钮被激活。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有设置，一个齿轮之遥。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄按鈕被激活。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有設置，一個齒輪之遙。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄按鈕被激活。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有設置，一個齒輪之遙。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄按鈕被激活。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有設置，一個齒輪之遙。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツールバーボタンが作動します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべての設定が歯車 1 つで。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 막대 버튼이 활성화됩니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 설정이 톱니바퀴 하나로."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El botón de la barra de herramientas se activa."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes, a un engranaje de distancia."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le bouton de la barre d'outils s'active."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque réglage, à un engrenage près."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Symbolleisten-Schaltfläche wird aktiviert."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Einstellung, ein Zahnrad entfernt."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il pulsante della barra degli strumenti si attiva."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ogni impostazione, una marcia di distanza."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O botão da barra de ferramentas é ativado."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada configuração, a uma marcha de distância."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кнопка на панели инструментов активируется."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Любая настройка, одна передача."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يتم تنشيط زر شريط الأدوات."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في كل مكان، على بعد ترس واحد."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç çubuğu düğmesi etkinleşir."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her ayar, bir vites ötede."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De werkbalkknop wordt geactiveerd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elke instelling, één versnelling verwijderd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przycisk paska narzędzi zostanie aktywowany."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każde ustawienie, jeden bieg dalej."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nút thanh công cụ kích hoạt."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mỗi cài đặt, một thiết bị đi."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปุ่มแถบเครื่องมือเปิดใช้งาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทุกการตั้งค่า ห่างออกไปหนึ่งเกียร์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tombol toolbar aktif."
-          }
-        }
-      }
-    },
-    "Toolbar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setiap pengaturan, berjarak satu gigi."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具栏"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes, a un engranaje de distancia."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具列"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każde ustawienie, jeden bieg dalej."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツールバー"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes, a un engranaje de distancia."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 막대"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de herramientas"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque réglage, à un engrenage près."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barre d'outils"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Symbolleiste"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra degli strumenti"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de ferramentas"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Панель инструментов"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setiap pengaturan, berjarak satu gigi."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شريط الأدوات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç Çubuğu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada configuração, a uma marcha de distância."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkbalk"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ogni impostazione, una marcia di distanza."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pasek narzędzi"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Każde ustawienie, jeden bieg dalej."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thanh công cụ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every setting, one gear away."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แถบเครื่องมือ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bilah Alat"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Любая настройка, одна передача."
           }
         }
       }
     },
-    "Toolbar Entry" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar Entry"
+    "How It Works": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具栏入口"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄入口"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄入口"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具欄入口"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツールバー項目"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仕組み"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 막대 항목"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작동 방식"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada de la barra de herramientas"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrée de la barre d'outils"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnement"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Symbolleisten-Eintrag"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So funktioniert es"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inserimento nella barra degli strumenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada da barra de ferramentas"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Панель инструментов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как это работает"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إدخال شريط الأدوات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف يعمل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç Çubuğu Girişi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasıl Çalışır?"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkbalkinvoer"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe het werkt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wpis na pasku narzędzi"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mục nhập thanh công cụ"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nó hoạt động như thế nào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รายการแถบเครื่องมือ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "มันทำงานอย่างไร"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entri Bilah Alat"
-          }
-        }
-      }
-    },
-    "click" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "click"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Kerjanya"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "单击"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリック"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "클릭"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clic"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnement"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clic"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klick"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "fare clic"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clique"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "щелкнуть"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Kerjanya"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انقر"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tıklayın"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "klik"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "kliknij"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "bấm vào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "klik"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คลิก"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как это работает"
           }
         }
       }
     },
-    "gear" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "gear"
+    "Open Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齿轮"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开设置"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟設定"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟設定"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "齒輪"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟設定"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歯車"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を開く"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "톱니바퀴"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 열기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "engranaje"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "engrenage"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les réglages"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zahnrad"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ingranaggio"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Impostazioni"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "engrenagem"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra Configurações"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "шестерня"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "والعتاد"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح الإعدادات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "dişli"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarları Aç"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "uitrusting"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen openen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "sprzęt"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "thiết bị"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở cài đặt"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เกียร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดการตั้งค่า"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "gigi"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Pengaturan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les réglages"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Pengaturan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra Configurações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Impostazioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки"
           }
         }
       }
     },
-    "Toolbar entry that opens the settings window" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar entry that opens the settings window"
+    "Open settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar entry that opens the settings window"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开设置"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar entry that opens the settings window"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開設置"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar entry that opens the settings window"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開設置"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar entry that opens the settings window"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開設置"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定ウィンドウを開くツールバー項目"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を開く"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 창을 여는 도구 막대 항목"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 열기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada de la barra de herramientas que abre la ventana de ajustes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrée de la barre d'outils qui ouvre la fenêtre des réglages"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les réglages"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Symbolleisten-Eintrag, der das Einstellungsfenster öffnet"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voce della barra degli strumenti che apre la finestra delle impostazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri le impostazioni"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada da barra de ferramentas que abre a janela de configurações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir configurações"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Запись на панели инструментов, открывающая окно настроек"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إدخال شريط الأدوات الذي يفتح نافذة الإعدادات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح الإعدادات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarlar penceresini açan araç çubuğu girişi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarları aç"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkbalkinvoer waarmee het instellingenvenster wordt geopend"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen openen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wpis na pasku narzędzi otwierający okno ustawień"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz ustawienia"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mục thanh công cụ mở cửa sổ cài đặt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở cài đặt"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รายการแถบเครื่องมือที่เปิดหน้าต่างการตั้งค่า"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดการตั้งค่า"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entri toolbar yang membuka jendela pengaturan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka pengaturan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz ustawienia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les réglages"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka pengaturan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir configurações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri le impostazioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz ustawienia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки"
+          }
+        }
+      }
+    },
+    "Opens the settings window with all plugin sections.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开包含所有插件分区的设置窗口。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開包含所有插件分區的設置窗口。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開包含所有插件分區的設置窗口。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開包含所有插件分區的設置窗口。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのプラグインセクションを備えた設定ウィンドウを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 플러그인 섹션이 있는 설정 창을 엽니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la ventana de ajustes con todas las secciones de plugins."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre la fenêtre des réglages avec toutes les sections de plugins."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet das Einstellungsfenster mit allen Plugin-Bereichen."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apre la finestra delle impostazioni con tutte le sezioni del plugin."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre a janela de configurações com todas as seções do plugin."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывает окно настроек со всеми разделами плагина."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح نافذة الإعدادات مع جميع أقسام البرنامج المساعد."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm eklenti bölümlerinin bulunduğu ayarlar penceresini açar."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent het instellingenvenster met alle plug-insecties."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwiera okno ustawień ze wszystkimi sekcjami wtyczek."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở cửa sổ cài đặt với tất cả các phần plugin."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดหน้าต่างการตั้งค่าพร้อมส่วนปลั๊กอินทั้งหมด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka jendela pengaturan dengan semua bagian plugin."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la ventana de ajustes con todas las secciones de plugins."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwiera okno ustawień ze wszystkimi sekcjami wtyczek."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la ventana de ajustes con todas las secciones de plugins."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre la fenêtre des réglages avec toutes les sections de plugins."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka jendela pengaturan dengan semua bagian plugin."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre a janela de configurações com todas as seções do plugin."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apre la finestra delle impostazioni con tutte le sezioni del plugin."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwiera okno ustawień ze wszystkimi sekcjami wtyczek."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the settings window with all plugin sections."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывает окно настроек со всеми разделами плагина."
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การตั้งค่า"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengaturan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengaturan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки"
+          }
+        }
+      }
+    },
+    "Settings Hub": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置中心"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置中心"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置中心"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置中心"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ハブ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 허브"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centro de ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centre de réglages"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungszentrum"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hub Impostazioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centro de configurações"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Центр настроек"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مركز الإعدادات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar Merkezi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen-hub"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrum ustawień"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trung tâm cài đặt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ศูนย์กลางการตั้งค่า"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pusat Pengaturan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centro de ajustes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrum ustawień"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centro de ajustes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centre de réglages"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pusat Pengaturan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centro de configurações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hub Impostazioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrum ustawień"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings Hub"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Центр настроек"
+          }
+        }
+      }
+    },
+    "The settings window appears.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置窗口出现。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置窗口出現。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置窗口出現。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設置窗口出現。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ウィンドウが表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 창이 나타납니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparece la ventana de ajustes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fenêtre des réglages apparaît."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Einstellungsfenster erscheint."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viene visualizzata la finestra delle impostazioni."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A janela de configurações é exibida."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Появится окно настроек."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تظهر نافذة الإعدادات."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar penceresi görünür."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het instellingenvenster verschijnt."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pojawi się okno ustawień."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cửa sổ cài đặt xuất hiện."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "หน้าต่างการตั้งค่าจะปรากฏขึ้น"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jendela pengaturan muncul."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparece la ventana de ajustes."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pojawi się okno ustawień."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparece la ventana de ajustes."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fenêtre des réglages apparaît."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jendela pengaturan muncul."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A janela de configurações é exibida."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viene visualizzata la finestra delle impostazioni."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pojawi się okno ustawień."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings window appears."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Появится окно настроек."
+          }
+        }
+      }
+    },
+    "The toolbar button activates.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具栏按钮被激活。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄按鈕被激活。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄按鈕被激活。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄按鈕被激活。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバーボタンが作動します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대 버튼이 활성화됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botón de la barra de herramientas se activa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le bouton de la barre d'outils s'active."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Symbolleisten-Schaltfläche wird aktiviert."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il pulsante della barra degli strumenti si attiva."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O botão da barra de ferramentas é ativado."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка на панели инструментов активируется."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم تنشيط زر شريط الأدوات."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç çubuğu düğmesi etkinleşir."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De werkbalkknop wordt geactiveerd."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk paska narzędzi zostanie aktywowany."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút thanh công cụ kích hoạt."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปุ่มแถบเครื่องมือเปิดใช้งาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol toolbar aktif."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botón de la barra de herramientas se activa."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk paska narzędzi zostanie aktywowany."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botón de la barra de herramientas se activa."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le bouton de la barre d'outils s'active."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol toolbar aktif."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O botão da barra de ferramentas é ativado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il pulsante della barra degli strumenti si attiva."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk paska narzędzi zostanie aktywowany."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The toolbar button activates."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка на панели инструментов активируется."
+          }
+        }
+      }
+    },
+    "Toolbar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具列"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleiste"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra degli strumenti"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de ferramentas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель инструментов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شريط الأدوات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç Çubuğu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkbalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek narzędzi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh công cụ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แถบเครื่องมือ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilah Alat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek narzędzi"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'outils"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilah Alat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de ferramentas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra degli strumenti"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek narzędzi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель инструментов"
+          }
+        }
+      }
+    },
+    "Toolbar Entry": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具栏入口"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄入口"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄入口"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具欄入口"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバー項目"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대 항목"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée de la barre d'outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleisten-Eintrag"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserimento nella barra degli strumenti"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada da barra de ferramentas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель инструментов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إدخال شريط الأدوات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç Çubuğu Girişi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkbalkinvoer"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mục nhập thanh công cụ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รายการแถบเครื่องมือ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entri Bilah Alat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée de la barre d'outils"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entri Bilah Alat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada da barra de ferramentas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserimento nella barra degli strumenti"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar Entry"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель инструментов"
+          }
+        }
+      }
+    },
+    "click": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单击"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリック"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "클릭"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klick"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fare clic"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clique"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "щелкнуть"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقر"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tıklayın"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliknij"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bấm vào"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คลิก"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliknij"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clique"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fare clic"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliknij"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "щелкнуть"
+          }
+        }
+      }
+    },
+    "gear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齿轮"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "齒輪"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歯車"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "톱니바퀴"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engranaje"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engrenage"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zahnrad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ingranaggio"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engrenagem"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "шестерня"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "والعتاد"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dişli"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "uitrusting"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sprzęt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thiết bị"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เกียร์"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gigi"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engranaje"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sprzęt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engranaje"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engrenage"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gigi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "engrenagem"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ingranaggio"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sprzęt"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gear"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "шестерня"
+          }
+        }
+      }
+    },
+    "Toolbar entry that opens the settings window": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ウィンドウを開くツールバー項目"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 창을 여는 도구 막대 항목"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas que abre la ventana de ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée de la barre d'outils qui ouvre la fenêtre des réglages"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleisten-Eintrag, der das Einstellungsfenster öffnet"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce della barra degli strumenti che apre la finestra delle impostazioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada da barra de ferramentas que abre a janela de configurações"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись на панели инструментов, открывающая окно настроек"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إدخال شريط الأدوات الذي يفتح نافذة الإعدادات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar penceresini açan araç çubuğu girişi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkbalkinvoer waarmee het instellingenvenster wordt geopend"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi otwierający okno ustawień"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mục thanh công cụ mở cửa sổ cài đặt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รายการแถบเครื่องมือที่เปิดหน้าต่างการตั้งค่า"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entri toolbar yang membuka jendela pengaturan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas que abre la ventana de ajustes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi otwierający okno ustawień"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada de la barra de herramientas que abre la ventana de ajustes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée de la barre d'outils qui ouvre la fenêtre des réglages"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entri toolbar yang membuka jendela pengaturan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada da barra de ferramentas que abre a janela de configurações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce della barra degli strumenti che apre la finestra delle impostazioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpis na pasku narzędzi otwierający okno ustawień"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar entry that opens the settings window"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись на панели инструментов, открывающая окно настроек"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

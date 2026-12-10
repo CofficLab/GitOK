@@ -1,2858 +1,5342 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "A green mark when the working tree matches HEAD." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A green mark when the working tree matches HEAD."
+  "sourceLanguage": "en",
+  "strings": {
+    "A green mark when the working tree matches HEAD.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作树与 HEAD 一致时显示绿色标记。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作树与 HEAD 一致时显示绿色标记。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作樹與 HEAD 一致時顯示綠色標記。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作樹與 HEAD 一致時顯示綠色標記。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作樹與 HEAD 一致時顯示綠色標記。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作樹與 HEAD 一致時顯示綠色標記。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作樹與 HEAD 一致時顯示綠色標記。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作樹與 HEAD 一致時顯示綠色標記。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "作業ツリーが HEAD と一致しているときの緑のマーク。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作業ツリーが HEAD と一致しているときの緑のマーク。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업 트리가 HEAD와 일치할 때 표시되는 초록색 표시입니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 트리가 HEAD와 일치할 때 표시되는 초록색 표시입니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Una marca verde cuando el árbol de trabajo coincide con HEAD."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una marca verde cuando el árbol de trabajo coincide con HEAD."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Une marque verte lorsque l'arbre de travail correspond à HEAD."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une marque verte lorsque l'arbre de travail correspond à HEAD."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eine grüne Markierung, wenn der Arbeitsbaum mit HEAD übereinstimmt."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine grüne Markierung, wenn der Arbeitsbaum mit HEAD übereinstimmt."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un segno verde quando l'albero di lavoro corrisponde a HEAD."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un segno verde quando l'albero di lavoro corrisponde a HEAD."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uma marca verde quando a árvore de trabalho corresponde a HEAD."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma marca verde quando a árvore de trabalho corresponde a HEAD."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Зеленая отметка, когда рабочее дерево соответствует HEAD."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зеленая отметка, когда рабочее дерево соответствует HEAD."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "علامة خضراء عندما تتطابق شجرة العمل مع الرأس."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "علامة خضراء عندما تتطابق شجرة العمل مع الرأس."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çalışma ağacı HEAD ile eşleştiğinde yeşil işaret."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çalışma ağacı HEAD ile eşleştiğinde yeşil işaret."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Een groene markering wanneer de werkende boom overeenkomt met HEAD."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een groene markering wanneer de werkende boom overeenkomt met HEAD."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zielony znak, gdy drzewo robocze pasuje do HEAD."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielony znak, gdy drzewo robocze pasuje do HEAD."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dấu màu xanh lục khi cây làm việc khớp với HEAD."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dấu màu xanh lục khi cây làm việc khớp với HEAD."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เครื่องหมายสีเขียวเมื่อแผนผังการทำงานตรงกับ HEAD"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เครื่องหมายสีเขียวเมื่อแผนผังการทำงานตรงกับ HEAD"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tanda hijau ketika pohon kerja cocok dengan HEAD."
-          }
-        }
-      }
-    },
-    "Ahead / Behind" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ahead / Behind"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanda hijau ketika pohon kerja cocok dengan HEAD."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "领先 / 落后"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una marca verde cuando el árbol de trabajo coincide con HEAD."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先 / 落後"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielony znak, gdy drzewo robocze pasuje do HEAD."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先 / 落後"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先 / 落後"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "先行 / 遅延"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una marca verde cuando el árbol de trabajo coincide con HEAD."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "앞섬 / 뒤처짐"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adelante / Atrás"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une marque verte lorsque l'arbre de travail correspond à HEAD."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En avance / En retard"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voraus / Zurück"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Davanti/dietro"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "À frente / atrás"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Впереди/позади"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanda hijau ketika pohon kerja cocok dengan HEAD."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أمام / خلف"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İleri / Geri"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma marca verde quando a árvore de trabalho corresponde a HEAD."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voor/achter"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un segno verde quando l'albero di lavoro corrisponde a HEAD."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Z przodu/z tyłu"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielony znak, gdy drzewo robocze pasuje do HEAD."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phía trước/Phía sau"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A green mark when the working tree matches HEAD."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ข้างหน้า/ข้างหลัง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Depan / Belakang"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зеленая отметка, когда рабочее дерево соответствует HEAD."
           }
         }
       }
     },
-    "Ahead/Behind" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ahead/Behind"
+    "Ahead / Behind": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "领先/落后"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "领先 / 落后"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先/落後"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先 / 落後"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先/落後"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先 / 落後"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "領先/落後"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先 / 落後"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "先行/遅延"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先行 / 遅延"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "앞섬/뒤처짐"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞섬 / 뒤처짐"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adelante/Atrás"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante / Atrás"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En avance/En retard"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En avance / En retard"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voraus/Zurück"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voraus / Zurück"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avanti/Dietro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Davanti/dietro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "À frente/atrás"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À frente / atrás"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Впереди/Позади"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Впереди/позади"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أمام / خلف"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمام / خلف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İleri/Geri"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İleri / Geri"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voor/achter"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor/achter"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przed/z tyłu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z przodu/z tyłu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phía trước/Phía sau"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phía trước/Phía sau"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ข้างหน้า/ข้างหลัง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ข้างหน้า/ข้างหลัง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Depan / Belakang"
-          }
-        }
-      }
-    },
-    "Clean" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clean"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depan / Belakang"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "干净"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante / Atrás"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z przodu/z tyłu"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリーン"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante / Atrás"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "깨끗함"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Limpio"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En avance / En retard"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Propre"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sauber"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pulito"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Limpar"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чистый"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depan / Belakang"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نظيفة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temiz"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À frente / atrás"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schoon"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Davanti/dietro"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czysty"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z przodu/z tyłu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sạch sẽ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead / Behind"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สะอาด"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bersih"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Впереди/позади"
           }
         }
       }
     },
-    "Clean Indicator" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clean Indicator"
+    "Ahead/Behind": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "干净指示器"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "领先/落后"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨指示器"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先/落後"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨指示器"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先/落後"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "乾淨指示器"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "領先/落後"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリーンインジケーター"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先行/遅延"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "깨끗함 표시기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞섬/뒤처짐"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicador de limpieza"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante/Atrás"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicateur de propreté"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En avance/En retard"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sauberkeitsanzeige"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voraus/Zurück"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicatore pulito"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanti/Dietro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicador limpo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À frente/atrás"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Индикатор очистки"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Впереди/Позади"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مؤشر نظيف"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمام / خلف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temizleme Göstergesi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İleri/Geri"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schone indicator"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor/achter"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czysty wskaźnik"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przed/z tyłu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chỉ báo sạch"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phía trước/Phía sau"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตัวบ่งชี้ที่สะอาด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ข้างหน้า/ข้างหลัง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indikator Bersih"
-          }
-        }
-      }
-    },
-    "Core Capabilities" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Core Capabilities"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depan / Belakang"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante/Atrás"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przed/z tyłu"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主な機能"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante/Atrás"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "핵심 기능"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Funciones principales"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En avance/En retard"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnalités clés"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kernfunktionen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacità fondamentali"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacidades principais"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Основные возможности"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depan / Belakang"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "القدرات الأساسية"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temel Yetenekler"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À frente/atrás"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kerncapaciteiten"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanti/Dietro"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podstawowe możliwości"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przed/z tyłu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Năng lực cốt lõi"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahead/Behind"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความสามารถหลัก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kemampuan Inti"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Впереди/Позади"
           }
         }
       }
     },
-    "Dirty" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dirty"
+    "Clean": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "脏"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "干净"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ダーティ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリーン"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "변경 있음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "깨끗함"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Con cambios"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpio"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modifié"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Propre"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unsauber"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauber"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sporco"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulito"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sujo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Грязный"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чистый"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قذرة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظيفة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirli"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temiz"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vies"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schoon"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brudne"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bẩn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sạch sẽ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สกปรก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สะอาด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kotor"
-          }
-        }
-      }
-    },
-    "Dirty Indicator" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dirty Indicator"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bersih"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "脏状态指示器"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpio"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒狀態指示器"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒狀態指示器"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "髒狀態指示器"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ダーティインジケーター"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpio"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "변경 있음 표시기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicador de cambios"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Propre"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicateur de modifications"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Änderungsanzeige"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicatore sporco"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicador Sujo"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Индикатор загрязнения"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bersih"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "المؤشر القذر"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirli Göstergesi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vuile indicator"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulito"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brudny wskaźnik"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chỉ báo bẩn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตัวบ่งชี้สกปรก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indikator Kotor"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чистый"
           }
         }
       }
     },
-    "File events keep the indicator in sync." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File events keep the indicator in sync."
+    "Clean Indicator": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "文件事件让指示器保持同步。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "干净指示器"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "文件事件讓指示器保持同步。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨指示器"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "文件事件讓指示器保持同步。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨指示器"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "文件事件讓指示器保持同步。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾淨指示器"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルイベントがインジケーターを同期させます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリーンインジケーター"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 이벤트가 표시기를 동기화합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "깨끗함 표시기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Los eventos de archivos mantienen el indicador sincronizado."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de limpieza"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les événements de fichiers maintiennent l'indicateur synchronisé."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicateur de propreté"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dateiereignisse halten die Anzeige synchron."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauberkeitsanzeige"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gli eventi sui file mantengono sincronizzato l'indicatore."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicatore pulito"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Os eventos do arquivo mantêm o indicador sincronizado."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador limpo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "События файла поддерживают синхронизацию индикатора."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор очистки"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تحافظ أحداث الملف على مزامنة المؤشر."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤشر نظيف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosya olayları göstergeyi senkronize tutar."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizleme Göstergesi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestandsgebeurtenissen houden de indicator gesynchroniseerd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schone indicator"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zdarzenia plików zapewniają synchronizację wskaźnika."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty wskaźnik"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sự kiện tệp giữ cho chỉ báo được đồng bộ hóa."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ báo sạch"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เหตุการณ์ของไฟล์จะทำให้ตัวบ่งชี้ซิงค์กัน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตัวบ่งชี้ที่สะอาด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Peristiwa file menjaga indikator tetap sinkron."
-          }
-        }
-      }
-    },
-    "How It Works" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How It Works"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator Bersih"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de limpieza"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty wskaźnik"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "仕組み"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de limpieza"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작동 방식"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cómo funciona"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicateur de propreté"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnement"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So funktioniert es"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come funziona"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como funciona"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Как это работает"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator Bersih"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كيف يعمل"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nasıl Çalışır?"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador limpo"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoe het werkt"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicatore pulito"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak to działa"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty wskaźnik"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nó hoạt động như thế nào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Indicator"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มันทำงานอย่างไร"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cara Kerjanya"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор очистки"
           }
         }
       }
     },
-    "Indicators redraw with the current state." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicators redraw with the current state."
+    "Core Capabilities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "指示器随当前状态重绘。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "指示器隨當前狀態重繪。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "指示器隨當前狀態重繪。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "指示器隨當前狀態重繪。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インジケーターは現在の状態に合わせて再描画されます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主な機能"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "표시기가 현재 상태에 맞춰 다시 그려집니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핵심 기능"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Los indicadores se redibujan con el estado actual."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les indicateurs se redessinent avec l'état actuel."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnalités clés"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anzeigen werden mit dem aktuellen Zustand neu gezeichnet."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernfunktionen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gli indicatori vengono ridisegnati con lo stato corrente."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Os indicadores são redesenhados com o estado atual."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Индикаторы перерисовываются в соответствии с текущим состоянием."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يتم إعادة رسم المؤشرات مع الوضع الحالي."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القدرات الأساسية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Göstergeler mevcut durumla yeniden çizilir."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temel Yetenekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicatoren worden opnieuw getekend met de huidige status."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerncapaciteiten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Các chỉ số vẽ lại với trạng thái hiện tại."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Năng lực cốt lõi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตัวชี้วัดวาดใหม่ด้วยสถานะปัจจุบัน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความสามารถหลัก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indikator digambar ulang dengan kondisi saat ini."
-          }
-        }
-      }
-    },
-    "No Commit" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No Commit"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无提交"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無提交"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無提交"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無提交"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コミットなし"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "커밋 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin commit"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnalités clés"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun commit"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Commit"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun impegno"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sem compromisso"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет фиксации"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا التزام"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taahhüt Yok"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen verplichting"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bez zatwierdzenia"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không cam kết"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีข้อผูกมัด"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak Ada Komitmen"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         }
       }
     },
-    "Read the tree" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Read the tree"
+    "Dirty": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "读取工作树"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脏"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取工作樹"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取工作樹"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取工作樹"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツリーを読み取る"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダーティ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "트리 읽기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경 있음"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leer el árbol"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con cambios"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lire l'arborescence"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifié"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Baum lesen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsauber"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leggi l'albero"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sporco"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leia a árvore"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Прочитай дерево"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Грязный"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اقرأ الشجرة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قذرة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ağacı oku"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirli"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lees de boom"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vies"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przeczytaj drzewo"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudne"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đọc cái cây"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bẩn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อ่านต้นไม้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สกปรก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Baca pohonnya"
-          }
-        }
-      }
-    },
-    "Selected Commit" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selected Commit"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kotor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选中的提交"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con cambios"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選取的提交"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudne"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選取的提交"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選取的提交"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択中のコミット"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con cambios"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택한 커밋"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Commit seleccionado"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifié"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Commit sélectionné"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ausgewählter Commit"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impegno selezionato"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Confirmação selecionada"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выбранная фиксация"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kotor"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الالتزام المحدد"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçilen Taahhüt"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujo"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geselecteerde verplichting"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sporco"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybrane zatwierdzenie"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudne"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cam kết đã chọn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกกระทำ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Komit yang Dipilih"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Грязный"
           }
         }
       }
     },
-    "Stay current" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stay current"
+    "Dirty Indicator": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持同步"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脏状态指示器"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持同步"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒狀態指示器"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持同步"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒狀態指示器"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持同步"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "髒狀態指示器"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "常に最新の状態に"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダーティインジケーター"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "항상 최신 상태 유지"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경 있음 표시기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mantente al día"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de cambios"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restez à jour"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicateur de modifications"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuell bleiben"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Änderungsanzeige"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rimani aggiornato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicatore sporco"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mantenha-se atualizado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador Sujo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Будьте в курсе"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор загрязнения"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ابق على اطلاع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المؤشر القذر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Güncel kalın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirli Göstergesi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Blijf actueel"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuile indicator"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bądź na bieżąco"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudny wskaźnik"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Luôn cập nhật"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ báo bẩn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อยู่ในปัจจุบัน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตัวบ่งชี้สกปรก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tetap terkini"
-          }
-        }
-      }
-    },
-    "The status service compares tree and index." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The status service compares tree and index."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator Kotor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "状态服务对比工作树与索引。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de cambios"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態服務對比工作樹與索引。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudny wskaźnik"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態服務對比工作樹與索引。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態服務對比工作樹與索引。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ステータスサービスがツリーとインデックスを比較します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador de cambios"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "상태 서비스가 트리와 인덱스를 비교합니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El servicio de estado compara el árbol y el índice."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicateur de modifications"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le service d'état compare l'arborescence et l'index."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Statusdienst vergleicht Baum und Index."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il servizio di stato confronta albero e indice."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O serviço de status compara árvore e índice."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Служба статуса сравнивает дерево и индекс."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator Kotor"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تقارن خدمة الحالة الشجرة والفهرس."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Durum hizmeti ağaç ve dizini karşılaştırır."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicador Sujo"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De statusservice vergelijkt boom en index."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicatore sporco"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Usługa statusu porównuje drzewo i indeks."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brudny wskaźnik"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dịch vụ trạng thái so sánh cây và chỉ mục."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirty Indicator"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "บริการสถานะเปรียบเทียบต้นไม้และดัชนี"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Layanan status membandingkan pohon dan indeks."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор загрязнения"
           }
         }
       }
     },
-    "Uncommitted changes light up the status bar instantly." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uncommitted changes light up the status bar instantly."
+    "File events keep the indicator in sync.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未提交改动立刻点亮状态栏。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件事件让指示器保持同步。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未提交改動立刻點亮狀態欄。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件事件讓指示器保持同步。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未提交改動立刻點亮狀態欄。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件事件讓指示器保持同步。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未提交改動立刻點亮狀態欄。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件事件讓指示器保持同步。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未コミットの変更がステータスバーに即座に表示されます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルイベントがインジケーターを同期させます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "커밋되지 않은 변경 사항이 상태 막대에 즉시 표시됩니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 이벤트가 표시기를 동기화합니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los eventos de archivos mantienen el indicador sincronizado."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les modifications non validées s'affichent instantanément dans la barre d'état."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les événements de fichiers maintiennent l'indicateur synchronisé."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nicht committete Änderungen leuchten sofort in der Statusleiste auf."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateiereignisse halten die Anzeige synchron."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le modifiche non confermate illuminano immediatamente la barra di stato."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli eventi sui file mantengono sincronizzato l'indicatore."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alterações não confirmadas iluminam a barra de status instantaneamente."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os eventos do arquivo mantêm o indicador sincronizado."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Незафиксированные изменения мгновенно подсвечивают строку состояния."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "События файла поддерживают синхронизацию индикатора."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تضيء التغييرات غير الملتزم بها شريط الحالة على الفور."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحافظ أحداث الملف على مزامنة المؤشر."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kaydedilmemiş değişiklikler durum çubuğunu anında aydınlatır."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya olayları göstergeyi senkronize tutar."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niet-vastgelegde wijzigingen lichten de statusbalk onmiddellijk op."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestandsgebeurtenissen houden de indicator gesynchroniseerd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdarzenia plików zapewniają synchronizację wskaźnika."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Những thay đổi không được cam kết sẽ sáng lên thanh trạng thái ngay lập tức."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sự kiện tệp giữ cho chỉ báo được đồng bộ hóa."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การเปลี่ยนแปลงที่ไม่มีข้อผูกมัดจะสว่างขึ้นแถบสถานะทันที"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เหตุการณ์ของไฟล์จะทำให้ตัวบ่งชี้ซิงค์กัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Perubahan yang tidak dikomit langsung menerangi bilah status."
-          }
-        }
-      }
-    },
-    "Unpushed and unpulled counts sit next to the branch." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unpushed and unpulled counts sit next to the branch."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peristiwa file menjaga indikator tetap sinkron."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未推送与未拉取计数紧随分支显示。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los eventos de archivos mantienen el indicador sincronizado."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未推送與未拉取計數緊隨分支顯示。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdarzenia plików zapewniają synchronizację wskaźnika."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未推送與未拉取計數緊隨分支顯示。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未推送與未拉取計數緊隨分支顯示。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未プッシュと未プルの件数がブランチの横に表示されます。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los eventos de archivos mantienen el indicador sincronizado."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "푸시되지 않은 수와 풀되지 않은 수가 브랜치 옆에 표시됩니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les événements de fichiers maintiennent l'indicateur synchronisé."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les nombres non poussés et non récupérés s'affichent à côté de la branche."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nicht gepushte und nicht gepullte Zähler stehen neben dem Branch."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I conteggi non spinti e non tirati siedono accanto al ramo."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "As contagens não empurradas e não puxadas ficam próximas ao galho."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ненажатые и невытянутые графы располагаются рядом с веткой."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peristiwa file menjaga indikator tetap sinkron."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "توجد الأعداد غير المدفوعة وغير المسحوبة بجوار الفرع."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İtilmemiş ve çekilmemiş sayımlar dalın yanında durur."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os eventos do arquivo mantêm o indicador sincronizado."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niet-geduwde en niet-getrokken tellingen bevinden zich naast de tak."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli eventi sui file mantengono sincronizzato l'indicatore."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdarzenia plików zapewniają synchronizację wskaźnika."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Số lượng chưa được đẩy và chưa được kéo sẽ nằm cạnh nhánh."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File events keep the indicator in sync."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จำนวนที่ไม่ถูกผลักและไม่ถูกดึงนั่งอยู่ถัดจากกิ่งไม้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hitungan yang tidak didorong dan tidak ditarik berada di sebelah cabang."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "События файла поддерживают синхронизацию индикатора."
           }
         }
       }
     },
-    "Update the bar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Update the bar"
+    "How It Works": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新状态栏"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新狀態欄"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新狀態欄"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新狀態欄"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "バーを更新"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仕組み"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "막대 업데이트"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작동 방식"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualizar la barra"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mettre à jour la barre"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnement"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leiste aktualisieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So funktioniert es"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiorna la barra"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atualize a barra"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обновить панель"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как это работает"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قم بتحديث الشريط"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف يعمل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çubuğu güncelle"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasıl Çalışır?"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werk de balk bij"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe het werkt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zaktualizuj pasek"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cập nhật thanh"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nó hoạt động như thế nào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัพเดทบาร์ครับ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "มันทำงานอย่างไร"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Perbarui bilah"
-          }
-        }
-      }
-    },
-    "Your commit health, always visible at the bottom." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your commit health, always visible at the bottom."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Kerjanya"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提交健康度，始终显示在底部。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提交健康度，始終顯示在底部。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提交健康度，始終顯示在底部。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提交健康度，始終顯示在底部。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コミットの状態を常に下部で確認できます。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "커밋 상태를 항상 하단에서 확인하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La salud de tus commits, siempre visible abajo."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnement"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La santé de vos commits, toujours visible en bas."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine Commit-Gesundheit, immer unten sichtbar."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La tua salute di impegno, sempre visibile in basso."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seu commit de saúde, sempre visível na parte inferior."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Состояние вашего коммита всегда видно внизу."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Kerjanya"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "صحتك الالتزامية، مرئية دائمًا في الأسفل."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taahhüt sağlığınız her zaman altta görünür."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je commit-gezondheid, altijd onderaan zichtbaar."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Twoje zdrowie, zawsze widoczne na dole."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tình trạng cam kết của bạn, luôn hiển thị ở phía dưới."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kesehatan komit Anda, selalu terlihat di bagian bawah."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความมุ่งมั่นของคุณจะแสดงอยู่ที่ด้านล่างเสมอ"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как это работает"
           }
         }
       }
     },
-    "glance" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "glance"
+    "Indicators redraw with the current state.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一瞥"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指示器随当前状态重绘。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一瞥"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指示器隨當前狀態重繪。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一瞥"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指示器隨當前狀態重繪。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一瞥"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指示器隨當前狀態重繪。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ひと目"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インジケーターは現在の状態に合わせて再描画されます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "한눈"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "표시기가 현재 상태에 맞춰 다시 그려집니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "vistazo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los indicadores se redibujan con el estado actual."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "coup d'œil"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les indicateurs se redessinent avec l'état actuel."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Blick"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigen werden mit dem aktuellen Zustand neu gezeichnet."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "sguardo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli indicatori vengono ridisegnati con lo stato corrente."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "olhar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os indicadores são redesenhados com o estado atual."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "взгляд"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикаторы перерисовываются в соответствии с текущим состоянием."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لمحة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم إعادة رسم المؤشرات مع الوضع الحالي."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "bakış"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Göstergeler mevcut durumla yeniden çizilir."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "blik"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicatoren worden opnieuw getekend met de huidige status."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "spojrzenie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "liếc nhìn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các chỉ số vẽ lại với trạng thái hiện tại."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เหลือบมอง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตัวชี้วัดวาดใหม่ด้วยสถานะปัจจุบัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "sekilas"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator digambar ulang dengan kondisi saat ini."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los indicadores se redibujan con el estado actual."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los indicadores se redibujan con el estado actual."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les indicateurs se redessinent avec l'état actuel."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indikator digambar ulang dengan kondisi saat ini."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os indicadores são redesenhados com o estado atual."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli indicatori vengono ridisegnati con lo stato corrente."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wskaźniki są odświeżane zgodnie z bieżącym stanem."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicators redraw with the current state."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикаторы перерисовываются в соответствии с текущим состоянием."
           }
         }
       }
     },
-    "status" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "status"
+    "No Commit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "状态"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无提交"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無提交"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無提交"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無提交"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ステータス"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コミットなし"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "상태"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "커밋 없음"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "estado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin commit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "état"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun commit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Commit"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "stato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun impegno"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "estado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem compromisso"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "статус"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет фиксации"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الحالة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا التزام"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "durum"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taahhüt Yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "status"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen verplichting"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "stan"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez zatwierdzenia"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "trạng thái"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không cam kết"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สถานะ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีข้อผูกมัด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "status"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Komitmen"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin commit"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez zatwierdzenia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin commit"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun commit"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Komitmen"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem compromisso"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun impegno"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez zatwierdzenia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Commit"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет фиксации"
           }
         }
       }
     },
-    "Show the selected commit id in the status bar" : {
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在状态栏显示所选提交的 ID"
+    "Read the tree": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在狀態列顯示所選提交的 ID"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取工作树"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show the selected commit id in the status bar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取工作樹"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在狀態列顯示所選提交的 ID"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取工作樹"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在狀態列顯示所選提交的 ID"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取工作樹"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択したコミット ID をステータスバーに表示"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツリーを読み取る"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택한 커밋 ID를 상태 막대에 표시"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "트리 읽기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar el ID del commit seleccionado en la barra de estado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer el árbol"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Afficher l'ID du commit sélectionné dans la barre d'état"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire l'arborescence"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ausgewählte Commit-ID in der Statusleiste anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baum lesen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra l'ID di commit selezionato nella barra di stato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi l'albero"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar o ID do commit selecionado na barra de status"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia a árvore"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Показать выбранный идентификатор фиксации в строке состояния"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прочитай дерево"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إظهار معرف الالتزام المحدد في شريط الحالة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ الشجرة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçilen taahhüt kimliğini durum çubuğunda göster"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ağacı oku"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toon de geselecteerde commit-ID in de statusbalk"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lees de boom"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj drzewo"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiển thị id cam kết đã chọn trên thanh trạng thái"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc cái cây"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แสดงรหัสคอมมิตที่เลือกในแถบสถานะ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อ่านต้นไม้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tampilkan id komit yang dipilih di bilah status"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baca pohonnya"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer el árbol"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj drzewo"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer el árbol"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire l'arborescence"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baca pohonnya"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia a árvore"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi l'albero"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj drzewo"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the tree"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прочитай дерево"
+          }
+        }
+      }
+    },
+    "Selected Commit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中的提交"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取的提交"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取的提交"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取的提交"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択中のコミット"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 커밋"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit seleccionado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit sélectionné"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgewählter Commit"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impegno selezionato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmação selecionada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбранная фиксация"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الالتزام المحدد"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçilen Taahhüt"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geselecteerde verplichting"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybrane zatwierdzenie"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cam kết đã chọn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกกระทำ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komit yang Dipilih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit seleccionado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybrane zatwierdzenie"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit seleccionado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit sélectionné"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komit yang Dipilih"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmação selecionada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impegno selezionato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybrane zatwierdzenie"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected Commit"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбранная фиксация"
+          }
+        }
+      }
+    },
+    "Stay current": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持同步"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持同步"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持同步"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持同步"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "常に最新の状態に"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "항상 최신 상태 유지"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantente al día"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restez à jour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuell bleiben"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimani aggiornato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha-se atualizado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будьте в курсе"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابق على اطلاع"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güncel kalın"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blijf actueel"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bądź na bieżąco"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luôn cập nhật"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อยู่ในปัจจุบัน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetap terkini"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantente al día"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bądź na bieżąco"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantente al día"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restez à jour"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetap terkini"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha-se atualizado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimani aggiornato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bądź na bieżąco"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay current"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будьте в курсе"
+          }
+        }
+      }
+    },
+    "The status service compares tree and index.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态服务对比工作树与索引。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態服務對比工作樹與索引。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態服務對比工作樹與索引。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態服務對比工作樹與索引。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ステータスサービスがツリーとインデックスを比較します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상태 서비스가 트리와 인덱스를 비교합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servicio de estado compara el árbol y el índice."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service d'état compare l'arborescence et l'index."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Statusdienst vergleicht Baum und Index."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il servizio di stato confronta albero e indice."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O serviço de status compara árvore e índice."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Служба статуса сравнивает дерево и индекс."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقارن خدمة الحالة الشجرة والفهرس."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durum hizmeti ağaç ve dizini karşılaştırır."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De statusservice vergelijkt boom en index."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usługa statusu porównuje drzewo i indeks."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dịch vụ trạng thái so sánh cây và chỉ mục."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "บริการสถานะเปรียบเทียบต้นไม้และดัชนี"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layanan status membandingkan pohon dan indeks."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servicio de estado compara el árbol y el índice."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usługa statusu porównuje drzewo i indeks."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servicio de estado compara el árbol y el índice."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service d'état compare l'arborescence et l'index."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layanan status membandingkan pohon dan indeks."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O serviço de status compara árvore e índice."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il servizio di stato confronta albero e indice."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usługa statusu porównuje drzewo i indeks."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The status service compares tree and index."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Служба статуса сравнивает дерево и индекс."
+          }
+        }
+      }
+    },
+    "Uncommitted changes light up the status bar instantly.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未提交改动立刻点亮状态栏。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未提交改動立刻點亮狀態欄。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未提交改動立刻點亮狀態欄。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未提交改動立刻點亮狀態欄。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未コミットの変更がステータスバーに即座に表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "커밋되지 않은 변경 사항이 상태 막대에 즉시 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les modifications non validées s'affichent instantanément dans la barre d'état."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht committete Änderungen leuchten sofort in der Statusleiste auf."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le modifiche non confermate illuminano immediatamente la barra di stato."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alterações não confirmadas iluminam a barra de status instantaneamente."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Незафиксированные изменения мгновенно подсвечивают строку состояния."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تضيء التغييرات غير الملتزم بها شريط الحالة على الفور."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydedilmemiş değişiklikler durum çubuğunu anında aydınlatır."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet-vastgelegde wijzigingen lichten de statusbalk onmiddellijk op."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Những thay đổi không được cam kết sẽ sáng lên thanh trạng thái ngay lập tức."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การเปลี่ยนแปลงที่ไม่มีข้อผูกมัดจะสว่างขึ้นแถบสถานะทันที"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perubahan yang tidak dikomit langsung menerangi bilah status."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los cambios sin confirmar se iluminan al instante en la barra de estado."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les modifications non validées s'affichent instantanément dans la barre d'état."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perubahan yang tidak dikomit langsung menerangi bilah status."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alterações não confirmadas iluminam a barra de status instantaneamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le modifiche non confermate illuminano immediatamente la barra di stato."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niezatwierdzone zmiany natychmiast podświetlają pasek stanu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uncommitted changes light up the status bar instantly."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Незафиксированные изменения мгновенно подсвечивают строку состояния."
+          }
+        }
+      }
+    },
+    "Unpushed and unpulled counts sit next to the branch.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未推送与未拉取计数紧随分支显示。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未推送與未拉取計數緊隨分支顯示。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未推送與未拉取計數緊隨分支顯示。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未推送與未拉取計數緊隨分支顯示。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未プッシュと未プルの件数がブランチの横に表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "푸시되지 않은 수와 풀되지 않은 수가 브랜치 옆에 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les nombres non poussés et non récupérés s'affichent à côté de la branche."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht gepushte und nicht gepullte Zähler stehen neben dem Branch."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I conteggi non spinti e non tirati siedono accanto al ramo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As contagens não empurradas e não puxadas ficam próximas ao galho."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ненажатые и невытянутые графы располагаются рядом с веткой."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توجد الأعداد غير المدفوعة وغير المسحوبة بجوار الفرع."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İtilmemiş ve çekilmemiş sayımlar dalın yanında durur."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet-geduwde en niet-getrokken tellingen bevinden zich naast de tak."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Số lượng chưa được đẩy và chưa được kéo sẽ nằm cạnh nhánh."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จำนวนที่ไม่ถูกผลักและไม่ถูกดึงนั่งอยู่ถัดจากกิ่งไม้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitungan yang tidak didorong dan tidak ditarik berada di sebelah cabang."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los recuentos sin enviar y sin recibir aparecen junto a la rama."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les nombres non poussés et non récupérés s'affichent à côté de la branche."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitungan yang tidak didorong dan tidak ditarik berada di sebelah cabang."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As contagens não empurradas e não puxadas ficam próximas ao galho."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I conteggi non spinti e non tirati siedono accanto al ramo."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liczby niepchane i nieciągnięte znajdują się obok gałęzi."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpushed and unpulled counts sit next to the branch."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ненажатые и невытянутые графы располагаются рядом с веткой."
+          }
+        }
+      }
+    },
+    "Update the bar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新状态栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新狀態欄"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新狀態欄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新狀態欄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バーを更新"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "막대 업데이트"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar la barra"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour la barre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leiste aktualisieren"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna la barra"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualize a barra"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить панель"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بتحديث الشريط"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çubuğu güncelle"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werk de balk bij"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaktualizuj pasek"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cập nhật thanh"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัพเดทบาร์ครับ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perbarui bilah"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar la barra"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaktualizuj pasek"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar la barra"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour la barre"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perbarui bilah"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualize a barra"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna la barra"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaktualizuj pasek"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update the bar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить панель"
+          }
+        }
+      }
+    },
+    "Your commit health, always visible at the bottom.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提交健康度，始终显示在底部。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提交健康度，始終顯示在底部。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提交健康度，始終顯示在底部。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提交健康度，始終顯示在底部。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コミットの状態を常に下部で確認できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "커밋 상태를 항상 하단에서 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La salud de tus commits, siempre visible abajo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La santé de vos commits, toujours visible en bas."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Commit-Gesundheit, immer unten sichtbar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua salute di impegno, sempre visibile in basso."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu commit de saúde, sempre visível na parte inferior."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Состояние вашего коммита всегда видно внизу."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صحتك الالتزامية، مرئية دائمًا في الأسفل."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taahhüt sağlığınız her zaman altta görünür."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je commit-gezondheid, altijd onderaan zichtbaar."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje zdrowie, zawsze widoczne na dole."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tình trạng cam kết của bạn, luôn hiển thị ở phía dưới."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesehatan komit Anda, selalu terlihat di bagian bawah."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความมุ่งมั่นของคุณจะแสดงอยู่ที่ด้านล่างเสมอ"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La salud de tus commits, siempre visible abajo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje zdrowie, zawsze widoczne na dole."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La salud de tus commits, siempre visible abajo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La santé de vos commits, toujours visible en bas."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesehatan komit Anda, selalu terlihat di bagian bawah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu commit de saúde, sempre visível na parte inferior."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua salute di impegno, sempre visibile in basso."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje zdrowie, zawsze widoczne na dole."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your commit health, always visible at the bottom."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Состояние вашего коммита всегда видно внизу."
+          }
+        }
+      }
+    },
+    "glance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一瞥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一瞥"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一瞥"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一瞥"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ひと目"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한눈"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vistazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "coup d'œil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blick"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sguardo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "olhar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "взгляд"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لمحة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bakış"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "blik"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spojrzenie"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "liếc nhìn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เหลือบมอง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sekilas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vistazo"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spojrzenie"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vistazo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "coup d'œil"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sekilas"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "olhar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sguardo"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spojrzenie"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "glance"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "взгляд"
+          }
+        }
+      }
+    },
+    "status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ステータス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상태"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "état"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "статус"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحالة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "durum"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stan"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "trạng thái"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สถานะ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stan"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "état"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stan"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "status"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "статус"
+          }
+        }
+      }
+    },
+    "Show the selected commit id in the status bar": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在状态栏显示所选提交的 ID"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在狀態列顯示所選提交的 ID"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在狀態列顯示所選提交的 ID"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在狀態列顯示所選提交的 ID"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択したコミット ID をステータスバーに表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 커밋 ID를 상태 막대에 표시"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar el ID del commit seleccionado en la barra de estado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher l'ID du commit sélectionné dans la barre d'état"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgewählte Commit-ID in der Statusleiste anzeigen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra l'ID di commit selezionato nella barra di stato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar o ID do commit selecionado na barra de status"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать выбранный идентификатор фиксации в строке состояния"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار معرف الالتزام المحدد في شريط الحالة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçilen taahhüt kimliğini durum çubuğunda göster"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toon de geselecteerde commit-ID in de statusbalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiển thị id cam kết đã chọn trên thanh trạng thái"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แสดงรหัสคอมมิตที่เลือกในแถบสถานะ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan id komit yang dipilih di bilah status"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar el ID del commit seleccionado en la barra de estado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar el ID del commit seleccionado en la barra de estado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher l'ID du commit sélectionné dans la barre d'état"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan id komit yang dipilih di bilah status"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar o ID do commit selecionado na barra de status"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra l'ID di commit selezionato nella barra di stato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż wybrany identyfikator zatwierdzenia na pasku stanu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the selected commit id in the status bar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать выбранный идентификатор фиксации в строке состояния"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
