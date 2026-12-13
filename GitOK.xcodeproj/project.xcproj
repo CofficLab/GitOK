@@ -60,7 +60,7 @@
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiFactory.git",
       "version": {
-        "up-to-next-major-version": "1.7.12",
+        "up-to-next-major-version": "1.11.0",
       },
     },
     {
