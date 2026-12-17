@@ -119,13 +119,55 @@ struct WorktreeSnapshotStoreTests {
         #expect(reused == snapshot)
     }
 
-    /// 强制刷新如果是在等待一次在途扫描，就直接复用那次扫描的结果，
-    /// 不能再扫一遍——否则状态条 / 变更列表 / 干净概览每个消费者都会重复
-    /// 扫描同一个仓库，把启动拖慢好几秒。
-    @Test("A forced refresh that waited for an in-flight scan does not scan twice")
-    func forcedRefreshReusesInFlightScan() throws {
+    /// 强制刷新不能复用「在请求之前就已启动」的在途扫描：那次扫描可能读到的是
+    /// 变更前的空状态（例如状态条/预热先发起、随后文件才变化的扫描）。
+    /// 强制刷新必须等它结束后重新扫描，拿到最新结果。
+    @Test("A forced refresh rescans instead of reusing an in-flight scan that started before it")
+    func forcedRefreshRescansAfterInFlightScan() throws {
         let store = WorktreeSnapshotStore()
         let repository = URL(fileURLWithPath: "/tmp/provider-git-force-inflight")
+        let stale = GitWorktreeSnapshot(entries: [], branch: "main")
+        let fresh = GitWorktreeSnapshot(
+            entries: [GitStatusEntry(path: "README.md", stagedStatus: " ", worktreeStatus: "M")],
+            branch: "main"
+        )
+
+        let counter = ScanCounter()
+        let gate = DispatchSemaphore(value: 0)
+        let scanner = Thread {
+            _ = try? store.load(repository: repository) {
+                counter.increment()
+                gate.wait()
+                return stale
+            }
+        }
+        scanner.start()
+
+        // 等在途扫描真正进入 pending，再发起强制刷新。
+        let deadline = Date().addingTimeInterval(2)
+        while counter.value == 0, Date() < deadline {
+            Thread.sleep(forTimeInterval: 0.01)
+        }
+        // 在途扫描在强制刷新请求之后才完成；放行后它会被缓存，
+        // 但强制刷新必须跳过这份缓存重新扫描。
+        DispatchQueue.global(qos: .utility).asyncAfter(deadline: .now() + 0.2) {
+            gate.signal()
+        }
+        let refreshed = try store.load(repository: repository, force: true) {
+            counter.increment()
+            return fresh
+        }
+
+        #expect(counter.value == 2, "强制刷新不能直接复用请求前启动的在途扫描")
+        #expect(refreshed == fresh)
+        #expect(store.cached(repository: repository) == fresh)
+    }
+
+    /// 非强制读取在等待一次在途扫描后可以直接复用其结果（新鲜度窗口内）。
+    @Test("A non-forced load waiting for an in-flight scan reuses its result")
+    func nonForcedLoadReusesInFlightScan() throws {
+        let store = WorktreeSnapshotStore()
+        let repository = URL(fileURLWithPath: "/tmp/provider-git-load-inflight")
         let snapshot = GitWorktreeSnapshot(
             entries: [GitStatusEntry(path: "README.md", stagedStatus: " ", worktreeStatus: "M")],
             branch: "main"
@@ -141,22 +183,20 @@ struct WorktreeSnapshotStoreTests {
             }
         }
         scanner.start()
-        // 扫描在后台阻塞一小段时间后自行完成：强制刷新会等待这次在途扫描。
         DispatchQueue.global(qos: .utility).asyncAfter(deadline: .now() + 0.3) {
             gate.signal()
         }
 
-        // 等扫描真正进入 pending，再发起强制刷新。
         let deadline = Date().addingTimeInterval(2)
         while counter.value == 0, Date() < deadline {
             Thread.sleep(forTimeInterval: 0.01)
         }
-        let refreshed = try store.load(repository: repository, force: true) {
+        let loaded = try store.load(repository: repository) {
             counter.increment()
             return snapshot
         }
 
-        #expect(refreshed == snapshot)
+        #expect(loaded == snapshot)
         #expect(counter.value == 1, "等待在途扫描完成后不应再扫一次")
     }
 }

@@ -157,6 +157,17 @@ struct WorktreeChangesView: View {
             // 刷新则保留上一份快照供立即展示，同时把新结果写回共享缓存。
             reloadIfNeeded(force: true)
         }
+        .onReceive(viewModel.$worktreeOwner) { owner in
+            // 共享归属与本地条目脱节时主动对账，避免永久停在加载占位。
+            guard let projectURL = viewModel.selectedProjectURL else { return }
+            guard WorktreeChangesReloadPolicy.shouldReconcile(
+                owner: owner,
+                entriesCount: entries.count,
+                isReading: activeReadCancellation != nil,
+                isCurrentProject: loadedProjectURL == projectURL
+            ) else { return }
+            reloadIfNeeded(force: true)
+        }
         .alert(
             loc("Confirm Discard"),
             isPresented: Binding(
@@ -711,19 +722,32 @@ struct WorktreeChangesView: View {
             return
         }
         let isProjectSwitch = loadedProjectURL != projectURL
-        let cachedSnapshot = isProjectSwitch
-            ? git.cachedWorktreeSnapshot(in: projectURL)
-            : nil
-        if !isProjectSwitch && !force && (hasLoadedSnapshot || activeReadCancellation != nil) { return }
-        if !isProjectSwitch && force && activeReadCancellation != nil {
+        let decision = WorktreeChangesReloadPolicy.decide(
+            hasLoadedSnapshot: hasLoadedSnapshot,
+            entriesCount: entries.count,
+            owner: viewModel.worktreeOwner,
+            isProjectSwitch: isProjectSwitch,
+            force: force,
+            isReading: activeReadCancellation != nil
+        )
+        switch decision {
+        case .skip:
+            return
+        case .coalesceForce:
             // Do not starve the current read when file-system events keep
             // arriving. One follow-up refresh is enough to observe changes
             // that happened while this snapshot was being collected.
             reloadRequestedWhileReading = true
             return
+        case .reload:
+            break
         }
+        let cachedSnapshot = isProjectSwitch
+            ? git.cachedWorktreeSnapshot(in: projectURL)
+            : nil
 
         activeReadCancellation?.cancel()
+        activeReadCancellation = nil
         loadToken &+= 1
         let token = loadToken
         loadedProjectURL = projectURL

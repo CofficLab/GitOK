@@ -226,7 +226,7 @@ final class GitRepositoryWatchProviderEventsTests: XCTestCase {
         }
         XCTAssertTrue(firstSeen, "首次工作区变化应广播事件，实际事件：\(events)")
 
-        // 2 秒节流窗口内的第二次变化被丢弃。
+        // 2 秒节流窗口内的第二次变化不会立即广播（合并到窗口末尾补发）。
         try writeFileFromChildProcess(repo.appendingPathComponent("second.txt"))
         try? await Task.sleep(nanoseconds: 1_500_000_000)
         let workingTreeCount = events.filter {
@@ -241,6 +241,38 @@ final class GitRepositoryWatchProviderEventsTests: XCTestCase {
             events.filter { if case .workingTreeChanged = $0 { return true } else { return false } }.count >= 2
         }
         XCTAssertTrue(resuppressed, "超出节流窗口后应再次广播，实际事件：\(events)")
+    }
+
+    /// issue #29：节流窗口内的最后一次变化不能被直接丢弃，否则突发事件结束时
+    /// 消费方拿到的仍是中间态快照，而且再也没有事件来触发刷新。
+    func testWorkingTreeChangeWithinThrottleIsBroadcastTrailing() async throws {
+        let repo = try makeSyntheticRepository()
+        defer { removeRepository(repo) }
+        let provider = GitRepositoryWatchProvider()
+        var events: [GitRepositoryWatchingEvent] = []
+        let handle = provider.addObserver { events.append($0) }
+        defer { handle.cancel() }
+        func workingTreeCount() -> Int {
+            events.filter {
+                if case .workingTreeChanged = $0 { return true } else { return false }
+            }.count
+        }
+
+        provider.startWatching(repositoryURL: repo)
+        try writeFileFromChildProcess(repo.appendingPathComponent("first.txt"))
+
+        let firstSeen = await waitUntil { workingTreeCount() >= 1 }
+        XCTAssertTrue(firstSeen, "首次工作区变化应广播事件，实际事件：\(events)")
+
+        // 节流窗口内的变化在窗口结束时补发。
+        try writeFileFromChildProcess(repo.appendingPathComponent("second.txt"))
+        let trailingSeen = await waitUntil { workingTreeCount() >= 2 }
+        XCTAssertTrue(trailingSeen, "节流窗口内的最后一次变化必须末尾补发，实际事件：\(events)")
+
+        // 补发之后窗口重新计时，后续变化仍会通过补发送达。
+        try writeFileFromChildProcess(repo.appendingPathComponent("third.txt"))
+        let thirdSeen = await waitUntil { workingTreeCount() >= 3 }
+        XCTAssertTrue(thirdSeen, "补发之后的新变化仍应送达，实际事件：\(events)")
     }
 
     // MARK: - 切换仓库

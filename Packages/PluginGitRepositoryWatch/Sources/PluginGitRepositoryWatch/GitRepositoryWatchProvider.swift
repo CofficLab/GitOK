@@ -38,17 +38,21 @@ public final class GitRepositoryWatchProvider: GitRepositoryWatching {
     /// 工作区 debounce 任务。
     private var workingTreeDebounceTask: Task<Void, Never>?
 
-    /// 上次广播 .workingTreeChanged 的时间戳；用于 throttle，避免 FSEventStream
-    /// 持续触发导致消费方（如文件列表）频繁刷新。
-    private var lastWorkingTreeChangeDate: Date?
+    /// 节流窗口内被合并的末尾 `.workingTreeChanged` 补发任务。
+    private var trailingWorkingTreeBroadcastTask: Task<Void, Never>?
 
-    /// .workingTreeChanged 节流间隔；同一窗口内只广播一次。
+    /// .workingTreeChanged 节流窗口；同一窗口内只广播一次。
     private static let workingTreeChangeThrottle: TimeInterval = 2.0
+
+    /// .workingTreeChanged 节流状态。
+    private var workingTreeThrottle: WorkingTreeChangeThrottle
 
     /// 订阅方列表（拷贝后再遍历，避免回调内增删订阅导致迭代失效）。
     private var observers: [(id: UUID, callback: (GitRepositoryWatchingEvent) -> Void)] = []
 
-    public init() {}
+    public init() {
+        workingTreeThrottle = WorkingTreeChangeThrottle(interval: Self.workingTreeChangeThrottle)
+    }
 
     // MARK: - Contract
 
@@ -123,11 +127,13 @@ public final class GitRepositoryWatchProvider: GitRepositoryWatching {
         watcher = nil
         workingTreeDebounceTask?.cancel()
         workingTreeDebounceTask = nil
+        trailingWorkingTreeBroadcastTask?.cancel()
+        trailingWorkingTreeBroadcastTask = nil
         workingTreeWatcher?.stop()
         workingTreeWatcher = nil
         watchedGitDirectory = nil
         lastSnapshot = nil
-        lastWorkingTreeChangeDate = nil
+        workingTreeThrottle.reset()
         watchingRepositoryURL = nil
         if emitStoppedEvent {
             broadcast(.stopped)
@@ -196,15 +202,33 @@ public final class GitRepositoryWatchProvider: GitRepositoryWatching {
         }
     }
 
-    /// 节流广播 `.workingTreeChanged`；2 秒窗口内只广播一次。
+    /// 节流广播 `.workingTreeChanged`；2 秒窗口内合并为一次末尾补发。
+    ///
+    /// 窗口内到达的变化不能直接丢弃：突变结束时最后一次变化往往才是最终状态，
+    /// 丢弃后消费方（变更列表 / 状态条）会一直停留在旧快照上（issue #29）。
     private func broadcastWorkingTreeChangeIfThrottleAllows() {
-        let now = Date()
-        if let last = lastWorkingTreeChangeDate,
-           now.timeIntervalSince(last) < Self.workingTreeChangeThrottle {
-            return
+        switch workingTreeThrottle.registerChange(at: Date()) {
+        case .broadcastNow:
+            trailingWorkingTreeBroadcastTask?.cancel()
+            trailingWorkingTreeBroadcastTask = nil
+            broadcast(.workingTreeChanged)
+        case .scheduleTrailing(let delay):
+            scheduleTrailingWorkingTreeBroadcast(after: delay)
+        case .coalesceIntoScheduledTrailing:
+            break
         }
-        lastWorkingTreeChangeDate = now
-        broadcast(.workingTreeChanged)
+    }
+
+    /// 在节流窗口结束时补发一次 `.workingTreeChanged`；窗口内多次变化只补发一次。
+    private func scheduleTrailingWorkingTreeBroadcast(after delay: TimeInterval) {
+        trailingWorkingTreeBroadcastTask?.cancel()
+        trailingWorkingTreeBroadcastTask = Task { [weak self] in
+            try? await Task.sleep(nanoseconds: UInt64(max(0, delay) * 1_000_000_000))
+            guard !Task.isCancelled, let self else { return }
+            self.trailingWorkingTreeBroadcastTask = nil
+            self.workingTreeThrottle.trailingBroadcastFired(at: Date())
+            self.broadcast(.workingTreeChanged)
+        }
     }
 
     private func broadcast(_ event: GitRepositoryWatchingEvent) {
