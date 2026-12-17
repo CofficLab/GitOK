@@ -99,12 +99,7 @@ public final class WorktreeStatusPlugin: SuperPlugin, SuperLog {
                         projects: projects,
                         git: git,
                         remoteActions: remoteActions,
-                        gitWatch: gitWatch,
-                        requestConflictResolution: { @MainActor in
-                            kernel
-                                .resolveProvider((any GitConflictResolutionProviding).self)?
-                                .requestPresentation()
-                        }
+                        gitWatch: gitWatch
                     )
             }
         }

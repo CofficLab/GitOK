@@ -109,16 +109,43 @@ struct GitBranchStatusObserverTests {
         #expect(!viewModel.isLoading)
     }
 
-    @Test("项目路径不存在时清空状态")
+    @Test("项目路径不存在时清空状态且不启动 git 读取")
     func missingProjectDirectoryClearsState() async {
         let git = BranchStatusGitProviding()
         let missing = URL(fileURLWithPath: "/tmp/branch-status-missing-\(UUID().uuidString)")
         let (observer, viewModel, _) = makeObserver(projectURL: missing, git: git)
         defer { observer.cancel() }
 
+        try? await Task.sleep(for: .milliseconds(150))
         #expect(viewModel.currentProjectURL == nil)
         #expect(viewModel.currentBranch == nil)
         #expect(!viewModel.isLoading)
+        #expect(git.branchReadCount == 0)
+    }
+
+    @Test("切换到不存在的项目目录时清空旧分支")
+    func switchingToMissingDirectoryClearsOldBranch() async throws {
+        let directory = try makeDirectory()
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let git = BranchStatusGitProviding()
+        git.currentBranchStub = "feature/old"
+        let (observer, viewModel, capability) = makeObserver(projectURL: directory, git: git)
+        defer { observer.cancel() }
+
+        let loaded = await waitUntil { viewModel.currentBranch == "feature/old" }
+        #expect(loaded)
+        let readCount = git.branchReadCount
+
+        let missing = URL(fileURLWithPath: "/tmp/branch-status-missing-\(UUID().uuidString)")
+        let missingProject = Project(url: missing)
+        capability.currentProject = missingProject
+        capability.sendProjectEvent(.selectionChanged(projectID: missingProject.id))
+
+        let cleared = await waitUntil {
+            viewModel.currentBranch == nil && viewModel.currentProjectURL == nil && !viewModel.isLoading
+        }
+        #expect(cleared)
+        #expect(git.branchReadCount == readCount)
     }
 
     @Test("项目存在时读取当前分支")
@@ -239,6 +266,8 @@ struct GitBranchStatusObserverTests {
         _ = await waitUntil { viewModel.currentBranch == "main" }
 
         git.currentBranchStub = "never-applied"
+        capability.sendRepositoryEvent(.started(repositoryURL: directory))
+        capability.sendRepositoryEvent(.stopped)
         capability.sendRepositoryEvent(.indexChanged)
         capability.sendRepositoryEvent(.stashChanged)
         capability.sendRepositoryEvent(.workingTreeChanged)
@@ -336,8 +365,8 @@ struct GitBranchStatusObserverTests {
         #expect(cancellation.isCancelled, "Observer 取消时应终止在途的分支读取")
     }
 
-    @Test("项目切换触发两次事件时只保留一次进行中的分支读取")
-    func projectSwitchDoesNotDuplicateInFlightReads() async throws {
+    @Test("切换项目后的监听启动事件不会造成重复分支读取")
+    func projectSwitchReleasedStartedEventDoesNotDuplicateReads() async throws {
         let directory = try makeDirectory()
         defer { try? FileManager.default.removeItem(at: directory) }
         let git = BranchStatusGitProviding()
@@ -350,16 +379,15 @@ struct GitBranchStatusObserverTests {
         #expect(started)
         let initialReadCount = git.branchReadCount
 
-        // 真实场景：切换项目时 `.selectionChanged` 与仓库监听的 `.started`
-        // 会连续触发，两次事件指向同一个项目。
         capability.sendProjectEvent(.selectionChanged(projectID: UUID()))
+        let selectionStarted = await waitUntil { git.branchReadCount >= initialReadCount + 1 }
+        #expect(selectionStarted)
+
+        // 真实场景：仓库监听随后广播 `.started`，但它不代表分支变化。
         capability.sendRepositoryEvent(.started(repositoryURL: directory))
+        try? await Task.sleep(nanoseconds: 50_000_000)
 
-        // 等待两次事件各自派发的读取都真正开始。
-        let bothStarted = await waitUntil { git.branchReadCount >= initialReadCount + 2 }
-        #expect(bothStarted)
-
-        // 前一次读取必须已被取消，只留下最新一次在途。
+        #expect(git.branchReadCount == initialReadCount + 1, ".started 不应触发重复读取")
         let inFlight = git.recordedBranchReadCancellations.filter { !$0.isCancelled }
         #expect(
             inFlight.count == 1,

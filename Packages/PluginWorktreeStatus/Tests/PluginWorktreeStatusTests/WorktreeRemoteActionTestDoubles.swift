@@ -16,6 +16,7 @@ final class RemoteActionFakeProjects: ProjectProviding {
     var currentCommitFiles: [GitFileChange]?
     var isLoadingCommitFiles = false
     var currentCommitFilesLoadError: String?
+    private(set) var dataChangedCount = 0
 
     private var observers: [(id: UUID, callback: (ProjectProvidingEvent) -> Void)] = []
 
@@ -63,7 +64,10 @@ final class RemoteActionFakeProjects: ProjectProviding {
         selectProject(id: id)
     }
     func refresh() {}
-    func notifyDataChanged() {}
+    func notifyDataChanged() {
+        dataChangedCount += 1
+        emit(.dataChanged)
+    }
     func persist() {}
 }
 
@@ -91,6 +95,7 @@ struct RemoteActionPublishCall: Equatable, Sendable {
 final class RemoteActionFakeBackend: WorktreeRemoteActionBackend, @unchecked Sendable {
     typealias SyncHandler = @Sendable (URL, @escaping @Sendable (GitSyncProgress) -> Void) throws -> Void
     typealias PublishHandler = @Sendable (String, String, String?, URL, @escaping @Sendable (GitSyncProgress) -> Void) throws -> Void
+    typealias ConflictCheckHandler = @Sendable (URL) -> Bool
 
     private let lock = NSLock()
     private var _currentBranch: String? = "main"
@@ -98,10 +103,12 @@ final class RemoteActionFakeBackend: WorktreeRemoteActionBackend, @unchecked Sen
         GitRemoteSummary(name: "origin", url: "git@example.com:demo/repo.git")
     ]
     private var _hasConflictOperation = false
+    private var _conflictCheckHandler: ConflictCheckHandler?
     private var _syncHandler: SyncHandler = { _, _ in }
     private var _publishHandler: PublishHandler = { _, _, _, _, _ in }
     private var _synchronizeCalls: [URL] = []
     private var _publishCalls: [RemoteActionPublishCall] = []
+    private var _conflictCheckCalls: [URL] = []
 
     var currentBranch: String? {
         get { lock.withLock { _currentBranch } }
@@ -117,6 +124,13 @@ final class RemoteActionFakeBackend: WorktreeRemoteActionBackend, @unchecked Sen
         get { lock.withLock { _hasConflictOperation } }
         set { lock.withLock { _hasConflictOperation = newValue } }
     }
+
+    var conflictCheckHandler: ConflictCheckHandler? {
+        get { lock.withLock { _conflictCheckHandler } }
+        set { lock.withLock { _conflictCheckHandler = newValue } }
+    }
+
+    var conflictCheckCalls: [URL] { lock.withLock { _conflictCheckCalls } }
 
     var syncHandler: SyncHandler {
         get { lock.withLock { _syncHandler } }
@@ -140,7 +154,11 @@ final class RemoteActionFakeBackend: WorktreeRemoteActionBackend, @unchecked Sen
     }
 
     func hasConflictOperation(in repository: URL) -> Bool {
-        lock.withLock { _hasConflictOperation }
+        let (handler, fallback) = lock.withLock {
+            _conflictCheckCalls.append(repository)
+            return (_conflictCheckHandler, _hasConflictOperation)
+        }
+        return handler?(repository) ?? fallback
     }
 
     func synchronize(
@@ -213,6 +231,48 @@ final class SuspendedRemoteOperation: @unchecked Sendable {
     }
 
     func release(_ result: Result<Void, Error> = .success(())) {
+        condition.lock()
+        self.result = result
+        released = true
+        condition.broadcast()
+        condition.unlock()
+    }
+}
+
+// MARK: - Conflict Check Gate
+
+/// 让冲突检查停在后台，用于验证主操作不会同步阻塞主线程且结果可被隔离。
+final class SuspendedConflictCheck: @unchecked Sendable {
+    private let condition = NSCondition()
+    private var startedCount = 0
+    private var released = false
+    private var result = false
+
+    func check() -> Bool {
+        condition.lock()
+        startedCount += 1
+        condition.broadcast()
+        while !released {
+            condition.wait()
+        }
+        let outcome = result
+        condition.unlock()
+        return outcome
+    }
+
+    var started: Bool {
+        condition.lock()
+        defer { condition.unlock() }
+        return startedCount > 0
+    }
+
+    var calls: Int {
+        condition.lock()
+        defer { condition.unlock() }
+        return startedCount
+    }
+
+    func release(_ result: Bool) {
         condition.lock()
         self.result = result
         released = true

@@ -18,6 +18,10 @@ public final class BannerWorkspaceModel: ObservableObject {
 
     private let capability: any BannerProjectCapability
     private let repository: BannerRepository
+    private let loadBanners: @Sendable (URL) -> [BannerFile]
+    private var selectionReloadTask: Task<Void, Never>?
+    private var reloadGeneration: UInt64 = 0
+    private var loadedProjectURL: URL?
 
     public init(
         capability: any BannerProjectCapability,
@@ -25,7 +29,19 @@ public final class BannerWorkspaceModel: ObservableObject {
     ) {
         self.capability = capability
         self.repository = repository
-        reload()
+        let repository = repository
+        self.loadBanners = { repository.getBanners(from: $0) }
+        reloadForProjectSelection()
+    }
+
+    init(
+        capability: any BannerProjectCapability,
+        repository: BannerRepository,
+        loadBanners: @escaping @Sendable (URL) -> [BannerFile]
+    ) {
+        self.capability = capability
+        self.repository = repository
+        self.loadBanners = loadBanners
     }
 
     public var currentProject: Project? { capability.currentProject }
@@ -35,14 +51,62 @@ public final class BannerWorkspaceModel: ObservableObject {
     }
 
     public func reload() {
+        reloadGeneration &+= 1
+        selectionReloadTask?.cancel()
+        selectionReloadTask = nil
         guard let project = capability.currentProject else {
+            loadedProjectURL = nil
             banners = []
             selectedBannerID = nil
             resetDraft()
             return
         }
 
+        loadedProjectURL = project.url
         banners = repository.getBanners(from: project.url)
+        restoreSelection()
+    }
+
+    /// 项目选择触发的刷新：目录读取放到后台，避免外部卷或大量 banner 文件
+    /// 在项目切换的主线程观察者链里同步阻塞。
+    func reloadForProjectSelection() {
+        reloadGeneration &+= 1
+        let generation = reloadGeneration
+        selectionReloadTask?.cancel()
+        selectionReloadTask = nil
+
+        guard let project = capability.currentProject else {
+            loadedProjectURL = nil
+            banners = []
+            selectedBannerID = nil
+            resetDraft()
+            return
+        }
+
+        let url = project.url
+        if loadedProjectURL != url {
+            loadedProjectURL = url
+            banners = []
+            selectedBannerID = nil
+            resetDraft()
+        }
+
+        let loadBanners = self.loadBanners
+        selectionReloadTask = Task { @MainActor [weak self] in
+            let loaded = await Task.detached(priority: .userInitiated) {
+                loadBanners(url)
+            }.value
+            guard !Task.isCancelled, let self,
+                  self.reloadGeneration == generation,
+                  self.capability.currentProject?.url == url else { return }
+            self.selectionReloadTask = nil
+            self.loadedProjectURL = url
+            self.banners = loaded
+            self.restoreSelection()
+        }
+    }
+
+    private func restoreSelection() {
         if let selectedBannerID, banners.contains(where: { $0.id == selectedBannerID }) {
             loadDraft(from: banners.first { $0.id == selectedBannerID })
         } else {

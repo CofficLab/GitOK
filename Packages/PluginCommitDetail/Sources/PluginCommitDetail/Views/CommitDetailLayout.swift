@@ -357,13 +357,11 @@ struct FileChangeRow: View {
         }
         .contextMenu {
             let fileURL = projectURL.appendingPathComponent(change.path)
-            if FileManager.default.fileExists(atPath: fileURL.path) {
-                Button(loc("Reveal in Finder")) {
-                    NSWorkspace.shared.activateFileViewerSelecting([fileURL])
-                }
-                Button(loc("Open in VS Code")) {
-                    AppLauncher.openFile(fileURL, in: .vscode)
-                }
+            Button(loc("Reveal in Finder")) {
+                NSWorkspace.shared.activateFileViewerSelecting([fileURL])
+            }
+            Button(loc("Open in VS Code")) {
+                AppLauncher.openFile(fileURL, in: .vscode)
             }
         }
     }

@@ -1,3 +1,4 @@
+import Foundation
 import LumiUI
 import ProviderGitRepositoryWatch
 import ProviderProjects
@@ -9,7 +10,7 @@ public struct LicenseStatusIcon: View {
     let projects: any ProjectProviding
     let gitWatch: (any GitRepositoryWatching)?
     @StateObject private var observation: ProjectObservationModel
-    @State private var hasLicense = false
+    @StateObject private var licenseModel: LicenseStatusModel
     @State private var isSheetPresented = false
     @State private var gitWatchHandle: (any GitRepositoryWatchingObserverHandle)?
 
@@ -20,13 +21,14 @@ public struct LicenseStatusIcon: View {
         self.projects = projects
         self.gitWatch = gitWatch
         _observation = StateObject(wrappedValue: ProjectObservationModel(projects: projects))
+        _licenseModel = StateObject(wrappedValue: LicenseStatusModel())
     }
 
     public var body: some View {
         Group {
             if projects.currentProject != nil {
                 AppStatusBarTile(systemImage: "doc.plaintext", action: { isSheetPresented.toggle() })
-                    .help(hasLicense ? "View LICENSE" : "LICENSE not found, click to create")
+                    .help(licenseModel.hasLicense ? "View LICENSE" : "LICENSE not found, click to create")
                     .sheet(isPresented: $isSheetPresented) {
                         LicenseViewer(projects: projects)
                             .frame(minWidth: 600, minHeight: 400)
@@ -34,11 +36,6 @@ public struct LicenseStatusIcon: View {
             }
         }
         .onReceive(observation.$revision) { _ in check() }
-        .onReceive(observation.$lastEvent) { event in
-            if case .dataChanged = event {
-                check()
-            }
-        }
         .onAppear {
             check()
             gitWatchHandle = gitWatch?.addObserver { event in
@@ -53,15 +50,57 @@ public struct LicenseStatusIcon: View {
         .onDisappear {
             gitWatchHandle?.cancel()
             gitWatchHandle = nil
+            licenseModel.cancel()
         }
     }
 
     private func check() {
-        guard let url = projects.currentProject?.url else {
+        licenseModel.check(for: projects.currentProject?.url)
+    }
+}
+
+/// 在后台识别当前项目的许可证文件，并只保留最新请求的结果。
+///
+/// 项目目录可能位于外接卷，状态栏视图渲染时不能在主线程同步做目录枚举。
+@MainActor
+final class LicenseStatusModel: ObservableObject {
+    @Published private(set) var hasLicense = false
+
+    private let probe: @Sendable (URL) -> Bool
+    private var requestedURL: URL?
+    private var task: Task<Void, Never>?
+
+    init(probe: @escaping @Sendable (URL) -> Bool = { LicenseFile.find(in: $0) != nil }) {
+        self.probe = probe
+    }
+
+    func check(for url: URL?) {
+        let normalized = url?.standardizedFileURL
+        guard requestedURL != normalized || task == nil else { return }
+        task?.cancel()
+        task = nil
+        requestedURL = normalized
+        guard let normalized else {
             hasLicense = false
             return
         }
-        hasLicense = LicenseFile.find(in: url) != nil
+
+        let probe = self.probe
+        task = Task { @MainActor [weak self] in
+            let found = await Task.detached(priority: .utility) {
+                probe(normalized)
+            }.value
+            guard !Task.isCancelled,
+                  let self,
+                  self.requestedURL == normalized else { return }
+            self.hasLicense = found
+            self.task = nil
+        }
+    }
+
+    func cancel() {
+        task?.cancel()
+        task = nil
     }
 }
 

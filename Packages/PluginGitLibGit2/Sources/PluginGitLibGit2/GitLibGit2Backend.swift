@@ -133,18 +133,17 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     let descriptor = GitBackendCatalog.libGit2
 
     func loadCommits(in repository: URL, limit: Int, offset: Int) throws -> [KitGit.GitCommit] {
-        try LibGit2.getCommitList(at: repository.path, limit: limit, skip: offset).map { value in
-            KitGit.GitCommit(
-                hash: value.hash,
-                shortHash: String(value.hash.prefix(7)),
-                message: value.message,
-                author: value.author,
-                authorEmail: value.email,
-                date: value.date,
-                parentHashes: value.parentHashes,
-                tags: value.tags
-            )
+        if GitProcessRunner.isAvailable,
+           let commits = try? GitCommitLoader.loadCommits(
+               in: repository,
+               limit: limit,
+               offset: offset
+           ) {
+            return commits
         }
+        return try Self.mapLibGit2Commits(
+            LibGit2.getCommitList(at: repository.path, limit: limit, skip: offset)
+        )
     }
 
     func loadCommits(
@@ -154,13 +153,40 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> [KitGit.GitCommit] {
         try checkCancellation(cancellation)
+        do {
+            if let commits = try runCLI(cancellation, {
+                try GitCommitLoader.loadCommits(
+                    in: repository,
+                    limit: limit,
+                    offset: offset,
+                    cancellation: cancellation
+                )
+            }) {
+                return commits
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
         let commits = try LibGit2.getCommitList(at: repository.path, limit: limit, skip: offset)
         try checkCancellation(cancellation)
         return commits.map(Self.mapCommit)
     }
 
     func loadAllCommits(in repository: URL, limit: Int, offset: Int) throws -> [KitGit.GitCommit] {
-        try LibGit2.getCommitGraphList(at: repository.path, limit: limit, skip: offset).map(Self.mapCommit)
+        if GitProcessRunner.isAvailable,
+           let commits = try? GitCommitLoader.loadCommits(
+               in: repository,
+               limit: limit,
+               offset: offset,
+               allRefs: true
+           ) {
+            return commits
+        }
+        return try Self.mapLibGit2Commits(
+            LibGit2.getCommitGraphList(at: repository.path, limit: limit, skip: offset)
+        )
     }
 
     func loadAllCommits(
@@ -170,24 +196,60 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> [KitGit.GitCommit] {
         try checkCancellation(cancellation)
+        do {
+            if let commits = try runCLI(cancellation, {
+                try GitCommitLoader.loadCommits(
+                    in: repository,
+                    limit: limit,
+                    offset: offset,
+                    allRefs: true,
+                    cancellation: cancellation
+                )
+            }) {
+                return commits
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
         let commits = try LibGit2.getCommitGraphList(at: repository.path, limit: limit, skip: offset)
         try checkCancellation(cancellation)
         return commits.map(Self.mapCommit)
     }
 
     func countCommits(in repository: URL) throws -> Int {
-        try LibGit2.getCommitCount(at: repository.path)
+        if GitProcessRunner.isAvailable,
+           let count = try? GitCommitLoader.countCommits(in: repository) {
+            return count
+        }
+        return try LibGit2.getCommitCount(at: repository.path)
     }
 
     func countCommits(in repository: URL, cancellation: GitProcessCancellation?) throws -> Int {
         try checkCancellation(cancellation)
+        do {
+            if let count = try runCLI(cancellation, {
+                try GitCommitLoader.countCommits(in: repository, cancellation: cancellation)
+            }) {
+                return count
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
         let count = try LibGit2.getCommitCount(at: repository.path, cancellation: nil)
         try checkCancellation(cancellation)
         return count
     }
 
     func unpushedCommitHashes(in repository: URL) throws -> Set<String> {
-        try Set(LibGit2.getUnPushedCommits(at: repository.path, verbose: false).map(\.hash))
+        if GitProcessRunner.isAvailable,
+           let hashes = try? GitCommitLoader.unpushedCommitHashes(in: repository) {
+            return hashes
+        }
+        return try Set(LibGit2.getUnPushedCommits(at: repository.path, verbose: false).map(\.hash))
     }
 
     func unpushedCommitHashes(
@@ -195,6 +257,17 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> Set<String> {
         try checkCancellation(cancellation)
+        do {
+            if let hashes = try runCLI(cancellation, {
+                try GitCommitLoader.unpushedCommitHashes(in: repository, cancellation: cancellation)
+            }) {
+                return hashes
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
         let hashes = try LibGit2.getUnPushedCommits(at: repository.path, verbose: false).map(\.hash)
         try checkCancellation(cancellation)
         return Set(hashes)
@@ -291,6 +364,11 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         _ entries: [GitStatusEntry],
         in repository: URL
     ) -> [GitStatusEntry] {
+        // 大小写冲突修正只可能剔除「工作区已删除」条目；没有这类条目时
+        // 跳过对 index 的全量列举（`git ls-files`），避免每次状态刷新多一次扫描。
+        guard entries.contains(where: { $0.worktreeStatus == "D" }) else {
+            return entries
+        }
         let resolverEntries = entries.map {
             GitCaseConflictResolver.Entry(
                 path: $0.path,
@@ -398,7 +476,11 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     }
 
     func currentBranch(in repository: URL) -> String? {
-        try? LibGit2.getCurrentBranchInfo(at: repository.path)?.name
+        if GitProcessRunner.isAvailable,
+           let branch = GitRefReader.currentBranch(in: repository) {
+            return branch
+        }
+        return try? LibGit2.getCurrentBranchInfo(at: repository.path)?.name
     }
 
     func currentBranch(
@@ -406,16 +488,30 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) -> String? {
         guard cancellation?.isCancelled != true else { return nil }
+        if GitProcessRunner.isAvailable,
+           let branch = GitRefReader.currentBranch(in: repository, cancellation: cancellation) {
+            return branch
+        }
+        guard cancellation?.isCancelled != true else { return nil }
         let branch = try? LibGit2.getCurrentBranchInfo(at: repository.path)?.name
         return cancellation?.isCancelled == true ? nil : branch
     }
 
     func latestTag(in repository: URL) -> String? {
+        if GitProcessRunner.isAvailable,
+           let tag = GitRefReader.latestTag(in: repository) {
+            return tag
+        }
         guard let description = try? LibGit2.describe(path: repository.path) else { return nil }
         return Self.tagName(from: description)
     }
 
     func latestTag(in repository: URL, cancellation: GitProcessCancellation?) -> String? {
+        guard cancellation?.isCancelled != true else { return nil }
+        if GitProcessRunner.isAvailable,
+           let tag = GitRefReader.latestTag(in: repository, cancellation: cancellation) {
+            return tag
+        }
         guard cancellation?.isCancelled != true,
               let description = try? LibGit2.describe(path: repository.path) else { return nil }
         guard cancellation?.isCancelled != true else { return nil }
@@ -423,31 +519,56 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     }
 
     func firstCommitDate(in repository: URL) -> Date? {
-        try? LibGit2.getFirstCommitDate(at: repository.path)
+        if GitProcessRunner.isAvailable,
+           let date = GitRefReader.firstCommitDate(in: repository) {
+            return date
+        }
+        return try? LibGit2.getFirstCommitDate(at: repository.path)
     }
 
     func firstCommitDate(in repository: URL, cancellation: GitProcessCancellation?) -> Date? {
         guard cancellation?.isCancelled != true else { return nil }
+        if GitProcessRunner.isAvailable,
+           let date = GitRefReader.firstCommitDate(in: repository, cancellation: cancellation) {
+            return date
+        }
+        guard cancellation?.isCancelled != true else { return nil }
         let date = try? LibGit2.getFirstCommitDate(at: repository.path)
-        return cancellation?.isCancelled == true ? nil : date ?? nil
+        return cancellation?.isCancelled == true ? nil : date
     }
 
     func unpushedCount(in repository: URL) -> Int? {
-        try? LibGit2.getUnPushedCommits(at: repository.path, verbose: false).count
+        if GitProcessRunner.isAvailable,
+           let count = GitRefReader.unpushedCount(in: repository) {
+            return count
+        }
+        return try? LibGit2.getUnPushedCommits(at: repository.path, verbose: false).count
     }
 
     func unpushedCount(in repository: URL, cancellation: GitProcessCancellation?) -> Int? {
         guard cancellation?.isCancelled != true else { return nil }
+        if GitProcessRunner.isAvailable,
+           let count = GitRefReader.unpushedCount(in: repository, cancellation: cancellation) {
+            return count
+        }
+        guard cancellation?.isCancelled != true else { return nil }
         let count = try? LibGit2.getUnPushedCommits(at: repository.path, verbose: false).count
-        return cancellation?.isCancelled == true ? nil : count ?? nil
+        return cancellation?.isCancelled == true ? nil : count
     }
 
     func hasRemotes(in repository: URL) -> Bool {
-        (try? LibGit2.getRemoteList(at: repository.path).isEmpty) == false
+        if GitProcessRunner.isAvailable {
+            return GitRefReader.hasRemotes(in: repository)
+        }
+        return (try? LibGit2.getRemoteList(at: repository.path).isEmpty) == false
     }
 
     func unpulledCount(in repository: URL) -> Int? {
-        try? LibGit2.getUnPulledCount(at: repository.path)
+        if GitProcessRunner.isAvailable,
+           let count = GitRefReader.unpulledCount(in: repository) {
+            return count
+        }
+        return try? LibGit2.getUnPulledCount(at: repository.path)
     }
 
     private static func tagName(from description: String) -> String? {
@@ -464,6 +585,12 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     }
 
     func remoteTrackingStatus(in repository: URL) -> GitRefReader.RemoteTrackingStatus {
+        if GitProcessRunner.isAvailable {
+            let cliStatus = GitRefReader.remoteTrackingStatus(in: repository)
+            if cliStatus.hasUpstream {
+                return cliStatus
+            }
+        }
         guard let status = try? LibGit2.aheadBehind(at: repository.path), status.hasUpstream else {
             return GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
         }
@@ -480,6 +607,18 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     ) -> GitRefReader.RemoteTrackingStatus {
         guard cancellation?.isCancelled != true else {
             return GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
+        }
+        if GitProcessRunner.isAvailable {
+            let cliStatus = GitRefReader.remoteTrackingStatus(
+                in: repository,
+                cancellation: cancellation
+            )
+            if cliStatus.hasUpstream {
+                return cliStatus
+            }
+            guard cancellation?.isCancelled != true else {
+                return GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
+            }
         }
         let status = try? withLibGit2Cancellation(cancellation) { libCancellation in
             try LibGit2.aheadBehind(at: repository.path, cancellation: libCancellation)
@@ -1185,6 +1324,23 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         guard actual == expectedHead else {
             throw GitProviderError.backendOperationUnsupported("The current HEAD changed before the operation could start.")
         }
+    }
+
+    /// 在 git CLI 可用时执行只读查询；CLI 不可用返回 `nil` 让调用方回退 libgit2。
+    /// 取消错误原样抛出，不能被当作 CLI 失败回退。
+    private func runCLI<T>(
+        _ cancellation: GitProcessCancellation?,
+        _ operation: () throws -> T
+    ) throws -> T? {
+        try checkCancellation(cancellation)
+        guard GitProcessRunner.isAvailable else { return nil }
+        let value = try operation()
+        try checkCancellation(cancellation)
+        return value
+    }
+
+    private static func mapLibGit2Commits(_ values: [LibGit2.Commit]) -> [KitGit.GitCommit] {
+        values.map(Self.mapCommit)
     }
 
     private func checkCancellation(_ cancellation: GitProcessCancellation?) throws {

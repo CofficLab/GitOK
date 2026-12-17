@@ -282,15 +282,6 @@ final class WorktreeCleanViewModel: ObservableObject {
         statusCancellation = nil
         checkedProjectURL = project.url
 
-        guard FileManager.default.fileExists(atPath: project.url.path) else {
-            statusCancellation?.cancel()
-            statusCancellation = nil
-            isClean = false
-            isLoading = false
-            lastStatus = nil
-            return
-        }
-
         // 与 commitlist 保留已有列表的策略一致：已有快照时保持当前页面稳定，
         // 不因为一次后台校验而切换加载态。首次加载仍显示 loading 状态。
         if lastStatus == nil {
@@ -303,15 +294,24 @@ final class WorktreeCleanViewModel: ObservableObject {
         let cancellation = git.map { _ in GitProcessCancellation(forceKillAfter: 1) }
         statusCancellation = cancellation
         Task.detached(priority: .utility) {
-            let result = Result {
-                if let git {
-                    return try git.loadStatus(in: url, cancellation: cancellation)
+            let outcome: WorktreeCleanLoadOutcome = {
+                guard FileManager.default.fileExists(atPath: url.path) else {
+                    return .missingDirectory
                 }
-                if let fallbackStatusLoader {
-                    return try fallbackStatusLoader(url)
+                do {
+                    let status: GitWorktreeStatus
+                    if let git {
+                        status = try git.loadStatus(in: url, cancellation: cancellation)
+                    } else if let fallbackStatusLoader {
+                        status = try fallbackStatusLoader(url)
+                    } else {
+                        throw GitProviderError.noBackendAvailable
+                    }
+                    return .loaded(status)
+                } catch {
+                    return .failed
                 }
-                throw GitProviderError.noBackendAvailable
-            }
+            }()
             await MainActor.run {
                 // 仅当仍指向同一项目、且仍未选中 commit 时应用结果，
                 // 且只接受最后一次检查结果，避免切换项目或连续事件造成旧状态覆盖。
@@ -320,8 +320,8 @@ final class WorktreeCleanViewModel: ObservableObject {
                       !self.hasSelectedCommit else { return }
 
                 self.statusCancellation = nil
-                switch result {
-                case .success(let status):
+                switch outcome {
+                case .loaded(let status):
                     let didChange = WorktreeCleanRefreshPolicy.didChange(
                         previous: self.lastStatus,
                         current: status
@@ -340,7 +340,15 @@ final class WorktreeCleanViewModel: ObservableObject {
                     if self.isLoading {
                         self.isLoading = false
                     }
-                case .failure:
+                case .missingDirectory:
+                    self.lastStatus = nil
+                    if self.isClean {
+                        self.isClean = false
+                    }
+                    if self.isLoading {
+                        self.isLoading = false
+                    }
+                case .failed:
                     // 检查失败时保留已有状态，避免一次瞬时 git 错误把页面
                     // 错误地切换成「干净」或「有变更」。首次检查则结束 loading。
                     if self.isLoading {
@@ -350,6 +358,12 @@ final class WorktreeCleanViewModel: ObservableObject {
             }
         }
     }
+}
+
+private enum WorktreeCleanLoadOutcome: Sendable {
+    case loaded(GitWorktreeStatus)
+    case missingDirectory
+    case failed
 }
 
 /// 工作区刷新时的纯数据判断，供 ViewModel 和测试复用。

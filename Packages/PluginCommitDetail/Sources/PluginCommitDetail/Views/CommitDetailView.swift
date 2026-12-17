@@ -27,8 +27,7 @@ struct CommitDetailView: View {
     let onDataChanged: () -> Void
 
     var body: some View {
-        if let projectURL = viewModel.selectedProjectURL,
-           FileManager.default.fileExists(atPath: projectURL.path) {
+        if let projectURL = viewModel.selectedProjectURL {
             if let commit = viewModel.selectedCommit {
                 CommitDetailLayout(
                     commit: commit,

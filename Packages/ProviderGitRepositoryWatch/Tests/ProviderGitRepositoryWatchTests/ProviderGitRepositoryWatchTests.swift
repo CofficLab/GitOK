@@ -148,6 +148,21 @@ final class ProviderGitRepositoryWatchTests: XCTestCase {
         handleB.cancel()
     }
 
+    // MARK: - Event scope
+
+    func testLifecycleEventsAreNotRepositoryDataChanges() {
+        XCTAssertFalse(GitRepositoryWatchingEvent.started(repositoryURL: URL(fileURLWithPath: "/tmp/Repo")).isRepositoryDataChange)
+        XCTAssertFalse(GitRepositoryWatchingEvent.stopped.isRepositoryDataChange)
+    }
+
+    func testDataEventsAreRepositoryDataChanges() {
+        XCTAssertTrue(GitRepositoryWatchingEvent.headChanged(previousHead: nil, head: "a").isRepositoryDataChange)
+        XCTAssertTrue(GitRepositoryWatchingEvent.indexChanged.isRepositoryDataChange)
+        XCTAssertTrue(GitRepositoryWatchingEvent.stashChanged.isRepositoryDataChange)
+        XCTAssertTrue(GitRepositoryWatchingEvent.refsChanged.isRepositoryDataChange)
+        XCTAssertTrue(GitRepositoryWatchingEvent.workingTreeChanged.isRepositoryDataChange)
+    }
+
     // MARK: - Event equatable
 
     func testEventEquatable() {

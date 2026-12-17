@@ -48,6 +48,14 @@ private final class WorktreeChangesWriteGate: @unchecked Sendable {
 ///
 /// 外部仓库数据变化（提交 / 推送 / 分支切换）由 `CommitDetailObserver` 翻译成
 /// ViewModel 的 `worktreeRevision`，这里只订阅 ViewModel，不直接监听通知。
+private struct MissingRepositoryError: LocalizedError {
+    let path: String
+
+    var errorDescription: String? {
+        "Repository path no longer exists: \(path)"
+    }
+}
+
 struct WorktreeChangesView: View {
     private enum BatchAction: Sendable {
         case stage
@@ -766,18 +774,14 @@ struct WorktreeChangesView: View {
         }
 
         let url = projectURL
-        guard FileManager.default.fileExists(atPath: url.path) else {
-            hasLoadedSnapshot = false
-            entries = []
-            loadError = "Repository path no longer exists: \(url.path)"
-            return
-        }
-
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
         activeReadCancellation = cancellation
         // 工作区变更是后台快照读取，不应以 userInitiated 优先级占用并发线程。
         Task.detached(priority: .utility) {
-            let result = Result {
+            let result = Result<[GitStatusEntry], Error> {
+                guard FileManager.default.fileExists(atPath: url.path) else {
+                    throw MissingRepositoryError(path: url.path)
+                }
                 // 强制刷新跳过快照的新鲜度窗口（数据可能已经变了），
                 // 普通读取则尽量复用共享缓存，避免同一仓库重复扫描。
                 if force {
@@ -799,6 +803,10 @@ struct WorktreeChangesView: View {
                     }
                     loadError = nil
                 case .failure(let error):
+                    if error is MissingRepositoryError {
+                        hasLoadedSnapshot = false
+                        entries = []
+                    }
                     loadError = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
                 }
                 if shouldReload {

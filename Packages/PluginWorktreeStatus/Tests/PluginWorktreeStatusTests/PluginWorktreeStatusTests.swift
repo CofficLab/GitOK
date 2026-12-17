@@ -1,4 +1,7 @@
+import Foundation
 import KernelCore
+import ProviderGitRepositoryWatch
+import ProviderProjects
 import Testing
 @testable import PluginWorktreeStatus
 
@@ -27,6 +30,30 @@ struct PluginWorktreeStatusTests {
         #expect(WorktreeSyncBadgeFormatter.text(ahead: 0, behind: 4, hasUpstream: true) == "↓4")
         #expect(WorktreeSyncBadgeFormatter.text(ahead: 0, behind: 0, hasUpstream: true) == nil)
         #expect(WorktreeSyncBadgeFormatter.text(ahead: 4, behind: 1, hasUpstream: false) == nil)
+    }
+
+    @Test("切换项目只重读目标项目快照，不失效缓存")
+    func projectEventPolicy() {
+        #expect(
+            WorktreeStatusEventPolicy.projectAction(for: .selectionChanged(projectID: nil))
+                == .reloadCurrent
+        )
+        #expect(WorktreeStatusEventPolicy.projectAction(for: .dataChanged) == .invalidateAndReload)
+        #expect(WorktreeStatusEventPolicy.projectAction(for: .projectsChanged) == .ignore)
+        #expect(WorktreeStatusEventPolicy.projectAction(for: .commitSelectionChanged) == .ignore)
+        #expect(WorktreeStatusEventPolicy.projectAction(for: .currentFileChanged) == .ignore)
+    }
+
+    @Test("监听生命周期事件不触发失效或强制重读")
+    func watchEventPolicy() {
+        let started = GitRepositoryWatchingEvent.started(repositoryURL: URL(fileURLWithPath: "/tmp/Repo"))
+        #expect(WorktreeStatusEventPolicy.watchAction(for: started) == .ignore)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .stopped) == .ignore)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .headChanged(previousHead: nil, head: "a")) == .invalidateAndReload)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .indexChanged) == .invalidateAndReload)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .stashChanged) == .invalidateAndReload)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .refsChanged) == .invalidateAndReload)
+        #expect(WorktreeStatusEventPolicy.watchAction(for: .workingTreeChanged) == .invalidateAndReload)
     }
 
 }

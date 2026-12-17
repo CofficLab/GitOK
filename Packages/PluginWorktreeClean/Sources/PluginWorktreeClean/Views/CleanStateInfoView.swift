@@ -324,13 +324,7 @@ struct CleanStateInfoView: View {
         commitCount = nil
         firstCommitDate = nil
         isLoadingInfo = true
-        let cachedDiskUsage = diskUsageCache.load(at: repositoryURL)
-        repositoryDiskUsage = cachedDiskUsage?.byteCount
-        let cacheAge = cachedDiskUsage.map { Date().timeIntervalSince($0.measuredAt) }
-        let hasFreshDiskUsage = cacheAge.map {
-            $0 >= 0 && $0 <= RepositoryDiskUsageCache.maximumAge
-        } ?? false
-        isLoadingDiskUsage = cachedDiskUsage == nil
+        isLoadingDiskUsage = true
 
         let infoCancellation = GitProcessCancellation(forceKillAfter: 1)
         self.infoCancellation = infoCancellation
@@ -373,31 +367,44 @@ struct CleanStateInfoView: View {
             }
         }
 
-        if hasFreshDiskUsage {
-            diskUsageTask = nil
-            diskUsageCancellation = nil
-        } else {
-            let diskUsageCancellation = GitProcessCancellation()
-            self.diskUsageCancellation = diskUsageCancellation
-            diskUsageTask = Task.detached(priority: .utility) {
-                // 统计仓库目录实际分配的文件空间（包含隐藏的 .git）
+        let diskUsageCancellation = GitProcessCancellation()
+        self.diskUsageCancellation = diskUsageCancellation
+        let cache = diskUsageCache
+        diskUsageTask = Task.detached(priority: .utility) {
+            // 缓存读写与目录扫描都在后台完成，避免外接卷文件系统调用阻塞主线程。
+            let cached = cache.load(at: repositoryURL)
+            let freshCache: Int64? = cached.flatMap { value in
+                let age = Date().timeIntervalSince(value.measuredAt)
+                guard age >= 0, age <= RepositoryDiskUsageCache.maximumAge else { return nil }
+                return value.byteCount
+            }
+
+            let resolvedByteCount: Int64?
+            if let freshCache {
+                resolvedByteCount = freshCache
+            } else {
+                guard !diskUsageCancellation.isCancelled else { return }
+                // 统计仓库目录实际分配的文件空间（包含隐藏的 .git，排除生成目录）
                 let loadedRepositoryDiskUsage = RepositoryDiskUsage.calculate(
                     at: repositoryURL,
                     cancellation: diskUsageCancellation
                 )
                 guard !diskUsageCancellation.isCancelled else { return }
-
-                await MainActor.run {
-                    guard token == loadToken,
-                          project.url.standardizedFileURL == repositoryURL else { return }
-                    if let loadedRepositoryDiskUsage {
-                        repositoryDiskUsage = loadedRepositoryDiskUsage
-                        diskUsageCache.store(loadedRepositoryDiskUsage, at: repositoryURL)
-                    }
-                    isLoadingDiskUsage = false
-                    diskUsageTask = nil
-                    self.diskUsageCancellation = nil
+                if let loadedRepositoryDiskUsage {
+                    cache.store(loadedRepositoryDiskUsage, at: repositoryURL)
                 }
+                resolvedByteCount = loadedRepositoryDiskUsage
+            }
+
+            await MainActor.run {
+                guard token == loadToken,
+                      project.url.standardizedFileURL == repositoryURL else { return }
+                if let resolvedByteCount {
+                    repositoryDiskUsage = resolvedByteCount
+                }
+                isLoadingDiskUsage = false
+                diskUsageTask = nil
+                self.diskUsageCancellation = nil
             }
         }
     }

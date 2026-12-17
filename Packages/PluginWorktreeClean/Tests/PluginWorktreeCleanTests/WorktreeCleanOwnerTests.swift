@@ -5,6 +5,25 @@ import ProviderProjects
 import XCTest
 @testable import PluginWorktreeClean
 
+
+/// 线程安全的加载调用计数器，用于断言不存在目录不会触发状态读取。
+private final class WorktreeCleanCallCounter: @unchecked Sendable {
+    private let lock = NSLock()
+    private var value = 0
+
+    func increment() {
+        lock.lock()
+        value += 1
+        lock.unlock()
+    }
+
+    var count: Int {
+        lock.lock()
+        defer { lock.unlock() }
+        return value
+    }
+}
+
 /// 干净概览与变更列表必须共用同一份「工作区是否干净」的判定。
 ///
 /// 两块内容各自判断时，一旦结论不一致就会同时「不占布局」，主内容区整块塌陷
@@ -75,6 +94,28 @@ final class WorktreeCleanOwnerTests: XCTestCase {
         XCTAssertFalse(viewModel.showsCleanState)
     }
 
+    /// 项目目录不存在时在后台结束检查并清空干净状态，不调用状态加载器。
+    func testMissingProjectDirectoryClearsStateWithoutLoading() async throws {
+        let directory = try makeRepositoryDirectory("missing-source")
+        let missing = FileManager.default.temporaryDirectory
+            .appendingPathComponent("WorktreeCleanMissing-\(UUID().uuidString)", isDirectory: true)
+        let counter = WorktreeCleanCallCounter()
+        let viewModel = WorktreeCleanViewModel(fallbackStatusLoader: { _ in
+            counter.increment()
+            return Self.cleanStatus
+        })
+        viewModel.handleProjectChanged(project: Project(url: directory), hasSelectedCommit: false)
+        let loaded = await waitUntil { viewModel.isClean && !viewModel.isLoading }
+        XCTAssertTrue(loaded)
+        let baseline = counter.count
+
+        viewModel.handleProjectChanged(project: Project(url: missing), hasSelectedCommit: false)
+        let cleared = await waitUntil { !viewModel.isClean && !viewModel.isLoading }
+        XCTAssertTrue(cleared)
+        XCTAssertEqual(counter.count, baseline)
+        XCTAssertEqual(viewModel.worktreeOwner, .pending)
+    }
+
     /// 选中 commit 时干净概览隐藏（让位给 commit 详情），但归属判定本身
     /// 与 commit 选择无关，不应被改写——否则变更列表会被一起带偏。
     func testCleanStateYieldsToSelectedCommit() async throws {
@@ -89,5 +130,14 @@ final class WorktreeCleanOwnerTests: XCTestCase {
         viewModel.handleProjectChanged(project: project, hasSelectedCommit: true)
         XCTAssertFalse(viewModel.showsCleanState)
         XCTAssertEqual(viewModel.worktreeOwner, .clean)
+    }
+
+    private func waitUntil(timeout: TimeInterval = 2, _ condition: @MainActor () -> Bool) async -> Bool {
+        let deadline = Date().addingTimeInterval(timeout)
+        while Date() < deadline {
+            if condition() { return true }
+            try? await Task.sleep(nanoseconds: 10_000_000)
+        }
+        return condition()
     }
 }

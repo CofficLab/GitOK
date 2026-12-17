@@ -15,7 +15,7 @@ final class IconProjectObserver {
         self.viewModel = viewModel
         handle = capability.addObserver { [weak self] event in
             guard case .selectionChanged = event else { return }
-            self?.viewModel?.reload()
+            self?.viewModel?.reloadForProjectSelection()
         }
     }
 

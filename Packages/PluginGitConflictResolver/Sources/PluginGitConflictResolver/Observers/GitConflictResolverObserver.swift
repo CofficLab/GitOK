@@ -44,9 +44,9 @@ final class GitConflictResolverObserver {
         }
         repositoryHandle = capability.addRepositoryObserver { [weak self] event in
             switch event {
-            case .started, .stopped, .headChanged, .indexChanged, .workingTreeChanged:
+            case .headChanged, .indexChanged, .workingTreeChanged:
                 self?.reload()
-            case .stashChanged, .refsChanged:
+            case .started, .stopped, .stashChanged, .refsChanged:
                 // These events do not change the current merge conflict state.
                 break
             }

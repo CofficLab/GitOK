@@ -152,6 +152,126 @@ struct WorktreeRemoteActionCoordinatorTests {
         #expect(h.coordinator.state(for: repoB) == WorktreeRemoteActionState())
         #expect(h.recorder.toasts.isEmpty)
         #expect(h.recorder.conflictRequests == 0)
+        #expect(h.projects.dataChangedCount == 0)
+    }
+
+    @Test("当前项目同步成功后通知仓库数据变化，让未推送标记立即刷新")
+    func currentProjectSuccessNotifiesDataChanged() async {
+        let h = makeHarness(successDisplayDuration: 0.5)
+
+        h.coordinator.startSynchronize(in: repoA, reservedWidth: 96)
+        await RemoteActionTestWait.until { h.coordinator.lastCompletion != nil }
+
+        #expect(h.coordinator.lastCompletion?.succeeded == true)
+        #expect(h.projects.dataChangedCount == 1)
+    }
+
+    @Test("当前项目发布成功后同样通知仓库数据变化")
+    func currentProjectPublishSuccessNotifiesDataChanged() async {
+        let h = makeHarness(successDisplayDuration: 0.5)
+
+        h.coordinator.startPublish(in: repoA, reservedWidth: 96)
+        await RemoteActionTestWait.until { h.coordinator.lastCompletion != nil }
+
+        #expect(h.coordinator.lastCompletion?.succeeded == true)
+        #expect(h.projects.dataChangedCount == 1)
+    }
+
+    // MARK: - 主操作冲突预检（后台执行）
+
+    @Test("主操作预检无冲突且存在上游时发起同步")
+    func primaryActionStartsSynchronizeWhenNoConflict() async {
+        let h = makeHarness()
+        let gate = SuspendedRemoteOperation()
+        h.backend.syncHandler = { _, progress in try gate.enter(progress: progress) }
+
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: true, reservedWidth: 96)
+        await RemoteActionTestWait.until { gate.hasStarted }
+
+        #expect(h.backend.synchronizeCalls.count == 1)
+        #expect(h.backend.publishCalls.isEmpty)
+        #expect(h.coordinator.state(for: repoA).operation == .synchronize)
+        #expect(h.coordinator.state(for: repoA).reservedWidth == 96)
+
+        gate.release()
+        await RemoteActionTestWait.until { !h.coordinator.state(for: repoA).isBusy }
+    }
+
+    @Test("主操作预检无冲突且无上游时发起发布")
+    func primaryActionStartsPublishWhenNoUpstream() async {
+        let h = makeHarness()
+        let gate = SuspendedRemoteOperation()
+        h.backend.publishHandler = { _, _, _, _, progress in try gate.enter(progress: progress) }
+
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: false, reservedWidth: 96)
+        await RemoteActionTestWait.until { gate.hasStarted }
+
+        #expect(h.backend.publishCalls.count == 1)
+        #expect(h.backend.synchronizeCalls.isEmpty)
+        #expect(h.coordinator.state(for: repoA).operation == .publish)
+
+        gate.release()
+        await RemoteActionTestWait.until { !h.coordinator.state(for: repoA).isBusy }
+    }
+
+    @Test("主操作预检发现冲突时请求冲突解决且不发起同步")
+    func primaryActionDetectsConflictWithoutStartingOperation() async {
+        let h = makeHarness()
+        h.backend.hasConflictOperation = true
+
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: true, reservedWidth: 96)
+        await RemoteActionTestWait.until { h.recorder.conflictRequests == 1 }
+
+        #expect(h.recorder.conflictRequests == 1)
+        #expect(h.backend.synchronizeCalls.isEmpty)
+        #expect(h.backend.publishCalls.isEmpty)
+        #expect(h.coordinator.state(for: repoA) == WorktreeRemoteActionState())
+        #expect(h.projects.dataChangedCount == 1)
+    }
+
+    @Test("主操作冲突检查在后台进行，期间切到其他项目不会弹错面板")
+    func primaryActionConflictCheckDoesNotLeakAcrossProjects() async {
+        let h = makeHarness()
+        let gate = SuspendedConflictCheck()
+        h.backend.conflictCheckHandler = { _ in gate.check() }
+
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: true, reservedWidth: 96)
+        await RemoteActionTestWait.until { gate.started }
+        h.projects.selectProject(id: h.projectB.id)
+
+        gate.release(true)
+        try? await Task.sleep(nanoseconds: 30_000_000)
+
+        #expect(h.recorder.conflictRequests == 0)
+        #expect(h.backend.synchronizeCalls.isEmpty)
+        #expect(h.projects.dataChangedCount == 0)
+
+        h.projects.selectProject(id: h.projectA.id)
+
+        #expect(h.recorder.conflictRequests == 1)
+        #expect(h.projects.dataChangedCount == 0)
+    }
+
+    @Test("冲突预检进行中重复点击被忽略")
+    func duplicatePrimaryActionWhileCheckingConflictIsIgnored() async {
+        let h = makeHarness()
+        let gate = SuspendedConflictCheck()
+        h.backend.conflictCheckHandler = { _ in gate.check() }
+        let operationGate = SuspendedRemoteOperation()
+        h.backend.syncHandler = { _, progress in try operationGate.enter(progress: progress) }
+
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: true, reservedWidth: 96)
+        h.coordinator.performPrimaryAction(in: repoA, hasUpstream: true, reservedWidth: 96)
+        await RemoteActionTestWait.until { gate.started }
+
+        gate.release(false)
+        await RemoteActionTestWait.until { operationGate.hasStarted }
+
+        #expect(gate.calls == 1)
+        #expect(h.backend.synchronizeCalls.count == 1)
+
+        operationGate.release()
+        await RemoteActionTestWait.until { !h.coordinator.state(for: repoA).isBusy }
     }
 
     // MARK: - 失败与冲突展示
