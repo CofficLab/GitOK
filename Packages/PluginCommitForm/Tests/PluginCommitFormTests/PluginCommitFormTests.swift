@@ -171,4 +171,31 @@ struct PluginCommitFormTests {
         #expect(center.error?.operation == "second")
         #expect(center.error?.message == "two")
     }
+
+    @Test("Merge 冲突进行中时不额外弹出同步错误面板")
+    func mergeConflictErrorIsSuppressedWhileOperationActive() {
+        let error = GitRemoteOperation.SyncError(step: .merge, message: "conflict")
+        #expect(!CommitFormErrorPresentation.shouldPresentSyncError(
+            error,
+            hasConflictOperation: true
+        ))
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            error,
+            hasConflictOperation: false
+        ))
+    }
+
+    @Test("非 merge 阶段错误始终展示")
+    func nonMergeSyncErrorIsAlwaysPresented() {
+        let fetchError = GitRemoteOperation.SyncError(step: .fetch, message: "network")
+        let pushError = GitRemoteOperation.SyncError(step: .push, message: "rejected")
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            fetchError,
+            hasConflictOperation: true
+        ))
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            pushError,
+            hasConflictOperation: true
+        ))
+    }
 }

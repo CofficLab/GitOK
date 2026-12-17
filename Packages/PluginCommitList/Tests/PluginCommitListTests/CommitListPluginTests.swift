@@ -104,6 +104,25 @@ final class CommitListPluginTests: XCTestCase {
         )
     }
 
+    func testRefreshPolicyClearsUnpushedMarkersWhenQuerySucceeds() {
+        XCTAssertEqual(
+            CommitListRefreshPolicy.unpushedHashes(after: .success(["abc"])),
+            ["abc"]
+        )
+        XCTAssertEqual(
+            CommitListRefreshPolicy.unpushedHashes(after: .success([])),
+            []
+        )
+    }
+
+    func testRefreshPolicyClearsStaleUnpushedMarkersWhenQueryFails() {
+        let failure = NSError(domain: "test", code: 1)
+        XCTAssertEqual(
+            CommitListRefreshPolicy.unpushedHashes(after: .failure(failure)),
+            []
+        )
+    }
+
     func testOnBootSkipsWhenProjectsMissing() throws {
         let kernel = KernelCoreContainer()
         let rail = DefaultRailViewProviding()

@@ -64,6 +64,7 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
     private var activeOperations: [String: ActiveOperation] = [:]
     private var pendingFailures: [String: WorktreeRemoteFailure] = [:]
     private var successTasks: [String: Task<Void, Never>] = [:]
+    private var primaryActionTasks: [String: Task<Void, Never>] = [:]
     private var projectsObserver: (any ProjectProvidingObserverHandle)?
 
     init(
@@ -127,6 +128,45 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
         startOperation(.publish, in: repository, reservedWidth: reservedWidth)
     }
 
+    /// 主操作入口：先在后台检查是否存在进行中的合并 / cherry-pick，
+    /// 存在则请求冲突解决，否则按 `hasUpstream` 发起同步或发布。
+    func performPrimaryAction(
+        in repository: URL,
+        hasUpstream: Bool,
+        reservedWidth: CGFloat? = nil
+    ) {
+        let normalized = repository.standardizedFileURL
+        let key = normalized.path
+        guard activeOperations[key] == nil,
+              primaryActionTasks[key] == nil else { return }
+
+        let backend = self.backend
+        primaryActionTasks[key] = Task { @MainActor [weak self] in
+            let hasConflict = await Task.detached(priority: .utility) {
+                backend.hasConflictOperation(in: normalized)
+            }.value
+            guard let self, !Task.isCancelled else { return }
+            self.primaryActionTasks[key] = nil
+            guard self.activeOperations[key] == nil else { return }
+
+            if hasConflict {
+                if self.isCurrentProject(key) {
+                    self.requestConflictResolution()
+                    self.projects.notifyDataChanged()
+                } else {
+                    self.pendingFailures[key] = .conflictResolution
+                }
+                return
+            }
+
+            if hasUpstream {
+                self.startSynchronize(in: normalized, reservedWidth: reservedWidth)
+            } else {
+                self.startPublish(in: normalized, reservedWidth: reservedWidth)
+            }
+        }
+    }
+
     func shutdown() {
         projectsObserver?.cancel()
         projectsObserver = nil
@@ -134,6 +174,10 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
             task.cancel()
         }
         successTasks.removeAll()
+        for task in primaryActionTasks.values {
+            task.cancel()
+        }
+        primaryActionTasks.removeAll()
         for active in activeOperations.values {
             active.streamTask.cancel()
         }
@@ -152,6 +196,8 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
         let key = normalized.path
         guard activeOperations[key] == nil else { return }
 
+        primaryActionTasks[key]?.cancel()
+        primaryActionTasks[key] = nil
         successTasks[key]?.cancel()
         successTasks[key] = nil
 
@@ -205,11 +251,19 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
                 }
             }
             continuation.finish()
+            var hasConflictOperation = false
+            if case .failure(let error) = result,
+               operation == .synchronize,
+               let syncError = error as? GitRemoteOperation.SyncError,
+               case .merge = syncError.step {
+                hasConflictOperation = backend.hasConflictOperation(in: normalized)
+            }
             await self?.finishOperation(
                 key: key,
                 operationID: operationID,
                 repository: normalized,
-                result: result
+                result: result,
+                hasConflictOperation: hasConflictOperation
             )
         }
     }
@@ -218,7 +272,8 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
         key: String,
         operationID: UUID,
         repository: URL,
-        result: Result<Void, Error>
+        result: Result<Void, Error>,
+        hasConflictOperation: Bool
     ) {
         guard let active = activeOperations[key], active.id == operationID else { return }
         activeOperations.removeValue(forKey: key)
@@ -238,6 +293,9 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
                 repository: repository,
                 succeeded: true
             )
+            if isCurrentProject(key) {
+                projects.notifyDataChanged()
+            }
         case .failure(let error):
             updateState(forKey: key) { state in
                 state.operation = nil
@@ -248,7 +306,7 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
             let failure = makeFailure(
                 error: error,
                 operation: active.operation,
-                repository: repository
+                hasConflictOperation: hasConflictOperation
             )
             pendingFailures[key] = failure
             presentPendingFailureIfNeeded()
@@ -263,7 +321,7 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
     private func makeFailure(
         error: Error,
         operation: WorktreeRemoteActionState.Operation,
-        repository: URL
+        hasConflictOperation: Bool
     ) -> WorktreeRemoteFailure {
         if operation == .publish {
             return .toast(
@@ -273,7 +331,7 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
         }
         if let syncError = error as? GitRemoteOperation.SyncError {
             if case .merge = syncError.step,
-               backend.hasConflictOperation(in: repository) {
+               hasConflictOperation {
                 return .conflictResolution
             }
             return .toast(
@@ -334,5 +392,9 @@ final class WorktreeRemoteActionCoordinator: ObservableObject {
 
     private static func key(for repository: URL) -> String {
         repository.standardizedFileURL.path
+    }
+
+    private func isCurrentProject(_ key: String) -> Bool {
+        projects.currentProject?.url.standardizedFileURL.path == key
     }
 }

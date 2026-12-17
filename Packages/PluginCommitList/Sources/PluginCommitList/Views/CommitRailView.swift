@@ -427,8 +427,7 @@ struct CommitRailView: View {
 
     @ViewBuilder
     private var content: some View {
-        if let project = projects.currentProject,
-           FileManager.default.fileExists(atPath: project.url.path) {
+        if let project = projects.currentProject {
             commitListContent(for: project)
         } else {
             EmptyView()
@@ -1678,9 +1677,7 @@ struct CommitRailView: View {
             await MainActor.run {
                 finishReadRequest(unpushedRequest.id)
                 guard token == loadToken, loadedProjectURL == url else { return }
-                if case .success(let hashes) = unpushedResult {
-                    unpushedHashes = hashes
-                }
+                unpushedHashes = CommitListRefreshPolicy.unpushedHashes(after: unpushedResult)
             }
         }
     }
@@ -1935,6 +1932,17 @@ enum CommitListRefreshPolicy {
     static func insertedCommitHashes(previous: [GitCommit], current: [GitCommit]) -> Set<String> {
         let previousHashes = Set(previous.map(\.hash))
         return Set(current.lazy.map(\.hash)).subtracting(previousHashes)
+    }
+
+    /// 未推送查询失败时不能保留旧标记：推送后若查询失败，旧标记会让行内
+    /// 的推送按钮一直残留，直到下一次成功查询。
+    static func unpushedHashes(after result: Result<Set<String>, Error>) -> Set<String> {
+        switch result {
+        case .success(let hashes):
+            return hashes
+        case .failure:
+            return []
+        }
     }
 }
 

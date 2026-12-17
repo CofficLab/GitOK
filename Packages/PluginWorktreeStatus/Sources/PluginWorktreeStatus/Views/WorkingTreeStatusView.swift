@@ -2,7 +2,6 @@ import KitGit
 import LumiUI
 import ProviderGitRepositoryWatch
 import ProviderGit
-import ProviderGitConflictResolver
 import ProviderProjects
 import ProviderToast
 import SwiftUI
@@ -84,7 +83,6 @@ struct WorkingTreeStatusView: View {
     let projects: any ProjectProviding
     let git: any GitProviding
     let gitWatch: (any GitRepositoryWatching)?
-    let requestConflictResolution: @MainActor () -> Void
     @LumiTheme private var theme
     @LumiMotionPreferenceReader private var motionPreference
     @StateObject private var projectObservation: ProjectObservationModel
@@ -110,13 +108,11 @@ struct WorkingTreeStatusView: View {
         projects: any ProjectProviding,
         git: any GitProviding,
         remoteActions: WorktreeRemoteActionCoordinator,
-        gitWatch: (any GitRepositoryWatching)? = nil,
-        requestConflictResolution: @escaping @MainActor () -> Void = {}
+        gitWatch: (any GitRepositoryWatching)? = nil
     ) {
         self.projects = projects
         self.git = git
         self.gitWatch = gitWatch
-        self.requestConflictResolution = requestConflictResolution
         _remoteActions = ObservedObject(wrappedValue: remoteActions)
         _projectObservation = StateObject(wrappedValue: ProjectObservationModel(projects: projects))
         _gitWatchObservation = StateObject(wrappedValue: GitRepositoryWatchObservationModel(gitWatch: gitWatch))
@@ -157,6 +153,7 @@ struct WorkingTreeStatusView: View {
             guard let completion,
                   let currentURL = projects.currentProject?.url.standardizedFileURL,
                   completion.repository.standardizedFileURL == currentURL else { return }
+            git.invalidateWorktreeSnapshot(in: currentURL)
             reloadIfNeeded(force: true)
         }
         .onAppear { reloadIfNeeded() }
@@ -319,22 +316,15 @@ struct WorkingTreeStatusView: View {
 
     private func performPrimaryAction() {
         guard let project = projects.currentProject else { return }
-        if git.hasConflictOperation(in: project.url) {
-            // 合并/Cherry-pick 已经在进行时，工作区按钮的语义应变成
-            // “继续处理冲突”，不能再次发起同步。
-            requestConflictResolution()
-            reloadIfNeeded(force: true)
-            return
-        }
         let reservedWidth = max(
             WorktreeActionButton.width(for: syncBadgeText),
             WorktreeActionButton.progressWidth
         )
-        if trackingStatus.hasUpstream {
-            remoteActions.startSynchronize(in: project.url, reservedWidth: reservedWidth)
-        } else {
-            remoteActions.startPublish(in: project.url, reservedWidth: reservedWidth)
-        }
+        remoteActions.performPrimaryAction(
+            in: project.url,
+            hasUpstream: trackingStatus.hasUpstream,
+            reservedWidth: reservedWidth
+        )
     }
 
     // MARK: - Loading

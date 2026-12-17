@@ -51,6 +51,19 @@ enum CommitFormReloadPolicy {
     }
 }
 
+enum CommitFormErrorPresentation {
+    /// Merge 冲突由冲突解决器接管，不应再叠加错误面板遮挡冲突界面。
+    static func shouldPresentSyncError(
+        _ error: GitRemoteOperation.SyncError,
+        hasConflictOperation: Bool
+    ) -> Bool {
+        if case .merge = error.step, hasConflictOperation {
+            return false
+        }
+        return true
+    }
+}
+
 /// 提交表单视图（对齐旧版 CommitFormLayout）。
 ///
 /// 显示在详情区顶部：第一行「提交风格 + 提交类别 + 当前 git 用户 + 共同作者」，
@@ -501,18 +514,22 @@ public struct CommitFormView: View {
             do {
                 try await form.submit(commitOnly: commitOnly, in: project.url)
             } catch {
-                presentSubmitError(error, repository: project.url)
+                await presentSubmitError(error, repository: project.url)
             }
         }
     }
 
     @MainActor
-    private func presentSubmitError(_ error: Error, repository: URL) {
+    private func presentSubmitError(_ error: Error, repository: URL) async {
         if let syncError = error as? GitRemoteOperation.SyncError {
-            // Merge 冲突由现有冲突解决器自动打开，避免错误面板盖住冲突操作界面。
-            if case .merge = syncError.step,
-               git.hasConflictOperation(in: repository) {
-                return
+            if case .merge = syncError.step {
+                let hasConflict = await Task.detached(priority: .utility) {
+                    git.hasConflictOperation(in: repository)
+                }.value
+                guard CommitFormErrorPresentation.shouldPresentSyncError(
+                    syncError,
+                    hasConflictOperation: hasConflict
+                ) else { return }
             }
             errorCenter?.present(
                 operation: loc(syncError.step.localizationKey),
