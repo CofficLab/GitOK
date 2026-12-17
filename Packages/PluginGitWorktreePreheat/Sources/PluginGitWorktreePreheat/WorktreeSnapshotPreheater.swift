@@ -27,6 +27,7 @@ final class WorktreeSnapshotPreheater {
     private let projects: any ProjectProviding
     private let loadSnapshot: @Sendable (URL, GitProcessCancellation) throws -> Void
     private let invalidateSnapshot: @Sendable (URL) -> Void
+    private let gitWatch: (any GitRepositoryWatching)?
 
     /// 仓库路径 → 上次预热完成的时间。
     private var warmedAt: [String: Date] = [:]
@@ -51,6 +52,7 @@ final class WorktreeSnapshotPreheater {
         self.projects = projects
         self.loadSnapshot = loadSnapshot
         self.invalidateSnapshot = invalidateSnapshot
+        self.gitWatch = gitWatch
         self.refreshInterval = max(0, refreshInterval)
     }
 
