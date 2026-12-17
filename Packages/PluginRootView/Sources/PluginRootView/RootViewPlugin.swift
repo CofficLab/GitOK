@@ -146,10 +146,8 @@ public final class RootViewPlugin: SuperPlugin, SuperLog {
                 case .completed:
                     state = repositoryWorkspaceState(for: project)
                 }
-            } else if FileManager.default.fileExists(atPath: project.url.path) {
-                state = repositoryWorkspaceState(for: project)
             } else {
-                state = .projectMissing(path: project.url.path)
+                state = repositoryWorkspaceState(for: project)
             }
         } else {
             state = .noProject

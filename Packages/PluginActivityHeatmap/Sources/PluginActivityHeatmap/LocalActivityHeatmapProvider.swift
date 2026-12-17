@@ -83,26 +83,44 @@ final class LocalActivityHeatmapProvider: ActivityHeatmapProviding {
             return
         }
 
-        // 项目可能已被用户在 Finder 中移动或删除。不要为失效路径启动
-        // Git 查询；否则切换项目时旧任务会持续失败并制造无意义的 loading。
-        guard FileManager.default.fileExists(atPath: repository.path) else {
+        // 切换仓库时先摘下旧快照，避免缓存尚未读到时在 B 项目下显示 A 的热力图。
+        if currentSnapshot?.repositoryPath != repository.standardizedFileURL.path {
             setSnapshot(nil)
-            setLoading(false)
-            return
+            setLoading(true)
         }
 
-        let cachedSnapshot = loadCachedSnapshot(for: repository)
-        setSnapshot(cachedSnapshot)
-        // A cached snapshot is already useful to the UI. Keep it visible and
-        // refresh silently in the background; only the first uncached load
-        // needs a visible loading state.
-        setLoading(cachedSnapshot == nil)
+        let directory = self.directory
         let loadCommits = self.loadCommits
         let calendar = self.calendar
         let now = self.now()
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
         refreshCancellation = cancellation
-        refreshTask = Task.detached(priority: .utility) {
+        refreshTask = Task.detached(priority: .utility) { [weak self] in
+            // 文件存在性检查与缓存读取都在后台完成；外接卷上的主线程同步
+            // 文件调用会直接拖慢项目高亮。
+            let exists = FileManager.default.fileExists(atPath: repository.path)
+            let cached = exists
+                ? Self.loadCachedSnapshot(for: repository, directory: directory)
+                : nil
+
+            let shouldContinue: Bool = await MainActor.run { [weak self] in
+                guard let self, token == self.refreshToken else { return false }
+                guard exists else {
+                    self.setSnapshot(nil)
+                    self.setLoading(false)
+                    self.refreshTask = nil
+                    self.refreshCancellation = nil
+                    return false
+                }
+                self.setSnapshot(cached)
+                // A cached snapshot is already useful to the UI. Keep it visible
+                // and refresh silently in the background; only the first uncached
+                // load needs a visible loading state.
+                self.setLoading(cached == nil)
+                return true
+            }
+            guard shouldContinue, !cancellation.isCancelled else { return }
+
             let result: RefreshResult
             do {
                 // 工作区是否有未提交变更不影响提交活跃度统计：
@@ -131,10 +149,10 @@ final class LocalActivityHeatmapProvider: ActivityHeatmapProviding {
                 Self.logger.error(
                     "Activity heatmap refresh failed for \(repository.path, privacy: .public): \(error.localizedDescription, privacy: .public)"
                 )
-                await self.finishLoading(token: token)
+                await self?.finishLoading(token: token)
                 return
             }
-            await self.apply(result, token: token)
+            await self?.apply(result, token: token)
         }
     }
 
@@ -173,7 +191,10 @@ final class LocalActivityHeatmapProvider: ActivityHeatmapProviding {
         refreshTask = nil
         refreshCancellation = nil
         if let snapshot = result.snapshot {
-            persist(snapshot)
+            let directory = self.directory
+            Task.detached(priority: .utility) {
+                Self.persist(snapshot, directory: directory)
+            }
             setSnapshot(snapshot)
         } else {
             setSnapshot(nil)
@@ -233,7 +254,7 @@ final class LocalActivityHeatmapProvider: ActivityHeatmapProviding {
 
     // MARK: - Cache
 
-    private func cacheURL(for repository: URL) -> URL {
+    private nonisolated static func cacheURL(for repository: URL, directory: URL) -> URL {
         let encodedPath = Data(repository.standardizedFileURL.path.utf8)
             .base64EncodedString()
             .replacingOccurrences(of: "/", with: "_")
@@ -241,19 +262,25 @@ final class LocalActivityHeatmapProvider: ActivityHeatmapProviding {
             .replacingOccurrences(of: "=", with: "")
         return directory
             .appendingPathComponent(encodedPath, isDirectory: true)
-            .appendingPathComponent(Self.cacheFileName, isDirectory: false)
+            .appendingPathComponent(cacheFileName, isDirectory: false)
     }
 
-    private func loadCachedSnapshot(for repository: URL) -> ActivityHeatmapSnapshot? {
-        let url = cacheURL(for: repository)
+    private nonisolated static func loadCachedSnapshot(
+        for repository: URL,
+        directory: URL
+    ) -> ActivityHeatmapSnapshot? {
+        let url = cacheURL(for: repository, directory: directory)
         guard let data = try? Data(contentsOf: url),
               let snapshot = try? JSONDecoder().decode(ActivityHeatmapSnapshot.self, from: data),
               snapshot.repositoryPath == repository.standardizedFileURL.path else { return nil }
         return snapshot
     }
 
-    private func persist(_ snapshot: ActivityHeatmapSnapshot) {
-        let url = cacheURL(for: URL(fileURLWithPath: snapshot.repositoryPath))
+    private nonisolated static func persist(
+        _ snapshot: ActivityHeatmapSnapshot,
+        directory: URL
+    ) {
+        let url = cacheURL(for: URL(fileURLWithPath: snapshot.repositoryPath), directory: directory)
         do {
             try FileManager.default.createDirectory(
                 at: url.deletingLastPathComponent(),

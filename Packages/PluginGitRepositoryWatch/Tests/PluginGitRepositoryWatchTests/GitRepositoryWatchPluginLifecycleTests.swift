@@ -71,7 +71,7 @@ final class GitRepositoryWatchPluginLifecycleTests: XCTestCase {
         XCTAssertTrue(provider is GitRepositoryWatchProvider)
     }
 
-    func testOnBootStartsWatchingCurrentProject() throws {
+    func testOnBootStartsWatchingCurrentProject() async throws {
         let repo = try makeSyntheticRepository()
         defer { try? FileManager.default.removeItem(at: repo) }
         let (kernel, projects, _) = try makeKernel()
@@ -82,13 +82,16 @@ final class GitRepositoryWatchPluginLifecycleTests: XCTestCase {
         defer { try? plugin.onShutdown(kernel: kernel) }
 
         let provider = kernel.resolveProvider((any GitRepositoryWatching).self)
-        XCTAssertEqual(provider?.watchingRepositoryURL, repo.standardizedFileURL)
         let concreteProvider = provider as? GitRepositoryWatchProvider
-        XCTAssertEqual(concreteProvider?.isWatcherActive, true)
+        let started = await waitUntil {
+            provider?.watchingRepositoryURL == repo.standardizedFileURL
+                && concreteProvider?.isWatcherActive == true
+        }
+        XCTAssertTrue(started)
         XCTAssertNotNil(concreteProvider?.watchedGitDirectoryPath)
     }
 
-    func testProjectSelectionChangeSyncsWatchTarget() throws {
+    func testProjectSelectionChangeSyncsWatchTarget() async throws {
         let first = try makeSyntheticRepository()
         let second = try makeSyntheticRepository()
         defer {
@@ -104,17 +107,35 @@ final class GitRepositoryWatchPluginLifecycleTests: XCTestCase {
         // 切换到第一个项目 → 开始监听。
         projects.currentProject = Project(url: first)
         projects.send(.selectionChanged(projectID: projects.currentProject?.id))
-        XCTAssertEqual(provider?.watchingRepositoryURL, first.standardizedFileURL)
+        var ready = await waitUntil {
+            provider?.watchingRepositoryURL == first.standardizedFileURL
+        }
+        XCTAssertTrue(ready)
 
         // 切换到第二个项目 → 停止旧监听并切到新项目。
         projects.currentProject = Project(url: second)
         projects.send(.selectionChanged(projectID: projects.currentProject?.id))
-        XCTAssertEqual(provider?.watchingRepositoryURL, second.standardizedFileURL)
+        ready = await waitUntil {
+            provider?.watchingRepositoryURL == second.standardizedFileURL
+        }
+        XCTAssertTrue(ready)
 
         // 关闭项目 → 停止监听。
         projects.currentProject = nil
         projects.send(.selectionChanged(projectID: nil))
         XCTAssertNil(provider?.watchingRepositoryURL)
+    }
+
+    private func waitUntil(
+        timeout: TimeInterval = 5,
+        _ condition: @escaping @MainActor () -> Bool
+    ) async -> Bool {
+        let deadline = Date().addingTimeInterval(timeout)
+        while Date() < deadline {
+            if condition() { return true }
+            try? await Task.sleep(nanoseconds: 20_000_000)
+        }
+        return condition()
     }
 
     func testOnBootSubscribesToProjectEvents() throws {

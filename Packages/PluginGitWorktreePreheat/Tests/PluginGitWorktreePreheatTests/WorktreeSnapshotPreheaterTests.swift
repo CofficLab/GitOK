@@ -7,8 +7,8 @@ import Testing
 @Suite("WorktreeSnapshotPreheater")
 @MainActor
 struct WorktreeSnapshotPreheaterTests {
-    @Test("启动后预热项目列表中的全部有效目录")
-    func startsBackgroundLoadsForAllProjects() async throws {
+    @Test("启动后只预热当前项目，不扫描其它已保存项目")
+    func startsBackgroundLoadOnlyForCurrentProject() async throws {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("gitok-preheat-(UUID().uuidString)", isDirectory: true)
         let projectA = root.appendingPathComponent("A", isDirectory: true)
@@ -35,12 +35,12 @@ struct WorktreeSnapshotPreheaterTests {
         preheater.start()
         defer { preheater.stop() }
 
-        for _ in 0..<100 where recorder.urls.count < 2 {
+        for _ in 0..<100 where recorder.urls.count < 1 {
             try await Task.sleep(nanoseconds: 10_000_000)
         }
+        try await Task.sleep(nanoseconds: 100_000_000)
 
-        #expect(Set(recorder.urls) == Set([projectA.standardizedFileURL, projectB.standardizedFileURL]))
-        #expect(recorder.urls.first == projectA.standardizedFileURL)
+        #expect(recorder.urls == [projectA.standardizedFileURL])
     }
 
     private final class LoadRecorder: @unchecked Sendable {

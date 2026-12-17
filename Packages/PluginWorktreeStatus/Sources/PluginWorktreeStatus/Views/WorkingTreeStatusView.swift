@@ -51,6 +51,35 @@ enum WorktreeSyncBadgeFormatter {
 /// 选中态（对齐旧版 WorkingStateSummaryView）：未选中任何 commit 时工作区
 /// 处于选中态，背景高亮（`theme.appListRowSelectedBackground` + 主色描边）；
 /// 用户点选 commit 行后取消选中，背景恢复 `theme.surface`。
+/// 工作区状态视图对项目 / 仓库监听事件的响应策略。
+///
+/// 切换项目只需要读取目标项目的缓存/预热快照；失效新项目快照会迫使它做一次
+/// 完整扫描，导致切换变慢。监听生命周期事件（`.started` / `.stopped`）也不
+/// 代表仓库内容变化，不应触发失效与强制重读。
+@MainActor
+enum WorktreeStatusEventPolicy {
+    enum Action: Equatable {
+        case ignore
+        case reloadCurrent
+        case invalidateAndReload
+    }
+
+    static func projectAction(for event: ProjectProvidingEvent) -> Action {
+        switch event {
+        case .selectionChanged:
+            .reloadCurrent
+        case .dataChanged:
+            .invalidateAndReload
+        case .projectsChanged, .commitSelectionChanged, .currentFileChanged:
+            .ignore
+        }
+    }
+
+    static func watchAction(for event: GitRepositoryWatchingEvent) -> Action {
+        event.isRepositoryDataChange ? .invalidateAndReload : .ignore
+    }
+}
+
 struct WorkingTreeStatusView: View {
     let projects: any ProjectProviding
     let git: any GitProviding
@@ -95,24 +124,29 @@ struct WorkingTreeStatusView: View {
 
     var body: some View {
         Group {
-            if let project = projects.currentProject,
-               FileManager.default.fileExists(atPath: project.url.path) {
+            if projects.currentProject != nil {
                 summaryRow
             }
         }
         .onReceive(projectObservation.$lastEvent) { event in
             guard let event else { return }
-            if let url = projects.currentProject?.url {
-                git.invalidateWorktreeSnapshot(in: url)
-            }
-            if case .dataChanged = event {
-                reloadIfNeeded(force: true)
-            } else {
+            switch WorktreeStatusEventPolicy.projectAction(for: event) {
+            case .ignore:
+                break
+            case .reloadCurrent:
                 reloadIfNeeded()
+            case .invalidateAndReload:
+                if let url = projects.currentProject?.url {
+                    git.invalidateWorktreeSnapshot(in: url)
+                }
+                reloadIfNeeded(force: true)
             }
         }
         .onReceive(gitWatchObservation.$lastEvent) { event in
-            guard event != nil else { return }
+            guard let event else { return }
+            guard WorktreeStatusEventPolicy.watchAction(for: event) == .invalidateAndReload else {
+                return
+            }
             if let url = projects.currentProject?.url {
                 git.invalidateWorktreeSnapshot(in: url)
             }
@@ -364,14 +398,6 @@ struct WorkingTreeStatusView: View {
         }
 
         let url = project.url
-        guard FileManager.default.fileExists(atPath: url.path) else {
-            isLoading = false
-            isClean = false
-            changeCount = 0
-            branch = nil
-            trackingStatus = GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
-            return
-        }
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
         statusCancellation = cancellation
 

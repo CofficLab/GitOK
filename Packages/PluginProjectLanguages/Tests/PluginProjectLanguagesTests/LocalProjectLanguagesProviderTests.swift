@@ -86,20 +86,26 @@ struct LocalProjectLanguagesProviderTests {
         #expect(analyzer.numberOfAnalyses == 0)
     }
 
-    @Test("does not start loading for a missing repository")
+    @Test("ends loading without analysis for a missing repository")
     @MainActor
-    func ignoresMissingRepository() {
+    func ignoresMissingRepository() async {
         let directory = FileManager.default.temporaryDirectory
             .appendingPathComponent(UUID().uuidString, isDirectory: true)
+        let analyzer = ControlledAnalyzer()
         let provider = LocalProjectLanguagesProvider(
-            analyzer: ControlledAnalyzer(),
+            analyzer: analyzer,
             cache: ProjectLanguagesCache(directoryURL: directory)
         )
 
         provider.refresh(for: directory)
+        for _ in 0..<100 {
+            if !provider.isLoading { break }
+            try? await Task.sleep(for: .milliseconds(10))
+        }
 
         #expect(provider.currentSnapshot == nil)
         #expect(!provider.isLoading)
+        #expect(analyzer.numberOfAnalyses == 0)
     }
 
     private func makeTemporaryDirectory() throws -> URL {

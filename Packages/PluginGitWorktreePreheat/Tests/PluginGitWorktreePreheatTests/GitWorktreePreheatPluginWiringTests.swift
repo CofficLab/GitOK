@@ -145,8 +145,8 @@ struct GitWorktreePreheatPluginWiringTests {
         #expect(git.loadWorktreeSnapshotCount >= 1)
     }
 
-    @Test("仓库监听启动事件会让插件作废对应仓库的快照缓存")
-    func gitWatchStartedInvalidatesSnapshot() async throws {
+    @Test("仓库监听启动事件不会作废快照缓存")
+    func gitWatchStartedDoesNotInvalidateSnapshot() async throws {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
         let project = root.appendingPathComponent("A", isDirectory: true)
@@ -155,17 +155,45 @@ struct GitWorktreePreheatPluginWiringTests {
 
         let (kernel, projects, git, gitWatch) = try makeKernel()
         projects.projects = [Project(url: project)]
+        projects.currentProject = Project(url: project)
         let plugin = GitWorktreePreheatPlugin()
         try plugin.onBoot(kernel: kernel)
         defer { try? plugin.onShutdown(kernel: kernel) }
 
         gitWatch.send(.started(repositoryURL: project))
+        try? await Task.sleep(nanoseconds: 150_000_000)
 
-        for _ in 0..<100 where git.invalidateWorktreeSnapshotCount == 0 {
+        #expect(git.invalidateWorktreeSnapshotCount == 0)
+    }
+
+    @Test("仓库内容变化事件会作废并刷新当前项目快照")
+    func gitWatchDataEventInvalidatesAndReloadsSnapshot() async throws {
+        let root = FileManager.default.temporaryDirectory
+            .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
+        let project = root.appendingPathComponent("A", isDirectory: true)
+        try FileManager.default.createDirectory(at: project, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+
+        let (kernel, projects, git, gitWatch) = try makeKernel()
+        projects.projects = [Project(url: project)]
+        projects.currentProject = Project(url: project)
+        let plugin = GitWorktreePreheatPlugin()
+        try plugin.onBoot(kernel: kernel)
+        defer { try? plugin.onShutdown(kernel: kernel) }
+
+        for _ in 0..<100 where git.loadWorktreeSnapshotCount == 0 {
+            try await Task.sleep(nanoseconds: 10_000_000)
+        }
+        let before = git.loadWorktreeSnapshotCount
+
+        gitWatch.send(.headChanged(previousHead: "a", head: "b"))
+
+        for _ in 0..<100 where git.loadWorktreeSnapshotCount <= before {
             try await Task.sleep(nanoseconds: 10_000_000)
         }
 
         #expect(git.invalidateWorktreeSnapshotCount >= 1)
+        #expect(git.loadWorktreeSnapshotCount > before)
     }
 
     @Test("onShutdown 取消项目与仓库监听订阅")
@@ -227,29 +255,58 @@ struct WorktreeSnapshotPreheaterEventTests {
         }
     }
 
-    @Test("项目列表变化会重新排队预热")
-    func projectsChangedTriggersRefresh() async throws {
+    @Test("项目列表变化不会重扫已预热的当前项目或其它项目")
+    func projectsChangedDoesNotScanSavedProjects() async throws {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
-        let project = root.appendingPathComponent("A", isDirectory: true)
-        try FileManager.default.createDirectory(at: project, withIntermediateDirectories: true)
+        let projectA = root.appendingPathComponent("A", isDirectory: true)
+        let projectB = root.appendingPathComponent("B", isDirectory: true)
+        try FileManager.default.createDirectory(at: projectA, withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: projectB, withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: root) }
 
         let projects = EventProjects()
-        projects.projects = [Project(url: project)]
-        projects.currentProject = Project(url: project)
+        projects.projects = [Project(url: projectA)]
+        projects.currentProject = Project(url: projectA)
         let recorder = PreheatLoadRecorder()
         let preheater = makePreheater(projects: projects, gitWatch: nil, recorder: recorder)
         preheater.start()
         defer { preheater.stop() }
 
         await waitFor { recorder.urls.count >= 1 }
-        let before = recorder.urls.count
 
+        projects.projects = [Project(url: projectA), Project(url: projectB)]
         projects.send(.projectsChanged)
-        await waitFor { recorder.urls.count > before }
+        try? await Task.sleep(nanoseconds: 150_000_000)
 
-        #expect(recorder.urls.count > before)
+        #expect(recorder.urls == [projectA.standardizedFileURL])
+    }
+
+    @Test("切换项目只预热新的当前项目")
+    func selectionChangePreheatsOnlyNewCurrentProject() async throws {
+        let root = FileManager.default.temporaryDirectory
+            .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
+        let projectA = root.appendingPathComponent("A", isDirectory: true)
+        let projectB = root.appendingPathComponent("B", isDirectory: true)
+        try FileManager.default.createDirectory(at: projectA, withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: projectB, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+
+        let projects = EventProjects()
+        projects.projects = [Project(url: projectA), Project(url: projectB)]
+        projects.currentProject = Project(url: projectA)
+        let recorder = PreheatLoadRecorder()
+        let preheater = makePreheater(projects: projects, gitWatch: nil, recorder: recorder)
+        preheater.start()
+        defer { preheater.stop() }
+
+        await waitFor { recorder.urls.count >= 1 }
+
+        projects.currentProject = Project(url: projectB)
+        projects.send(.selectionChanged(projectID: nil))
+        await waitFor { recorder.urls.count >= 2 }
+
+        #expect(recorder.urls == [projectA.standardizedFileURL, projectB.standardizedFileURL])
     }
 
     @Test("提交选择与当前文件变化不触发预热")
@@ -270,8 +327,8 @@ struct WorktreeSnapshotPreheaterEventTests {
         #expect(recorder.urls.count == before)
     }
 
-    @Test("仓库监听启动事件会作废快照并重新预热")
-    func gitWatchStartedInvalidatesAndRefreshes() async throws {
+    @Test("仓库监听启动事件不会作废快照或触发重新预热")
+    func gitWatchStartedIsIgnored() async throws {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
         let project = root.appendingPathComponent("A", isDirectory: true)
@@ -280,6 +337,7 @@ struct WorktreeSnapshotPreheaterEventTests {
 
         let projects = EventProjects()
         projects.projects = [Project(url: project)]
+        projects.currentProject = Project(url: project)
         let gitWatch = EventGitWatch()
         let recorder = PreheatLoadRecorder()
         let preheater = makePreheater(projects: projects, gitWatch: gitWatch, recorder: recorder)
@@ -290,10 +348,10 @@ struct WorktreeSnapshotPreheaterEventTests {
         let before = recorder.urls.count
 
         gitWatch.send(.started(repositoryURL: project))
-        await waitFor { recorder.urls.count > before }
+        try? await Task.sleep(nanoseconds: 150_000_000)
 
-        #expect(recorder.invalidatedURLs.contains(project.standardizedFileURL))
-        #expect(recorder.urls.count > before)
+        #expect(recorder.invalidatedURLs.isEmpty)
+        #expect(recorder.urls.count == before)
     }
 
     @Test("仓库监听停止事件不触发预热")
@@ -367,8 +425,8 @@ struct WorktreeSnapshotPreheaterEventTests {
         #expect(recorder.urls.count > before)
     }
 
-    @Test("单个项目加载失败不会阻塞其它项目")
-    func failingProjectDoesNotBlockOthers() async throws {
+    @Test("当前项目加载失败时不会顺带扫描其它项目，切换后可继续预热")
+    func failingCurrentProjectDoesNotScanOthers() async throws {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("gitok-preheat-\(UUID().uuidString)", isDirectory: true)
         let failing = root.appendingPathComponent("A", isDirectory: true)
@@ -379,6 +437,7 @@ struct WorktreeSnapshotPreheaterEventTests {
 
         let projects = EventProjects()
         projects.projects = [Project(url: failing), Project(url: healthy)]
+        projects.currentProject = Project(url: failing)
         let recorder = PreheatLoadRecorder()
         let preheater = WorktreeSnapshotPreheater(
             projects: projects,
@@ -394,9 +453,15 @@ struct WorktreeSnapshotPreheaterEventTests {
         preheater.start()
         defer { preheater.stop() }
 
+        await waitFor { recorder.urls.count >= 1 }
+        try? await Task.sleep(nanoseconds: 100_000_000)
+        #expect(recorder.urls == [failing.standardizedFileURL])
+
+        projects.currentProject = Project(url: healthy)
+        projects.send(.selectionChanged(projectID: nil))
         await waitFor { recorder.urls.count >= 2 }
 
-        #expect(recorder.urls.contains(healthy.standardizedFileURL))
+        #expect(recorder.urls == [failing.standardizedFileURL, healthy.standardizedFileURL])
     }
 
     @Test("加载抛出取消错误时立即结束本轮预热")
@@ -411,6 +476,7 @@ struct WorktreeSnapshotPreheaterEventTests {
 
         let projects = EventProjects()
         projects.projects = [Project(url: first), Project(url: second)]
+        projects.currentProject = Project(url: first)
         let recorder = PreheatLoadRecorder()
         let preheater = WorktreeSnapshotPreheater(
             projects: projects,

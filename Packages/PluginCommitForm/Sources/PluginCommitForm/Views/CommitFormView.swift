@@ -23,6 +23,34 @@ private extension GitRemoteOperation.SyncStep {
     }
 }
 
+/// 提交表单对项目 / 仓库监听事件的重载策略。
+///
+/// 仓库监听生命周期事件（`.started` / `.stopped`）与仓库内容无关，不能触发
+/// 强制重算；切换项目只需按新项目读取（可复用已有快照缓存）。
+@MainActor
+enum CommitFormReloadPolicy {
+    enum Action: Equatable {
+        case none
+        case reload
+        case forceReload
+    }
+
+    static func projectAction(for event: ProjectProvidingEvent) -> Action {
+        switch event {
+        case .selectionChanged:
+            .reload
+        case .dataChanged:
+            .forceReload
+        case .projectsChanged, .commitSelectionChanged, .currentFileChanged:
+            .none
+        }
+    }
+
+    static func watcherAction(for event: GitRepositoryWatchingEvent) -> Action {
+        event.isRepositoryDataChange ? .forceReload : .none
+    }
+}
+
 /// 提交表单视图（对齐旧版 CommitFormLayout）。
 ///
 /// 显示在详情区顶部：第一行「提交风格 + 提交类别 + 当前 git 用户 + 共同作者」，
@@ -107,22 +135,29 @@ public struct CommitFormView: View {
             }
         }
         // commit 选择 / 项目切换 / 仓库数据变化 → 重算显隐（干净时隐藏表单）。
-        .onReceive(projectObservation.$revision) { _ in
-            reloadWorktreeStatusIfNeeded()
-        }
         .onReceive(projectObservation.$lastEvent) { event in
-            if case .dataChanged = event {
+            guard let event else { return }
+            switch CommitFormReloadPolicy.projectAction(for: event) {
+            case .none:
+                break
+            case .reload:
+                reloadWorktreeStatusIfNeeded()
+            case .forceReload:
                 reloadWorktreeStatusIfNeeded(force: true)
             }
         }
         // 外部修改仓库（终端 commit / checkout / stash / 其他工具改仓库）时，
         // FSEventStream 监听 .git 目录广播事件 → 强制重算工作区干净状态，
         // 否则外部把工作区改干净后表单仍残留显示。
-        .onReceive(gitWatchObservation.$revision) { _ in
+        .onReceive(gitWatchObservation.$lastEvent) { event in
+            guard let event,
+                  CommitFormReloadPolicy.watcherAction(for: event) == .forceReload else {
+                return
+            }
             reloadWorktreeStatusIfNeeded(force: true)
         }
         .onAppear {
-            reloadWorktreeStatusIfNeeded(force: true)
+            reloadWorktreeStatusIfNeeded()
         }
         .onChange(of: projects.currentProject?.url) { _, _ in
             reloadWorktreeStatusIfNeeded()
@@ -709,11 +744,13 @@ final class ProjectObservationModel: ObservableObject {
 @MainActor
 final class GitRepositoryWatchObservationModel: ObservableObject {
     @Published private(set) var revision = 0
+    @Published private(set) var lastEvent: GitRepositoryWatchingEvent?
     private var handle: (any GitRepositoryWatchingObserverHandle)?
 
     init(gitWatch: (any GitRepositoryWatching)?) {
         guard let gitWatch else { return }
-        handle = gitWatch.addObserver { [weak self] _ in
+        handle = gitWatch.addObserver { [weak self] event in
+            self?.lastEvent = event
             self?.revision += 1
         }
     }

@@ -12,6 +12,7 @@ final class RootWorkspaceModel: ObservableObject {
     @Published private(set) var project: Project?
 
     func update(state: RootWorkspaceState, project: Project?) {
+        guard self.state != state || self.project != project else { return }
         self.state = state
         self.project = project
     }

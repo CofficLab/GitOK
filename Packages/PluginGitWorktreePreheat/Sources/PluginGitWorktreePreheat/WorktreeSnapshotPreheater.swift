@@ -11,28 +11,22 @@ import ProviderProjects
 /// - `GitProviding` 只负责读取 / 缓存 Git 快照；
 /// - 本类型只负责排序、取消和后台调度，不向 UI 暴露状态。
 ///
-/// 调度策略（GitOK issue #18）：
-/// 预热的目的是让快照缓存保持温热，从而让工作区视图切换项目时能立刻显示
-/// 内容（`cachedWorktreeSnapshot` 直接返回上一次快照）。
+/// 调度策略：
+/// 预热的目的是让当前项目的快照缓存保持温热，从而让工作区视图切换项目时能
+/// 立刻显示内容（`cachedWorktreeSnapshot` 直接返回上一次快照）。
 ///
-/// ProviderGit 的快照缓存只有 2 秒的新鲜期、却有 30 分钟的保留期，因此
-/// 「每次项目事件都重扫全部仓库」既昂贵又没有收益：
-/// - 扫描本身是 libgit2 的全量工作区遍历，仓库多时叠加起来非常可观；
-/// - 缓存里本来就有一份可用快照，重扫只是把同样的数据再写一遍；
-/// - 更关键的是，用户切到某个仓库时，视图自己会发起一次加载
-///   （ProviderGit 是 single-flight 的），预热那一轮并没有替视图省掉等待。
-///
-/// 因此本调度器记录每个仓库「上次预热的时间」：
-/// - **当前项目**每次都预热（用户正要打开的就是它，代价只有一次扫描）；
-/// - **其余仓库**只在「从未预热」或「预热已超过 `refreshInterval`」时才重扫，
-///   默认间隔 5 分钟——落在快照缓存的保留期内，切换时仍能立刻显示缓存内容；
-/// - 仓库被 `gitWatch` 报告变化时立即作废，下次必定重扫。
+/// 只预热当前项目，不再扫描项目列表里的其余仓库：
+/// - 扫描本身是 libgit2 的全量工作区遍历，启动或切换时顺带扫描所有仓库
+///   会占满磁盘 I/O（尤其外接卷），反而拖慢项目切换；
+/// - 非当前仓库的缓存即使过期，等真正切换过去时再加载也只需一次扫描，
+///   并与视图自身的加载通过 ProviderGit single-flight 合并；
+/// - 当前项目在 `refreshInterval` 内已预热成功则跳过重复扫描，遇到数据变化
+///   （项目 `.dataChanged` / `gitWatch` 仓库内容事件）时先作废再重新预热。
 @MainActor
 final class WorktreeSnapshotPreheater {
     private let projects: any ProjectProviding
     private let loadSnapshot: @Sendable (URL, GitProcessCancellation) throws -> Void
     private let invalidateSnapshot: @Sendable (URL) -> Void
-    private let gitWatch: (any GitRepositoryWatching)?
 
     /// 仓库路径 → 上次预热完成的时间。
     private var warmedAt: [String: Date] = [:]
@@ -57,7 +51,6 @@ final class WorktreeSnapshotPreheater {
         self.projects = projects
         self.loadSnapshot = loadSnapshot
         self.invalidateSnapshot = invalidateSnapshot
-        self.gitWatch = gitWatch
         self.refreshInterval = max(0, refreshInterval)
     }
 
@@ -103,10 +96,8 @@ final class WorktreeSnapshotPreheater {
 
     private func handle(_ event: GitRepositoryWatchingEvent) {
         switch event {
-        case .started(let url):
-            invalidate(url)
-            requestRefresh(preferredURL: url)
-        case .stopped:
+        case .started, .stopped:
+            // 监听生命周期不代表仓库内容变化，不能失效缓存或触发重扫。
             break
         case .headChanged, .indexChanged, .stashChanged, .refsChanged, .workingTreeChanged:
             refreshCurrentProject()
@@ -142,50 +133,38 @@ final class WorktreeSnapshotPreheater {
         let preferred = requestedPreferredURL
         requestedPreferredURL = nil
 
-        let allURLs = WorktreeSnapshotPreheatPlan.orderedURLs(
-            projects: projects.projects,
-            preferredURL: preferred
-        )
-
-        // 只预热「当前项目」以及「从未预热 / 预热已过期」的仓库：
-        // 缓存仍在保留期内的仓库重新扫描没有收益，却会让每次打开项目
-        // 都重扫整个仓库列表。
-        let urls = allURLs.filter { url in
-            if url.path == preferred?.path { return true }
-            guard let warmed = warmedAt[url.path] else { return true }
-            return Date().timeIntervalSince(warmed) >= refreshInterval
-        }
-
-        guard !urls.isEmpty else { return }
-
+        // 新的目标替代旧目标：无论新目标是否需要扫描，都先取消旧 worker，
+        // 避免用户切走后旧仓库仍在后台占用磁盘。
         worker?.cancel()
+        worker = nil
         cancellation?.cancel()
+        cancellation = nil
+
+        guard let url = preferred?.standardizedFileURL else { return }
+
+        // 当前项目在刷新间隔内已经预热成功则不重复扫描。
+        if let warmed = warmedAt[url.path],
+           Date().timeIntervalSince(warmed) < refreshInterval {
+            return
+        }
 
         let token = GitProcessCancellation()
         cancellation = token
         let loadSnapshot = self.loadSnapshot
+        let path = url.path
 
-        // 单 worker 保证预热不会和当前用户操作争抢过多 CPU / 磁盘；
-        // 当前项目通过队首优先完成，其余项目依次填充同一份 ProviderGit 缓存。
         worker = Task.detached(priority: .utility) { [weak self] in
-            var completed: [(String, Date)] = []
-            for url in urls {
-                guard !token.isCancelled else { return }
-                guard FileManager.default.fileExists(atPath: url.path) else { continue }
-
-                do {
-                    try loadSnapshot(url, token)
-                    completed.append((url.path, Date()))
-                } catch is CancellationError {
-                    return
-                } catch {
-                    // 单个项目不可读不应阻塞其他项目的预热。
-                    continue
-                }
-            }
-            // 记录本轮完成的仓库；被取消的轮次结果已经过期，不再记录。
             guard !token.isCancelled else { return }
-            await self?.recordWarmed(completed)
+            guard FileManager.default.fileExists(atPath: url.path) else { return }
+            do {
+                try loadSnapshot(url, token)
+            } catch is CancellationError {
+                return
+            } catch {
+                return
+            }
+            guard !token.isCancelled else { return }
+            await self?.recordWarmed([(path, Date())])
         }
     }
 

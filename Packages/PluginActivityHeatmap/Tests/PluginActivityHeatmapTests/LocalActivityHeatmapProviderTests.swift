@@ -70,6 +70,9 @@ struct LocalActivityHeatmapProviderTests {
         )
         second.refresh(for: repository)
 
+        try await waitUntil {
+            second.currentSnapshot == cached && !second.isLoading
+        }
         #expect(second.currentSnapshot == cached)
         #expect(!second.isLoading)
     }
@@ -140,7 +143,7 @@ struct LocalActivityHeatmapProviderTests {
     }
 
     @Test("does not start loading for a missing repository")
-    func ignoresMissingRepository() {
+    func ignoresMissingRepository() async throws {
         let cacheDirectory = FileManager.default.temporaryDirectory
             .appendingPathComponent(UUID().uuidString, isDirectory: true)
         let missingRepository = FileManager.default.temporaryDirectory
@@ -155,6 +158,7 @@ struct LocalActivityHeatmapProviderTests {
 
         provider.refresh(for: missingRepository)
 
+        try await waitUntil { !provider.isLoading }
         #expect(provider.currentSnapshot == nil)
         #expect(!provider.isLoading)
     }

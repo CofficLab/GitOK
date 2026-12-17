@@ -8,9 +8,19 @@ import Testing
 @MainActor
 private final class FakeBannerCapability: BannerProjectCapability {
     var currentProject: Project?
+    private var callbacks: [(ProjectProvidingEvent) -> Void] = []
+
     init(project: Project?) { self.currentProject = project }
+
     func addObserver(_ callback: @escaping (ProjectProvidingEvent) -> Void) -> any ProjectProvidingObserverHandle {
-        FakeHandle()
+        callbacks.append(callback)
+        return FakeHandle()
+    }
+
+    func send(_ event: ProjectProvidingEvent) {
+        for callback in callbacks {
+            callback(event)
+        }
     }
 }
 
@@ -187,4 +197,146 @@ func workspaceModelExportPaths() throws {
     model.exportIPhoneAppStoreScreenshots(to: out)
     // Export should have populated a success message.
     #expect(model.message != nil)
+}
+
+
+// MARK: - Selection reload
+
+@MainActor
+private func waitUntilBanner(
+    timeout: TimeInterval = 2,
+    _ condition: @MainActor () -> Bool
+) async -> Bool {
+    let deadline = Date().addingTimeInterval(timeout)
+    while Date() < deadline {
+        if condition() { return true }
+        try? await Task.sleep(nanoseconds: 10_000_000)
+    }
+    return condition()
+}
+
+/// 同步阻塞指定项目 URL 的加载，用于确定性地构造旧结果晚到的场景。
+private final class BlockingBannerLoader: @unchecked Sendable {
+    private let condition = NSCondition()
+    private let blockedURL: URL
+    private let blockedResult: [BannerFile]
+    private let otherResults: [URL: [BannerFile]]
+    private var started = false
+    private var released = false
+
+    init(
+        blockedURL: URL,
+        blockedResult: [BannerFile],
+        otherResults: [URL: [BannerFile]] = [:]
+    ) {
+        self.blockedURL = blockedURL
+        self.blockedResult = blockedResult
+        self.otherResults = otherResults
+    }
+
+    func load(_ url: URL) -> [BannerFile] {
+        if url == blockedURL {
+            condition.lock()
+            started = true
+            condition.broadcast()
+            while !released {
+                condition.wait()
+            }
+            condition.unlock()
+            return blockedResult
+        }
+        return otherResults[url] ?? []
+    }
+
+    func isStarted() -> Bool {
+        condition.lock()
+        defer { condition.unlock() }
+        return started
+    }
+
+    func waitUntilStarted() async -> Bool {
+        await waitUntilBanner { self.isStarted() }
+    }
+
+    func release() {
+        condition.lock()
+        released = true
+        condition.broadcast()
+        condition.unlock()
+    }
+}
+
+@MainActor
+@Test("project selection reloads banners asynchronously")
+func workspaceModelSelectionReloadsBanners() async throws {
+    let projectA = FileManager.default.temporaryDirectory
+        .appendingPathComponent("BannerSelectionA-\(UUID().uuidString)")
+    let projectB = FileManager.default.temporaryDirectory
+        .appendingPathComponent("BannerSelectionB-\(UUID().uuidString)")
+    defer {
+        try? FileManager.default.removeItem(at: projectA)
+        try? FileManager.default.removeItem(at: projectB)
+    }
+    let repository = BannerRepository()
+    let bannerA = try repository.createBanner(in: projectA)
+    let bannerB = try repository.createBanner(in: projectB)
+
+    let cap = FakeBannerCapability(project: Project(url: projectA))
+    let model = BannerWorkspaceModel(capability: cap)
+    let observer = BannerProjectObserver(capability: cap, viewModel: model)
+    defer { observer.cancel() }
+
+    let loadedA = await waitUntilBanner { model.banners.map(\.path) == [bannerA.path] }
+    #expect(loadedA)
+
+    cap.currentProject = Project(url: projectB)
+    cap.send(.selectionChanged(projectID: cap.currentProject?.id))
+
+    let loadedB = await waitUntilBanner { model.banners.map(\.path) == [bannerB.path] }
+    #expect(loadedB)
+    #expect(model.selectedBanner?.path == bannerB.path)
+}
+
+@MainActor
+@Test("stale selection reload result does not overwrite current project banners")
+func workspaceModelStaleSelectionResultIsIgnored() async throws {
+    let projectA = FileManager.default.temporaryDirectory
+        .appendingPathComponent("BannerStaleA-\(UUID().uuidString)")
+    let projectB = FileManager.default.temporaryDirectory
+        .appendingPathComponent("BannerStaleB-\(UUID().uuidString)")
+    let bannerA = BannerFile(
+        path: projectA.appendingPathComponent(".gitok/banners/a.json").path,
+        projectURL: projectA
+    )
+    let bannerB = BannerFile(
+        path: projectB.appendingPathComponent(".gitok/banners/b.json").path,
+        projectURL: projectB
+    )
+    let loader = BlockingBannerLoader(
+        blockedURL: projectA,
+        blockedResult: [bannerA],
+        otherResults: [projectB: [bannerB]]
+    )
+    let cap = FakeBannerCapability(project: Project(url: projectA))
+    let model = BannerWorkspaceModel(
+        capability: cap,
+        repository: BannerRepository(),
+        loadBanners: loader.load
+    )
+    defer { loader.release() }
+
+    model.reloadForProjectSelection()
+    let started = await loader.waitUntilStarted()
+    #expect(started)
+    #expect(model.banners.isEmpty)
+
+    cap.currentProject = Project(url: projectB)
+    model.reloadForProjectSelection()
+    let loadedB = await waitUntilBanner { model.banners.map(\.path) == [bannerB.path] }
+    #expect(loadedB)
+
+    loader.release()
+    try? await Task.sleep(nanoseconds: 150_000_000)
+    #expect(model.banners.map(\.path) == [bannerB.path])
+    #expect(model.selectedBanner?.path == bannerB.path)
 }

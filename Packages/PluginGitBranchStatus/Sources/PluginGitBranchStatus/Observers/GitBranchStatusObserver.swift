@@ -16,9 +16,8 @@ final class GitBranchStatusObserver {
 
     /// 当前在途的分支读取。
     ///
-    /// 切换项目时 `.selectionChanged` 与仓库监听的 `.started` 会连续到达，
-    /// 因此这里必须持有并在下次 reload 前终止上一次读取；否则失效的 git
-    /// 读取会继续占用线程池工作线程，最终让 loading 状态永远无法结束。
+    /// 新的刷新请求到达时必须持有并在下次 reload 前终止上一次读取；否则
+    /// 失效的 git 读取会继续占用线程池工作线程，最终让 loading 状态永远无法结束。
     private var branchTask: Task<String?, Never>?
     private var branchCancellation: GitProcessCancellation?
 
@@ -40,9 +39,11 @@ final class GitBranchStatusObserver {
         }
         repositoryHandle = capability.addRepositoryObserver { [weak self] event in
             switch event {
-            case .started, .stopped, .headChanged, .refsChanged:
+            case .headChanged, .refsChanged:
                 self?.reload()
-            case .indexChanged, .stashChanged, .workingTreeChanged:
+            case .started, .stopped, .indexChanged, .stashChanged, .workingTreeChanged:
+                // 监听生命周期不代表分支变化；项目切换由 .selectionChanged 负责，
+                // 忽略 .started 可避免对同一项目重复发起分支读取。
                 break
             }
         }
@@ -66,12 +67,28 @@ final class GitBranchStatusObserver {
         // 先终止上一次读取：新事件已经到达，旧结果对 UI 已无意义。
         cancelBranchRead()
 
-        guard let url = capability.currentProject?.url,
-              FileManager.default.fileExists(atPath: url.path) else {
+        guard let url = capability.currentProject?.url else {
             viewModel?.update(projectURL: nil, branch: nil)
             return
         }
 
+        // 目录存在性检查放到后台：项目切换到外接卷或休眠磁盘时，
+        // 主线程观察者链不应为一次 stat 阻塞侧边栏高亮。
+        Task { @MainActor [weak self] in
+            let exists = await Task.detached(priority: .utility) {
+                FileManager.default.fileExists(atPath: url.path)
+            }.value
+            guard let self, self.reloadGeneration == generation else { return }
+            guard exists else {
+                self.viewModel?.update(projectURL: nil, branch: nil)
+                return
+            }
+            self.startBranchRead(in: url, generation: generation)
+        }
+    }
+
+    private func startBranchRead(in url: URL, generation: Int) {
+        guard reloadGeneration == generation else { return }
         viewModel?.beginLoading(projectURL: url)
         let git = self.git
         let cancellation = GitProcessCancellation()
