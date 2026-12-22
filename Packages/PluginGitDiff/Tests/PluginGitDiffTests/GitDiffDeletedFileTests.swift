@@ -76,12 +76,12 @@ final class GitDiffDeletedFileTests: XCTestCase {
         XCTAssertTrue(diffText.contains("-alpha"))
     }
 
-    // MARK: - Bug 2: 二进制文件被删除
+    // MARK: - 图片被删除 / 修改
 
     /// 被删除的图片在当前 commit 里没有 blob（`git cat-file blob` 退出码 128）。
     ///
-    /// 加载器应回退到父提交取 blob 展示被删掉的内容，而不是把 git 错误
-    /// 直接抛给用户看「Unable to Load Diff」。
+    /// 对比加载应把父提交的版本作为 `previous` 带上，当前版本为 nil，
+    /// 视图才能展示删除前的图片。
     func testDeletedBinaryFileFallsBackToParentCommitBlob() throws {
         let capability = ScriptedDiffContentCapability()
         // 当前 commit 无该文件；父提交有。
@@ -94,15 +94,57 @@ final class GitDiffDeletedFileTests: XCTestCase {
             cancellation: nil
         )
 
-        guard case let .binary(kind, data) = content else {
-            return XCTFail("a deleted image should fall back to the parent commit blob, got \(content)")
+        guard case let .imageComparison(current, previous) = content else {
+            return XCTFail("a deleted image should use the comparison preview, got \(content)")
         }
-        XCTAssertEqual(kind, .image)
-        XCTAssertEqual(data, Data([0x89, 0x50, 0x4E, 0x47]))
+        XCTAssertNil(current, "a deleted image has no content in the current commit")
+        XCTAssertEqual(previous, Data([0x89, 0x50, 0x4E, 0x47]))
     }
 
-    /// 未被删除的二进制文件仍应读当前 commit 的 blob，不受影响。
-    func testExistingBinaryFileStillReadsCurrentCommitBlob() throws {
+    /// 修改图片：当前 commit 与父提交分别提供新旧两个版本。
+    func testModifiedImageCarriesCurrentAndParentVersions() throws {
+        let capability = ScriptedDiffContentCapability()
+        let currentData = Data([0x89, 0x50, 0x4E, 0x47, 0x02])
+        let previousData = Data([0x89, 0x50, 0x4E, 0x47, 0x01])
+        capability.blobs["commit1:assets/logo.png"] = currentData
+        capability.blobs["parent1:assets/logo.png"] = previousData
+
+        let content = try makeLoader(capability).load(
+            path: "assets/logo.png",
+            commit: DiffTestFixtures.commit(hash: "commit1", parents: ["parent1"]),
+            repository: repository,
+            cancellation: nil
+        )
+
+        guard case let .imageComparison(current, previous) = content else {
+            return XCTFail("a modified image should use the comparison preview, got \(content)")
+        }
+        XCTAssertEqual(current, currentData)
+        XCTAssertEqual(previous, previousData)
+    }
+
+    /// 新增图片：当前 commit 有、父提交没有，上一版本为 nil。
+    func testAddedImageHasOnlyCurrentVersion() throws {
+        let capability = ScriptedDiffContentCapability()
+        let currentData = Data([0x89, 0x50, 0x4E, 0x47])
+        capability.blobs["commit1:assets/new.png"] = currentData
+
+        let content = try makeLoader(capability).load(
+            path: "assets/new.png",
+            commit: DiffTestFixtures.commit(hash: "commit1", parents: ["parent1"]),
+            repository: repository,
+            cancellation: nil
+        )
+
+        guard case let .imageComparison(current, previous) = content else {
+            return XCTFail("an added image should use the comparison preview, got \(content)")
+        }
+        XCTAssertEqual(current, currentData)
+        XCTAssertNil(previous)
+    }
+
+    /// 未被修改的图片仍应读当前 commit 的 blob，且父提交缺失时 previous 为 nil。
+    func testExistingImageStillReadsCurrentCommitBlob() throws {
         let capability = ScriptedDiffContentCapability()
         capability.blobs["commit1:assets/logo.png"] = Data([0x01, 0x02])
 
@@ -113,10 +155,52 @@ final class GitDiffDeletedFileTests: XCTestCase {
             cancellation: nil
         )
 
-        guard case let .binary(_, data) = content else {
+        guard case let .imageComparison(current, previous) = content else {
             return XCTFail("got \(content)")
         }
-        XCTAssertEqual(data, Data([0x01, 0x02]))
+        XCTAssertEqual(current, Data([0x01, 0x02]))
+        XCTAssertNil(previous)
+    }
+
+    /// 工作区修改图片：当前版本读磁盘，上一版本读 `HEAD`。
+    func testModifiedImageInWorktreeComparesWorktreeWithHEAD() throws {
+        let capability = ScriptedDiffContentCapability()
+        let currentData = Data([0x89, 0x50, 0x4E, 0x47, 0x02])
+        let previousData = Data([0x89, 0x50, 0x4E, 0x47, 0x01])
+        capability.blobs["worktree:assets/logo.png"] = currentData
+        capability.blobs["HEAD:assets/logo.png"] = previousData
+
+        let content = try makeLoader(capability).load(
+            path: "assets/logo.png",
+            commit: nil,
+            repository: repository,
+            cancellation: nil
+        )
+
+        guard case let .imageComparison(current, previous) = content else {
+            return XCTFail("a worktree image should be compared with HEAD, got \(content)")
+        }
+        XCTAssertEqual(current, currentData)
+        XCTAssertEqual(previous, previousData)
+    }
+
+    /// 非图片二进制（音频）仍走单版本内联预览，不受图片对比影响。
+    func testAudioFileStillUsesSingleBinaryPreview() throws {
+        let capability = ScriptedDiffContentCapability()
+        capability.blobs["worktree:assets/theme.mp3"] = Data([0x49, 0x44, 0x33])
+
+        let content = try makeLoader(capability).load(
+            path: "assets/theme.mp3",
+            commit: nil,
+            repository: repository,
+            cancellation: nil
+        )
+
+        guard case let .binary(kind, data) = content else {
+            return XCTFail("an audio file should stay on the binary preview, got \(content)")
+        }
+        XCTAssertEqual(kind, .audio)
+        XCTAssertEqual(data, Data([0x49, 0x44, 0x33]))
     }
 
     // MARK: - Bug 3: PDF 被删除
@@ -176,11 +260,11 @@ final class GitDiffDeletedFileTests: XCTestCase {
             cancellation: nil
         )
 
-        guard case let .binary(kind, data) = content else {
-            return XCTFail("a deleted binary file in the worktree should fall back to HEAD, got \(content)")
+        guard case let .imageComparison(current, previous) = content else {
+            return XCTFail("a deleted image in the worktree should use the comparison preview, got \(content)")
         }
-        XCTAssertEqual(kind, .image)
-        XCTAssertEqual(data, Data([0x89, 0x50, 0x4E, 0x47]))
+        XCTAssertNil(current, "the worktree file no longer exists")
+        XCTAssertEqual(previous, Data([0x89, 0x50, 0x4E, 0x47]))
     }
 
     /// 工作区删除 PDF：工作区版本为 nil，`HEAD:path` 提供删除前版本。
