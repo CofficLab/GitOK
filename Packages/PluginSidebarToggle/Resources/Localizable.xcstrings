@@ -1,2734 +1,5110 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "A shortcut keeps your hands on the keys." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A shortcut keeps your hands on the keys."
+  "sourceLanguage": "en",
+  "strings": {
+    "A shortcut keeps your hands on the keys.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A shortcut keeps your hands on the keys."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键让你的手不离键盘。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键让你的手不离键盘。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵讓你的手不離鍵盤。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵讓你的手不離鍵盤。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵讓你的手不離鍵盤。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵讓你的手不離鍵盤。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵讓你的手不離鍵盤。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵讓你的手不離鍵盤。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ショートカットでキーから手を離さずに操作できます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートカットでキーから手を離さずに操作できます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "단축키로 키보드에서 손을 떼지 않고 조작할 수 있습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단축키로 키보드에서 손을 떼지 않고 조작할 수 있습니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un atajo mantiene tus manos en el teclado."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un atajo mantiene tus manos en el teclado."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un raccourci vous garde les mains sur le clavier."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un raccourci vous garde les mains sur le clavier."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein Tastaturkürzel lässt deine Hände auf den Tasten."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Tastaturkürzel lässt deine Hände auf den Tasten."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Una scorciatoia mantiene le mani sui tasti."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una scorciatoia mantiene le mani sui tasti."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Um atalho mantém suas mãos nas teclas."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um atalho mantém suas mãos nas teclas."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ярлык держит ваши руки на клавишах."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ярлык держит ваши руки на клавишах."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الاختصار يبقي يديك على المفاتيح."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاختصار يبقي يديك على المفاتيح."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kısayol ellerinizi tuşların üzerinde tutar."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kısayol ellerinizi tuşların üzerinde tutar."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Een snelkoppeling houdt uw handen op de toetsen."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een snelkoppeling houdt uw handen op de toetsen."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skrót pozwala trzymać ręce na klawiszach."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skrót pozwala trzymać ręce na klawiszach."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Một phím tắt giữ bàn tay của bạn trên các phím."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Một phím tắt giữ bàn tay của bạn trên các phím."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปุ่มลัดช่วยให้มือของคุณอยู่บนปุ่ม"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปุ่มลัดช่วยให้มือของคุณอยู่บนปุ่ม"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pintasan membuat Anda tetap memegang tombol."
-          }
-        }
-      }
-    },
-    "Animate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animate"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pintasan membuat Anda tetap memegang tombol."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "动画"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una drecera et manté les mans al teclat."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "動畫"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zkratka udrží vaše ruce na klávesách."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "動畫"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En genvej holder dine hænder på tasterne."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "動畫"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μια συντόμευση κρατά τα χέρια σας στα πλήκτρα."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アニメーション"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un atajo mantiene tus manos en el teclado."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "애니메이션"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pikakuvake pitää kätesi näppäimillä."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animar"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un raccourci garde vos mains sur le clavier."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animer"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קיצור דרך משאיר את הידיים על המקלדת."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animieren"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शॉर्टकट आपके हाथों को कीज़ पर रखता है।"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animare"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prečac drži vaše ruke na tipkama."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animar"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gyorsparancs a billentyűzeten tartja a kezét."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оживить"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pintasan memastikan tangan anda kekal pada papan kekunci."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تحريك"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En snarvei holder hendene dine på tastaturet."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Canlandır"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um atalho mantém as mãos no teclado."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animeren"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O comandă rapidă îți ține mâinile pe tastatură."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animuj"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prečítka udrží vaše ruky na klávesoch."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "hoạt hình"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En genväg håller händerna på tangentbordet."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เคลื่อนไหว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menghidupkan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ярлик тримає ваші руки на клавішах."
           }
         }
       }
     },
-    "Click the toolbar button or press the shortcut." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Click the toolbar button or press the shortcut."
+    "Animate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "点击工具栏按钮或按下快捷键。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动画"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊工具欄按鈕或按下快捷鍵。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動畫"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊工具欄按鈕或按下快捷鍵。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動畫"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "點擊工具欄按鈕或按下快捷鍵。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動畫"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツールバーボタンをクリックするか、ショートカットを押します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アニメーション"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 막대 버튼을 클릭하거나 단축키를 누르세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "애니메이션"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Haz clic en el botón de la barra de herramientas o pulsa el atajo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cliquez sur le bouton de la barre d'outils ou appuyez sur le raccourci."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animer"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klicke auf die Symbolleisten-Schaltfläche oder drücke das Tastaturkürzel."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animieren"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fare clic sul pulsante della barra degli strumenti o premere la scorciatoia."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animare"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clique no botão da barra de ferramentas ou pressione o atalho."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нажмите кнопку на панели инструментов или нажмите ярлык."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оживить"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انقر فوق زر شريط الأدوات أو اضغط على الاختصار."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحريك"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç çubuğu düğmesini tıklayın veya kısayola basın."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canlandır"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klik op de werkbalkknop of druk op de snelkoppeling."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animeren"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kliknij przycisk na pasku narzędzi lub naciśnij skrót."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animuj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhấp vào nút thanh công cụ hoặc nhấn phím tắt."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hoạt hình"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คลิกปุ่มแถบเครื่องมือหรือกดทางลัด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เคลื่อนไหว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klik tombol toolbar atau tekan pintasan."
-          }
-        }
-      }
-    },
-    "Collapse or expand the sidebar in one action." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Collapse or expand the sidebar in one action."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menghidupkan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一个动作折叠或展开侧边栏。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anima"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一個動作摺疊或展開側邊欄。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animovat"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一個動作摺疊或展開側邊欄。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animer"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一個動作摺疊或展開側邊欄。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κινούμενα σχέδια"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 回の操作でサイドバーを折りたたみまたは展開します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "한 번의 동작으로 사이드바를 접거나 펼칩니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animoi"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contrae o expande la barra lateral en una sola acción."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animer"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réduisez ou développez la barre latérale en une seule action."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הנפש"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seitenleiste mit einer Aktion ein- oder ausklappen."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एनिमेट करें"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comprimi o espandi la barra laterale in un'unica azione."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animiraj"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recolha ou expanda a barra lateral em uma ação."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animálás"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сверните или разверните боковую панель одним действием."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animasikan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قم بطي الشريط الجانبي أو توسيعه بإجراء واحد."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animer"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tek bir işlemle kenar çubuğunu daraltın veya genişletin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vouw de zijbalk in één handeling samen of vouw deze uit."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animează"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zwiń lub rozwiń pasek boczny w jednej akcji."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animovať"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thu gọn hoặc mở rộng thanh bên chỉ bằng một thao tác."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animera"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยุบหรือขยายแถบด้านข้างในการดำเนินการเดียว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Perkecil atau perluas sidebar dalam satu tindakan."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Анімувати"
           }
         }
       }
     },
-    "Core Capabilities" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Core Capabilities"
+    "Click the toolbar button or press the shortcut.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the toolbar button or press the shortcut."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点击工具栏按钮或按下快捷键。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊工具欄按鈕或按下快捷鍵。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊工具欄按鈕或按下快捷鍵。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點擊工具欄按鈕或按下快捷鍵。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主な機能"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバーボタンをクリックするか、ショートカットを押します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "핵심 기능"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대 버튼을 클릭하거나 단축키를 누르세요."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Funciones principales"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en el botón de la barra de herramientas o pulsa el atajo."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnalités clés"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur le bouton de la barre d'outils ou appuyez sur le raccourci."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kernfunktionen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf die Symbolleisten-Schaltfläche oder drücke das Tastaturkürzel."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacità fondamentali"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fare clic sul pulsante della barra degli strumenti o premere la scorciatoia."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacidades principais"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique no botão da barra de ferramentas ou pressione o atalho."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Основные возможности"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите кнопку на панели инструментов или нажмите ярлык."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "القدرات الأساسية"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقر فوق زر شريط الأدوات أو اضغط على الاختصار."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temel Yetenekler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç çubuğu düğmesini tıklayın veya kısayola basın."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kerncapaciteiten"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik op de werkbalkknop of druk op de snelkoppeling."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podstawowe możliwości"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknij przycisk na pasku narzędzi lub naciśnij skrót."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Năng lực cốt lõi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấp vào nút thanh công cụ hoặc nhấn phím tắt."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความสามารถหลัก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คลิกปุ่มแถบเครื่องมือหรือกดทางลัด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kemampuan Inti"
-          }
-        }
-      }
-    },
-    "Free up horizontal space for content and diffs." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Free up horizontal space for content and diffs."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik tombol toolbar atau tekan pintasan."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "为内容与差异腾出横向空间。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fes clic al botó de la barra d'eines o prem la drecera."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "爲內容與差異騰出橫向空間。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klikněte na tlačítko panelu nástrojů nebo stiskněte zkratku."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "爲內容與差異騰出橫向空間。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik på værktøjslinjeknappen, eller tryk på genvejen."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "爲內容與差異騰出橫向空間。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κάντε κλικ στο κουμπί της γραμμής εργαλείων ή πατήστε τη συντόμευση."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コンテンツと差分のための水平スペースを確保します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en el botón de la barra de herramientas o pulsa el atajo."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "콘텐츠와 차이를 위한 가로 공간을 확보합니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napsauta työkalupalkin painiketta tai paina pikakuvaketta."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Libera espacio horizontal para el contenido y los diffs."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur le bouton de la barre d'outils ou appuyez sur le raccourci."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Libérez de l'espace horizontal pour le contenu et les diffs."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לחץ על כפתור סרגל הכלים או לחץ על קיצור הדרך."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gib horizontalen Platz für Inhalte und Diffs frei."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूलबार बटन पर क्लिक करें या शॉर्टकट दबाएँ।"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Libera spazio orizzontale per contenuti e differenze."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klikni gumb alatne trake ili pritisni prečac."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Libere espaço horizontal para conteúdo e diferenças."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kattintson az eszköztár gombjára, vagy nyomja meg a gyorsparancsot."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Освободите горизонтальное пространство для контента и различий."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klik butang bar alat atau tekan pintasan."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قم بتحرير المساحة الأفقية للمحتوى والاختلافات."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klikk på verktøylinjeknappen, eller trykk på snarveien."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İçerik ve farklar için yatay alanı boşaltın."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clica no botão da barra de ferramentas ou prime o atalho."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maak horizontale ruimte vrij voor inhoud en diffs."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fă clic pe butonul din bara de instrumente sau apasă comanda rapidă."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zwolnij poziomą przestrzeń na zawartość i różnice."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknite na tlačidlo panela nástrojov alebo stlačte prečítku."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giải phóng không gian theo chiều ngang cho nội dung và sự khác biệt."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicka på verktygsfältsknappen eller tryck på genvägen."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เพิ่มพื้นที่ว่างในแนวนอนสำหรับเนื้อหาและความแตกต่าง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kosongkan ruang horizontal untuk konten dan perbedaan."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Натисніть кнопку панелі інструментів або ярлик."
           }
         }
       }
     },
-    "How It Works" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How It Works"
+    "Collapse or expand the sidebar in one action.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapse or expand the sidebar in one action."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一个动作折叠或展开侧边栏。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一個動作摺疊或展開側邊欄。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一個動作摺疊或展開側邊欄。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作原理"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一個動作摺疊或展開側邊欄。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "仕組み"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 回の操作でサイドバーを折りたたみまたは展開します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작동 방식"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한 번의 동작으로 사이드바를 접거나 펼칩니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cómo funciona"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrae o expande la barra lateral en una sola acción."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fonctionnement"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduisez ou développez la barre latérale en une seule action."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So funktioniert es"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenleiste mit einer Aktion ein- oder ausklappen."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come funziona"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprimi o espandi la barra laterale in un'unica azione."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como funciona"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolha ou expanda a barra lateral em uma ação."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Как это работает"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сверните или разверните боковую панель одним действием."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كيف يعمل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بطي الشريط الجانبي أو توسيعه بإجراء واحد."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nasıl Çalışır?"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tek bir işlemle kenar çubuğunu daraltın veya genişletin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoe het werkt"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vouw de zijbalk in één handeling samen of vouw deze uit."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak to działa"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwiń lub rozwiń pasek boczny w jednej akcji."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nó hoạt động như thế nào"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu gọn hoặc mở rộng thanh bên chỉ bằng một thao tác."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มันทำงานอย่างไร"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยุบหรือขยายแถบด้านข้างในการดำเนินการเดียว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cara Kerjanya"
-          }
-        }
-      }
-    },
-    "Instant" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instant"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perkecil atau perluas sidebar dalam satu tindakan."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "即时"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replega o desplega la barra lateral amb una sola acció."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "即時"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbalte nebo rozbalte postranní panel jedním krokem."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "即時"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjul eller vis sidebjælken med én handling."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "即時"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συμπτύξτε ή αναπτύξτε την πλαϊνή στήλη με μία ενέργεια."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "即時"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrae o expande la barra lateral con una sola acción."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "즉시"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kutista tai laajenna sivupalkki yhdellä toiminnolla."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instantáneo"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repliez ou déployez la barre latérale en une seule action."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instantané"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כווץ או הרחב את סרגל הצד בפעולה אחת."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sofort"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक ही क्रिया में साइडबार को संकुचित या विस्तृत करें।"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Istantaneo"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sažmi ili proširi bočnu traku jednom radnjom."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instantâneo"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Csukja össze vagy nyissa ki az oldalsávot egy művelettel."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Мгновенный"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Runtuhkan atau kembangkan bar sisi dalam satu tindakan."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فورية"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjul eller utvid sidepanelet med én handling."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anında"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolhe ou expande a barra lateral numa só ação."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Direct"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restrânge sau extinde bara laterală printr-o singură acțiune."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Natychmiastowe"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbaľte alebo rozbaľte bočný panel jednou akciou."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tức thì"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fäll ihop eller expandera sidofältet med en enda åtgärd."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทันที"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Згорніть або розгорніть бічну панель однією дією."
           }
         }
       }
     },
-    "Keyboard Friendly" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keyboard Friendly"
+    "Core Capabilities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "键盘友好"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "鍵盤友好"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "鍵盤友好"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "鍵盤友好"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キーボード対応"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主な機能"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "키보드 친화적"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핵심 기능"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compatible con teclado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones principales"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pensé pour le clavier"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnalités clés"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tastaturfreundlich"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernfunktionen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Facile da usare con la tastiera"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compatível com teclado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удобство клавиатуры"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "صديقة للوحة المفاتيح"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القدرات الأساسية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klavye Dostu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temel Yetenekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toetsenbordvriendelijk"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerncapaciteiten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przyjazny dla klawiatury"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bàn phím thân thiện"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Năng lực cốt lõi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เป็นมิตรกับคีย์บอร์ด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความสามารถหลัก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ramah Papan Ketik"
-          }
-        }
-      }
-    },
-    "More room for code, whenever you need it." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "More room for code, whenever you need it."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要时，给代码更多空间。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacitats principals"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要時，給代碼更多空間。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Základní možnosti"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要時，給代碼更多空間。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernekompetencer"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要時，給代碼更多空間。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βασικές δυνατότητες"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "必要なときにいつでもコードのための余白を。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principales"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "필요할 때 언제든 코드를 위한 더 많은 공간을."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ydinominaisuudet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Más espacio para el código, cuando lo necesites."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacités essentielles"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plus d'espace pour le code, quand vous en avez besoin."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "יכולות ליבה"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mehr Platz für Code, wann immer du ihn brauchst."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मुख्य क्षमताएँ"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Più spazio per il codice, ogni volta che ne hai bisogno."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osnovne mogućnosti"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mais espaço para código, sempre que você precisar."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alapvető képességek"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Больше места для кода, когда вам это нужно."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keupayaan Teras"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مساحة أكبر للرمز، عندما تحتاج إليه."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjerneegenskaper"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İhtiyacınız olduğunda kod için daha fazla alan."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Meer ruimte voor code, wanneer u deze nodig heeft."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capabilități de bază"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Więcej miejsca na kod, kiedy tylko go potrzebujesz."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Základné možnosti"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhiều chỗ hơn cho mã, bất cứ khi nào bạn cần."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kärnfunktioner"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "พื้นที่มากขึ้นสำหรับการเขียนโค้ดทุกครั้งที่คุณต้องการ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lebih banyak ruang untuk kode, kapan pun Anda membutuhkannya."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основні можливості"
           }
         }
       }
     },
-    "Persist" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Persist"
+    "Free up horizontal space for content and diffs.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free up horizontal space for content and diffs."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "持久保存"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为内容与差异腾出横向空间。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "持久保存"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爲內容與差異騰出橫向空間。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "持久保存"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爲內容與差異騰出橫向空間。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "持久保存"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爲內容與差異騰出橫向空間。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コンテンツと差分のための水平スペースを確保します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "유지"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "콘텐츠와 차이를 위한 가로 공간을 확보합니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Persistir"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libera espacio horizontal para el contenido y los diffs."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserver"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libérez de l'espace horizontal pour le contenu et les diffs."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beibehalten"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib horizontalen Platz für Inhalte und Diffs frei."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Persistere"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libera spazio orizzontale per contenuti e differenze."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Persistir"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libere espaço horizontal para conteúdo e diferenças."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "упорствовать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Освободите горизонтальное пространство для контента и различий."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استمر"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بتحرير المساحة الأفقية للمحتوى والاختلافات."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kalıcı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçerik ve farklar için yatay alanı boşaltın."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Volhouden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak horizontale ruimte vrij voor inhoud en diffs."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utrzymuj się"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwolnij poziomą przestrzeń na zawartość i różnice."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "kiên trì"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giải phóng không gian theo chiều ngang cho nội dung và sự khác biệt."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังคงอยู่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เพิ่มพื้นที่ว่างในแนวนอนสำหรับเนื้อหาและความแตกต่าง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bertahan"
-          }
-        }
-      }
-    },
-    "Shortcut" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Shortcut"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosongkan ruang horizontal untuk konten dan perbedaan."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allibera espai horitzontal per al contingut i els diffs."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uvolněte horizontální prostor pro obsah a diffy."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frigør vandret plads til indhold og diffs."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ελευθερώστε οριζόντιο χώρο για περιεχόμενο και diff."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ショートカット"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libera espacio horizontal para el contenido y los diffs."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "단축키"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vapauta vaakasuoraa tilaa sisällölle ja diffeille."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atajo"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libérez de l'espace horizontal pour le contenu et les diffs."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Raccourci"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פנה מקום אופקי לתוכן ול-diffs."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tastaturkürzel"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सामग्री और diff के लिए क्षैतिज स्थान खाली करें।"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scorciatoia"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oslobodi vodoravni prostor za sadržaj i diffove."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atalho"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szabadítson fel vízszintes helyet a tartalomnak és a diffeknek."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ярлык"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosongkan ruang mendatar untuk kandungan dan diff."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الاختصار"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frigjør horisontal plass til innhold og diffs."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kısayol"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liberta espaço horizontal para o conteúdo e os diffs."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Snelkoppeling"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliberează spațiu orizontal pentru conținut și diff-uri."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skrót"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uvoľnite horizontálny priestor pre obsah a diffy."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phím tắt"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frigör horisontellt utrymme för innehåll och diffs."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทางลัด"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jalan pintas"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Звільніть горизонтальний простір для вмісту й diff."
           }
         }
       }
     },
-    "Show / Hide" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show / Hide"
+    "How It Works": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How It Works"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "显示 / 隐藏"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "顯示 / 隱藏"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "顯示 / 隱藏"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "顯示 / 隱藏"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "表示 / 非表示"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仕組み"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "표시 / 가리기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작동 방식"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar / Ocultar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Afficher / Masquer"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionnement"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anzeigen / Ausblenden"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So funktioniert es"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra/Nascondi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar/Ocultar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Показать/Скрыть"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как это работает"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إظهار / إخفاء"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف يعمل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Göster / Gizle"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasıl Çalışır?"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tonen / Verbergen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe het werkt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pokaż/Ukryj"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to działa"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiển thị / Ẩn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nó hoạt động như thế nào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แสดง / ซ่อน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "มันทำงานอย่างไร"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tampilkan / Sembunyikan"
-          }
-        }
-      }
-    },
-    "The sidebar collapses or expands smoothly." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The sidebar collapses or expands smoothly."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Kerjanya"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "侧边栏平滑折叠或展开。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Com funciona"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄平滑摺疊或展開。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak to funguje"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄平滑摺疊或展開。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sådan fungerer det"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄平滑摺疊或展開。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πώς λειτουργεί"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サイドバーがスムーズに折りたたまれ、または展開します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사이드바가 부드럽게 접히거나 펼쳐집니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näin se toimii"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La barra lateral se contrae o expande suavemente."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment ça marche"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La barre latérale se réduit ou se développe en douceur."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "איך זה עובד"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Seitenleiste klappt reibungslos ein oder aus."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह कैसे काम करता है"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La barra laterale si comprime o si espande senza problemi."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kako radi"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A barra lateral recolhe ou expande suavemente."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hogyan működik"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Боковая панель плавно сворачивается или расширяется."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Ia Berfungsi"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يتم طي الشريط الجانبي أو توسيعه بسلاسة."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slik fungerer det"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kenar çubuğu sorunsuz bir şekilde daralır veya genişler."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De zijbalk klapt soepel in of uit."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cum funcționează"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pasek boczny zwija się lub rozwija płynnie."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ako to funguje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thanh bên thu gọn hoặc mở rộng một cách mượt mà."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Så fungerar det"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แถบด้านข้างยุบหรือขยายอย่างราบรื่น"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sidebar diciutkan atau diperluas dengan lancar."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Як це працює"
           }
         }
       }
     },
-    "Toggle" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toggle"
+    "Instant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开关"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即时"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開關"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開關"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開關"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切り替え"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "전환"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "즉시"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alternar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantáneo"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basculer"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantané"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Umschalten"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sofort"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attiva/disattiva"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Istantaneo"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alternar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantâneo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Переключить"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мгновенный"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تبديل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فورية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Değiştir"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anında"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schakel"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przełącz"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Natychmiastowe"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chuyển đổi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tức thì"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สลับ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทันที"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beralih"
-          }
-        }
-      }
-    },
-    "Toggle Sidebar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toggle Sidebar"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切换侧边栏"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantani"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換側邊欄"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okamžitě"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換側邊欄"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Øjeblikkeligt"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換側邊欄"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άμεσο"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サイドバーを切り替え"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantáneo"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사이드바 전환"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välitön"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alternar barra lateral"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantané"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basculer la barre latérale"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מיידי"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seitenleiste umschalten"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तत्काल"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attiva/disattiva la barra laterale"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trenutačno"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alternar barra lateral"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azonnali"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Переключить боковую панель"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serta-merta"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تبديل الشريط الجانبي"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiddelbart"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kenar Çubuğunu Değiştir"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantâneo"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schakel zijbalk in"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantaneu"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przełącz pasek boczny"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okamžité"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chuyển đổi thanh bên"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omedelbart"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สลับแถบด้านข้าง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alihkan Bilah Sisi"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Миттєво"
           }
         }
       }
     },
-    "Trigger" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trigger"
+    "Keyboard Friendly": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keyboard Friendly"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "触发"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "键盘友好"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "觸發"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍵盤友好"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "觸發"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍵盤友好"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "觸發"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍵盤友好"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トリガー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボード対応"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "트리거"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키보드 친화적"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disparador"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatible con teclado"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Déclencheur"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensé pour le clavier"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auslöser"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturfreundlich"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Innesco"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facile da usare con la tastiera"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gatilho"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatível com teclado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Триггер"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удобство клавиатуры"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الزناد"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صديقة للوحة المفاتيح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tetikleyici"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klavye Dostu"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trigger"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toetsenbordvriendelijk"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyzwalacz"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przyjazny dla klawiatury"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trình kích hoạt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bàn phím thân thiện"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทริกเกอร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เป็นมิตรกับคีย์บอร์ด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pemicu"
-          }
-        }
-      }
-    },
-    "Workspace Focus" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workspace Focus"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ramah Papan Ketik"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作区聚焦"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Còmode amb el teclat"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區聚焦"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přátelský ke klávesnici"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區聚焦"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturvenlig"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區聚焦"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Φιλικό στο πληκτρολόγιο"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ワークスペース集中"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómodo con el teclado"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업 공간 집중"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näppäimistöystävällinen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enfoque en el espacio de trabajo"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adapté au clavier"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Concentration sur l'espace de travail"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ידידותי למקלדת"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Arbeitsbereich-Fokus"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कीबोर्ड अनुकूल"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Focus sull'area di lavoro"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naklonjen tipkovnici"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Foco no espaço de trabalho"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klaviatúra-barát"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Фокус рабочего пространства"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesra Papan Kekunci"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التركيز على مساحة العمل"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturvennlig"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çalışma Alanı Odağı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amigável ao teclado"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Focus op de werkruimte"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prietenos cu tastatura"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fokus obszaru roboczego"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priateľský ku klávesnici"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trọng tâm không gian làm việc"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangentbordsvänlig"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fokus Ruang Kerja"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โฟกัสพื้นที่ทำงาน"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зручний для клавіатури"
           }
         }
       }
     },
-    "Your preference is remembered for next time." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your preference is remembered for next time."
+    "More room for code, whenever you need it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More room for code, whenever you need it."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "你的偏好会被记住，下次沿用。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要时，给代码更多空间。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "你的偏好會被記住，下次沿用。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要時，給代碼更多空間。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "你的偏好會被記住，下次沿用。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要時，給代碼更多空間。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "你的偏好會被記住，下次沿用。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要時，給代碼更多空間。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定は次回のために記憶されます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必要なときにいつでもコードのための余白を。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정이 다음을 위해 기억됩니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요할 때 언제든 코드를 위한 더 많은 공간을."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tu preferencia se recuerda para la próxima vez."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más espacio para el código, cuando lo necesites."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Votre préférence est mémorisée pour la prochaine fois."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus d'espace pour le code, quand vous en avez besoin."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine Einstellung wird für das nächste Mal gespeichert."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr Platz für Code, wann immer du ihn brauchst."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La tua preferenza verrà ricordata per la prossima volta."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più spazio per il codice, ogni volta che ne hai bisogno."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sua preferência será lembrada na próxima vez."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais espaço para código, sempre que você precisar."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваши предпочтения будут запомнены на следующий раз."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Больше места для кода, когда вам это нужно."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يتم تذكر تفضيلاتك في المرة القادمة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة أكبر للرمز، عندما تحتاج إليه."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tercihiniz bir dahaki sefere hatırlanacak."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İhtiyacınız olduğunda kod için daha fazla alan."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uw voorkeur wordt onthouden voor de volgende keer."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meer ruimte voor code, wanneer u deze nodig heeft."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Twoje preferencje zostaną zapamiętane na następny raz."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Więcej miejsca na kod, kiedy tylko go potrzebujesz."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sở thích của bạn được ghi nhớ cho lần tiếp theo."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhiều chỗ hơn cho mã, bất cứ khi nào bạn cần."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Preferensi Anda diingat untuk waktu berikutnya."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พื้นที่มากขึ้นสำหรับการเขียนโค้ดทุกครั้งที่คุณต้องการ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การตั้งค่าของคุณจะถูกจดจำไว้สำหรับครั้งต่อไป"
-          }
-        }
-      }
-    },
-    "click" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "click"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lebih banyak ruang untuk kode, kapan pun Anda membutuhkannya."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "单击"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Més espai per al codi, sempre que el necessitis."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Více prostoru pro kód, kdykoli to potřebujete."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mere plads til kode, når du har brug for det."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "單擊"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περισσότερος χώρος για κώδικα, όποτε το χρειάζεστε."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリック"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más espacio para el código, cuando lo necesites."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "클릭"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää tilaa koodille aina tarvittaessa."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clic"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus d'espace pour le code, quand vous en avez besoin."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clic"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "יותר מקום לקוד, בכל עת שתצטרך."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klick"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोड के लिए और जगह, जब भी आवश्यक हो।"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "fare clic"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Više prostora za kod kad god ti treba."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "clique"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Több hely a kódnak, amikor csak szüksége van rá."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "щелкнуть"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lebih banyak ruang untuk kod, bila-bila masa anda perlukan."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انقر"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mer plass til kode, når du trenger det."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tıklayın"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais espaço para o código, sempre que precisares."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "klik"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mai mult spațiu pentru cod, oricând ai nevoie."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "kliknij"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viac priestoru pre kód, kedykoľvek potrebujete."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "bấm vào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mer plats för kod, när du än behöver det."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "klik"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คลิก"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Більше місця для коду, коли вам це потрібно."
           }
         }
       }
     },
-    "shortcut" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "shortcut"
+    "Persist": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persist"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持久保存"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持久保存"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持久保存"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷鍵"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持久保存"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ショートカット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "단축키"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "유지"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "atajo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persistir"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "raccourci"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserver"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tastaturkürzel"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beibehalten"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "scorciatoia"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persistere"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "atalho"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persistir"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ярлык"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "упорствовать"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الاختصار"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استمر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "kısayol"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kalıcı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "snelkoppeling"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volhouden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "skrót"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utrzymuj się"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "lối tắt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kiên trì"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทางลัด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังคงอยู่"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "jalan pintas"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bertahan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persisteix"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zachovat"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bevar"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διατήρηση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persistir"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Säilytä"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserver"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שמור"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बनाए रखें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadrži"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megőrzés"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kekalkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behold"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persistir"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Păstrează"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zachovať"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behåll"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберегти"
           }
         }
       }
     },
-    "Toolbar button that toggles the left sidebar visibility" : {
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切换左侧边栏显示的工具栏按钮"
+    "Shortcut": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcut"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換左側邊欄顯示的工具列按鈕"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar button that toggles the left sidebar visibility"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換左側邊欄顯示的工具列按鈕"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換左側邊欄顯示的工具列按鈕"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "左サイドバーの表示を切り替えるツールバーボタン"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートカット"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "왼쪽 사이드바 표시를 전환하는 도구 막대 버튼"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단축키"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Botón de la barra de herramientas que alterna la visibilidad de la barra lateral izquierda"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajo"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bouton de la barre d'outils qui bascule la visibilité de la barre latérale gauche"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccourci"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Symbolleisten-Schaltfläche zum Umschalten der linken Seitenleiste"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturkürzel"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pulsante della barra degli strumenti che attiva/disattiva la visibilità della barra laterale sinistra"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scorciatoia"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Botão da barra de ferramentas que alterna a visibilidade da barra lateral esquerda"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atalho"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кнопка панели инструментов, которая переключает видимость левой боковой панели."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ярлык"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "زر شريط الأدوات الذي يقوم بتبديل رؤية الشريط الجانبي الأيسر"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاختصار"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sol kenar çubuğunun görünürlüğünü değiştiren araç çubuğu düğmesi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kısayol"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkbalkknop waarmee de zichtbaarheid van de linkerzijbalk wordt gewijzigd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snelkoppeling"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przycisk paska narzędzi przełączający widoczność lewego paska bocznego"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skrót"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nút thanh công cụ chuyển đổi khả năng hiển thị của thanh bên trái"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phím tắt"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปุ่มแถบเครื่องมือที่สลับการมองเห็นแถบด้านข้างซ้าย"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทางลัด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tombol toolbar yang mengubah visibilitas sidebar kiri"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jalan pintas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drecera"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zkratka"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genvej"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συντόμευση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pikakuvake"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccourci"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קיצור דרך"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शॉर्टकट"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prečac"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyorsparancs"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pintasan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snarvei"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atalho"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scurtătură"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skratka"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genväg"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скорочення"
+          }
+        }
+      }
+    },
+    "Show / Hide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show / Hide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示 / 隐藏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 / 隱藏"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 / 隱藏"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 / 隱藏"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示 / 非表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "표시 / 가리기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar / Ocultar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher / Masquer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigen / Ausblenden"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra/Nascondi"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar/Ocultar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать/Скрыть"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار / إخفاء"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Göster / Gizle"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonen / Verbergen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż/Ukryj"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiển thị / Ẩn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แสดง / ซ่อน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan / Sembunyikan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra o oculta"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit nebo skrýt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis eller skjul"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφάνιση ή απόκρυψη"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar u ocultar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä tai piilota"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher ou masquer"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הצג או הסתר"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दिखाएँ या छिपाएँ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži ili sakrij"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megjelenítés vagy elrejtés"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunjuk / Sembunyi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis eller skjul"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar ou ocultar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arată sau ascunde"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť alebo skryť"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visa eller dölj"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати або сховати"
+          }
+        }
+      }
+    },
+    "The sidebar collapses or expands smoothly.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The sidebar collapses or expands smoothly."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "侧边栏平滑折叠或展开。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄平滑摺疊或展開。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄平滑摺疊或展開。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄平滑摺疊或展開。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーがスムーズに折りたたまれ、または展開します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바가 부드럽게 접히거나 펼쳐집니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra lateral se contrae o expande suavemente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barre latérale se réduit ou se développe en douceur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Seitenleiste klappt reibungslos ein oder aus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra laterale si comprime o si espande senza problemi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A barra lateral recolhe ou expande suavemente."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Боковая панель плавно сворачивается или расширяется."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم طي الشريط الجانبي أو توسيعه بسلاسة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kenar çubuğu sorunsuz bir şekilde daralır veya genişler."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De zijbalk klapt soepel in of uit."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek boczny zwija się lub rozwija płynnie."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh bên thu gọn hoặc mở rộng một cách mượt mà."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แถบด้านข้างยุบหรือขยายอย่างราบรื่น"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidebar diciutkan atau diperluas dengan lancar."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra lateral es plega o desplega suaument."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postranní panel se plynule sbalí nebo rozbalí."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidepanelet klappes sammen eller udvides jævnt."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η πλαϊνή γραμμή συμπτύσσεται ή αναπτύσσεται ομαλά."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra lateral se pliega o despliega suavemente."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivupalkki kutistuu tai laajenee sulavasti."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barre latérale se replie ou se déploie en douceur."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סרגל הצד מצטמצם או מתרחב בצורה חלקה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साइडबार सहजता से सिकुड़ता या फैलता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bočna traka glatko se skuplja ili širi."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az oldalsáv zökkenőmentesen összecsukódik vagy kinyílik."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar sisi mengecil atau mengembang dengan lancar."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidepanelet slås sammen eller utvides jevnt."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A barra lateral recolhe ou expande suavemente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bara laterală se pliază sau se extinde lin."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postranný panel sa plynule zbalí alebo rozbalí."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidofältet fälls ihop eller expanderar mjukt."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бічна панель плавно згортається або розгортається."
+          }
+        }
+      }
+    },
+    "Toggle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toggle"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开关"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開關"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開關"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開關"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切り替え"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전환"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basculer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umschalten"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attiva/disattiva"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переключить"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبديل"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Değiştir"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schakel"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przełącz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuyển đổi"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สลับ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beralih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alterna"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přepnout"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skift"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εναλλαγή"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basculer"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "החלף"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टॉगल करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prebaci"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Váltás"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Togol"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veksle"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comută"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepnúť"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Växla"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемкнути"
+          }
+        }
+      }
+    },
+    "Toggle Sidebar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toggle Sidebar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切换侧边栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換側邊欄"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換側邊欄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換側邊欄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーを切り替え"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바 전환"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar barra lateral"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basculer la barre latérale"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenleiste umschalten"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attiva/disattiva la barra laterale"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar barra lateral"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переключить боковую панель"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبديل الشريط الجانبي"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kenar Çubuğunu Değiştir"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schakel zijbalk in"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przełącz pasek boczny"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuyển đổi thanh bên"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สลับแถบด้านข้าง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alihkan Bilah Sisi"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra o oculta la barra lateral"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přepnout postranní panel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skift sidepanel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εναλλαγή πλαϊνής γραμμής"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar u ocultar la barra lateral"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä tai piilota sivupalkki"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher ou masquer la barre latérale"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "החלף סרגל צד"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साइडबार टॉगल करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prebaci bočnu traku"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldalsáv váltása"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Togol Bar Sisi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veksle sidepanel"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar ou ocultar a barra lateral"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comută bara laterală"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepnúť postranný panel"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Växla sidofält"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемкнути бічну панель"
+          }
+        }
+      }
+    },
+    "Trigger": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trigger"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触发"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "觸發"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "觸發"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "觸發"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トリガー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "트리거"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disparador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déclencheur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auslöser"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innesco"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gatilho"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Триггер"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزناد"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetikleyici"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trigger"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyzwalacz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trình kích hoạt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทริกเกอร์"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pemicu"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disparador"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spouštěč"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udløser"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εναύσμα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disparador"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liipaisin"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déclencheur"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מפעיל"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ट्रिगर"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okidač"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiváltó"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencetus"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utløser"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acionador"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Declanșator"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spúšťač"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utlösare"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тригер"
+          }
+        }
+      }
+    },
+    "Workspace Focus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Workspace Focus"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作区聚焦"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區聚焦"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區聚焦"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區聚焦"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワークスペース集中"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 공간 집중"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enfoque en el espacio de trabajo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concentration sur l'espace de travail"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeitsbereich-Fokus"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus sull'area di lavoro"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foco no espaço de trabalho"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фокус рабочего пространства"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التركيز على مساحة العمل"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çalışma Alanı Odağı"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus op de werkruimte"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus obszaru roboczego"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trọng tâm không gian làm việc"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus Ruang Kerja"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โฟกัสพื้นที่ทำงาน"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enfocament de l'espai de treball"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaměření pracovního prostoru"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus på arbejdsområdet"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εστίαση χώρου εργασίας"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enfoque del espacio de trabajo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työtilan kohdistus"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus de l'espace de travail"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מיקוד סביבת העבודה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "वर्कस्पेस फ़ोकस"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus radnog prostora"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Munkaterület-fókusz"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus Ruang Kerja"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fokus på arbeidsområdet"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foco da área de trabalho"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus pe spațiul de lucru"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zameranie pracovného priestoru"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbetsytefokus"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фокус робочого простору"
+          }
+        }
+      }
+    },
+    "Your preference is remembered for next time.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your preference is remembered for next time."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的偏好会被记住，下次沿用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的偏好會被記住，下次沿用。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的偏好會被記住，下次沿用。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的偏好會被記住，下次沿用。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定は次回のために記憶されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정이 다음을 위해 기억됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu preferencia se recuerda para la próxima vez."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre préférence est mémorisée pour la prochaine fois."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Einstellung wird für das nächste Mal gespeichert."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua preferenza verrà ricordata per la prossima volta."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua preferência será lembrada na próxima vez."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваши предпочтения будут запомнены на следующий раз."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم تذكر تفضيلاتك في المرة القادمة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tercihiniz bir dahaki sefere hatırlanacak."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uw voorkeur wordt onthouden voor de volgende keer."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje preferencje zostaną zapamiętane na następny raz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sở thích của bạn được ghi nhớ cho lần tiếp theo."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferensi Anda diingat untuk waktu berikutnya."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การตั้งค่าของคุณจะถูกจดจำไว้สำหรับครั้งต่อไป"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La teva preferència es recorda per a la propera vegada."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše předvolba se pamatuje pro příště."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din indstilling huskes til næste gang."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η προτίμησή σας θυμάται για την επόμενη φορά."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu preferencia se recuerda para la próxima vez."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetuksesi muistetaan seuraavaa kertaa varten."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre préférence est mémorisée pour la prochaine fois."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ההעדפה שלך נשמרת לפעם הבאה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी प्राथमिकता अगली बार के लिए याद रखी जाती है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tvoja se postavka pamti za sljedeći put."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A beállítását megjegyzi a következő alkalomra."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keutamaan anda diingati untuk kali seterusnya."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innstillingen din huskes til neste gang."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tua preferência fica memorizada para a próxima vez."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferința ta este reținută pentru data viitoare."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaša predvoľba sa zapamätá na budúce."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din inställning kommer ihåg till nästa gång."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш вибір запам'ятовується наступного разу."
+          }
+        }
+      }
+    },
+    "click": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单击"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單擊"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリック"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "클릭"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klick"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fare clic"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clique"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "щелкнуть"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقر"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tıklayın"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliknij"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bấm vào"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คลิก"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klikněte"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "κλικ"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "napsauta"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cliquez"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לחץ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "क्लिक करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klikni"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kattintson"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klik"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klikk"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clica"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clic"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliknite"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klicka"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "клацніть"
+          }
+        }
+      }
+    },
+    "shortcut": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "shortcut"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートカット"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단축키"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atajo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "raccourci"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturkürzel"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "scorciatoia"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atalho"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ярлык"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاختصار"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kısayol"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "snelkoppeling"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "skrót"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lối tắt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทางลัด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jalan pintas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "drecera"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zkratka"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "genvej"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "συντόμευση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atajo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pikanäppäin"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "raccourci"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קיצור דרך"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शॉर्टकट"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "prečac"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gyorsparancs"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pintasan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hurtigtast"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atalho"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "scurtătură"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "skratka"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "genväg"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ярлик"
+          }
+        }
+      }
+    },
+    "Toolbar button that toggles the left sidebar visibility": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切换左侧边栏显示的工具栏按钮"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換左側邊欄顯示的工具列按鈕"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar button that toggles the left sidebar visibility"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換左側邊欄顯示的工具列按鈕"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換左側邊欄顯示的工具列按鈕"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左サイドバーの表示を切り替えるツールバーボタン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "왼쪽 사이드바 표시를 전환하는 도구 막대 버튼"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botón de la barra de herramientas que alterna la visibilidad de la barra lateral izquierda"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bouton de la barre d'outils qui bascule la visibilité de la barre latérale gauche"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleisten-Schaltfläche zum Umschalten der linken Seitenleiste"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsante della barra degli strumenti che attiva/disattiva la visibilità della barra laterale sinistra"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botão da barra de ferramentas que alterna a visibilidade da barra lateral esquerda"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка панели инструментов, которая переключает видимость левой боковой панели."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زر شريط الأدوات الذي يقوم بتبديل رؤية الشريط الجانبي الأيسر"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sol kenar çubuğunun görünürlüğünü değiştiren araç çubuğu düğmesi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkbalkknop waarmee de zichtbaarheid van de linkerzijbalk wordt gewijzigd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przycisk paska narzędzi przełączający widoczność lewego paska bocznego"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút thanh công cụ chuyển đổi khả năng hiển thị của thanh bên trái"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปุ่มแถบเครื่องมือที่สลับการมองเห็นแถบด้านข้างซ้าย"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol toolbar yang mengubah visibilitas sidebar kiri"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botó de la barra d'eines que mostra o oculta la barra lateral esquerra"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tlačítko panelu nástrojů, které přepíná viditelnost levého postranního panelu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Værktøjslinjeknap, der skifter synligheden af venstre sidepanel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κουμπί γραμμής εργαλείων που εναλλάσσει την ορατότητα της αριστερής πλαϊνής γραμμής"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botón de la barra de herramientas que muestra u oculta la barra lateral izquierda"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työkalupalkin painike, joka vaihtaa vasemman sivupalkin näkyvyyttä"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bouton de la barre d'outils qui bascule la visibilité de la barre latérale gauche"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כפתור סרגל כלים שמחליף את נראות סרגל הצד השמאלי"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूलबार बटन जो बाएँ साइडबार की दृश्यता टॉगल करता है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gumb alatne trake koji prebacuje vidljivost lijeve bočne trake"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköztár gomb, amely a bal oldalsáv láthatóságát váltja"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Butang bar alat yang menogol keterlihatan bar sisi kiri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verktøylinjeknapp som veksler synligheten til venstre sidepanel"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botão da barra de ferramentas que alterna a visibilidade da barra lateral esquerda"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buton al barei de instrumente care comută vizibilitatea barei laterale stângi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tlačidlo panela nástrojov, ktoré prepína viditeľnosť ľavého postranného panela"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verktygsfältsknapp som växlar synligheten för vänstra sidofältet"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопка панелі інструментів, що перемикає видимість лівої бічної панелі"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

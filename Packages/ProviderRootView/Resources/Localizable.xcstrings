@@ -1,1494 +1,2790 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Collapse Right Panel" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Collapse Right Panel"
+  "sourceLanguage": "en",
+  "strings": {
+    "Collapse Right Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapse Right Panel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "收起右侧面板"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收起右侧面板"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "收合右側面板"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收合右側面板"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "收合右側面板"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收合右側面板"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "收合右側面板"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收合右側面板"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右パネルを折りたたむ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右パネルを折りたたむ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "오른쪽 패널 접기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오른쪽 패널 접기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contraer panel derecho"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraer panel derecho"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réduire le panneau droit"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduire le panneau droit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechtes Panel einklappen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechtes Panel einklappen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comprimi il pannello destro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprimi il pannello destro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recolher painel direito"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolher painel direito"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Свернуть правую панель"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свернуть правую панель"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "طي اللوحة اليمنى"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طي اللوحة اليمنى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sağ Paneli Daralt"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağ Paneli Daralt"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechterpaneel samenvouwen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechterpaneel samenvouwen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zwiń prawy panel"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwiń prawy panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thu gọn bảng bên phải"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu gọn bảng bên phải"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยุบแผงด้านขวา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยุบแผงด้านขวา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ciutkan Panel Kanan"
-          }
-        }
-      }
-    },
-    "Content Area" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Content Area"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciutkan Panel Kanan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "内容区域"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replega el panell dret"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內容區域"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbalit pravý panel"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內容區域"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjul højre panel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內容區域"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σύμπτυξη δεξιού πίνακα"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コンテンツエリア"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraer panel derecho"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "콘텐츠 영역"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kutista oikea paneeli"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Área de contenido"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replier le panneau droit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zone de contenu"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כווץ את החלונית הימנית"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inhaltsbereich"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दायाँ पैनल संकुचित करें"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Area contenuti"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sažmi desni panel"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Área de conteúdo"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jobb panel összecsukása"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Область контента"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Runtuhkan Panel Kanan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "منطقة المحتوى"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjul høyre panel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İçerik Alanı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolher painel direito"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inhoudsgebied"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restrânge panoul din dreapta"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obszar treści"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbaliť pravý panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khu vực nội dung"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fäll ihop höger panel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "พื้นที่เนื้อหา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Daerah Konten"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Згорнути праву панель"
           }
         }
       }
     },
-    "Maximize Right Panel" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maximize Right Panel"
+    "Content Area": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Content Area"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最大化右侧面板"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内容区域"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最大化右側面板"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內容區域"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最大化右側面板"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內容區域"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最大化右側面板"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內容區域"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右パネルを最大化"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コンテンツエリア"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "오른쪽 패널 최대화"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "콘텐츠 영역"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maximizar panel derecho"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de contenido"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agrandir le panneau droit"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de contenu"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechtes Panel maximieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhaltsbereich"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ingrandisci il pannello destro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Area contenuti"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maximizar painel direito"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de conteúdo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Развернуть правую панель"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Область контента"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تكبير اللوحة اليمنى"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منطقة المحتوى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sağ Paneli Büyüt"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçerik Alanı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maximaliseer het rechterpaneel"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhoudsgebied"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maksymalizuj prawy panel"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obszar treści"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phóng to bảng bên phải"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khu vực nội dung"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ขยายแผงด้านขวาให้ใหญ่สุด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พื้นที่เนื้อหา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maksimalkan Panel Kanan"
-          }
-        }
-      }
-    },
-    "Minimize Right Panel" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimize Right Panel"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daerah Konten"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最小化右侧面板"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Àrea de contingut"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最小化右側面板"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oblast obsahu"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最小化右側面板"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indholdsområde"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最小化右側面板"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περιοχή περιεχομένου"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右パネルを最小化"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de contenido"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "오른쪽 패널 최소화"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisältöalue"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimizar panel derecho"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de contenu"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réduire le panneau droit"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אזור תוכן"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechtes Panel minimieren"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सामग्री क्षेत्र"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Riduci a icona il pannello destro"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Područje sadržaja"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimizar painel direito"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tartalomterület"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Свернуть правую панель"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kawasan Kandungan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تصغير اللوحة اليمنى"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innholdsområde"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sağ Paneli Küçült"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de conteúdo"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimaliseer het rechterpaneel"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona de conținut"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimalizuj prawy panel"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oblasť obsahu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thu nhỏ bảng bên phải"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innehållsområde"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ย่อแผงด้านขวาให้เล็กสุด"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minimalkan Panel Kanan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Область вмісту"
           }
         }
       }
     },
-    "Right Panel" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Right Panel"
+    "Maximize Right Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximize Right Panel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右侧面板"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化右侧面板"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右側面板"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化右側面板"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右側面板"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化右側面板"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右側面板"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化右側面板"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "右パネル"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右パネルを最大化"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "오른쪽 패널"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오른쪽 패널 최대화"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Panel derecho"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximizar panel derecho"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Panneau droit"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrandir le panneau droit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechtes Panel"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechtes Panel maximieren"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pannello destro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingrandisci il pannello destro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Painel direito"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximizar painel direito"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Правая панель"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Развернуть правую панель"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اللوحة اليمنى"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تكبير اللوحة اليمنى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sağ Panel"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağ Paneli Büyüt"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechter paneel"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximaliseer het rechterpaneel"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prawy panel"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksymalizuj prawy panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bảng bên phải"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phóng to bảng bên phải"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แผงด้านขวา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ขยายแผงด้านขวาให้ใหญ่สุด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Panel Kanan"
-          }
-        }
-      }
-    },
-    "Root View" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Root View"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksimalkan Panel Kanan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根视图"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximitza el panell dret"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根檢視"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximalizovat pravý panel"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根檢視"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksimér højre panel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根檢視"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μεγιστοποίηση δεξιού πίνακα"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ルートビュー"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximizar panel derecho"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "루트 보기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suurenna oikea paneeli"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista raíz"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrandir le panneau droit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vue racine"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הגדל את החלונית הימנית"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wurzelansicht"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दायाँ पैनल अधिकतम करें"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista radice"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksimiziraj desni panel"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualização raiz"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jobb panel maximalizálása"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Корневой вид"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksimumkan Panel Kanan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عرض الجذر"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksimer høyre panel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kök Görünümü"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximizar painel direito"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wortelweergave"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximizează panoul din dreapta"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Widok korzenia"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximalizovať pravý panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chế độ xem gốc"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximera höger panel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มุมมองราก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tampilan Akar"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розгорнути праву панель"
           }
         }
       }
     },
-    "Select an item from the sidebar to get started" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select an item from the sidebar to get started"
+    "Minimize Right Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimize Right Panel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从侧边栏选择一项以开始"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最小化右侧面板"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從側邊欄選擇一項以開始"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最小化右側面板"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從側邊欄選擇一項以開始"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最小化右側面板"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從側邊欄選擇一項以開始"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最小化右側面板"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サイドバーから項目を選択して始めましょう"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右パネルを最小化"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "시작하려면 사이드바에서 항목을 선택하세요"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오른쪽 패널 최소화"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecciona un elemento de la barra lateral para empezar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizar panel derecho"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez un élément dans la barre latérale pour commencer"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduire le panneau droit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle ein Element in der Seitenleiste, um zu beginnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechtes Panel minimieren"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un elemento dalla barra laterale per iniziare"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riduci a icona il pannello destro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um item da barra lateral para começar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizar painel direito"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите элемент на боковой панели, чтобы начать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свернуть правую панель"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد عنصرًا من الشريط الجانبي للبدء"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصغير اللوحة اليمنى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Başlamak için kenar çubuğundan bir öğe seçin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağ Paneli Küçült"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een item in de zijbalk om aan de slag te gaan"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimaliseer het rechterpaneel"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby rozpocząć, wybierz element na pasku bocznym"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimalizuj prawy panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một mục từ thanh bên để bắt đầu"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu nhỏ bảng bên phải"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกรายการจากแถบด้านข้างเพื่อเริ่มต้น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ย่อแผงด้านขวาให้เล็กสุด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih item dari sidebar untuk memulai"
-          }
-        }
-      }
-    },
-    "Sidebar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sidebar"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimalkan Panel Kanan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "侧边栏"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimitza el panell dret"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimalizovat pravý panel"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimér højre panel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "側邊欄"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ελαχιστοποίηση δεξιού πίνακα"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サイドバー"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizar panel derecho"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사이드바"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pienennä oikea paneeli"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra lateral"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduire le panneau droit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barre latérale"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מזער את החלונית הימנית"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seitenleiste"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दायाँ पैनल न्यूनतम करें"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra laterale"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimiziraj desni panel"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra lateral"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jobb panel minimalizálása"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Боковая панель"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimumkan Panel Kanan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الشريط الجانبي"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimer høyre panel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kenar çubuğu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizar painel direito"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zijbalk"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizează panoul din dreapta"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pasek boczny"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimalizovať pravý panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thanh bên"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimera höger panel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แถบด้านข้าง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bilah samping"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Згорнути праву панель"
           }
         }
       }
     },
-    "Status Bar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status Bar"
+    "Right Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right Panel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "状态栏"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右侧面板"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態列"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右側面板"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態列"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右側面板"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "狀態列"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右側面板"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ステータスバー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右パネル"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "상태 막대"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오른쪽 패널"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de estado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel derecho"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barre d'état"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panneau droit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Statusleiste"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechtes Panel"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra di stato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannello destro"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de status"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Painel direito"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Строка состояния"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правая панель"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شريط الحالة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللوحة اليمنى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Durum Çubuğu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağ Panel"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Statusbalk"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechter paneel"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pasek stanu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prawy panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thanh trạng thái"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bảng bên phải"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แถบสถานะ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แผงด้านขวา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bilah Status"
-          }
-        }
-      }
-    },
-    "Toolbar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toolbar"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel Kanan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具栏"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panell dret"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具列"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pravý panel"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具列"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Højre panel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具列"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεξιό πάνελ"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツールバー"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel derecho"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 막대"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oikea paneeli"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de herramientas"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panneau droit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barre d'outils"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פאנל ימני"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Symbolleiste"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दायाँ पैनल"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra degli strumenti"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desna ploča"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de ferramentas"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jobb panel"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Панель инструментов"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel Kanan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شريط الأدوات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Høyre panel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç Çubuğu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Painel direito"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkbalk"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panoul din dreapta"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pasek narzędzi"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pravý panel"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thanh công cụ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Högerpanel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แถบเครื่องมือ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bilah Alat"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель праворуч"
           }
         }
       }
     },
-    "View Diff Full Screen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "View Diff Full Screen"
+    "Root View": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全屏查看 Diff"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根视图"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全螢幕查看 Diff"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根檢視"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全螢幕查看 Diff"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根檢視"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全螢幕查看 Diff"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根檢視"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "差分を全画面で表示"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルートビュー"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "차이 전체 화면 보기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "루트 보기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ver diff a pantalla completa"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raíz"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voir le diff en plein écran"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue racine"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diff im Vollbild anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wurzelansicht"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualizza le differenze a schermo intero"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista radice"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ver diferenças em tela cheia"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualização raiz"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просмотр различий в полноэкранном режиме"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корневой вид"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عرض الفرق بملء الشاشة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الجذر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Farkı Tam Ekran Görüntüle"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kök Görünümü"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekijk Diff op volledig scherm"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wortelweergave"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyświetl różnicę na pełnym ekranie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widok korzenia"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xem toàn màn hình khác biệt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ xem gốc"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูความแตกต่างแบบเต็มหน้าจอ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "มุมมองราก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lihat Perbedaan Layar Penuh"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilan Akar"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista arrel"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kořenové zobrazení"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodvisning"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή ρίζας"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raíz"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Juurinäkymä"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue racine"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תצוגת שורש"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मूल दृश्य"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korijenski prikaz"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyökérnézet"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paparan Akar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotvisning"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raiz"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vizualizare rădăcină"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koreňové zobrazenie"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotvy"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кореневе подання"
           }
         }
       }
     },
-    "Welcome to Lumi" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welcome to Lumi"
+    "Select an item from the sidebar to get started": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the sidebar to get started"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎使用 Lumi"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从侧边栏选择一项以开始"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎使用 Lumi"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從側邊欄選擇一項以開始"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎使用 Lumi"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從側邊欄選擇一項以開始"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎使用 Lumi"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從側邊欄選擇一項以開始"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi へようこそ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーから項目を選択して始めましょう"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi에 오신 것을 환영합니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작하려면 사이드바에서 항목을 선택하세요"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bienvenido a Lumi"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un elemento de la barra lateral para empezar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bienvenue dans Lumi"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un élément dans la barre latérale pour commencer"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Willkommen bei Lumi"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Element in der Seitenleiste, um zu beginnen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Benvenuti a Lumi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un elemento dalla barra laterale per iniziare"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bem-vindo à Lumi"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um item da barra lateral para começar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Добро пожаловать в Люми"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите элемент на боковой панели, чтобы начать"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مرحبا بكم في لومي"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد عنصرًا من الشريط الجانبي للبدء"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi'ye hoş geldiniz"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlamak için kenar çubuğundan bir öğe seçin"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welkom bij Lumi"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een item in de zijbalk om aan de slag te gaan"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Witamy w Lumi"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby rozpocząć, wybierz element na pasku bocznym"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chào mừng đến với Lumi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một mục từ thanh bên để bắt đầu"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welcome to Lumi"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกรายการจากแถบด้านข้างเพื่อเริ่มต้น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selamat datang di Lumi"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih item dari sidebar untuk memulai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un element de la barra lateral per començar"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberte položku na postranním panelu a začněte"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg et element i sidepanelet for at komme i gang"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέξτε ένα στοιχείο από την πλαϊνή γραμμή για να ξεκινήσετε"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un elemento de la barra lateral para empezar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse kohde sivupalkista aloittaaksesi"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un élément dans la barre latérale pour commencer"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בחר פריט מסרגל הצד כדי להתחיל"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आरंभ करने के लिए साइडबार से एक आइटम चुनें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odaberi stavku na bočnoj traci za početak"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válasszon egy elemet az oldalsávból a kezdéshez"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih item dari bar sisi untuk bermula"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg et element fra sidepanelet for å komme i gang"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleciona um item da barra lateral para começar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectează un element din bara laterală pentru a începe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberte položku na postrannom paneli a začnite"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välj ett objekt i sidofältet för att börja"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть елемент на бічній панелі, щоб почати"
+          }
+        }
+      }
+    },
+    "Sidebar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidebar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "侧边栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "側邊欄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre latérale"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenleiste"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra laterale"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Боковая панель"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشريط الجانبي"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kenar çubuğu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zijbalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek boczny"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh bên"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แถบด้านข้าง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilah samping"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postranní panel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidepanel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πλαϊνή γραμμή"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivupalkki"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre latérale"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סרגל צד"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साइडबार"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bočna traka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldalsáv"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar Sisi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidepanel"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bara laterală"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postranný panel"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidofält"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бічна панель"
+          }
+        }
+      }
+    },
+    "Status Bar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status Bar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態列"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態列"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態列"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ステータスバー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상태 막대"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de estado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'état"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusleiste"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra di stato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de status"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Строка состояния"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شريط الحالة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durum Çubuğu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusbalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek stanu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh trạng thái"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แถบสถานะ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilah Status"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra d'estat"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stavový řádek"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statuslinje"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γραμμή κατάστασης"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de estado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilarivi"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'état"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שורת מצב"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्टेटस बार"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusna traka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Állapotsor"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar Status"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statuslinje"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de estado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bara de stare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stavový riadok"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusrad"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Смуга стану"
+          }
+        }
+      }
+    },
+    "Toolbar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具列"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具列"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具列"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleiste"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra degli strumenti"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de ferramentas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель инструментов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شريط الأدوات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç Çubuğu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkbalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasek narzędzi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh công cụ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แถบเครื่องมือ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilah Alat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra d'eines"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel nástrojů"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Værktøjslinje"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γραμμή εργαλείων"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työkalupalkki"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'outils"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סרגל כלים"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूलबार"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alatna traka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköztár"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar Alat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verktøylinje"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de ferramentas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bara de instrumente"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel nástrojov"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verktygsfält"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель інструментів"
+          }
+        }
+      }
+    },
+    "View Diff Full Screen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View Diff Full Screen"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全屏查看 Diff"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全螢幕查看 Diff"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全螢幕查看 Diff"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全螢幕查看 Diff"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "差分を全画面で表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "차이 전체 화면 보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver diff a pantalla completa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir le diff en plein écran"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diff im Vollbild anzeigen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza le differenze a schermo intero"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver diferenças em tela cheia"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр различий в полноэкранном режиме"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الفرق بملء الشاشة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Farkı Tam Ekran Görüntüle"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekijk Diff op volledig scherm"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl różnicę na pełnym ekranie"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem toàn màn hình khác biệt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดูความแตกต่างแบบเต็มหน้าจอ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat Perbedaan Layar Penuh"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra el diff a pantalla completa"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit diff na celou obrazovku"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis diff på fuld skærm"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή diff σε πλήρη οθόνη"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver diff a pantalla completa"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä diffi koko näytöllä"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir le diff en plein écran"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הצג diff במסך מלא"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "diff पूर्ण स्क्रीन में देखें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži diff preko cijelog zaslona"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diff megtekintése teljes képernyőn"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat Diff Skrin Penuh"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis diff i fullskjerm"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver diff em ecrã inteiro"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vezi diff-ul pe tot ecranul"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť diff na celú obrazovku"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visa diff i helskärm"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати diff на весь екран"
+          }
+        }
+      }
+    },
+    "Welcome to Lumi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Lumi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 Lumi"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 Lumi"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 Lumi"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 Lumi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi へようこそ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi에 오신 것을 환영합니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido a Lumi"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue dans Lumi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen bei Lumi"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benvenuti a Lumi"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem-vindo à Lumi"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать в Люми"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبا بكم في لومي"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi'ye hoş geldiniz"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welkom bij Lumi"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Witamy w Lumi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chào mừng đến với Lumi"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Lumi"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selamat datang di Lumi"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benvingut a Lumi"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vítejte v Lumi"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velkommen til Lumi"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Καλώς ήρθατε στο Lumi"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te damos la bienvenida a Lumi"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tervetuloa Lumiin"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue dans Lumi"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ברוך הבא ל-Lumi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi में आपका स्वागत है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dobro došao u Lumi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Üdvözli a Lumi"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selamat Datang ke Lumi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velkommen til Lumi"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem-vindo ao Lumi"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bun venit în Lumi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vitajte v Lumi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välkommen till Lumi"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ласкаво просимо до Lumi"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

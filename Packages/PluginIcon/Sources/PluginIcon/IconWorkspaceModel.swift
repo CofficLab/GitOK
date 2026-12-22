@@ -22,6 +22,11 @@ public final class IconWorkspaceModel: ObservableObject {
     private let capability: any IconProjectCapability
     private let repository: IconRepository
     private let sourceProvider: any IconSourceProviding
+    private let loadIcons: @Sendable (URL) -> [IconData]
+    private var selectionReloadTask: Task<Void, Never>?
+    private var reloadGeneration: UInt64 = 0
+    private var loadedProjectURL: URL?
+    private var sourceAssetsToken: UInt64 = 0
 
     public init(
         capability: any IconProjectCapability,
@@ -31,7 +36,21 @@ public final class IconWorkspaceModel: ObservableObject {
         self.capability = capability
         self.repository = repository
         self.sourceProvider = sourceProvider
-        reload()
+        let repository = repository
+        self.loadIcons = { repository.getIcons(from: $0) }
+        reloadForProjectSelection()
+    }
+
+    init(
+        capability: any IconProjectCapability,
+        repository: IconRepository,
+        sourceProvider: any IconSourceProviding,
+        loadIcons: @escaping @Sendable (URL) -> [IconData]
+    ) {
+        self.capability = capability
+        self.repository = repository
+        self.sourceProvider = sourceProvider
+        self.loadIcons = loadIcons
     }
 
     public var currentProject: Project? { capability.currentProject }
@@ -41,14 +60,71 @@ public final class IconWorkspaceModel: ObservableObject {
     }
 
     public func reload() {
+        reloadGeneration &+= 1
+        selectionReloadTask?.cancel()
+        selectionReloadTask = nil
         guard let project = capability.currentProject else {
+            loadedProjectURL = nil
+            sourceAssetsToken &+= 1
             icons = []
             selectedIconID = nil
+            selectedSourceCategory = nil
+            sourceAssets = []
             resetDraft()
             return
         }
+        loadedProjectURL = project.url
         icons = repository.getIcons(from: project.url)
+        restoreSelectedIcon()
         loadSourceAssets(in: project.url)
+    }
+
+    /// 项目选择触发的刷新：图标 JSON 读取放到后台，避免外部卷或较多图标文件
+    /// 在项目切换的主线程观察者链里同步阻塞。
+    func reloadForProjectSelection() {
+        reloadGeneration &+= 1
+        let generation = reloadGeneration
+        selectionReloadTask?.cancel()
+        selectionReloadTask = nil
+        sourceAssetsToken &+= 1
+
+        guard let project = capability.currentProject else {
+            loadedProjectURL = nil
+            icons = []
+            selectedIconID = nil
+            selectedSourceCategory = nil
+            sourceAssets = []
+            resetDraft()
+            return
+        }
+
+        let url = project.url
+        if loadedProjectURL != url {
+            loadedProjectURL = url
+            icons = []
+            selectedIconID = nil
+            selectedSourceCategory = nil
+            sourceAssets = []
+            resetDraft()
+        }
+
+        let loadIcons = self.loadIcons
+        selectionReloadTask = Task { @MainActor [weak self] in
+            let loaded = await Task.detached(priority: .userInitiated) {
+                loadIcons(url)
+            }.value
+            guard !Task.isCancelled, let self,
+                  self.reloadGeneration == generation,
+                  self.capability.currentProject?.url == url else { return }
+            self.selectionReloadTask = nil
+            self.loadedProjectURL = url
+            self.icons = loaded
+            self.restoreSelectedIcon()
+            self.loadSourceAssets(in: url)
+        }
+    }
+
+    private func restoreSelectedIcon() {
         if let selectedIconID, icons.contains(where: { $0.id == selectedIconID }) {
             loadDraft(from: selectedIcon)
         } else {
@@ -299,19 +375,26 @@ public final class IconWorkspaceModel: ObservableObject {
     }
 
     private func loadSourceAssets(in projectURL: URL) {
+        sourceAssetsToken &+= 1
+        let token = sourceAssetsToken
         let sourceID = selectedSourceID
         Task { @MainActor [weak self] in
             guard let self else { return }
             do {
-                sourceAssets = try await sourceProvider.assets(for: sourceID, in: projectURL)
+                let loaded = try await sourceProvider.assets(for: sourceID, in: projectURL)
+                guard !Task.isCancelled, self.sourceAssetsToken == token,
+                      self.capability.currentProject?.url == projectURL else { return }
+                self.sourceAssets = loaded
                 if let selectedSourceCategory,
-                   !sourceAssets.contains(where: { $0.category == selectedSourceCategory }) {
+                   !loaded.contains(where: { $0.category == selectedSourceCategory }) {
                     self.selectedSourceCategory = nil
                 }
             } catch {
-        sourceAssets = []
-        selectedSourceCategory = nil
-                message = error.localizedDescription
+                guard !Task.isCancelled, self.sourceAssetsToken == token,
+                      self.capability.currentProject?.url == projectURL else { return }
+                self.sourceAssets = []
+                self.selectedSourceCategory = nil
+                self.message = error.localizedDescription
             }
         }
     }

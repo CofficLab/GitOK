@@ -161,8 +161,8 @@ struct GitConflictResolverObserverTests {
         #expect(viewModel.isPresented)
     }
 
-    @Test("stash 与 refs 变化不触发重新读取")
-    func stashAndRefsEventsAreIgnored() async {
+    @Test("stash、refs 与监听生命周期事件不触发重新读取")
+    func stashRefsAndLifecycleEventsAreIgnored() async {
         let url = URL(fileURLWithPath: "/tmp/obs-stash")
         let git = TestGitProviding()
         git.conflictFilesStub = []
@@ -175,12 +175,14 @@ struct GitConflictResolverObserverTests {
         #expect(initial)
         let readsAfterInit = git.conflictFileReadCount
 
+        capability.sendRepositoryEvent(.started(repositoryURL: url))
+        capability.sendRepositoryEvent(.stopped)
         capability.sendRepositoryEvent(.stashChanged)
         capability.sendRepositoryEvent(.refsChanged)
         // 给可能误触发的异步任务机会跑完再断言。
         await Task.yield()
 
-        #expect(git.conflictFileReadCount == readsAfterInit, "stash/refs 变化不应重新读取仓库")
+        #expect(git.conflictFileReadCount == readsAfterInit, "stash/refs/lifecycle 变化不应重新读取仓库")
     }
 
     @Test("项目选择变化会切到新仓库并清空旧状态")

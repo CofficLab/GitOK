@@ -8,11 +8,22 @@ public enum GitRefReader {
 
     /// 当前分支名（`git branch --show-current`）；detached HEAD 时返回 nil。
     public static func currentBranch(in repository: URL) -> String? {
+        currentBranch(in: repository, cancellation: nil)
+    }
+
+    /// 可取消的当前分支读取，供项目切换敏感的界面读取使用。
+    public static func currentBranch(
+        in repository: URL,
+        cancellation: GitProcessCancellation?
+    ) -> String? {
+        guard cancellation?.isCancelled != true else { return nil }
         let out = try? GitProcessRunner.run(
             ["branch", "--show-current"],
             in: repository,
+            cancellation: cancellation,
             timeout: commandTimeout
         )
+        guard cancellation?.isCancelled != true else { return nil }
         let value = out?.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let value, !value.isEmpty else { return nil }
         return value

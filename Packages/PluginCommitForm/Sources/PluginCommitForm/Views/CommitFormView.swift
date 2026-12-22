@@ -23,6 +23,47 @@ private extension GitRemoteOperation.SyncStep {
     }
 }
 
+/// 提交表单对项目 / 仓库监听事件的重载策略。
+///
+/// 仓库监听生命周期事件（`.started` / `.stopped`）与仓库内容无关，不能触发
+/// 强制重算；切换项目只需按新项目读取（可复用已有快照缓存）。
+@MainActor
+enum CommitFormReloadPolicy {
+    enum Action: Equatable {
+        case none
+        case reload
+        case forceReload
+    }
+
+    static func projectAction(for event: ProjectProvidingEvent) -> Action {
+        switch event {
+        case .selectionChanged:
+            .reload
+        case .dataChanged:
+            .forceReload
+        case .projectsChanged, .commitSelectionChanged, .currentFileChanged:
+            .none
+        }
+    }
+
+    static func watcherAction(for event: GitRepositoryWatchingEvent) -> Action {
+        event.isRepositoryDataChange ? .forceReload : .none
+    }
+}
+
+enum CommitFormErrorPresentation {
+    /// Merge 冲突由冲突解决器接管，不应再叠加错误面板遮挡冲突界面。
+    static func shouldPresentSyncError(
+        _ error: GitRemoteOperation.SyncError,
+        hasConflictOperation: Bool
+    ) -> Bool {
+        if case .merge = error.step, hasConflictOperation {
+            return false
+        }
+        return true
+    }
+}
+
 /// 提交表单视图（对齐旧版 CommitFormLayout）。
 ///
 /// 显示在详情区顶部：第一行「提交风格 + 提交类别 + 当前 git 用户 + 共同作者」，
@@ -107,22 +148,29 @@ public struct CommitFormView: View {
             }
         }
         // commit 选择 / 项目切换 / 仓库数据变化 → 重算显隐（干净时隐藏表单）。
-        .onReceive(projectObservation.$revision) { _ in
-            reloadWorktreeStatusIfNeeded()
-        }
         .onReceive(projectObservation.$lastEvent) { event in
-            if case .dataChanged = event {
+            guard let event else { return }
+            switch CommitFormReloadPolicy.projectAction(for: event) {
+            case .none:
+                break
+            case .reload:
+                reloadWorktreeStatusIfNeeded()
+            case .forceReload:
                 reloadWorktreeStatusIfNeeded(force: true)
             }
         }
         // 外部修改仓库（终端 commit / checkout / stash / 其他工具改仓库）时，
         // FSEventStream 监听 .git 目录广播事件 → 强制重算工作区干净状态，
         // 否则外部把工作区改干净后表单仍残留显示。
-        .onReceive(gitWatchObservation.$revision) { _ in
+        .onReceive(gitWatchObservation.$lastEvent) { event in
+            guard let event,
+                  CommitFormReloadPolicy.watcherAction(for: event) == .forceReload else {
+                return
+            }
             reloadWorktreeStatusIfNeeded(force: true)
         }
         .onAppear {
-            reloadWorktreeStatusIfNeeded(force: true)
+            reloadWorktreeStatusIfNeeded()
         }
         .onChange(of: projects.currentProject?.url) { _, _ in
             reloadWorktreeStatusIfNeeded()
@@ -466,18 +514,22 @@ public struct CommitFormView: View {
             do {
                 try await form.submit(commitOnly: commitOnly, in: project.url)
             } catch {
-                presentSubmitError(error, repository: project.url)
+                await presentSubmitError(error, repository: project.url)
             }
         }
     }
 
     @MainActor
-    private func presentSubmitError(_ error: Error, repository: URL) {
+    private func presentSubmitError(_ error: Error, repository: URL) async {
         if let syncError = error as? GitRemoteOperation.SyncError {
-            // Merge 冲突由现有冲突解决器自动打开，避免错误面板盖住冲突操作界面。
-            if case .merge = syncError.step,
-               git.hasConflictOperation(in: repository) {
-                return
+            if case .merge = syncError.step {
+                let hasConflict = await Task.detached(priority: .utility) {
+                    git.hasConflictOperation(in: repository)
+                }.value
+                guard CommitFormErrorPresentation.shouldPresentSyncError(
+                    syncError,
+                    hasConflictOperation: hasConflict
+                ) else { return }
             }
             errorCenter?.present(
                 operation: loc(syncError.step.localizationKey),
@@ -709,11 +761,13 @@ final class ProjectObservationModel: ObservableObject {
 @MainActor
 final class GitRepositoryWatchObservationModel: ObservableObject {
     @Published private(set) var revision = 0
+    @Published private(set) var lastEvent: GitRepositoryWatchingEvent?
     private var handle: (any GitRepositoryWatchingObserverHandle)?
 
     init(gitWatch: (any GitRepositoryWatching)?) {
         guard let gitWatch else { return }
-        handle = gitWatch.addObserver { [weak self] _ in
+        handle = gitWatch.addObserver { [weak self] event in
+            self?.lastEvent = event
             self?.revision += 1
         }
     }

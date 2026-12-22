@@ -26,6 +26,11 @@ final class GitDiffContentTests: XCTestCase {
         XCTAssertNil(GitDiffContentDetector.kind(forPath: "src/language.ts"))
         XCTAssertNil(GitDiffContentDetector.kind(forPath: "src/language.ts", data: source))
         XCTAssertTrue(GitDiffContentDetector.isLikelyText(source))
+
+        // `.mts` 与 `.ts` 一样会被 UTType 映射成视频，也必须走内容嗅探。
+        XCTAssertTrue(GitDiffContentDetector.needsContentInspection(forPath: "docs/.vitepress/config.mts"))
+        XCTAssertNil(GitDiffContentDetector.kind(forPath: "docs/.vitepress/config.mts"))
+        XCTAssertNil(GitDiffContentDetector.kind(forPath: "docs/.vitepress/config.mts", data: source))
     }
 
     func testMPEGTransportStreamWithTypeScriptExtensionRemainsVideo() {
@@ -40,6 +45,10 @@ final class GitDiffContentTests: XCTestCase {
 
         XCTAssertEqual(
             GitDiffContentDetector.kind(forPath: "recordings/video.ts", data: transportStream),
+            .video
+        )
+        XCTAssertEqual(
+            GitDiffContentDetector.kind(forPath: "recordings/video.mts", data: transportStream),
             .video
         )
         XCTAssertFalse(GitDiffContentDetector.isLikelyText(transportStream))

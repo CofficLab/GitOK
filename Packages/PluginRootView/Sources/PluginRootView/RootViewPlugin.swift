@@ -14,6 +14,13 @@ import ProviderToolbar
 import SwiftUI
 import ProviderDocsView
 
+// MARK: - RepositoryWorkspaceInspection
+
+struct RepositoryWorkspaceInspection: Equatable, Sendable {
+    let directoryExists: Bool
+    let gitExists: Bool
+}
+
 // MARK: - RootViewPlugin
 
 /// 根视图插件：为宿主注册的根视图提供工作区门控。
@@ -57,8 +64,29 @@ public final class RootViewPlugin: SuperPlugin, SuperLog {
     private var cloneCapability: RootViewCloneCapability?
 
     private let workspaceModel = RootWorkspaceModel()
+    private let inspectRepository: @Sendable (URL) -> RepositoryWorkspaceInspection
+    private var workspaceCheckTask: Task<Void, Never>?
+    private var workspaceGeneration: UInt64 = 0
 
-    public init() {}
+    public init() {
+        inspectRepository = Self.liveInspection
+    }
+
+    init(inspectRepository: @escaping @Sendable (URL) -> RepositoryWorkspaceInspection) {
+        self.inspectRepository = inspectRepository
+    }
+
+    nonisolated static func liveInspection(at url: URL) -> RepositoryWorkspaceInspection {
+        let fileManager = FileManager.default
+        guard fileManager.fileExists(atPath: url.path) else {
+            return RepositoryWorkspaceInspection(directoryExists: false, gitExists: false)
+        }
+        // 目录存在但缺少 `.git`（目录或 worktree 指针文件）→ 不是 Git 项目。
+        let gitExists = fileManager.fileExists(
+            atPath: url.appendingPathComponent(".git").path
+        )
+        return RepositoryWorkspaceInspection(directoryExists: true, gitExists: gitExists)
+    }
 
     public func onRegister(kernel: KernelCoreContainer) throws {
         kernel.resolveProvider((any DocsViewProviding).self)?.addAbout(
@@ -122,6 +150,9 @@ public final class RootViewPlugin: SuperPlugin, SuperLog {
     }
 
     public func onShutdown(kernel: KernelCoreContainer) throws {
+        workspaceGeneration &+= 1
+        workspaceCheckTask?.cancel()
+        workspaceCheckTask = nil
         observer?.cancel()
         observer = nil
         projectCapability = nil
@@ -135,42 +166,64 @@ public final class RootViewPlugin: SuperPlugin, SuperLog {
 
     private func updateWorkspaceState() {
         guard let projects = projectCapability, let cloneRepository = cloneCapability else { return }
-        let state: RootWorkspaceState
-        if let project = projects.currentProject {
-            if let cloneTask = cloneRepository.task(for: project.url) {
-                switch cloneTask.status {
-                case .queued, .cloning, .cancelling:
-                    state = .cloning
-                case .failed, .cancelled:
-                    state = .cloneFailed
-                case .completed:
-                    state = repositoryWorkspaceState(for: project)
-                }
-            } else if FileManager.default.fileExists(atPath: project.url.path) {
-                state = repositoryWorkspaceState(for: project)
-            } else {
-                state = .projectMissing(path: project.url.path)
-            }
-        } else {
-            state = .noProject
+        workspaceGeneration &+= 1
+        let generation = workspaceGeneration
+        workspaceCheckTask?.cancel()
+        workspaceCheckTask = nil
+
+        guard let project = projects.currentProject else {
+            applyWorkspaceState(.noProject, project: nil)
+            return
         }
-        workspaceModel.update(state: state, project: projects.currentProject)
+
+        if let cloneTask = cloneRepository.task(for: project.url) {
+            switch cloneTask.status {
+            case .queued, .cloning, .cancelling:
+                applyWorkspaceState(.cloning, project: project)
+                return
+            case .failed, .cancelled:
+                applyWorkspaceState(.cloneFailed, project: project)
+                return
+            case .completed:
+                break
+            }
+        }
+
+        let url = project.url.standardizedFileURL
+        let inspect = inspectRepository
+        workspaceCheckTask = Task { @MainActor [weak self] in
+            let inspection = await Task.detached(priority: .utility) {
+                inspect(url)
+            }.value
+            guard !Task.isCancelled, let self else { return }
+            guard self.workspaceGeneration == generation,
+                  let currentProject = self.projectCapability?.currentProject,
+                  currentProject.url.standardizedFileURL == url else { return }
+            self.workspaceCheckTask = nil
+            self.applyWorkspaceState(
+                self.repositoryWorkspaceState(from: inspection, path: currentProject.url.path),
+                project: currentProject
+            )
+        }
+    }
+
+    private func repositoryWorkspaceState(
+        from inspection: RepositoryWorkspaceInspection,
+        path: String
+    ) -> RootWorkspaceState {
+        guard inspection.directoryExists else {
+            return .projectMissing(path: path)
+        }
+        return inspection.gitExists ? .ready : .notGitRepository(path: path)
+    }
+
+    private func applyWorkspaceState(_ state: RootWorkspaceState, project: Project?) {
+        workspaceModel.update(state: state, project: project)
         provider?.setWorkspaceState(state)
         toolbarProvider?.setHiddenCategories(
             state == .cloning || state == .cloneFailed ? [.project] : [],
             for: id
         )
-    }
-
-    private func repositoryWorkspaceState(for project: Project) -> RootWorkspaceState {
-        guard FileManager.default.fileExists(atPath: project.url.path) else {
-            return .projectMissing(path: project.url.path)
-        }
-
-        // 目录存在但缺少 `.git`（目录或 worktree 指针文件）→ 不是 Git 项目。
-        return FileManager.default.fileExists(
-            atPath: project.url.appendingPathComponent(".git").path
-        ) ? .ready : .notGitRepository(path: project.url.path)
     }
 }
 

@@ -11,6 +11,9 @@ enum LibGit2PushFailureClassifier {
             return .transient
         case .authenticationError:
             return .authentication
+        // 该远程可用的身份全部被服务器拒绝：换成系统 git 可能用上另一套凭据。
+        case .credentialRejected:
+            return .authentication
         case .pushFailed(let message):
             return isTransportFailure(message) ? .transient : .permanent
         default:

@@ -44,14 +44,6 @@ final class LocalProjectLanguagesProvider: ProjectLanguagesProviding {
             return
         }
 
-        // 项目目录被移动或删除时立即结束刷新，避免把失效路径交给 Git
-        // 并在切换项目后继续打印失败日志。
-        guard FileManager.default.fileExists(atPath: repository.path) else {
-            setSnapshot(nil)
-            setLoading(false)
-            return
-        }
-
         setSnapshot(nil)
         setLoading(true)
         let analyzer = self.analyzer
@@ -60,6 +52,13 @@ final class LocalProjectLanguagesProvider: ProjectLanguagesProviding {
         analysisCancellation = cancellation
         analysisTask = Task.detached(priority: .utility) { [weak self] in
             if !Task.isCancelled, !cancellation.isCancelled {
+                // 项目目录被移动或删除时直接结束刷新，避免把失效路径交给 Git
+                // 并在切换项目后继续打印失败日志；检查放在后台，避免阻塞主线程。
+                guard FileManager.default.fileExists(atPath: repository.path) else {
+                    await self?.finishLoading(token: token)
+                    await self?.clearAnalysisTask(token: token)
+                    return
+                }
                 do {
                     // 普通文件夹没有 HEAD 可用于缓存键；直接分析，不读缓存。
                     let context = try? analyzer.context(for: repository, cancellation: cancellation)

@@ -243,7 +243,7 @@ private struct MediaFilePreview: View {
     var body: some View {
         Group {
             if let mediaURL {
-                VideoPlayer(player: AVPlayer(url: mediaURL))
+                AVPlayerPreview(url: mediaURL)
                     .padding(20)
             } else {
                 MediaPreviewSkeletonView(kind: kind)
@@ -267,6 +267,29 @@ private struct MediaFilePreview: View {
                 try? FileManager.default.removeItem(at: mediaURL)
             }
         }
+    }
+}
+
+/// AVKit 播放器预览。
+///
+/// 不用 SwiftUI 的 `VideoPlayer`：它在 macOS 上会实例化 `_AVKit_SwiftUI` 的
+/// `VideoPlayerView`，其超类元数据（`AVPlayerView`）在当前系统上无法反解，
+/// Swift 运行时直接 fatalError 崩溃。改用 AppKit 的 `AVPlayerView` 包一层。
+private struct AVPlayerPreview: NSViewRepresentable {
+    let url: URL
+
+    func makeNSView(context: Context) -> AVPlayerView {
+        let view = AVPlayerView()
+        view.controlsStyle = .inline
+        view.videoGravity = .resizeAspect
+        view.player = AVPlayer(url: url)
+        return view
+    }
+
+    func updateNSView(_ nsView: AVPlayerView, context: Context) {
+        let currentURL = (nsView.player?.currentItem?.asset as? AVURLAsset)?.url
+        guard currentURL != url else { return }
+        nsView.player = AVPlayer(url: url)
     }
 }
 

@@ -5,10 +5,12 @@ import KitGit
 enum GitDiffLoadedContent: Equatable {
     /// 可渲染的文本补丁（git 原生 unified diff）。
     case text(String)
-    /// 二进制内容（图片 / 音视频 / office / 未知二进制）。
+    /// 二进制内容（音视频 / office / 未知二进制）。
     case binary(kind: GitDiffContentKind, data: Data)
     /// PDF 对比预览：当前版本与父提交版本。
     case pdfComparison(current: Data?, previous: Data?)
+    /// 图片对比预览：当前版本与父提交版本。
+    case imageComparison(current: Data?, previous: Data?)
     /// 文件没有可渲染的文本差异（如空文件被删除）。
     case noTextDiff
 }
@@ -20,8 +22,8 @@ enum GitDiffLoadedContent: Equatable {
 ///
 /// 加载策略（与 `GitDiffContentDetector` 配合）：
 /// - 文本文件：读 unified diff 文本；
-/// - PDF：读当前 commit 与父 commit 的两份 blob 做对比；
-/// - 其它二进制（图片 / 音视频 / office）：读原始字节做内联预览。
+/// - PDF / 图片：读当前版本与父版本的两份 blob 做对比；
+/// - 其它二进制（音视频 / office）：读原始字节做内联预览。
 struct GitDiffContentLoader: Sendable {
     /// 内联预览的字节上限，超出则提示用系统默认应用打开。
     static let maxInlinePreviewBytes = 50 * 1024 * 1024
@@ -69,12 +71,23 @@ struct GitDiffContentLoader: Sendable {
         }
 
         if previewKind == .pdf {
-            return try loadPDFComparison(
+            let versions = try loadVersionData(
                 path: path,
                 commit: commit,
                 repository: repository,
                 cancellation: cancellation
             )
+            return .pdfComparison(current: versions.current, previous: versions.previous)
+        }
+
+        if previewKind == .image {
+            let versions = try loadVersionData(
+                path: path,
+                commit: commit,
+                repository: repository,
+                cancellation: cancellation
+            )
+            return .imageComparison(current: versions.current, previous: versions.previous)
         }
 
         let data = try loadBinaryData(
@@ -131,16 +144,17 @@ struct GitDiffContentLoader: Sendable {
             }
     }
 
-    /// 加载 PDF 的「当前版本 vs 上一版本」两份数据。
+    /// 加载「当前版本 vs 上一版本」两份数据（PDF / 图片对比共用）。
     ///
     /// 工作区上下文没有 commit：当前版本直接读磁盘（文件已被删除时为 nil），
-    /// 上一版本读 `HEAD:path`。这样已删除的 PDF 仍能展示删除前的内容。
-    private func loadPDFComparison(
+    /// 上一版本读 `HEAD:path`。这样已删除的文件仍能展示删除前的内容，
+    /// 新增的文件则只有当前版本。
+    private func loadVersionData(
         path: String,
         commit: GitCommit?,
         repository: URL,
         cancellation: GitProcessCancellation?
-    ) throws -> GitDiffLoadedContent {
+    ) throws -> (current: Data?, previous: Data?) {
         func loadOptionalBlob(_ hash: String) throws -> Data? {
             do {
                 return try capability.loadBlobData(
@@ -164,6 +178,14 @@ struct GitDiffContentLoader: Sendable {
                 )
             } catch {
                 if cancellation?.isCancelled == true { throw error }
+                // 只有「文件确实不存在」才视为当前版本缺失；其它读取错误
+                // （权限、非法路径等）必须原样抛出。
+                let fileURL = repository.standardizedFileURL
+                    .appendingPathComponent(path)
+                    .standardizedFileURL
+                guard !FileManager.default.fileExists(atPath: fileURL.path) else {
+                    throw error
+                }
                 return nil
             }
         }
@@ -190,7 +212,7 @@ struct GitDiffContentLoader: Sendable {
         guard currentData != nil || previousData != nil else {
             throw GitDiffLoaderError.invalidFilePath(path)
         }
-        return .pdfComparison(current: currentData, previous: previousData)
+        return (currentData, previousData)
     }
 
     /// 加载二进制内容。

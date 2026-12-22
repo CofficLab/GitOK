@@ -123,6 +123,25 @@ struct PluginCommitFormTests {
         watch.broadcast(.headChanged(previousHead: "a", head: "b"))
         watch.broadcast(.workingTreeChanged)
         #expect(model.revision == before + 2)
+        #expect(model.lastEvent == .workingTreeChanged)
+    }
+
+    @Test("提交表单只对仓库内容变化和项目数据变化强制重算")
+    func reloadPolicyFiltersLifecycleAndSelectionNoise() {
+        let started = GitRepositoryWatchingEvent.started(repositoryURL: URL(fileURLWithPath: "/tmp/Repo"))
+        #expect(CommitFormReloadPolicy.watcherAction(for: started) == .none)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .stopped) == .none)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .headChanged(previousHead: nil, head: "a")) == .forceReload)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .indexChanged) == .forceReload)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .stashChanged) == .forceReload)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .refsChanged) == .forceReload)
+        #expect(CommitFormReloadPolicy.watcherAction(for: .workingTreeChanged) == .forceReload)
+
+        #expect(CommitFormReloadPolicy.projectAction(for: .selectionChanged(projectID: nil)) == .reload)
+        #expect(CommitFormReloadPolicy.projectAction(for: .dataChanged) == .forceReload)
+        #expect(CommitFormReloadPolicy.projectAction(for: .projectsChanged) == .none)
+        #expect(CommitFormReloadPolicy.projectAction(for: .commitSelectionChanged) == .none)
+        #expect(CommitFormReloadPolicy.projectAction(for: .currentFileChanged) == .none)
     }
 
     @Test("GitRepositoryWatchObservationModel 无监听时保持静止")
@@ -151,5 +170,32 @@ struct PluginCommitFormTests {
         center.present(operation: "second", message: "two")
         #expect(center.error?.operation == "second")
         #expect(center.error?.message == "two")
+    }
+
+    @Test("Merge 冲突进行中时不额外弹出同步错误面板")
+    func mergeConflictErrorIsSuppressedWhileOperationActive() {
+        let error = GitRemoteOperation.SyncError(step: .merge, message: "conflict")
+        #expect(!CommitFormErrorPresentation.shouldPresentSyncError(
+            error,
+            hasConflictOperation: true
+        ))
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            error,
+            hasConflictOperation: false
+        ))
+    }
+
+    @Test("非 merge 阶段错误始终展示")
+    func nonMergeSyncErrorIsAlwaysPresented() {
+        let fetchError = GitRemoteOperation.SyncError(step: .fetch, message: "network")
+        let pushError = GitRemoteOperation.SyncError(step: .push, message: "rejected")
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            fetchError,
+            hasConflictOperation: true
+        ))
+        #expect(CommitFormErrorPresentation.shouldPresentSyncError(
+            pushError,
+            hasConflictOperation: true
+        ))
     }
 }

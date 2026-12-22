@@ -67,10 +67,24 @@ struct RepositoryDiskUsageCache: Sendable {
 
 /// Calculates the physical file space occupied by a repository directory.
 ///
-/// Hidden files, including `.git`, are included. Symbolic-link targets are not
-/// traversed, so a link to a directory outside the repository cannot inflate
-/// the reported size.
+/// Hidden files, including `.git`, are included. Generated dependency/build
+/// directories are skipped entirely, because they can dominate the directory
+/// walk on external volumes without being useful repository size. Symbolic-link
+/// targets are not traversed, so a link to a directory outside the repository
+/// cannot inflate the reported size.
 enum RepositoryDiskUsage {
+    /// Directories produced by toolchains / package managers inside a repository.
+    static let excludedDirectoryNames: Set<String> = [
+        ".build",
+        "DerivedData",
+        "node_modules",
+        "dist",
+        ".astro",
+        ".edgeone",
+        ".cache",
+        "coverage",
+    ]
+
     static func calculate(
         at repositoryURL: URL,
         cancellation: GitProcessCancellation? = nil
@@ -98,7 +112,13 @@ enum RepositoryDiskUsage {
             guard let values = try? fileURL.resourceValues(forKeys: resourceKeys) else {
                 return nil
             }
-            guard values.isDirectory != true, values.isRegularFile == true,
+            if values.isDirectory == true {
+                if Self.excludedDirectoryNames.contains(fileURL.lastPathComponent) {
+                    enumerator.skipDescendants()
+                }
+                continue
+            }
+            guard values.isRegularFile == true,
                   let allocatedSize = values.fileAllocatedSize else {
                 continue
             }

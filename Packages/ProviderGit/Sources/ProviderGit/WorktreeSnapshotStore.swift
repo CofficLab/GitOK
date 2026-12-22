@@ -11,10 +11,8 @@ import KitGit
 final class WorktreeSnapshotStore: @unchecked Sendable {
     private final class Pending: @unchecked Sendable {
         let group = DispatchGroup()
-        let generation: UInt64
 
-        init(generation: UInt64) {
-            self.generation = generation
+        init() {
             group.enter()
         }
     }
@@ -23,8 +21,6 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
         let snapshot: GitWorktreeSnapshot
         let generation: UInt64
         let updatedAt: Date
-        /// 扫描序号：单调递增，用于判断「等待期间是否已经有新的扫描完成」。
-        let sequence: UInt64
     }
 
     private let lock = NSLock()
@@ -39,8 +35,6 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
     private var generations: [String: UInt64] = [:]
     private var cached: [String: Cached] = [:]
     private var pending: [String: Pending] = [:]
-    /// 已完成扫描的序号（单调递增）。
-    private var scanSequence: UInt64 = 0
 
     /// Loads the current worktree snapshot for `repository`.
     ///
@@ -48,6 +42,9 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
     ///   - force: Skip the freshness window and always collect a new snapshot.
     ///     The previously cached snapshot stays available through
     ///     ``cached(repository:)`` so the UI can keep showing it meanwhile.
+    ///     A forced request never reuses an in-flight scan that started before
+    ///     it: such a scan may have observed the repository before the change
+    ///     that triggered the refresh.
     ///   - loader: Performs the actual scan. It may run more than once when the
     ///     repository is invalidated while a scan is in flight.
     func load(
@@ -59,24 +56,14 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
         let key = repository.standardizedFileURL.path
         var rescans = 0
 
-        lock.lock()
-        // 记录本次请求时的扫描序号：等待在途扫描期间完成的扫描同样算「最新
-        // 数据」，强制刷新不必再扫一次（否则每个消费者都会重复扫描同一仓库）。
-        let requestedSequence = scanSequence
-        lock.unlock()
-
         while true {
             if cancellation?.isCancelled == true { throw CancellationError() }
 
             lock.lock()
             let generation = generations[key, default: 0]
-            if let value = cached[key], value.generation == generation {
+            if !force, let value = cached[key], value.generation == generation {
                 let age = Date().timeIntervalSince(value.updatedAt)
-                if !force, age < freshness {
-                    lock.unlock()
-                    return value.snapshot
-                }
-                if force, value.sequence > requestedSequence {
+                if age < freshness {
                     lock.unlock()
                     return value.snapshot
                 }
@@ -90,7 +77,7 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
                 continue
             }
 
-            let current = Pending(generation: generation)
+            let current = Pending()
             pending[key] = current
             lock.unlock()
 
@@ -102,12 +89,10 @@ final class WorktreeSnapshotStore: @unchecked Sendable {
                 // holds, so it must not be handed out as the current one.
                 let wasInvalidated = generations[key, default: 0] != generation
                 if !wasInvalidated {
-                    scanSequence &+= 1
                     cached[key] = Cached(
                         snapshot: snapshot,
                         generation: generation,
-                        updatedAt: Date(),
-                        sequence: scanSequence
+                        updatedAt: Date()
                     )
                 }
                 if pending[key] === current {

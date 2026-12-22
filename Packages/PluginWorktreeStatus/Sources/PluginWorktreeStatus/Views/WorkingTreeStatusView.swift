@@ -2,23 +2,12 @@ import KitGit
 import LumiUI
 import ProviderGitRepositoryWatch
 import ProviderGit
-import ProviderGitConflictResolver
 import ProviderProjects
 import ProviderToast
 import SwiftUI
 
 private func loc(_ key: String) -> String {
     WorktreeStatusLocalization.string(key, bundle: .module)
-}
-
-private extension GitRemoteOperation.SyncStep {
-    var localizationKey: String {
-        switch self {
-        case .fetch: "Fetch failed"
-        case .merge: "Merge failed"
-        case .push: "Push failed"
-        }
-    }
 }
 
 /// The two intentional actions represented by the compact rail control.
@@ -49,20 +38,6 @@ enum WorktreeSyncBadgeFormatter {
     }
 }
 
-private enum WorktreeStatusPublishError: LocalizedError {
-    case noCurrentBranch
-    case noRemote
-
-    var errorDescription: String? {
-        switch self {
-        case .noCurrentBranch:
-            "Unable to publish because the repository is not on a local branch."
-        case .noRemote:
-            "Unable to publish because the repository has no remote configured."
-        }
-    }
-}
-
 /// 工作区状态 Rail 区块视图：复刻旧版 GitOK 的 commit 列表顶部状态头。
 ///
 /// 视觉：72pt 高，左侧两行文字（标题+副标题），右侧主题色 Branch Pulse 按钮
@@ -75,16 +50,44 @@ private enum WorktreeStatusPublishError: LocalizedError {
 /// 选中态（对齐旧版 WorkingStateSummaryView）：未选中任何 commit 时工作区
 /// 处于选中态，背景高亮（`theme.appListRowSelectedBackground` + 主色描边）；
 /// 用户点选 commit 行后取消选中，背景恢复 `theme.surface`。
+/// 工作区状态视图对项目 / 仓库监听事件的响应策略。
+///
+/// 切换项目只需要读取目标项目的缓存/预热快照；失效新项目快照会迫使它做一次
+/// 完整扫描，导致切换变慢。监听生命周期事件（`.started` / `.stopped`）也不
+/// 代表仓库内容变化，不应触发失效与强制重读。
+@MainActor
+enum WorktreeStatusEventPolicy {
+    enum Action: Equatable {
+        case ignore
+        case reloadCurrent
+        case invalidateAndReload
+    }
+
+    static func projectAction(for event: ProjectProvidingEvent) -> Action {
+        switch event {
+        case .selectionChanged:
+            .reloadCurrent
+        case .dataChanged:
+            .invalidateAndReload
+        case .projectsChanged, .commitSelectionChanged, .currentFileChanged:
+            .ignore
+        }
+    }
+
+    static func watchAction(for event: GitRepositoryWatchingEvent) -> Action {
+        event.isRepositoryDataChange ? .invalidateAndReload : .ignore
+    }
+}
+
 struct WorkingTreeStatusView: View {
     let projects: any ProjectProviding
     let git: any GitProviding
     let gitWatch: (any GitRepositoryWatching)?
-    let toast: (any ToastProviding)?
-    let requestConflictResolution: @MainActor () -> Void
     @LumiTheme private var theme
     @LumiMotionPreferenceReader private var motionPreference
     @StateObject private var projectObservation: ProjectObservationModel
     @StateObject private var gitWatchObservation: GitRepositoryWatchObservationModel
+    @ObservedObject private var remoteActions: WorktreeRemoteActionCoordinator
 
     // 工作区状态
     @State private var changeCount: Int = 0
@@ -93,14 +96,6 @@ struct WorkingTreeStatusView: View {
 
     // 远程跟踪状态
     @State private var trackingStatus = GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
-
-    // 活动状态
-    @State private var activityStatus: String?
-    @State private var isSynchronizing = false
-    @State private var isPushing = false
-    @State private var syncProgress: GitSyncProgress?
-    @State private var actionFeedback: WorktreeActionFeedback = .idle
-    @State private var reservedActionButtonWidth: CGFloat?
 
     @State private var loadedProjectURL: URL?
     @State private var isLoading = false
@@ -112,43 +107,53 @@ struct WorkingTreeStatusView: View {
     init(
         projects: any ProjectProviding,
         git: any GitProviding,
-        gitWatch: (any GitRepositoryWatching)? = nil,
-        toast: (any ToastProviding)? = nil,
-        requestConflictResolution: @escaping @MainActor () -> Void = {}
+        remoteActions: WorktreeRemoteActionCoordinator,
+        gitWatch: (any GitRepositoryWatching)? = nil
     ) {
         self.projects = projects
         self.git = git
         self.gitWatch = gitWatch
-        self.toast = toast
-        self.requestConflictResolution = requestConflictResolution
+        _remoteActions = ObservedObject(wrappedValue: remoteActions)
         _projectObservation = StateObject(wrappedValue: ProjectObservationModel(projects: projects))
         _gitWatchObservation = StateObject(wrappedValue: GitRepositoryWatchObservationModel(gitWatch: gitWatch))
     }
 
     var body: some View {
         Group {
-            if let project = projects.currentProject,
-               FileManager.default.fileExists(atPath: project.url.path) {
+            if projects.currentProject != nil {
                 summaryRow
             }
         }
         .onReceive(projectObservation.$lastEvent) { event in
             guard let event else { return }
-            if let url = projects.currentProject?.url {
-                git.invalidateWorktreeSnapshot(in: url)
-            }
-            if case .dataChanged = event {
-                reloadIfNeeded(force: true)
-            } else {
+            switch WorktreeStatusEventPolicy.projectAction(for: event) {
+            case .ignore:
+                break
+            case .reloadCurrent:
                 reloadIfNeeded()
+            case .invalidateAndReload:
+                if let url = projects.currentProject?.url {
+                    git.invalidateWorktreeSnapshot(in: url)
+                }
+                reloadIfNeeded(force: true)
             }
         }
         .onReceive(gitWatchObservation.$lastEvent) { event in
-            guard event != nil else { return }
+            guard let event else { return }
+            guard WorktreeStatusEventPolicy.watchAction(for: event) == .invalidateAndReload else {
+                return
+            }
             if let url = projects.currentProject?.url {
                 git.invalidateWorktreeSnapshot(in: url)
             }
             // 仓库或工作区变化 → 强制刷新工作区状态；后台刷新不切换 loading UI。
+            reloadIfNeeded(force: true)
+        }
+        .onReceive(remoteActions.$lastCompletion) { completion in
+            guard let completion,
+                  let currentURL = projects.currentProject?.url.standardizedFileURL,
+                  completion.repository.standardizedFileURL == currentURL else { return }
+            git.invalidateWorktreeSnapshot(in: currentURL)
             reloadIfNeeded(force: true)
         }
         .onAppear { reloadIfNeeded() }
@@ -222,12 +227,26 @@ struct WorkingTreeStatusView: View {
         .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
     }
 
+    private var currentRemoteState: WorktreeRemoteActionState {
+        guard let url = projects.currentProject?.url else {
+            return WorktreeRemoteActionState()
+        }
+        return remoteActions.state(for: url)
+    }
+
+    private var currentRemoteActivityText: String? {
+        WorktreeRemoteActionStatusFormatter.activityText(
+            for: currentRemoteState,
+            localize: { loc($0) }
+        )
+    }
+
     private var statusTitle: String {
         if isLoading {
             return loc("Loading")
         }
-        if let activityStatus {
-            return activityStatus
+        if let activity = currentRemoteActivityText {
+            return activity
         }
         if loadError != nil {
             return loc("Unable to Load Git Status")
@@ -259,17 +278,23 @@ struct WorkingTreeStatusView: View {
 
     @ViewBuilder
     private var syncButton: some View {
+        let state = currentRemoteState
         WorktreeActionButton(
             mode: primaryActionMode,
             badge: syncBadgeText,
             isLoading: isLoading,
-            activity: activityStatus,
-            progressText: syncProgressText,
-            showsSuccess: actionFeedback == .success,
-            reservedWidth: reservedActionButtonWidth,
+            isBusy: state.isBusy,
+            activity: currentRemoteActivityText,
+            progressText: WorktreeRemoteActionStatusFormatter.progressText(for: state),
+            showsSuccess: state.showsSuccess,
+            reservedWidth: state.reservedWidth,
             action: performPrimaryAction
         )
-        .disabled(isSynchronizing || isPushing || isLoading || actionFeedback == .success)
+        .disabled(WorktreeActionButtonStateResolver.isDisabled(
+            isLoading: isLoading,
+            isRemoteBusy: state.isBusy,
+            showsSuccess: state.showsSuccess
+        ))
         .help(primaryActionHelp)
     }
 
@@ -290,195 +315,16 @@ struct WorkingTreeStatusView: View {
     }
 
     private func performPrimaryAction() {
-        if let project = projects.currentProject,
-           git.hasConflictOperation(in: project.url) {
-            // 合并/Cherry-pick 已经在进行时，工作区按钮的语义应变成
-            // “继续处理冲突”，不能再次发起同步。
-            requestConflictResolution()
-            reloadIfNeeded(force: true)
-            return
-        }
-        if trackingStatus.hasUpstream {
-            performSynchronize()
-        } else {
-            performPublish()
-        }
-    }
-
-    // MARK: - Remote Operations
-
-    private func performSynchronize() {
         guard let project = projects.currentProject else { return }
-        beginRemoteAction()
-        isSynchronizing = true
-        activityStatus = loc("Synchronizing")
-        syncProgress = nil
-        let url = project.url
-
-        // 远程传输进度由 libgit2 回调产生（在同步任务线程上），
-        // 通过 AsyncStream 汇入 MainActor，避免每次回调都新建 Task。
-        let (stream, continuation) = AsyncStream<GitSyncProgress>.makeStream()
-        Task { @MainActor in
-            for await progress in stream {
-                syncProgress = progress
-                activityStatus = activityLabel(for: progress)
-            }
-        }
-        Task.detached(priority: .userInitiated) {
-            let result = Result {
-                try git.synchronize(in: url, onProgress: { continuation.yield($0) })
-            }
-            continuation.finish()
-            await MainActor.run {
-                isSynchronizing = false
-                syncProgress = nil
-                activityStatus = nil
-                switch result {
-                case .success:
-                    showActionSuccess()
-                    reloadIfNeeded(force: true)
-                case let .failure(error):
-                    reservedActionButtonWidth = nil
-                    presentSyncFailure(error: error, repository: url)
-                }
-            }
-        }
-    }
-
-    /// 首次推送不能调用裸 `git push`：没有 upstream 时 Git 会直接失败。
-    /// 这里通过稳定的 Git Provider 发布当前分支，并同时设置 upstream。
-    private func performPublish() {
-        guard let project = projects.currentProject else { return }
-        beginRemoteAction()
-        isPushing = true
-        activityStatus = loc("Pushing")
-        syncProgress = nil
-        let url = project.url
-
-        let (stream, continuation) = AsyncStream<GitSyncProgress>.makeStream()
-        Task { @MainActor in
-            for await progress in stream {
-                syncProgress = progress
-                activityStatus = activityLabel(for: progress)
-            }
-        }
-        Task.detached(priority: .userInitiated) {
-            let result = Result<Void, Error> {
-                guard let branch = git.currentBranch(in: url) else {
-                    throw WorktreeStatusPublishError.noCurrentBranch
-                }
-
-                let remotes = git.listRemotes(in: url)
-                let remote = remotes
-                    .first(where: { $0.name == "origin" })
-                    ?? remotes.first
-                guard let remote else {
-                    throw WorktreeStatusPublishError.noRemote
-                }
-
-                try git.publishBranch(
-                    localBranch: branch,
-                    remote: remote.name,
-                    remoteBranch: branch,
-                    in: url,
-                    onProgress: { continuation.yield($0) }
-                )
-            }
-            continuation.finish()
-            await MainActor.run {
-                isPushing = false
-                syncProgress = nil
-                activityStatus = nil
-                switch result {
-                case .success:
-                    showActionSuccess()
-                    reloadIfNeeded(force: true)
-                case let .failure(error):
-                    reservedActionButtonWidth = nil
-                    presentSyncFailure(
-                        operation: loc("Push failed"),
-                        message: error.localizedDescription
-                    )
-                }
-            }
-        }
-    }
-
-    private func beginRemoteAction() {
-        actionFeedback = .idle
-        // 预留进度展示宽度（orbit loader + "100%"），避免传输中途按钮宽度跳动。
-        reservedActionButtonWidth = max(
+        let reservedWidth = max(
             WorktreeActionButton.width(for: syncBadgeText),
             WorktreeActionButton.progressWidth
         )
-    }
-
-    /// 远程传输阶段的活动标题，如 "Downloading · 45% · 4.2 MB/s"。
-    private func activityLabel(for progress: GitSyncProgress) -> String {
-        let base: String
-        switch progress.stage {
-        case .fetching: base = loc("Downloading")
-        case .integrating: base = loc("Applying updates")
-        case .pushing: base = loc("Uploading")
-        }
-        var parts = [base]
-        if let fraction = progress.fractionCompleted {
-            parts.append("\(Int((fraction * 100).rounded()))%")
-        }
-        if let rate = progress.bytesPerSecond {
-            parts.append(byteRateText(rate))
-        }
-        return parts.joined(separator: " · ")
-    }
-
-    private func byteRateText(_ bytesPerSecond: Double) -> String {
-        let formatter = ByteCountFormatter()
-        formatter.countStyle = .memory
-        return "\(formatter.string(fromByteCount: Int64(bytesPerSecond)))/s"
-    }
-
-    private var syncProgressText: String? {
-        guard let fraction = syncProgress?.fractionCompleted else { return nil }
-        return "\(Int((fraction * 100).rounded()))%"
-    }
-
-    private func showActionSuccess() {
-        actionFeedback = .success
-        Task { @MainActor in
-            try? await Task.sleep(nanoseconds: 450_000_000)
-            actionFeedback = .idle
-            reservedActionButtonWidth = nil
-        }
-    }
-
-    /// 同步失败进入公共 Toast 提供者的持久化错误面板，避免普通 Toast
-    /// 自动消失或截断关键信息。
-    @MainActor
-    private func presentSyncFailure(error: Error, repository: URL) {
-        let operation: String
-        let message: String
-        if let syncError = error as? GitRemoteOperation.SyncError {
-            // Merge 冲突由 GitConflictResolverPlugin 接管并自动打开冲突面板；
-            // 不再叠加阻断层，避免把可操作的冲突解决 UI 盖住。
-            if case .merge = syncError.step,
-               git.hasConflictOperation(in: repository) {
-                reloadIfNeeded(force: true)
-                requestConflictResolution()
-                return
-            }
-            operation = loc(syncError.step.localizationKey)
-            message = syncError.message
-        } else {
-            operation = loc("Sync failed")
-            message = error.localizedDescription
-        }
-        presentSyncFailure(operation: operation, message: message)
-    }
-
-    @MainActor
-    private func presentSyncFailure(operation: String, message: String) {
-        toast?.presentError(title: operation, message: message)
-        reloadIfNeeded(force: true)
+        remoteActions.performPrimaryAction(
+            in: project.url,
+            hasUpstream: trackingStatus.hasUpstream,
+            reservedWidth: reservedWidth
+        )
     }
 
     // MARK: - Loading
@@ -542,14 +388,6 @@ struct WorkingTreeStatusView: View {
         }
 
         let url = project.url
-        guard FileManager.default.fileExists(atPath: url.path) else {
-            isLoading = false
-            isClean = false
-            changeCount = 0
-            branch = nil
-            trackingStatus = GitRefReader.RemoteTrackingStatus(ahead: 0, behind: 0, hasUpstream: false)
-            return
-        }
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
         statusCancellation = cancellation
 
@@ -592,11 +430,6 @@ struct WorkingTreeStatusView: View {
 
 // MARK: - Branch Pulse Button
 
-private enum WorktreeActionFeedback: Equatable {
-    case idle
-    case success
-}
-
 /// A compact, theme-aware primary action control for the worktree rail.
 ///
 /// The button stays icon-only to fit the narrow rail. It expands only when a
@@ -606,6 +439,7 @@ private struct WorktreeActionButton: View {
     let mode: WorktreeStatusActionMode
     let badge: String?
     let isLoading: Bool
+    let isBusy: Bool
     let activity: String?
     /// 远程传输进行中的百分比文本（如 "45%"）；nil 表示尚无可用进度。
     let progressText: String?
@@ -620,19 +454,14 @@ private struct WorktreeActionButton: View {
     @LumiMotionPreferenceReader private var motionPreference
     @State private var isHovered = false
 
-    private var isBusy: Bool { activity != nil }
-
     private var contentState: WorktreeActionButtonContentState {
-        if showsSuccess {
-            return .success
-        }
-        if isLoading || isBusy {
-            return .loading
-        }
-        if let badge {
-            return .badge(badge)
-        }
-        return .action(mode)
+        WorktreeActionButtonStateResolver.resolve(
+            isLoading: isLoading,
+            isRemoteBusy: isBusy,
+            showsSuccess: showsSuccess,
+            badge: badge,
+            mode: mode
+        )
     }
 
     var body: some View {
@@ -782,13 +611,6 @@ private struct WorktreeActionButton: View {
         Capsule(style: .continuous)
             .stroke(actionColor.opacity(isHovered ? 0.34 : 0.18), lineWidth: 0.75)
     }
-}
-
-private enum WorktreeActionButtonContentState: Equatable {
-    case loading
-    case success
-    case badge(String)
-    case action(WorktreeStatusActionMode)
 }
 
 /// Large, immediately recognizable action glyph. Remote counts remain a

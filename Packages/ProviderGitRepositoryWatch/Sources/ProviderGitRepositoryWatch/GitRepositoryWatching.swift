@@ -38,6 +38,23 @@ public enum GitRepositoryWatchingEvent: Equatable, Sendable {
     case workingTreeChanged
 }
 
+// MARK: - Event Scope
+
+public extension GitRepositoryWatchingEvent {
+    /// 是否代表仓库内容（`.git` 状态或工作区文件）真实发生变化。
+    ///
+    /// `.started` / `.stopped` 只是监听生命周期通知，不携带仓库数据变化；
+    /// 消费方不应因它们失效缓存或强制重读仓库。
+    var isRepositoryDataChange: Bool {
+        switch self {
+        case .started, .stopped:
+            false
+        case .headChanged, .indexChanged, .stashChanged, .refsChanged, .workingTreeChanged:
+            true
+        }
+    }
+}
+
 // MARK: - Observer Handle
 
 /// 仓库监听观察者的取消句柄。

@@ -28,8 +28,8 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
     // MARK: - startWatching on non-git directory
 
-    /// 非 git 仓库目录：解析失败，状态保持未监听。
-    func testStartWatchingOnNonGitDirectoryStaysClean() {
+    /// 非 git 仓库目录：后台解析失败，状态保持未监听。
+    func testStartWatchingOnNonGitDirectoryStaysClean() async {
         let provider = GitRepositoryWatchProvider()
         var received: [GitRepositoryWatchingEvent] = []
         let handle = provider.addObserver { received.append($0) }
@@ -42,6 +42,8 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
         defer { try? FileManager.default.removeItem(at: tempURL) }
 
         provider.startWatching(repositoryURL: tempURL)
+        let finished = await waitUntil { !provider.isPreparingWatcher }
+        XCTAssertTrue(finished)
 
         // 解析失败 → 状态回到未监听，不广播任何事件。
         XCTAssertNil(provider.watchingRepositoryURL)
@@ -51,12 +53,10 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
     // MARK: - startWatching on real git repository
 
-    /// 真实 git 仓库：能成功解析 .git 目录并开始监听。
-    func testStartWatchingOnRealGitRepository() throws {
+    /// 真实 git 仓库：startWatching 同步返回，后台完成 .git 解析与监听启动。
+    func testStartWatchingOnRealGitRepository() async throws {
         // 用本仓库（GitOK）作为真实 git 仓库样本。
-        let repoURL = findNearestGitRepository()
-        try XCTSkipUnless(repoURL != nil, "找不到可测试的 git 仓库")
-        guard let repoURL else { return }
+        let repoURL = try XCTSkipUnlessReturn(findNearestGitRepository())
 
         let provider = GitRepositoryWatchProvider()
         var received: [GitRepositoryWatchingEvent] = []
@@ -65,8 +65,18 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
         provider.startWatching(repositoryURL: repoURL)
 
-        XCTAssertEqual(provider.watchingRepositoryURL, repoURL.standardizedFileURL)
-        XCTAssertTrue(provider.isWatcherActive)
+        // 主线程调用不得等待磁盘读取 / FSEventStream 启动。
+        XCTAssertTrue(provider.isPreparingWatcher)
+        XCTAssertNil(provider.watchingRepositoryURL)
+        XCTAssertFalse(provider.isWatcherActive)
+        XCTAssertTrue(received.isEmpty)
+
+        let installed = await waitUntil {
+            provider.isWatcherActive
+                && provider.watchingRepositoryURL == repoURL.standardizedFileURL
+        }
+        XCTAssertTrue(installed)
+        XCTAssertFalse(provider.isPreparingWatcher)
         XCTAssertNotNil(provider.watchedGitDirectoryPath)
         XCTAssertEqual(received.count, 1)
         if case .started(let url) = received.first {
@@ -78,7 +88,35 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
     // MARK: - stopWatching
 
-    func testStopWatchingAfterStart() throws {
+    func testStopWatchingAfterStart() async throws {
+        let repoURL = try XCTSkipUnlessReturn(findNearestGitRepository())
+        let provider = GitRepositoryWatchProvider()
+        var received: [GitRepositoryWatchingEvent] = []
+        let handle = provider.addObserver { received.append($0) }
+        defer { handle.cancel() }
+
+        provider.startWatching(repositoryURL: repoURL)
+        let started = await waitUntil { provider.isWatcherActive }
+        XCTAssertTrue(started)
+
+        provider.stopWatching()
+
+        XCTAssertNil(provider.watchingRepositoryURL)
+        XCTAssertFalse(provider.isWatcherActive)
+        XCTAssertEqual(received.count, 2)
+        if case .started = received.first {
+            // ok
+        } else {
+            XCTFail("expected .started first")
+        }
+        if case .stopped = received.last {
+            // ok
+        } else {
+            XCTFail("expected .stopped as last event")
+        }
+    }
+
+    func testStopWatchingWhilePreparationIsPendingBroadcastsNothing() async throws {
         let repoURL = try XCTSkipUnlessReturn(findNearestGitRepository())
         let provider = GitRepositoryWatchProvider()
         var received: [GitRepositoryWatchingEvent] = []
@@ -88,14 +126,46 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
         provider.startWatching(repositoryURL: repoURL)
         provider.stopWatching()
 
+        let finished = await waitUntil { !provider.isPreparingWatcher }
+        XCTAssertTrue(finished)
         XCTAssertNil(provider.watchingRepositoryURL)
         XCTAssertFalse(provider.isWatcherActive)
-        XCTAssertEqual(received.count, 2)
-        if case .stopped = received.last {
-            // ok
-        } else {
-            XCTFail("expected .stopped as last event")
+        XCTAssertTrue(received.isEmpty)
+    }
+
+    func testRapidSwitchingOnlyInstallsFinalRepository() async throws {
+        let first = try makeSyntheticGitRepository()
+        let second = try makeSyntheticGitRepository()
+        let third = try makeSyntheticGitRepository()
+        defer {
+            try? FileManager.default.removeItem(at: first)
+            try? FileManager.default.removeItem(at: second)
+            try? FileManager.default.removeItem(at: third)
         }
+        let provider = GitRepositoryWatchProvider()
+        var received: [GitRepositoryWatchingEvent] = []
+        let handle = provider.addObserver { received.append($0) }
+        defer { handle.cancel() }
+
+        provider.startWatching(repositoryURL: first)
+        provider.startWatching(repositoryURL: second)
+        provider.startWatching(repositoryURL: third)
+
+        let installed = await waitUntil {
+            provider.isWatcherActive
+                && provider.watchingRepositoryURL == third.standardizedFileURL
+                && !provider.isPreparingWatcher
+        }
+        XCTAssertTrue(installed)
+        try? await Task.sleep(nanoseconds: 150_000_000)
+
+        XCTAssertEqual(provider.watchingRepositoryURL, third.standardizedFileURL)
+        XCTAssertEqual(provider.watchedGitDirectoryPath, third.appendingPathComponent(".git").path)
+        let started = received.compactMap { event -> URL? in
+            if case .started(let url) = event { return url }
+            return nil
+        }
+        XCTAssertEqual(started, [third.standardizedFileURL])
     }
 
     func testStopWatchingWhenNotWatchingIsNoop() {
@@ -110,7 +180,7 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
     // MARK: - Observer handle
 
-    func testCancelHandleStopsCallbacks() {
+    func testCancelHandleStopsCallbacks() async {
         let provider = GitRepositoryWatchProvider()
         var count = 0
         let handle = provider.addObserver { _ in count += 1 }
@@ -118,6 +188,8 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
 
         // 即使 start 失败，observer 列表已清空，不会再收到后续事件。
         provider.startWatching(repositoryURL: URL(fileURLWithPath: "/non-existent"))
+        let finished = await waitUntil { !provider.isPreparingWatcher }
+        XCTAssertTrue(finished)
         XCTAssertEqual(count, 0)
     }
 
@@ -240,6 +312,39 @@ final class PluginGitRepositoryWatchTests: XCTestCase {
     }
 
     // MARK: - Helpers
+
+    private func waitUntil(
+        timeout: TimeInterval = 5,
+        _ condition: @escaping @MainActor () -> Bool
+    ) async -> Bool {
+        let deadline = Date().addingTimeInterval(timeout)
+        while Date() < deadline {
+            if condition() { return true }
+            try? await Task.sleep(nanoseconds: 20_000_000)
+        }
+        return condition()
+    }
+
+    private func makeSyntheticGitRepository() throws -> URL {
+        let root = FileManager.default.temporaryDirectory
+            .appendingPathComponent("gitok-watch-switch-\(UUID().uuidString)")
+        let gitDir = root.appendingPathComponent(".git")
+        try FileManager.default.createDirectory(
+            at: gitDir.appendingPathComponent("refs/heads"),
+            withIntermediateDirectories: true
+        )
+        try "ref: refs/heads/main\n".write(
+            to: gitDir.appendingPathComponent("HEAD"),
+            atomically: true,
+            encoding: .utf8
+        )
+        try "head-hash\n".write(
+            to: gitDir.appendingPathComponent("refs/heads/main"),
+            atomically: true,
+            encoding: .utf8
+        )
+        return root
+    }
 
     /// 向上查找最近的 git 仓库（用于测试环境定位 GitOK 仓库）。
     private func findNearestGitRepository() -> URL? {

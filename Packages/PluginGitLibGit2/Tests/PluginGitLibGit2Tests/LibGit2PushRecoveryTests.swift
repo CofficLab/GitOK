@@ -33,6 +33,14 @@ struct LibGit2PushRecoveryTests {
         #expect(LibGit2PushFailureClassifier.classify(LibGit2Error.authenticationError) == .authentication)
         #expect(
             LibGit2PushFailureClassifier.classify(
+                LibGit2Error.credentialRejected(
+                    accounts: ["run4think", "nookery"],
+                    message: "unexpected http status code: 404"
+                )
+            ) == .authentication
+        )
+        #expect(
+            LibGit2PushFailureClassifier.classify(
                 LibGit2Error.pushFailed("Updates were rejected because the remote contains work")
             ) == .permanent
         )

@@ -48,6 +48,14 @@ private final class WorktreeChangesWriteGate: @unchecked Sendable {
 ///
 /// 外部仓库数据变化（提交 / 推送 / 分支切换）由 `CommitDetailObserver` 翻译成
 /// ViewModel 的 `worktreeRevision`，这里只订阅 ViewModel，不直接监听通知。
+private struct MissingRepositoryError: LocalizedError {
+    let path: String
+
+    var errorDescription: String? {
+        "Repository path no longer exists: \(path)"
+    }
+}
+
 struct WorktreeChangesView: View {
     private enum BatchAction: Sendable {
         case stage
@@ -155,6 +163,17 @@ struct WorktreeChangesView: View {
             // 仓库数据变化 → 强制重扫。刷新而不是作废共享快照：
             // 作废会让状态条 / 干净概览一起丢掉数据并各自重扫，
             // 刷新则保留上一份快照供立即展示，同时把新结果写回共享缓存。
+            reloadIfNeeded(force: true)
+        }
+        .onReceive(viewModel.$worktreeOwner) { owner in
+            // 共享归属与本地条目脱节时主动对账，避免永久停在加载占位。
+            guard let projectURL = viewModel.selectedProjectURL else { return }
+            guard WorktreeChangesReloadPolicy.shouldReconcile(
+                owner: owner,
+                entriesCount: entries.count,
+                isReading: activeReadCancellation != nil,
+                isCurrentProject: loadedProjectURL == projectURL
+            ) else { return }
             reloadIfNeeded(force: true)
         }
         .alert(
@@ -711,19 +730,32 @@ struct WorktreeChangesView: View {
             return
         }
         let isProjectSwitch = loadedProjectURL != projectURL
-        let cachedSnapshot = isProjectSwitch
-            ? git.cachedWorktreeSnapshot(in: projectURL)
-            : nil
-        if !isProjectSwitch && !force && (hasLoadedSnapshot || activeReadCancellation != nil) { return }
-        if !isProjectSwitch && force && activeReadCancellation != nil {
+        let decision = WorktreeChangesReloadPolicy.decide(
+            hasLoadedSnapshot: hasLoadedSnapshot,
+            entriesCount: entries.count,
+            owner: viewModel.worktreeOwner,
+            isProjectSwitch: isProjectSwitch,
+            force: force,
+            isReading: activeReadCancellation != nil
+        )
+        switch decision {
+        case .skip:
+            return
+        case .coalesceForce:
             // Do not starve the current read when file-system events keep
             // arriving. One follow-up refresh is enough to observe changes
             // that happened while this snapshot was being collected.
             reloadRequestedWhileReading = true
             return
+        case .reload:
+            break
         }
+        let cachedSnapshot = isProjectSwitch
+            ? git.cachedWorktreeSnapshot(in: projectURL)
+            : nil
 
         activeReadCancellation?.cancel()
+        activeReadCancellation = nil
         loadToken &+= 1
         let token = loadToken
         loadedProjectURL = projectURL
@@ -742,18 +774,14 @@ struct WorktreeChangesView: View {
         }
 
         let url = projectURL
-        guard FileManager.default.fileExists(atPath: url.path) else {
-            hasLoadedSnapshot = false
-            entries = []
-            loadError = "Repository path no longer exists: \(url.path)"
-            return
-        }
-
         let cancellation = GitProcessCancellation(forceKillAfter: 1)
         activeReadCancellation = cancellation
         // 工作区变更是后台快照读取，不应以 userInitiated 优先级占用并发线程。
         Task.detached(priority: .utility) {
-            let result = Result {
+            let result = Result<[GitStatusEntry], Error> {
+                guard FileManager.default.fileExists(atPath: url.path) else {
+                    throw MissingRepositoryError(path: url.path)
+                }
                 // 强制刷新跳过快照的新鲜度窗口（数据可能已经变了），
                 // 普通读取则尽量复用共享缓存，避免同一仓库重复扫描。
                 if force {
@@ -775,6 +803,10 @@ struct WorktreeChangesView: View {
                     }
                     loadError = nil
                 case .failure(let error):
+                    if error is MissingRepositoryError {
+                        hasLoadedSnapshot = false
+                        entries = []
+                    }
                     loadError = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
                 }
                 if shouldReload {

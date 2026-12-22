@@ -160,6 +160,58 @@ final class PluginRootViewTests: XCTestCase {
         }
     }
 
+    private func awaitWorkspaceState(
+        _ provider: GitOKRootViewProvider,
+        _ expected: RootWorkspaceState,
+        timeout: TimeInterval = 2,
+        file: StaticString = #filePath,
+        line: UInt = #line
+    ) async {
+        let deadline = Date().addingTimeInterval(timeout)
+        while provider.workspaceState != expected, Date() < deadline {
+            try? await Task.sleep(nanoseconds: 5_000_000)
+        }
+        XCTAssertEqual(provider.workspaceState, expected, file: file, line: line)
+    }
+
+    private final class SuspendedInspection: @unchecked Sendable {
+        private let condition = NSCondition()
+        private var startedCount = 0
+        private var releasedCount = 0
+        private let result: RepositoryWorkspaceInspection
+
+        init(result: RepositoryWorkspaceInspection) {
+            self.result = result
+        }
+
+        func inspect() -> RepositoryWorkspaceInspection {
+            condition.lock()
+            startedCount += 1
+            condition.broadcast()
+            condition.unlock()
+            condition.lock()
+            while releasedCount == 0 {
+                condition.wait()
+            }
+            releasedCount -= 1
+            condition.unlock()
+            return result
+        }
+
+        var started: Bool {
+            condition.lock()
+            defer { condition.unlock() }
+            return startedCount > 0
+        }
+
+        func release() {
+            condition.lock()
+            releasedCount += 1
+            condition.broadcast()
+            condition.unlock()
+        }
+    }
+
     // MARK: - 基本元数据
 
     func testPluginMetadata() {
@@ -309,7 +361,7 @@ final class PluginRootViewTests: XCTestCase {
     }
 
     /// 当前项目目录不存在 → 根布局进入 projectMissing 状态。
-    func testOnBootSetsMissingProjectWorkspaceState() throws {
+    func testOnBootSetsMissingProjectWorkspaceState() async throws {
         let kernel = KernelCoreContainer()
         let mockProjects = MockProjects()
         mockProjects.projects = [
@@ -322,8 +374,8 @@ final class PluginRootViewTests: XCTestCase {
         let plugin = RootViewPlugin()
         try plugin.onBoot(kernel: kernel)
 
-        XCTAssertEqual(
-            try XCTUnwrap(plugin.provider).workspaceState,
+        await awaitWorkspaceState(
+            try XCTUnwrap(plugin.provider),
             .projectMissing(path: "/definitely/missing/repo")
         )
     }
@@ -352,7 +404,7 @@ final class PluginRootViewTests: XCTestCase {
     }
 
     /// clone 结束后任务事件驱动根布局重新判断目录状态。
-    func testCloneEventUpdatesWorkspaceState() throws {
+    func testCloneEventUpdatesWorkspaceState() async throws {
         let kernel = KernelCoreContainer()
         let mockProjects = MockProjects()
         let project = Project(
@@ -376,14 +428,11 @@ final class PluginRootViewTests: XCTestCase {
         mockCloneRepository.activeDestinations.removeAll()
         mockCloneRepository.notify(.tasksChanged)
 
-        XCTAssertEqual(
-            provider.workspaceState,
-            .projectMissing(path: project.url.path)
-        )
+        await awaitWorkspaceState(provider, .projectMissing(path: project.url.path))
     }
 
     /// 当前项目目录存在且是 Git 仓库 → 根布局进入 ready 状态。
-    func testOnBootSetsReadyWorkspaceState() throws {
+    func testOnBootSetsReadyWorkspaceState() async throws {
         let kernel = KernelCoreContainer()
         let mockProjects = MockProjects()
         let project = Project(url: try makeTempGitRepository(), title: "Temp")
@@ -395,7 +444,7 @@ final class PluginRootViewTests: XCTestCase {
         let plugin = RootViewPlugin()
         try plugin.onBoot(kernel: kernel)
 
-        XCTAssertEqual(try XCTUnwrap(plugin.provider).workspaceState, .ready)
+        await awaitWorkspaceState(try XCTUnwrap(plugin.provider), .ready)
     }
 
     /// 失败任务即使留下 `.git` 目录，也必须阻止 Git 工作区挂载。
@@ -422,7 +471,7 @@ final class PluginRootViewTests: XCTestCase {
     }
 
     /// 当前项目目录存在但不是 Git 仓库 → 根布局进入 notGitRepository 状态。
-    func testOnBootSetsNotGitRepositoryWorkspaceState() throws {
+    func testOnBootSetsNotGitRepositoryWorkspaceState() async throws {
         let kernel = KernelCoreContainer()
         let mockProjects = MockProjects()
         let url = FileManager.default.temporaryDirectory
@@ -440,14 +489,14 @@ final class PluginRootViewTests: XCTestCase {
         let plugin = RootViewPlugin()
         try plugin.onBoot(kernel: kernel)
 
-        XCTAssertEqual(
-            try XCTUnwrap(plugin.provider).workspaceState,
+        await awaitWorkspaceState(
+            try XCTUnwrap(plugin.provider),
             .notGitRepository(path: url.path)
         )
     }
 
-    /// 项目切换时状态同步更新，业务工作区无需先渲染一次。
-    func testWorkspaceStateUpdatesOnProjectSelectionChange() throws {
+    /// 项目切换后异步校验目录并更新状态。
+    func testWorkspaceStateUpdatesOnProjectSelectionChange() async throws {
         let kernel = KernelCoreContainer()
         let mockProjects = MockProjects()
         try kernel.registerProvider((any RootViewProviding).self, GitOKRootViewProvider())
@@ -462,15 +511,15 @@ final class PluginRootViewTests: XCTestCase {
         mockProjects.projects = [project]
         mockProjects.currentProject = project
         mockProjects.notifySelectionChanged()
-        XCTAssertEqual(provider.workspaceState, .ready)
+        await awaitWorkspaceState(provider, .ready)
 
         mockProjects.currentProject = Project(
             url: URL(fileURLWithPath: "/definitely/missing/repo"),
             title: "Missing"
         )
         mockProjects.notifySelectionChanged()
-        XCTAssertEqual(
-            provider.workspaceState,
+        await awaitWorkspaceState(
+            provider,
             .projectMissing(path: "/definitely/missing/repo")
         )
     }
@@ -494,6 +543,85 @@ final class PluginRootViewTests: XCTestCase {
         mockProjects.currentProject = project
         mockProjects.notifySelectionChanged()
         XCTAssertEqual(hostProvider.workspaceState, .noProject)
+    }
+
+    /// 旧项目的异步校验结果晚到，不得覆盖当前项目的新状态。
+    func testStaleInspectionResultIsIgnoredAfterProjectSwitch() async throws {
+        let kernel = KernelCoreContainer()
+        let mockProjects = MockProjects()
+        let projectA = Project(
+            url: URL(fileURLWithPath: "/tmp/GitOKRootViewStale-A"),
+            title: "A"
+        )
+        let projectB = Project(
+            url: URL(fileURLWithPath: "/tmp/GitOKRootViewStale-B"),
+            title: "B"
+        )
+        mockProjects.projects = [projectA, projectB]
+        mockProjects.currentProject = projectA
+        try kernel.registerProvider((any RootViewProviding).self, GitOKRootViewProvider())
+        try kernel.registerProvider((any ProjectProviding).self, mockProjects)
+
+        let aURL = projectA.url.standardizedFileURL
+        let gate = SuspendedInspection(
+            result: RepositoryWorkspaceInspection(directoryExists: false, gitExists: false)
+        )
+        let plugin = RootViewPlugin(inspectRepository: { url in
+            if url.standardizedFileURL == aURL {
+                return gate.inspect()
+            }
+            return RepositoryWorkspaceInspection(directoryExists: true, gitExists: true)
+        })
+        try plugin.onBoot(kernel: kernel)
+        let provider = try XCTUnwrap(plugin.provider)
+
+        let deadline = Date().addingTimeInterval(2)
+        while !gate.started, Date() < deadline {
+            try? await Task.sleep(nanoseconds: 2_000_000)
+        }
+        XCTAssertTrue(gate.started)
+
+        mockProjects.currentProject = projectB
+        mockProjects.notifySelectionChanged()
+        await awaitWorkspaceState(provider, .ready)
+
+        gate.release()
+        try? await Task.sleep(nanoseconds: 100_000_000)
+        XCTAssertEqual(provider.workspaceState, .ready)
+    }
+
+    /// 卸载后晚到的异步校验结果不得重新驱动根布局状态。
+    func testShutdownIgnoresInFlightInspectionResult() async throws {
+        let kernel = KernelCoreContainer()
+        let mockProjects = MockProjects()
+        let project = Project(
+            url: URL(fileURLWithPath: "/tmp/GitOKRootViewShutdown-A"),
+            title: "A"
+        )
+        mockProjects.projects = [project]
+        mockProjects.currentProject = project
+        let hostProvider = GitOKRootViewProvider()
+        hostProvider.setWorkspaceState(.noProject)
+        try kernel.registerProvider((any RootViewProviding).self, hostProvider)
+        try kernel.registerProvider((any ProjectProviding).self, mockProjects)
+
+        let gate = SuspendedInspection(
+            result: RepositoryWorkspaceInspection(directoryExists: false, gitExists: false)
+        )
+        let plugin = RootViewPlugin(inspectRepository: { _ in gate.inspect() })
+        try plugin.onBoot(kernel: kernel)
+
+        let deadline = Date().addingTimeInterval(2)
+        while !gate.started, Date() < deadline {
+            try? await Task.sleep(nanoseconds: 2_000_000)
+        }
+        XCTAssertTrue(gate.started)
+
+        try plugin.onShutdown(kernel: kernel)
+        gate.release()
+        try? await Task.sleep(nanoseconds: 100_000_000)
+        XCTAssertEqual(hostProvider.workspaceState, .noProject)
+        XCTAssertNil(plugin.provider)
     }
 
     /// 无 ProjectProviding 时 onBoot 不崩溃（优雅降级）。

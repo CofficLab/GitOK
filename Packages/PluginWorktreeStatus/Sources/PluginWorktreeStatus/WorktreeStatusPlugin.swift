@@ -42,6 +42,7 @@ public final class WorktreeStatusPlugin: SuperPlugin, SuperLog {
 
     private var sceneViewModel: WorkspaceSceneVisibilityViewModel?
     private var sceneObserver: WorktreeStatusSceneObserver?
+    private var remoteActions: WorktreeRemoteActionCoordinator?
 
     public init() {}
 
@@ -78,19 +79,27 @@ public final class WorktreeStatusPlugin: SuperPlugin, SuperLog {
             return
         }
 
+        let remoteActions = WorktreeRemoteActionCoordinator(
+            git: git,
+            projects: projects,
+            presentToast: { title, message in
+                toast?.presentError(title: title, message: message)
+            },
+            requestConflictResolution: { @MainActor in
+                kernel
+                    .resolveProvider((any GitConflictResolutionProviding).self)?
+                    .requestPresentation()
+            }
+        )
+        self.remoteActions = remoteActions
         let sceneViewModel = WorkspaceSceneVisibilityViewModel(targetScene: .git)
         let section = RailSectionItem(id: "\(id).section", order: 15) {
             WorkspaceSceneVisibilityView(viewModel: sceneViewModel) {
                     WorkingTreeStatusView(
                         projects: projects,
                         git: git,
-                        gitWatch: gitWatch,
-                        toast: toast,
-                        requestConflictResolution: { @MainActor in
-                            kernel
-                                .resolveProvider((any GitConflictResolutionProviding).self)?
-                                .requestPresentation()
-                        }
+                        remoteActions: remoteActions,
+                        gitWatch: gitWatch
                     )
             }
         }
@@ -114,6 +123,8 @@ public final class WorktreeStatusPlugin: SuperPlugin, SuperLog {
         sceneObserver?.cancel()
         sceneObserver = nil
         sceneViewModel = nil
+        remoteActions?.shutdown()
+        remoteActions = nil
         kernel.resolveProvider((any RailViewProviding).self)?
             .removeSections(ids: ["\(id).section"])
     }

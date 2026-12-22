@@ -9,6 +9,8 @@ public struct GitIgnoreStatusIcon: View {
     @StateObject private var observation: ProjectObservationModel
     @State private var hasGitIgnore = false
     @State private var isSheetPresented = false
+    @State private var checkToken = 0
+    @State private var checkTask: Task<Void, Never>?
 
     public init(projects: any ProjectProviding) {
         self.projects = projects
@@ -43,10 +45,30 @@ public struct GitIgnoreStatusIcon: View {
             }
         }
         .onAppear(perform: check)
+        .onDisappear {
+            checkToken &+= 1
+            checkTask?.cancel()
+            checkTask = nil
+        }
     }
 
     private func check() {
-        hasGitIgnore = GitIgnoreFile(repositoryRoot: projects.currentProject?.url).exists
+        checkToken &+= 1
+        let token = checkToken
+        checkTask?.cancel()
+        checkTask = nil
+        guard let root = projects.currentProject?.url else {
+            hasGitIgnore = false
+            return
+        }
+        checkTask = Task { @MainActor in
+            let exists = await Task.detached(priority: .utility) {
+                GitIgnoreFile(repositoryRoot: root).exists
+            }.value
+            guard !Task.isCancelled, token == checkToken else { return }
+            hasGitIgnore = exists
+            checkTask = nil
+        }
     }
 }
 
