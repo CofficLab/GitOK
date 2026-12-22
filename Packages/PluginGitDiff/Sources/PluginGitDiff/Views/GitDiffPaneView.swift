@@ -116,6 +116,12 @@ struct GitDiffPaneView: View {
                 // 否则先看「被删除的 PDF」再切到「修改过的 PDF」时，
                 // 新文件会沿用旧文件的 `showingPrevious = true`。
                 .id(PDFPreviewIdentity(path: filePath ?? "", hasCurrent: current != nil, hasPrevious: previous != nil))
+            case let .imageComparison(current, previous)?:
+                GitImageComparisonPreview(
+                    currentData: current,
+                    previousData: previous,
+                    path: filePath ?? ""
+                )
             case .noTextDiff?, nil:
                 AppEmptyState(
                     icon: "text.alignleft",
