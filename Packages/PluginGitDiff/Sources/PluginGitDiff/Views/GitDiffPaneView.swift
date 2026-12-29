@@ -101,8 +101,13 @@ struct GitDiffPaneView: View {
         } else {
             switch loadedContent {
             case let .text(diffText)?:
-                MagicDiffView(diffOutput: diffText)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                if LargePatchRenderPolicy.prefersLargePatchRenderer(diffText: diffText) {
+                    LargePatchDiffView(diffText: diffText)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                } else {
+                    MagicDiffView(diffOutput: diffText)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
             case let .binary(kind, data)?:
                 GitBinaryPreviewView(kind: kind, data: data, path: filePath ?? "")
             case let .pdfComparison(current, previous)?:
