@@ -299,7 +299,10 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         try checkCancellation(cancellation)
         let entries = try loadEntries(in: repository, cancellation: cancellation)
         try checkCancellation(cancellation)
-        return GitWorktreeSnapshot(entries: entries, branch: branchName(for: repository))
+        return GitWorktreeSnapshot(
+            entries: entries,
+            branch: branchName(for: repository, cancellation: cancellation)
+        )
     }
 
     private func branchName(for repository: URL) -> String? {
@@ -309,21 +312,38 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         return (try? LibGit2.isHEADDetached(at: repository.path)) == true ? "HEAD" : nil
     }
 
+    private func branchName(
+        for repository: URL,
+        cancellation: GitProcessCancellation?
+    ) -> String? {
+        guard cancellation?.isCancelled != true else { return nil }
+        if let branch = currentBranch(in: repository, cancellation: cancellation) {
+            return branch
+        }
+        guard cancellation?.isCancelled != true else { return nil }
+        return (try? LibGit2.isHEADDetached(at: repository.path)) == true ? "HEAD" : nil
+    }
+
     func loadStatus(
         in repository: URL,
         cancellation: GitProcessCancellation?
     ) throws -> GitWorktreeStatus {
         // 与无取消版本保持同一口径：基于已修正的条目派生摘要。
         let entries = try loadEntries(in: repository, cancellation: cancellation)
+        try checkCancellation(cancellation)
         return GitWorktreeStatus(
             isClean: entries.isEmpty,
             changeCount: entries.count,
-            branch: branchName(for: repository)
+            branch: branchName(for: repository, cancellation: cancellation)
         )
     }
 
     func loadEntries(in repository: URL) throws -> [GitStatusEntry] {
-        try Self.reconcilingCaseConflictDeletions(
+        if GitProcessRunner.isAvailable,
+           let entries = try? GitStatusLoader.loadEntries(in: repository) {
+            return Self.reconcilingCaseConflictDeletions(entries, in: repository)
+        }
+        return try Self.reconcilingCaseConflictDeletions(
             try LibGit2.getStatusEntries(
                 at: repository.path,
                 detectRenames: false
@@ -336,8 +356,23 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         in repository: URL,
         cancellation: GitProcessCancellation?
     ) throws -> [GitStatusEntry] {
-        try withLibGit2Cancellation(cancellation) { libCancellation in
-            try Self.reconcilingCaseConflictDeletions(
+        try checkCancellation(cancellation)
+        do {
+            if let entries = try runCLI(cancellation, {
+                try GitStatusLoader.loadEntries(in: repository, cancellation: cancellation)
+            }) {
+                try checkCancellation(cancellation)
+                return Self.reconcilingCaseConflictDeletions(entries, in: repository)
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
+        return try withLibGit2Cancellation(cancellation) { libCancellation in
+            try checkCancellation(cancellation)
+            let entries = Self.reconcilingCaseConflictDeletions(
                 try LibGit2.getStatusEntries(
                     at: repository.path,
                     cancellation: libCancellation,
@@ -345,6 +380,8 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
                 ).map(Self.mapStatusEntry),
                 in: repository
             )
+            try checkCancellation(cancellation)
+            return entries
         }
     }
 
@@ -393,11 +430,27 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     }
 
     func loadChanges(commit hash: String, in repository: URL) throws -> [GitFileChange] {
-        try Self.mapChanges(LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path))
+        if GitProcessRunner.isAvailable,
+           let changes = try? GitDiffLoader.loadChanges(commit: hash, in: repository) {
+            return changes
+        }
+        do {
+            return try Self.loadAllChangesNatively(commit: hash, in: repository, cancellation: nil)
+        } catch {
+            return try Self.mapChanges(LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path))
+        }
     }
 
     func countCommitChanges(commit hash: String, in repository: URL) throws -> Int {
-        try LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path).count
+        if GitProcessRunner.isAvailable,
+           let count = try? GitDiffLoader.countChanges(commit: hash, in: repository) {
+            return count
+        }
+        do {
+            return try CommitTreeDiffReader.countChanges(commit: hash, in: repository)
+        } catch {
+            return try LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path).count
+        }
     }
 
     func countCommitChanges(
@@ -406,6 +459,36 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> Int {
         try checkCancellation(cancellation)
+        do {
+            if let count = try runCLI(cancellation, {
+                try GitDiffLoader.countChanges(
+                    commit: hash,
+                    in: repository,
+                    cancellation: cancellation
+                )
+            }) {
+                return count
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
+        do {
+            let count = try CommitTreeDiffReader.countChanges(
+                commit: hash,
+                in: repository,
+                cancellation: cancellation
+            )
+            try checkCancellation(cancellation)
+            return count
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
         let count = try LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path).count
         try checkCancellation(cancellation)
         return count
@@ -417,11 +500,29 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         offset: Int,
         in repository: URL
     ) throws -> GitFileChangePage {
-        try Self.makeChangePage(
-            from: LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path),
-            limit: limit,
-            offset: offset
-        )
+        if GitProcessRunner.isAvailable,
+           let page = try? GitDiffLoader.loadChangesPage(
+               commit: hash,
+               limit: limit,
+               offset: offset,
+               in: repository
+           ) {
+            return page
+        }
+        do {
+            return try CommitTreeDiffReader.loadChangesPage(
+                commit: hash,
+                limit: limit,
+                offset: offset,
+                in: repository
+            )
+        } catch {
+            return try Self.makeChangePage(
+                from: LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path),
+                limit: limit,
+                offset: offset
+            )
+        }
     }
 
     func loadCommitChangesPage(
@@ -432,6 +533,40 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> GitFileChangePage {
         try checkCancellation(cancellation)
+        do {
+            if let page = try runCLI(cancellation, {
+                try GitDiffLoader.loadChangesPage(
+                    commit: hash,
+                    limit: limit,
+                    offset: offset,
+                    in: repository,
+                    cancellation: cancellation
+                )
+            }) {
+                return page
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
+        do {
+            let page = try CommitTreeDiffReader.loadChangesPage(
+                commit: hash,
+                limit: limit,
+                offset: offset,
+                in: repository,
+                cancellation: cancellation
+            )
+            try checkCancellation(cancellation)
+            return page
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
         let page = try Self.makeChangePage(
             from: LibGit2.getCommitDiffFiles(atCommit: hash, at: repository.path),
             limit: limit,
@@ -442,7 +577,19 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
     }
 
     func loadDiff(commit hash: String, filePath: String, in repository: URL) throws -> String {
-        try LibGit2.getFileDiff(atCommit: hash, for: filePath, at: repository.path)
+        if GitProcessRunner.isAvailable,
+           let diff = try? GitDiffLoader.loadDiff(commit: hash, filePath: filePath, in: repository) {
+            return diff
+        }
+        do {
+            return try CommitTreeDiffReader.fileDiff(
+                commit: hash,
+                filePath: filePath,
+                in: repository
+            )
+        } catch {
+            return try LibGit2.getFileDiff(atCommit: hash, for: filePath, at: repository.path)
+        }
     }
 
     func loadDiff(
@@ -452,12 +599,78 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> String {
         try checkCancellation(cancellation)
+        do {
+            if let diff = try runCLI(cancellation, {
+                try GitDiffLoader.loadDiff(
+                    commit: hash,
+                    filePath: filePath,
+                    in: repository,
+                    cancellation: cancellation
+                )
+            }) {
+                return diff
+            }
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
+        do {
+            let diff = try CommitTreeDiffReader.fileDiff(
+                commit: hash,
+                filePath: filePath,
+                in: repository,
+                cancellation: cancellation
+            )
+            try checkCancellation(cancellation)
+            return diff
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            try checkCancellation(cancellation)
+        }
+
         let diff = try LibGit2.getFileDiff(atCommit: hash, for: filePath, at: repository.path)
         try checkCancellation(cancellation)
         return diff
     }
 
+    private static func loadAllChangesNatively(
+        commit hash: String,
+        in repository: URL,
+        cancellation: GitProcessCancellation?
+    ) throws -> [GitFileChange] {
+        let total = try CommitTreeDiffReader.countChanges(
+            commit: hash,
+            in: repository,
+            cancellation: cancellation
+        )
+        guard total > 0 else { return [] }
+        var result: [GitFileChange] = []
+        result.reserveCapacity(total)
+        var offset = 0
+        while offset < total {
+            if cancellation?.isCancelled == true { throw CancellationError() }
+            let page = try CommitTreeDiffReader.loadChangesPage(
+                commit: hash,
+                limit: 512,
+                offset: offset,
+                in: repository,
+                cancellation: cancellation
+            )
+            result.append(contentsOf: page.changes)
+            guard !page.changes.isEmpty else { break }
+            offset += page.changes.count
+        }
+        return result
+    }
+
     func loadWorktreeDiff(filePath: String, in repository: URL) throws -> String {
+        if GitProcessRunner.isAvailable,
+           let diff = try? GitDiffLoader.loadWorktreeDiff(filePath: filePath, in: repository) {
+            return diff
+        }
         let staged = try LibGit2.getFileDiff(for: filePath, at: repository.path, staged: true)
         let unstaged = try LibGit2.getFileDiff(for: filePath, at: repository.path, staged: false)
         return [staged, unstaged].filter { !$0.isEmpty }.joined(separator: "\n")
@@ -469,6 +682,21 @@ final class GitLibGit2Backend: @unchecked Sendable, GitBackendProviding {
         cancellation: GitProcessCancellation?
     ) throws -> String {
         try checkCancellation(cancellation)
+        if GitProcessRunner.isAvailable {
+            do {
+                let diff = try GitDiffLoader.loadWorktreeDiff(
+                    filePath: filePath,
+                    in: repository,
+                    cancellation: cancellation
+                )
+                try checkCancellation(cancellation)
+                return diff
+            } catch is CancellationError {
+                throw CancellationError()
+            } catch {
+                try checkCancellation(cancellation)
+            }
+        }
         let staged = try LibGit2.getFileDiff(for: filePath, at: repository.path, staged: true)
         let unstaged = try LibGit2.getFileDiff(for: filePath, at: repository.path, staged: false)
         try checkCancellation(cancellation)

@@ -69,6 +69,7 @@ struct WorktreeChangesView: View {
     @LumiTheme private var theme
 
     @State private var entries: [GitStatusEntry] = []
+    @State private var visibleEntryLimit = WorktreeListWindowPolicy.initialVisibleLimit
     @State private var loadError: String?
     @State private var actionError: String?
     @State private var stagingPath: String?
@@ -117,6 +118,8 @@ struct WorktreeChangesView: View {
                 // 由 PluginWorktreeClean 展示仓库信息。
                 EmptyView()
             case .changes(let loaded):
+                let visibleSlice = loaded.prefix(visibleEntryLimit)
+                let batchSummary = WorktreeBatchSummary(entries: loaded, selectedPaths: selectedPaths)
                 VStack(spacing: 0) {
                     header
                     if let actionError {
@@ -130,20 +133,37 @@ struct WorktreeChangesView: View {
                     }
                     // 与其他列表（CommitRailView / CommitDetailLayout）一致：
                     // ScrollView + LazyVStack + AppListRow（自带选中 / hover 背景与描边），
-                    // 行间用 AppDivider 分隔。
+                    // 行间用 AppDivider 分隔；大列表按窗口渐进展开以缩小 ForEach 差分规模。
                     ScrollView(.vertical, showsIndicators: false) {
                         LazyVStack(spacing: 0) {
-                            ForEach(loaded) { entry in
+                            ForEach(visibleSlice) { entry in
                                 fileRow(entry)
-                                if entry.id != loaded.last?.id {
+                                if entry.id != visibleSlice.last?.id {
                                     AppDivider()
+                                }
+                            }
+
+                            if visibleSlice.count < loaded.count {
+                                HStack {
+                                    Spacer()
+                                    ProgressView()
+                                        .controlSize(.small)
+                                    Spacer()
+                                }
+                                .padding(.vertical, 8)
+                                .accessibilityIdentifier("gitok.worktree.loadMore")
+                                .onAppear {
+                                    visibleEntryLimit = WorktreeListWindowPolicy.nextLimit(
+                                        current: visibleEntryLimit,
+                                        total: loaded.count
+                                    )
                                 }
                             }
                         }
                         .padding(.vertical, 4)
                     }
                     if !selectedPaths.isEmpty {
-                        batchActionBar
+                        batchActionBar(batchSummary)
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -415,23 +435,7 @@ struct WorktreeChangesView: View {
         )
     }
 
-    private var selectedEntries: [GitStatusEntry] {
-        entries.filter { selectedPaths.contains($0.path) }
-    }
-
-    private var stageableSelectedPaths: [String] {
-        selectedEntries
-            .filter { !$0.isStaged && ($0.isUntracked || $0.isWorktreeModified) }
-            .map(\.path)
-    }
-
-    private var unstageableSelectedPaths: [String] {
-        selectedEntries
-            .filter(\.isStaged)
-            .map(\.path)
-    }
-
-    private var batchActionBar: some View {
+    private func batchActionBar(_ summary: WorktreeBatchSummary) -> some View {
         HStack(spacing: 8) {
             Text("\(loc("Selected")) \(selectedPaths.count)")
                 .font(.appCaption)
@@ -446,7 +450,7 @@ struct WorktreeChangesView: View {
             ) {
                 performBatch(.stage)
             }
-            .disabled(stageableSelectedPaths.isEmpty || isActionInProgress)
+            .disabled(summary.stageablePaths.isEmpty || isActionInProgress)
             .accessibilityIdentifier("gitok.worktree.batch.stage")
 
             AppButton(
@@ -457,7 +461,7 @@ struct WorktreeChangesView: View {
             ) {
                 performBatch(.unstage)
             }
-            .disabled(unstageableSelectedPaths.isEmpty || isActionInProgress)
+            .disabled(summary.unstageablePaths.isEmpty || isActionInProgress)
             .accessibilityIdentifier("gitok.worktree.batch.unstage")
 
             AppButton(
@@ -466,9 +470,9 @@ struct WorktreeChangesView: View {
                 style: .destructive,
                 size: .small
             ) {
-                requestDiscard(selectedEntries)
+                requestDiscard(summary.selectedEntries)
             }
-            .disabled(selectedEntries.isEmpty || isActionInProgress)
+            .disabled(summary.selectedEntries.isEmpty || isActionInProgress)
 
             Spacer()
 
@@ -657,12 +661,13 @@ struct WorktreeChangesView: View {
     private func performBatch(_ action: BatchAction) {
         guard let projectURL = viewModel.selectedProjectURL else { return }
 
+        let summary = WorktreeBatchSummary(entries: entries, selectedPaths: selectedPaths)
         let paths: [String]
         switch action {
         case .stage:
-            paths = stageableSelectedPaths
+            paths = summary.stageablePaths
         case .unstage:
-            paths = unstageableSelectedPaths
+            paths = summary.unstageablePaths
         }
         guard !paths.isEmpty else { return }
 
@@ -716,6 +721,7 @@ struct WorktreeChangesView: View {
             loadedProjectURL = nil
             hasLoadedSnapshot = false
             entries = []
+            visibleEntryLimit = WorktreeListWindowPolicy.initialVisibleLimit
             reloadRequestedWhileReading = false
             actionError = nil
             stagingPath = nil
@@ -838,6 +844,7 @@ struct WorktreeChangesView: View {
     }
 
     private func resetProjectScopedActionState() {
+        visibleEntryLimit = WorktreeListWindowPolicy.initialVisibleLimit
         actionError = nil
         stagingPath = nil
         unstagingPath = nil

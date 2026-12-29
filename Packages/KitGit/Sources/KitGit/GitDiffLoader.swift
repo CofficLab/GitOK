@@ -109,6 +109,28 @@ public enum GitDiffLoader {
         return data
     }
 
+    /// 统一用 `git show --first-parent --root` 作为名称状态与行数统计来源：
+    /// - 普通提交取与父提交的差异；
+    /// - merge 提交取与第一父提交的差异（与 LibGit2 后端口径一致，且不被 `-m` 拆成多份）；
+    /// - 根提交与空树比较，且显式 `--root` 不受仓库配置 `log.showRoot=false` 影响；
+    /// - `--no-color` / `--no-ext-diff` / `--no-textconv` / `--no-show-signature`
+    ///   防止用户 git 配置向机器可读输出注入颜色码、外部 diff 或签名信息。
+    private static func nameStatusCommand(hash: String) -> [String] {
+        [
+            "show", "--first-parent", "--root", "--format=",
+            "--no-color", "--no-ext-diff", "--no-textconv", "--no-show-signature",
+            "--name-status", "-z", "--find-renames", hash,
+        ]
+    }
+
+    private static func numstatCommand(hash: String) -> [String] {
+        [
+            "show", "--first-parent", "--root", "--format=",
+            "--no-color", "--no-ext-diff", "--no-textconv", "--no-show-signature",
+            "--numstat", "-z", "--find-renames", hash,
+        ]
+    }
+
     private struct NulTokenParser {
         private var buffer = Data()
 
@@ -145,7 +167,7 @@ public enum GitDiffLoader {
         var pathCount = 0
 
         try GitProcessRunner.stream(
-            ["diff-tree", "--no-commit-id", "--root", "--name-status", "-r", "-z", "--find-renames", hash],
+            Self.nameStatusCommand(hash: hash),
             in: repository,
             cancellation: cancellation,
             timeout: commandTimeout
@@ -234,16 +256,21 @@ public enum GitDiffLoader {
             return true
         }
 
+        var streamCompleted = true
         try GitProcessRunner.stream(
-            ["diff-tree", "--no-commit-id", "--root", "--name-status", "-r", "-z", "--find-renames", hash],
+            Self.nameStatusCommand(hash: hash),
             in: repository,
             cancellation: cancellation,
             timeout: commandTimeout
         ) { data in
-            parser.append(data, handle: consume)
+            let keepGoing = parser.append(data, handle: consume)
+            if !keepGoing { streamCompleted = false }
+            return keepGoing
         }
         if cancellation?.isCancelled == true { throw CancellationError() }
-        _ = parser.finish(handle: consume)
+        if streamCompleted {
+            _ = parser.finish(handle: consume)
+        }
 
         guard !changes.isEmpty else {
             return GitFileChangePage(offset: offset, changes: [], hasMore: false)
@@ -297,15 +324,22 @@ public enum GitDiffLoader {
             return !targetPaths.isSubset(of: foundPaths)
         }
 
+        var numstatStreamCompleted = true
         try GitProcessRunner.stream(
-            ["show", "--format=", "--numstat", "-z", "--find-renames", hash],
+            Self.numstatCommand(hash: hash),
             in: repository,
             cancellation: cancellation,
             timeout: commandTimeout,
-            onOutput: { data in numstatParser.append(data, handle: consumeNumstat) }
+            onOutput: { data in
+                let keepGoing = numstatParser.append(data, handle: consumeNumstat)
+                if !keepGoing { numstatStreamCompleted = false }
+                return keepGoing
+            }
         )
         if cancellation?.isCancelled == true { throw CancellationError() }
-        _ = numstatParser.finish(handle: consumeNumstat)
+        if numstatStreamCompleted {
+            _ = numstatParser.finish(handle: consumeNumstat)
+        }
 
         let completedChanges = changes.map { change in
             let stat = stats[change.path] ?? stats[change.oldPath ?? ""] ?? (0, 0)
@@ -322,23 +356,29 @@ public enum GitDiffLoader {
 
     /// 读取指定 commit 涉及的文件变更（名称 + 状态 + 增删行）。
     ///
-    /// 数据来自两条命令：
-    /// - `git diff-tree --no-commit-id --name-status -r <hash>`：路径与状态；
-    /// - `git show --format= --numstat <hash>`：每个文件的增删行数。
-    /// 两者都带 `--root` 以覆盖根提交（无父提交）。
-    public static func loadChanges(commit hash: String, in repository: URL) throws -> [GitFileChange] {
-        let total = try countChanges(commit: hash, in: repository)
+    /// 数据来自两条流式命令（名称状态 + numstat），均带 `--first-parent --root`，
+    /// 覆盖根提交与 merge 提交的第一父差异，且逐页读取、支持取消。
+    public static func loadChanges(
+        commit hash: String,
+        in repository: URL,
+        cancellation: GitProcessCancellation? = nil
+    ) throws -> [GitFileChange] {
+        if cancellation?.isCancelled == true { throw CancellationError() }
+        let total = try countChanges(commit: hash, in: repository, cancellation: cancellation)
         guard total > 0 else { return [] }
 
         var result: [GitFileChange] = []
+        result.reserveCapacity(total)
         var offset = 0
         let pageSize = 256
         while offset < total {
+            if cancellation?.isCancelled == true { throw CancellationError() }
             let page = try loadChangesPage(
                 commit: hash,
                 limit: pageSize,
                 offset: offset,
-                in: repository
+                in: repository,
+                cancellation: cancellation
             )
             result.append(contentsOf: page.changes)
             guard !page.changes.isEmpty else { break }
@@ -347,15 +387,14 @@ public enum GitDiffLoader {
         return result
     }
 
-    /// 读取指定 commit 中某个文件的 unified diff（无颜色、含 `--` 头）。
+    /// 读取指定 commit 中某个文件的 unified diff（无颜色、无 commit 头）。
     ///
-    /// 使用 `git show --format= --no-color --find-renames <hash> -- <path>`。
-    /// 对新增文件仍会返回其补丁（内容全部为 `+` 行）。
-    ///
-    /// 注意：`--` 只能作为 `<hash>` 与 `<path>` 之间的分隔符出现一次；若在
-    /// hash 前再加一个 `--`（`... -- <hash> -- <path>`），某些仓库中 git 会把
-    /// 输出解析为空（实测 west-home-mini 等仓库返回空 diff），导致误判为
-    /// "No Text Diff"。标准形式在任意仓库均稳定返回。
+    /// 先用 `--raw -z` 流式定位目标路径对应的变更记录（命中即终止进程）：
+    /// - 若该记录是重命名 / 复制，同时把新旧路径放进 pathspec 调用 `git diff`，
+    ///   避免只传新路径时 pathspec 先过滤掉旧路径、把纯重命名显示成整文件新增；
+    /// - 其余情况使用 `git show --first-parent --root --format= -- <path>`，
+    ///   对根提交新增文件也返回完整补丁（内容全部为 `+` 行），且不受
+    ///   `log.showRoot=false` 配置影响。
     public static func loadDiff(
         commit hash: String,
         filePath: String,
@@ -363,8 +402,27 @@ public enum GitDiffLoader {
         cancellation: GitProcessCancellation? = nil
     ) throws -> String {
         if cancellation?.isCancelled == true { throw CancellationError() }
+        if let rename = try findRenamePaths(commit: hash, filePath: filePath, in: repository, cancellation: cancellation) {
+            if cancellation?.isCancelled == true { throw CancellationError() }
+            let output = try GitProcessRunner.run(
+                Self.configOverrides + [
+                    "diff", "--no-color", "--no-ext-diff", "--no-textconv", "--find-renames",
+                    "\(hash)^1", hash, "--", rename.oldPath, rename.newPath,
+                ],
+                in: repository,
+                cancellation: cancellation,
+                timeout: commandTimeout
+            )
+            if cancellation?.isCancelled == true { throw CancellationError() }
+            return output
+        }
+
         let output = try GitProcessRunner.run(
-            ["show", "--format=", "--no-color", "--find-renames", hash, "--", filePath],
+            Self.configOverrides + [
+                "show", "--first-parent", "--root", "--format=",
+                "--no-color", "--no-ext-diff", "--no-textconv", "--no-show-signature",
+                "--find-renames", hash, "--", filePath,
+            ],
             in: repository,
             cancellation: cancellation,
             timeout: commandTimeout
@@ -372,6 +430,87 @@ public enum GitDiffLoader {
         if cancellation?.isCancelled == true { throw CancellationError() }
         return output
     }
+
+    /// 在 `git show --raw -z` 流中查找路径：返回非 nil 表示该路径命中重命名/复制。
+    /// 非重命名命中时提前停止流并返回 nil（调用方走常规 `git show`）。
+    private static func findRenamePaths(
+        commit hash: String,
+        filePath: String,
+        in repository: URL,
+        cancellation: GitProcessCancellation?
+    ) throws -> (oldPath: String, newPath: String)? {
+        enum RawState {
+            case header
+            case firstPath(status: String)
+            case secondPath(status: String, firstPath: String)
+        }
+
+        var state = RawState.header
+        var parser = NulTokenParser()
+        var matched: (isRename: Bool, oldPath: String?, newPath: String)?
+        matched = nil
+
+        let rawCommand = [
+            "show", "--first-parent", "--root", "--format=",
+            "--no-color", "--no-ext-diff", "--no-textconv", "--no-show-signature",
+            "--raw", "-z", "--find-renames", hash,
+        ]
+
+        func consume(_ token: Data) -> Bool {
+            let value = String(decoding: token, as: UTF8.self)
+            switch state {
+            case .header:
+                guard value.hasPrefix(":"),
+                      let status = value.split(separator: " ").last.map(String.init)
+                else { return true }
+                state = .firstPath(status: status)
+                return true
+            case .firstPath(let status):
+                let code = status.first.map(String.init) ?? "?"
+                if code == "R" || code == "C" {
+                    state = .secondPath(status: status, firstPath: value)
+                    return true
+                }
+                state = .header
+                if value == filePath {
+                    matched = (false, nil, value)
+                    return false
+                }
+                return true
+            case .secondPath(_, let firstPath):
+                state = .header
+                if value == filePath || firstPath == filePath {
+                    matched = (true, firstPath, value)
+                    return false
+                }
+                return true
+            }
+        }
+
+        var streamCompleted = true
+        try GitProcessRunner.stream(
+            rawCommand,
+            in: repository,
+            cancellation: cancellation,
+            timeout: commandTimeout
+        ) { data in
+            let keepGoing = parser.append(data, handle: consume)
+            if !keepGoing { streamCompleted = false }
+            return keepGoing
+        }
+        if cancellation?.isCancelled == true { throw CancellationError() }
+        if streamCompleted {
+            _ = parser.finish(handle: consume)
+        }
+        guard let matched, matched.isRename, let oldPath = matched.oldPath else { return nil }
+        return (oldPath, matched.newPath)
+    }
+
+    private static let configOverrides = [
+        "-c", "core.quotepath=false",
+        "-c", "diff.noprefix=false",
+        "-c", "diff.mnemonicPrefix=false",
+    ]
 
     /// 读取工作区（未提交）中某个文件的 unified diff。
     ///
@@ -392,13 +531,17 @@ public enum GitDiffLoader {
         if filePath.hasSuffix("/") {
             return ""
         }
-        let entries = try GitStatusLoader.loadEntries(in: repository, cancellation: cancellation)
+        let untrackedOutput = try GitProcessRunner.run(
+            ["ls-files", "--others", "--exclude-standard", "-z", "--", filePath],
+            in: repository,
+            cancellation: cancellation,
+            timeout: commandTimeout
+        )
         if cancellation?.isCancelled == true { throw CancellationError() }
-        let isUntracked = entries.contains { $0.path == filePath && $0.isUntracked }
-        if isUntracked {
+        if !untrackedOutput.isEmpty {
             // `git diff --no-index` 有差异时退出码为 1，属正常结果，需容忍。
             return try GitProcessRunner.run(
-                ["diff", "--no-index", "/dev/null", "--", filePath],
+                Self.configOverrides + ["diff", "--no-index", "--no-color", "--no-ext-diff", "/dev/null", "--", filePath],
                 in: repository,
                 successExitCodes: [0, 1],
                 cancellation: cancellation,
@@ -407,7 +550,7 @@ public enum GitDiffLoader {
         }
         do {
             return try GitProcessRunner.run(
-                ["diff", "HEAD", "--", filePath],
+                Self.configOverrides + ["diff", "--no-color", "--no-ext-diff", "--no-textconv", "HEAD", "--", filePath],
                 in: repository,
                 cancellation: cancellation,
                 timeout: commandTimeout
@@ -415,7 +558,7 @@ public enum GitDiffLoader {
         } catch {
             if cancellation?.isCancelled == true { throw CancellationError() }
             return try GitProcessRunner.run(
-                ["diff", "--cached", "--", filePath],
+                Self.configOverrides + ["diff", "--no-color", "--no-ext-diff", "--no-textconv", "--cached", "--", filePath],
                 in: repository,
                 cancellation: cancellation,
                 timeout: commandTimeout

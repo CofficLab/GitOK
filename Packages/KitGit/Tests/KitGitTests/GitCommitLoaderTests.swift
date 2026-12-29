@@ -89,12 +89,51 @@ final class GitCommitLoaderTests: XCTestCase {
         let commits = try GitCommitLoader.loadCommits(in: repo, limit: 10)
         XCTAssertEqual(try GitCommitLoader.countCommits(in: repo), 2)
         XCTAssertEqual(commits.count, 2)
-        XCTAssertEqual(commits[0].message, "second commit", "最新提交应在最前")
-        XCTAssertEqual(commits[1].message, "first commit")
+        XCTAssertEqual(commits.map(\.message), ["first commit", "second commit"], "子提交应始终排在父提交之前（git log 拓扑顺序），即使作者日期更旧")
         XCTAssertEqual(commits[0].author, "Test User")
         XCTAssertEqual(commits[0].authorEmail, "test@example.com")
         XCTAssertEqual(commits[0].hash.count, 40)
         XCTAssertFalse(commits[0].shortHash.isEmpty)
+    }
+
+    func testSkewedDatesDoNotReorderWithinOrAcrossPages() throws {
+        guard FileManager.default.isExecutableFile(atPath: "/usr/bin/git") else {
+            throw XCTSkip("git not available")
+        }
+
+        let repo = FileManager.default.temporaryDirectory
+            .appendingPathComponent("GitCommitLoaderTopoTests-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: repo) }
+        try FileManager.default.createDirectory(at: repo, withIntermediateDirectories: true)
+
+        try run(["git", "-C", repo.path, "init", "-q", "-b", "main"])
+        let dates = [
+            "2026-09-05T09:00:00+08:00",
+            "2026-09-01T09:00:00+08:00",
+            "2026-09-04T09:00:00+08:00",
+            "2026-09-02T09:00:00+08:00",
+            "2026-09-03T09:00:00+08:00",
+        ]
+        for (index, date) in dates.enumerated() {
+            try run(
+                [
+                    "git", "-C", repo.path,
+                    "-c", "user.name=Test User", "-c", "user.email=test@example.com",
+                    "commit", "-q", "--allow-empty", "-m", "commit \(index)",
+                ],
+                env: ["GIT_AUTHOR_DATE": date, "GIT_COMMITTER_DATE": date]
+            )
+        }
+
+        var paged: [GitCommit] = []
+        for offset in stride(from: 0, to: dates.count, by: 2) {
+            paged.append(contentsOf: try GitCommitLoader.loadCommits(in: repo, limit: 2, offset: offset))
+        }
+        let full = try GitCommitLoader.loadCommits(in: repo, limit: 10)
+
+        XCTAssertEqual(paged.map(\.hash), full.map(\.hash))
+        XCTAssertEqual(paged.map(\.message), ["commit 4", "commit 3", "commit 2", "commit 1", "commit 0"])
+        XCTAssertEqual(Set(paged.map(\.hash)).count, dates.count)
     }
 
     func testCancellableReadMethodsHonorPreCancelledRequest() {

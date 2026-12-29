@@ -12,10 +12,13 @@ public enum GitCommitLoader {
     /// 提交列表读取属于只读查询；仓库异常时不能让首屏 skeleton 永久存在。
     public static let commandTimeout: TimeInterval = 15
 
-    /// 读取仓库中从 `offset` 开始的 `limit` 条提交（按提交时间倒序）。
+    /// 读取仓库中从 `offset` 开始的 `limit` 条提交（git 拓扑顺序，与 `git log` 一致）。
     ///
     /// `offset` 与 `limit` 组成稳定的 Git 日志分页游标，调用方可以把后续
     /// 页面追加到已有结果，而不需要一次性把整个仓库历史读入内存。
+    /// 必须保持 `git log --topo-order` 的原始输出顺序，不能对单页再按作者日期
+    /// 重排：作者日期（如 cherry-pick 保留的旧日期）与提交遍历顺序不一致时，
+    /// 单页内重排会让相邻页错位、重复或乱序。
     /// `allRefs` 为 `true` 时跨所有本地 refs 读取提交，而不是只读取当前 HEAD
     /// 可达的提交。
     /// - Throws: `GitCommitLoaderError`（非 git 仓库 / 命令失败 / 输出不可解析）。
@@ -35,9 +38,7 @@ public enum GitCommitLoader {
         )
         let output = try runGit(command, in: repository, cancellation: cancellation)
         if cancellation?.isCancelled == true { throw CancellationError() }
-        // 显式按提交日期倒序：不依赖 git log 的默认输出顺序
-        // （不同 git 配置 / 沙盒环境下默认顺序可能不一致）。
-        return parse(output).sorted { $0.date > $1.date }
+        return parse(output)
     }
 
     /// 获取当前 HEAD 可达的提交总数，不返回提交详情。
@@ -83,6 +84,8 @@ public enum GitCommitLoader {
         var command = [
             "/usr/bin/git", "-C", repository.path,
             "log",
+            "--topo-order",
+            "--no-color",
             "--format=\(format)",
             "-n", "\(limit)",
         ]

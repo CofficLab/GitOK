@@ -73,20 +73,19 @@ struct CommitRailView: View {
     @StateObject private var projectObservation: ProjectObservationModel
     @StateObject private var gitWatchObservation: GitRepositoryWatchObservationModel
 
-    @State private var commits: [GitCommit] = []
-    /// 回到最近提交时恢复的首屏快照，始终限制为一页，避免额外保留完整历史。
+    /// 常驻窗口始终对应 HEAD 日志中 `[topOffset, nextOffset)` 的连续切片。
+    @State private var window = CommitWindowState()
+    /// 回到最近提交时恢复的首屏快照，始终限制为一页且只在窗口覆盖 HEAD 时更新。
     @State private var latestCommitSnapshot: [GitCommit] = []
-    /// 是否正在展示历史末端的一页，而不是完整的连续分页列表。
-    @State private var isShowingOldestPage = false
-    /// 当前最早页在完整 Git 日志中的 offset；向上滚动时从这里向前分页。
-    @State private var oldestLoadedOffset: Int?
+    /// 仓库当前真实 HEAD 的哈希，独立于窗口裁剪或跳转位置。
+    @State private var headHash: String?
     @State private var unpushedHashes: Set<String> = []
     @State private var isLoading = false
     @State private var loadedProjectURL: URL?
     @State private var loadError: String?
-    @State private var hasMoreCommits = true
-    /// 下一页相对于 Git 日志的稳定偏移量，不直接依赖去重后的 UI 数量。
-    @State private var nextCommitOffset = 0
+
+    private var commits: [GitCommit] { window.commits }
+    private var hasMoreCommits: Bool { window.hasMore }
     /// 加载序号：只接受最后一次刷新结果，避免旧任务覆盖新项目或新快照。
     @State private var loadToken = 0
     /// 当前 CommitList 发起的 Git 读取；项目切换时终止其 CLI 子进程。
@@ -289,8 +288,8 @@ struct CommitRailView: View {
             .disabled(squashMessage.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
         } message: {
             if let commit = pendingSquash,
-               let index = commits.firstIndex(where: { $0.hash == commit.hash }) {
-                Text(String(format: pluginLocalization.string("This will combine %lld commits from HEAD to this commit into one."), index + 1))
+               let count = CommitListWindowPolicy.squashCommitCount(in: window, commitHash: commit.hash) {
+                Text(String(format: pluginLocalization.string("This will combine %lld commits from HEAD to this commit into one."), Int64(count)))
             }
         }
         .alert(
@@ -509,7 +508,7 @@ struct CommitRailView: View {
                                         ForEach(commits) { commit in
                                             commitRow(commit)
                                                 .onAppear {
-                                                    loadMoreIfNeeded(after: commit)
+                                                    loadMoreIfNeeded(after: commit, using: proxy)
                                                     loadMoreTowardsLatestIfNeeded(
                                                         when: commit,
                                                         using: proxy
@@ -545,7 +544,7 @@ struct CommitRailView: View {
 
     // MARK: - Commit Row
 
-    private func commitRow(_ commit: GitCommit) -> some View {
+    @MainActor private func commitRow(_ commit: GitCommit) -> some View {
         let isUnpushed = unpushedHashes.contains(commit.hash)
         return AppListRow(isSelected: isSelected(commit), action: { select(commit) }) {
             VStack(alignment: .leading, spacing: 4) {
@@ -963,7 +962,7 @@ struct CommitRailView: View {
 
     private func performSoftReset(to commit: GitCommit) {
         guard let project = projects.currentProject,
-              let expectedHead = commits.first?.hash else { return }
+              let expectedHead = headHash else { return }
 
         softResettingHash = commit.hash
         historyError = nil
@@ -995,7 +994,7 @@ struct CommitRailView: View {
 
     private func performMixedReset(to commit: GitCommit) {
         guard let project = projects.currentProject,
-              let expectedHead = commits.first?.hash else { return }
+              let expectedHead = headHash else { return }
 
         mixedResettingHash = commit.hash
         historyError = nil
@@ -1027,7 +1026,7 @@ struct CommitRailView: View {
 
     private func performHardReset(to commit: GitCommit) {
         guard let project = projects.currentProject,
-              let expectedHead = commits.first?.hash else { return }
+              let expectedHead = headHash else { return }
 
         hardResettingHash = commit.hash
         historyError = nil
@@ -1059,7 +1058,7 @@ struct CommitRailView: View {
 
     private func performSquash(to commit: GitCommit) {
         guard let project = projects.currentProject,
-              let expectedHead = commits.first?.hash,
+              let expectedHead = headHash,
               let parentHash = commit.parentHashes.first else { return }
 
         let message = squashMessage.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -1251,12 +1250,12 @@ struct CommitRailView: View {
     }
 
     private var shouldShowJumpToLatest: Bool {
-        commits.count > 1 && (isShowingOldestPage || !isLatestCommitVisible)
+        commits.count > 1 && (window.topOffset > 0 || !isLatestCommitVisible)
     }
 
     private var shouldShowJumpToOldest: Bool {
         commits.count > 1
-            && !isShowingOldestPage
+            && hasMoreCommits
             && hasScrolledDownEnough
             && !isOldestCommitVisible
     }
@@ -1314,12 +1313,21 @@ struct CommitRailView: View {
     }
 
     private func scrollToLatest(using proxy: ScrollViewProxy) {
-        if isShowingOldestPage {
-            commits = latestCommitSnapshot
-            isShowingOldestPage = false
-            oldestLoadedOffset = nil
-            hasMoreCommits = latestCommitSnapshot.count == commitPageSize
-            nextCommitOffset = latestCommitSnapshot.count
+        guard window.topOffset > 0 else {
+            hasScrolledDownEnough = false
+            withAnimation(.easeInOut(duration: 0.25)) {
+                proxy.scrollTo(CommitScrollAnchor.latest, anchor: .top)
+            }
+            return
+        }
+
+        if !latestCommitSnapshot.isEmpty {
+            window = CommitWindowState(
+                commits: latestCommitSnapshot,
+                topOffset: 0,
+                hasMore: latestCommitSnapshot.count == commitPageSize
+            )
+            headHash = latestCommitSnapshot.first?.hash ?? headHash
             isLatestCommitVisible = true
             isOldestCommitVisible = false
             hasScrolledDownEnough = false
@@ -1333,9 +1341,40 @@ struct CommitRailView: View {
             return
         }
 
-        hasScrolledDownEnough = false
-        withAnimation(.easeInOut(duration: 0.25)) {
-            proxy.scrollTo(CommitScrollAnchor.latest, anchor: .top)
+        guard let url = loadedProjectURL else { return }
+        let token = loadToken
+        let request = beginReadRequest()
+        Task { @MainActor in
+            isLoading = true
+            let result = await Task.detached(priority: .userInitiated) {
+                Result {
+                    try git.loadCommits(
+                        in: url,
+                        limit: commitPageSize,
+                        offset: 0,
+                        cancellation: request.cancellation
+                    )
+                }
+            }.value
+            finishReadRequest(request.id)
+            guard token == loadToken, loadedProjectURL == url else { return }
+            isLoading = false
+            if case .success(let loaded) = result {
+                window = CommitWindowState(
+                    commits: loaded,
+                    topOffset: 0,
+                    hasMore: loaded.count == commitPageSize
+                )
+                latestCommitSnapshot = Array(loaded.prefix(commitPageSize))
+                headHash = loaded.first?.hash
+                isLatestCommitVisible = true
+                isOldestCommitVisible = false
+                hasScrolledDownEnough = false
+                await Task.yield()
+                withAnimation(.easeInOut(duration: 0.25)) {
+                    proxy.scrollTo(CommitScrollAnchor.latest, anchor: .top)
+                }
+            }
         }
     }
 
@@ -1370,7 +1409,7 @@ struct CommitRailView: View {
                         offset: offset,
                         cancellation: request.cancellation
                     )
-                    return (totalCount, loaded)
+                    return (totalCount, offset, loaded)
                 }
             }.value
             finishReadRequest(request.id)
@@ -1380,14 +1419,17 @@ struct CommitRailView: View {
             }
 
             switch result {
-            case .success(let result):
-                latestCommitSnapshot = Array(commits.prefix(commitPageSize))
-                commits = result.1
-                isShowingOldestPage = true
-                oldestLoadedOffset = max(0, result.0 - result.1.count)
-                hasMoreCommits = false
-                nextCommitOffset = result.0
-                isLatestCommitVisible = false
+            case .success(let value):
+                window = CommitWindowState(
+                    commits: value.2,
+                    topOffset: value.1,
+                    hasMore: value.1 + value.2.count < value.0
+                )
+                if window.topOffset == 0 {
+                    latestCommitSnapshot = Array(value.2.prefix(commitPageSize))
+                    headHash = value.2.first?.hash ?? headHash
+                }
+                isLatestCommitVisible = window.topOffset == 0
                 isOldestCommitVisible = false
                 hasScrolledDownEnough = false
                 isLoading = false
@@ -1407,20 +1449,20 @@ struct CommitRailView: View {
     }
 
     private func canUndo(_ commit: GitCommit) -> Bool {
-        commits.first?.hash == commit.hash
-            && unpushedHashes.contains(commit.hash)
-            && commit.tags.isEmpty
-            && !commit.parentHashes.isEmpty
+        CommitListWindowPolicy.canUndo(
+            commit: commit,
+            headHash: headHash,
+            unpushedHashes: unpushedHashes
+        )
     }
 
     private func canSquash(_ commit: GitCommit) -> Bool {
-        guard let index = commits.firstIndex(where: { $0.hash == commit.hash }),
-              index >= 1,
-              !commit.parentHashes.isEmpty else { return false }
-
-        return commits.prefix(index + 1).allSatisfy {
-            unpushedHashes.contains($0.hash)
-        }
+        CommitListWindowPolicy.canSquash(
+            in: window,
+            commit: commit,
+            headHash: headHash,
+            unpushedHashes: unpushedHashes
+        )
     }
 
     private func select(_ commit: GitCommit) {
@@ -1434,78 +1476,91 @@ struct CommitRailView: View {
 
     // MARK: - Time Formatting
 
-    private static func relativeTime(_ date: Date) -> String {
+    @MainActor private static let relativeTimeFormatter: RelativeDateTimeFormatter = {
         let formatter = RelativeDateTimeFormatter()
         formatter.unitsStyle = .short
-        return formatter.localizedString(for: date, relativeTo: Date())
-    }
+        return formatter
+    }()
 
-    private static func fullDate(_ date: Date) -> String {
+    @MainActor private static let fullDateFormatter: DateFormatter = {
         let formatter = DateFormatter()
         formatter.dateFormat = "yyyy-MM-dd HH:mm"
-        formatter.timeZone = .current
-        return formatter.string(from: date)
+        formatter.timeZone = .autoupdatingCurrent
+        return formatter
+    }()
+
+    @MainActor static func relativeTime(_ date: Date) -> String {
+        relativeTimeFormatter.localizedString(for: date, relativeTo: Date())
+    }
+
+    @MainActor static func fullDate(_ date: Date) -> String {
+        fullDateFormatter.string(from: date)
     }
 
     // MARK: - Loading
 
-    /// 当最后一条提交进入可见区域时，加载下一页历史并追加到当前列表。
-    private func loadMoreIfNeeded(after commit: GitCommit) {
-        guard commit.id == commits.last?.id,
-              hasMoreCommits,
+    /// 当最后一条提交进入可见区域时，加载下一页历史并裁剪超出上限的顶部行。
+    ///
+    /// 头部裁剪前记录底部锚点，落地后用非动画 `scrollTo` 恢复，避免上方行移除
+    /// 导致可视区域突然跳动。
+    private func loadMoreIfNeeded(after commit: GitCommit, using proxy: ScrollViewProxy) {
+        guard commit.id == window.commits.last?.id,
+              window.hasMore,
               !isLoading,
               let url = loadedProjectURL else { return }
 
         isLoading = true
         let token = loadToken
-        let offset = nextCommitOffset
+        let offset = window.nextOffset
         let request = beginReadRequest()
-        Task.detached(priority: .userInitiated) {
-            let result = Result {
-                try git.loadCommits(
-                    in: url,
-                    limit: commitPageSize,
-                    offset: offset,
-                    cancellation: request.cancellation
-                )
-            }
-            await MainActor.run {
-                finishReadRequest(request.id)
-                guard token == loadToken, loadedProjectURL == url else { return }
-                isLoading = false
-                switch result {
-                case .success(let loaded):
-                    nextCommitOffset += loaded.count
-                    hasMoreCommits = loaded.count == commitPageSize
-                    guard !loaded.isEmpty else { return }
-
-                    let existingHashes = Set(commits.map(\.hash))
-                    let newCommits = loaded.filter { !existingHashes.contains($0.hash) }
-                    commits.append(contentsOf: newCommits)
-                case .failure(let error):
-                    loadError = error.localizedDescription
+        Task { @MainActor in
+            let result = await Task.detached(priority: .userInitiated) {
+                Result {
+                    try git.loadCommits(
+                        in: url,
+                        limit: commitPageSize,
+                        offset: offset,
+                        cancellation: request.cancellation
+                    )
                 }
+            }.value
+            finishReadRequest(request.id)
+            guard token == loadToken, loadedProjectURL == url else { return }
+            isLoading = false
+            switch result {
+            case .success(let loaded):
+                let anchorID = window.commits.last?.id
+                let outcome = CommitListWindowPolicy.appendingOlderPage(
+                    loaded,
+                    hasMore: loaded.count == commitPageSize,
+                    to: window
+                )
+                window = outcome.state
+                if outcome.droppedFromTop > 0, let anchorID {
+                    await Task.yield()
+                    withAnimation(.none) {
+                        proxy.scrollTo(anchorID, anchor: .bottom)
+                    }
+                }
+            case .failure(let error):
+                loadError = error.localizedDescription
             }
         }
     }
 
-    /// 在历史末端页向上滚动时，按页加载更接近最新提交的历史。
+    /// 当前窗口未覆盖到 HEAD（`topOffset > 0`）且首行可见时，按页向 HEAD 方向前插。
     ///
-    /// 新页面插入到当前列表前方，并把原来的首条 commit 恢复到顶部，
+    /// 前插超限时裁剪尾部老提交；原来的首条 commit 用非动画 `scrollTo` 恢复到顶部，
     /// 避免分页完成时视图突然跳动。
     private func loadMoreTowardsLatestIfNeeded(
         when commit: GitCommit,
         using proxy: ScrollViewProxy
     ) {
-        guard isShowingOldestPage,
-              commit.id == commits.first?.id,
+        guard commit.id == window.commits.first?.id,
               !isLoading,
               let url = loadedProjectURL,
-              let currentOffset = oldestLoadedOffset,
-              currentOffset > 0 else { return }
+              let pageRequest = CommitListWindowPolicy.towardsLatestPageRequest(for: window) else { return }
 
-        let nextOffset = max(0, currentOffset - commitPageSize)
-        let pageLimit = currentOffset - nextOffset
         let previousFirstID = commit.id
         let token = loadToken
         isLoading = true
@@ -1516,8 +1571,8 @@ struct CommitRailView: View {
                 Result {
                     try git.loadCommits(
                         in: url,
-                        limit: pageLimit,
-                        offset: nextOffset,
+                        limit: pageRequest.limit,
+                        offset: pageRequest.offset,
                         cancellation: request.cancellation
                     )
                 }
@@ -1531,17 +1586,7 @@ struct CommitRailView: View {
             isLoading = false
             switch result {
             case .success(let loaded):
-                let existingHashes = Set(commits.map(\.hash))
-                let newCommits = loaded.filter { !existingHashes.contains($0.hash) }
-                commits.insert(contentsOf: newCommits, at: 0)
-                oldestLoadedOffset = nextOffset
-
-                if nextOffset == 0 {
-                    isShowingOldestPage = false
-                    oldestLoadedOffset = nil
-                    nextCommitOffset = commits.count
-                    hasMoreCommits = false
-                }
+                window = CommitListWindowPolicy.prependingNewerPage(loaded, to: window).state
 
                 await Task.yield()
                 withAnimation(.none) {
@@ -1556,8 +1601,8 @@ struct CommitRailView: View {
     /// 项目变化时重新加载 commit 列表。切换项目时 Provider 内部已联动清空
     /// 选中状态（`ProjectManager` 保证选择属于当前项目）。
     ///
-    /// `force` 为 true（如提交 / 推送后收到 `dataChanged`）时即使项目未变也重载，
-    /// 以便展示新提交。
+    /// `force` 为 true（如提交 / 推送后收到 `dataChanged`）时即使项目未变也重载；
+    /// 同项目刷新保留当前窗口 `[topOffset, nextOffset)`，避免滚动位置被重置到顶部。
     private func reloadIfNeeded(force: Bool = false) {
         guard let project = projects.currentProject else {
             cancelReadRequests()
@@ -1565,15 +1610,12 @@ struct CommitRailView: View {
             loadToken &+= 1
             if loadedProjectURL != nil {
                 loadedProjectURL = nil
-                commits = []
+                window = CommitWindowState()
                 latestCommitSnapshot = []
-                isShowingOldestPage = false
-                oldestLoadedOffset = nil
+                headHash = nil
                 unpushedHashes = []
                 isLoading = false
                 loadError = nil
-                hasMoreCommits = true
-                nextCommitOffset = 0
                 animatedCommitHashes = []
             }
             isLatestCommitVisible = true
@@ -1589,8 +1631,7 @@ struct CommitRailView: View {
         let token = loadToken
         let projectChanged = loadedProjectURL != project.url
         let isRefreshingExistingProject = loadedProjectURL == project.url
-            && !commits.isEmpty
-            && !isShowingOldestPage
+            && !window.commits.isEmpty
         if projectChanged {
             cancelUnstartedWriteOperations()
             resetProjectScopedActionState()
@@ -1601,10 +1642,9 @@ struct CommitRailView: View {
         // Its eventual stale completion must not clear loading state for this request.
         isJumpingToOldest = false
         if !isRefreshingExistingProject {
-            commits = []
+            window = CommitWindowState()
             latestCommitSnapshot = []
-            isShowingOldestPage = false
-            oldestLoadedOffset = nil
+            headHash = nil
             unpushedHashes = []
             animatedCommitHashes = []
             isLatestCommitVisible = true
@@ -1612,22 +1652,40 @@ struct CommitRailView: View {
             hasScrolledDownEnough = false
             isJumpingToOldest = false
         }
-        hasMoreCommits = true
-        nextCommitOffset = 0
         loadError = nil
 
         let url = project.url
+        let requestedTopOffset = window.topOffset
+        let requestedLimit = isRefreshingExistingProject
+            ? max(commitPageSize, window.commits.count)
+            : commitPageSize
+        let previousCommits = window.commits
+        let previousHasMore = window.hasMore
+
         // 首屏查询通过可取消的 CLI 读取通道，避免排在旧项目的 LibGit2Swift
         // 全局同步队列后；未推送标记独立加载，不阻塞首屏提交列表。
         let commitsRequest = beginReadRequest()
         Task.detached(priority: .userInitiated) {
             let commitsResult = Result {
-                try git.loadCommits(
+                let slice = try git.loadCommits(
                     in: url,
-                    limit: commitPageSize,
-                    offset: 0,
+                    limit: requestedLimit,
+                    offset: requestedTopOffset,
                     cancellation: commitsRequest.cancellation
                 )
+                let resolvedHeadHash: String?
+                if requestedTopOffset == 0 {
+                    resolvedHeadHash = slice.first?.hash
+                } else {
+                    let headCommits = try git.loadCommits(
+                        in: url,
+                        limit: 1,
+                        offset: 0,
+                        cancellation: commitsRequest.cancellation
+                    )
+                    resolvedHeadHash = headCommits.first?.hash
+                }
+                return (slice, resolvedHeadHash)
             }
             await MainActor.run {
                 finishReadRequest(commitsRequest.id)
@@ -1636,19 +1694,45 @@ struct CommitRailView: View {
                 // loading，不等待未推送状态查询。
                 isLoading = false
                 switch commitsResult {
-                case .success(let loaded):
-                    nextCommitOffset = loaded.count
-                    hasMoreCommits = loaded.count == commitPageSize
-                    latestCommitSnapshot = Array(loaded.prefix(commitPageSize))
+                case .success(let value):
+                    let loaded = value.0
+                    headHash = value.1
+                    if isRefreshingExistingProject {
+                        window = CommitListWindowPolicy.refreshingWindow(
+                            loaded,
+                            topOffset: requestedTopOffset,
+                            requestedLimit: requestedLimit,
+                            previousHasMore: previousHasMore
+                        )
+                        if requestedTopOffset == 0 {
+                            latestCommitSnapshot = Array(loaded.prefix(commitPageSize))
+                        }
+                    } else {
+                        window = CommitWindowState(
+                            commits: loaded,
+                            topOffset: 0,
+                            hasMore: loaded.count == commitPageSize
+                        )
+                        latestCommitSnapshot = Array(loaded.prefix(commitPageSize))
+                    }
+
                     let insertedHashes = CommitListRefreshPolicy.insertedCommitHashes(
-                        previous: commits,
-                        current: loaded
+                        previous: previousCommits,
+                        current: window.commits
                     )
-                    let shouldAnimateInsertion = isRefreshingExistingProject && !insertedHashes.isEmpty
+                    let shouldAnimateInsertion = isRefreshingExistingProject
+                        && requestedTopOffset == 0
+                        && !insertedHashes.isEmpty
                     if shouldAnimateInsertion {
+                        let updatedWindow = window
+                        window = CommitWindowState(
+                            commits: previousCommits,
+                            topOffset: updatedWindow.topOffset,
+                            hasMore: updatedWindow.hasMore
+                        )
                         animatedCommitHashes = insertedHashes
                         withAnimation(.snappy(duration: 0.38)) {
-                            commits = loaded
+                            window = updatedWindow
                         }
                         let animationToken = token
                         Task { @MainActor in
@@ -1656,8 +1740,6 @@ struct CommitRailView: View {
                             guard animationToken == loadToken else { return }
                             animatedCommitHashes = []
                         }
-                    } else {
-                        commits = loaded
                     }
                 case .failure(let error):
                     loadError = error.localizedDescription
