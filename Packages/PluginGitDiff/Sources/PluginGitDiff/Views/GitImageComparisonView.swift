@@ -84,11 +84,19 @@ struct GitImageComparisonPreview: View {
                 .foregroundStyle(theme.textSecondary)
                 .padding(.vertical, 8)
             if let image = NSImage(data: data) {
+                // SVG 与透明 PNG 常用深色线条，直接放在暗色 theme.surface 上会看不清。
                 Image(nsImage: image)
                     .resizable()
                     .scaledToFit()
                     .padding(16)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(Color.white)
+                    .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 8, style: .continuous)
+                            .stroke(Color.black.opacity(0.1), lineWidth: 1)
+                    )
+                    .padding(16)
             } else {
                 unavailable
                     .frame(maxWidth: .infinity, maxHeight: .infinity)

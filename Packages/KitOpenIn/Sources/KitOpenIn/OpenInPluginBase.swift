@@ -7,7 +7,7 @@ import SwiftUI
 
 /// Open 系列插件基类
 ///
-/// 一个「打开目标」对应一个插件（复刻旧版 11 个 `PluginOpen*` 插件）。
+/// 一个「打开目标」对应一个插件（`Open*` 系列插件共用的装配基类）。
 /// 子类只需指定 `OpenTarget`，本基类完成其余装配：
 /// - `id` / `metadata` / `order` 由 target 派生；
 /// - `onBoot` 解析 `ToolbarProviding` + `ProjectProviding`，向工具栏右侧
