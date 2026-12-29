@@ -3,7 +3,7 @@ import SwiftUI
 
 /// Open In 插件家族的共享「关于」视图。
 ///
-/// 11 个 `Open*` 插件共用同一套落地页：工具栏一键把当前项目文件夹交给外部
+/// `Open*` 系列插件共用同一套落地页：工具栏一键把当前项目文件夹交给外部
 /// 应用（Remote 则是在浏览器中打开远程仓库）。每个插件通过 `OpenTarget`
 /// 注入自己的图标与名称，文案全部走运行时本地化（默认英语）。
 public struct OpenInAboutView: View {

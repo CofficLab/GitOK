@@ -47,6 +47,7 @@ import PluginOpenFinder
 import PluginOpenGitHubDesktop
 import PluginOpenKiro
 import PluginOpenLumi
+import PluginOpenLumiCode
 import PluginOpenRemote
 import PluginOpenTerminal
 import PluginOpenTrae
@@ -141,6 +142,7 @@ enum GitOKPluginCatalog {
             OpenFinderPlugin(),
             OpenTerminalPlugin(),
             OpenVSCodePlugin(),
+            OpenLumiCodePlugin(),
             OpenCursorPlugin(),
             OpenXcodePlugin(),
             OpenTraePlugin(),

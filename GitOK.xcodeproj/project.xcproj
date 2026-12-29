@@ -370,6 +370,10 @@
     },
     {
       "kind": "local",
+      "path": "Packages/PluginOpenLumiCode",
+    },
+    {
+      "kind": "local",
       "path": "Packages/PluginOpenRemote",
     },
     {
@@ -892,6 +896,11 @@
         {
           "package": "PluginOpenLumi",
           "product-name": "PluginOpenLumi",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+        {
+          "package": "PluginOpenLumiCode",
+          "product-name": "PluginOpenLumiCode",
           "build-phase": { "build-phase": "frameworks" },
         },
         {
@@ -1471,6 +1480,11 @@
         {
           "package": "PluginOpenLumi",
           "product-name": "PluginOpenLumi",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+        {
+          "package": "PluginOpenLumiCode",
+          "product-name": "PluginOpenLumiCode",
           "build-phase": { "build-phase": "frameworks" },
         },
         {

@@ -1,6 +1,8 @@
 import XCTest
 @testable import GitOK
 import GitOKPluginRootView
+import KitOpenIn
+import PluginOpenLumiCode
 import KernelCore
 import ProviderGit
 import ProviderRootView
@@ -18,6 +20,16 @@ import ProviderStatusBar
 /// GitOKHostManifest 集成测试：共享装配引擎解释清单后的真实内核基线。
 @MainActor
 final class GitOKHostManifestTests: GitOKKernelTestCase {
+
+    func testPluginCatalogIncludesLumiCodeOpenPlugin() {
+        let plugins = GitOKPluginCatalog.makePlugins()
+        let match = plugins.first { $0.id == "com.coffic.gitok.plugin.open-lumiCode" }
+
+        XCTAssertNotNil(match)
+        XCTAssertTrue(match is OpenLumiCodePlugin)
+        XCTAssertEqual(match?.order, OpenTarget.lumiCode.toolbarOrder)
+        XCTAssertEqual(match?.metadata.policy, .alwaysOn)
+    }
 
     /// 清单装配的内核：宿主根视图 + 全部视图接线 + 工作区门控就位。
     func testManifestBootsWiredKernel() async throws {

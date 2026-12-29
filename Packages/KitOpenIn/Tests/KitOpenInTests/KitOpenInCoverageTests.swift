@@ -9,6 +9,7 @@ final class OpenTargetCoverageTests: XCTestCase {
         XCTAssertEqual(OpenTarget.finder.systemImage, "folder")
         XCTAssertEqual(OpenTarget.terminal.systemImage, "terminal")
         XCTAssertEqual(OpenTarget.vscode.systemImage, "chevron.left.forwardslash.chevron.right")
+        XCTAssertEqual(OpenTarget.lumiCode.systemImage, "chevron.left.forwardslash.chevron.right")
         XCTAssertEqual(OpenTarget.trae.systemImage, "chevron.left.forwardslash.chevron.right")
         XCTAssertEqual(OpenTarget.cursor.systemImage, "cursorarrow")
         XCTAssertEqual(OpenTarget.xcode.systemImage, "hammer")
@@ -23,6 +24,7 @@ final class OpenTargetCoverageTests: XCTestCase {
         XCTAssertEqual(OpenTarget.finder.displayName, "Finder")
         XCTAssertEqual(OpenTarget.terminal.displayName, "Terminal")
         XCTAssertEqual(OpenTarget.vscode.displayName, "VS Code")
+        XCTAssertEqual(OpenTarget.lumiCode.displayName, "LumiCode")
         XCTAssertEqual(OpenTarget.cursor.displayName, "Cursor")
         XCTAssertEqual(OpenTarget.xcode.displayName, "Xcode")
         XCTAssertEqual(OpenTarget.trae.displayName, "Trae")
@@ -37,13 +39,15 @@ final class OpenTargetCoverageTests: XCTestCase {
         let orders = OpenTarget.allCases.map(\.toolbarOrder)
         XCTAssertEqual(orders, orders.sorted())
         XCTAssertEqual(Set(orders).count, orders.count)
-        XCTAssertEqual(OpenTarget.remote.toolbarOrder, 110)
+        XCTAssertEqual(OpenTarget.lumiCode.toolbarOrder, 40)
+        XCTAssertEqual(OpenTarget.remote.toolbarOrder, 120)
     }
 
     func testBundleIdentifiers() {
         XCTAssertEqual(OpenTarget.finder.bundleIdentifier, "com.apple.finder")
         XCTAssertEqual(OpenTarget.terminal.bundleIdentifier, "com.apple.Terminal")
         XCTAssertEqual(OpenTarget.vscode.bundleIdentifier, "com.microsoft.VSCode")
+        XCTAssertEqual(OpenTarget.lumiCode.bundleIdentifier, "com.coffic.lumicode")
         XCTAssertEqual(OpenTarget.cursor.bundleIdentifier, "com.todesktop.230313mzl4w4u92")
         XCTAssertEqual(OpenTarget.xcode.bundleIdentifier, "com.apple.dt.Xcode")
         XCTAssertEqual(OpenTarget.trae.bundleIdentifier, "com.trae.app")
@@ -58,6 +62,7 @@ final class OpenTargetCoverageTests: XCTestCase {
         // Finder / Terminal 是 macOS 必装，路径应存在。
         XCTAssertFalse(OpenTarget.finder.fallbackPaths.isEmpty)
         XCTAssertFalse(OpenTarget.terminal.fallbackPaths.isEmpty)
+        XCTAssertEqual(OpenTarget.lumiCode.fallbackPaths.first, "/Applications/LumiCode.app")
         // Remote 无回退路径。
         XCTAssertTrue(OpenTarget.remote.fallbackPaths.isEmpty)
         // 其他目标至少有一个 /Applications 候选。

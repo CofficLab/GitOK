@@ -2,13 +2,12 @@ import Foundation
 
 /// 可在当前项目文件夹上打开的「应用目标」。
 ///
-/// 复刻旧版 11 个 `PluginOpen*` 插件（OpenFinder / OpenTerminal / OpenVSCode /
-/// OpenCursor / OpenXcode / OpenTrae / OpenAntigravity / OpenGitHubDesktop /
-/// OpenKiro / OpenLumi / OpenRemote）的打开目标清单。
+/// 覆盖 Finder / Terminal / VS Code / LumiCode / Cursor 等外部应用与 Remote。
 public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
     case finder
     case terminal
     case vscode
+    case lumiCode
     case cursor
     case xcode
     case trae
@@ -25,7 +24,7 @@ public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
         switch self {
         case .finder: "folder"
         case .terminal: "terminal"
-        case .vscode, .trae: "chevron.left.forwardslash.chevron.right"
+        case .vscode, .lumiCode, .trae: "chevron.left.forwardslash.chevron.right"
         case .cursor: "cursorarrow"
         case .xcode: "hammer"
         case .antigravity: "paperplane"
@@ -42,6 +41,7 @@ public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
         case .finder: "Finder"
         case .terminal: "Terminal"
         case .vscode: "VS Code"
+        case .lumiCode: "LumiCode"
         case .cursor: "Cursor"
         case .xcode: "Xcode"
         case .trae: "Trae"
@@ -69,14 +69,15 @@ public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
         case .finder: 10
         case .terminal: 20
         case .vscode: 30
-        case .cursor: 40
-        case .xcode: 50
-        case .trae: 60
-        case .antigravity: 70
-        case .githubDesktop: 80
-        case .kiro: 90
-        case .lumi: 100
-        case .remote: 110
+        case .lumiCode: 40
+        case .cursor: 50
+        case .xcode: 60
+        case .trae: 70
+        case .antigravity: 80
+        case .githubDesktop: 90
+        case .kiro: 100
+        case .lumi: 110
+        case .remote: 120
         }
     }
 
@@ -86,6 +87,7 @@ public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
         case .finder: "com.apple.finder"
         case .terminal: "com.apple.Terminal"
         case .vscode: "com.microsoft.VSCode"
+        case .lumiCode: "com.coffic.lumicode"
         case .cursor: "com.todesktop.230313mzl4w4u92"
         case .xcode: "com.apple.dt.Xcode"
         case .trae: "com.trae.app"
@@ -107,6 +109,8 @@ public enum OpenTarget: String, CaseIterable, Identifiable, Sendable {
             ["/System/Applications/Utilities/Terminal.app"]
         case .vscode:
             ["/Applications/Visual Studio Code.app", "\(home)/Applications/Visual Studio Code.app"]
+        case .lumiCode:
+            ["/Applications/LumiCode.app", "\(home)/Applications/LumiCode.app"]
         case .cursor:
             ["/Applications/Cursor.app", "\(home)/Applications/Cursor.app"]
         case .xcode:
