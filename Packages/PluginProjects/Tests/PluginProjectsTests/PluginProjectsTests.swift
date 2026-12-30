@@ -292,4 +292,16 @@ final class PluginProjectsTests: XCTestCase {
         XCTAssertEqual(manager.projects[0].title, "RepoA")
         XCTAssertTrue(FileManager.default.fileExists(atPath: folder.path))
     }
+
+    func testOpenInLumiCodeCatalogTranslations() throws {
+        let bundle = pluginLocalization.bundle
+        func value(_ lang: String) throws -> String? {
+            let path = try XCTUnwrap(bundle.path(forResource: lang, ofType: "lproj"))
+            let lproj = try XCTUnwrap(Bundle(path: path))
+            return lproj.localizedString(forKey: "Open in LumiCode", value: nil, table: "Localizable")
+        }
+
+        XCTAssertEqual(try value("en"), "Open in LumiCode")
+        XCTAssertEqual(try value("zh-Hans"), "在 LumiCode 中打开")
+    }
 }

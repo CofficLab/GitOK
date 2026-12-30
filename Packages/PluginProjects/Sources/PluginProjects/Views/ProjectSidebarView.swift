@@ -473,6 +473,16 @@ struct ProjectSidebarView: View {
             }
             .disabled(!isTerminalAvailable)
 
+            Button {
+                openProjectInLumiCode(project)
+            } label: {
+                Label(
+                    pluginLocalization.string("Open in LumiCode"),
+                    systemImage: OpenTarget.lumiCode.systemImage
+                )
+            }
+            .disabled(!isLumiCodeAvailable)
+
             Divider()
 
             Button {
@@ -631,5 +641,13 @@ struct ProjectSidebarView: View {
     /// 终端应用是否可用；未安装时右键菜单项置灰。
     private var isTerminalAvailable: Bool {
         AppLauncher.isInstalled(.terminal)
+    }
+
+    private func openProjectInLumiCode(_ project: Project) {
+        AppLauncher.open(.lumiCode, projectURL: project.url)
+    }
+
+    private var isLumiCodeAvailable: Bool {
+        AppLauncher.isInstalled(.lumiCode)
     }
 }
