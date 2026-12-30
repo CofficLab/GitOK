@@ -363,6 +363,9 @@ struct FileChangeRow: View {
             Button(loc("Open in VS Code")) {
                 AppLauncher.openFile(fileURL, in: .vscode)
             }
+            Button(loc("Open in LumiCode")) {
+                AppLauncher.openFile(fileURL, in: .lumiCode)
+            }
         }
     }
 
