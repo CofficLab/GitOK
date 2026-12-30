@@ -45,4 +45,16 @@ final class CommitDetailChangeColorsTests: XCTestCase {
         let s = CommitDetailLocalization.string("any.key", bundle: .main, locale: Locale(identifier: "en"))
         XCTAssertFalse(s.isEmpty)
     }
+
+    func testOpenInLumiCodeCatalogTranslations() throws {
+        let bundle = PluginCommitDetail.pluginLocalization.bundle
+        func value(_ lang: String) throws -> String? {
+            let path = try XCTUnwrap(bundle.path(forResource: lang, ofType: "lproj"))
+            let lproj = try XCTUnwrap(Bundle(path: path))
+            return lproj.localizedString(forKey: "Open in LumiCode", value: nil, table: "Localizable")
+        }
+
+        XCTAssertEqual(try value("en"), "Open in LumiCode")
+        XCTAssertEqual(try value("zh-Hans"), "在 LumiCode 中打开")
+    }
 }
